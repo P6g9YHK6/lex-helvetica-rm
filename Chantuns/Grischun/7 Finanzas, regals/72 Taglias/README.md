@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 14](https://img.shields.io/badge/Decrets-14-A3261F)
+![Decrets: 17](https://img.shields.io/badge/Decrets-17-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [720.010](720.010%20Ordinaziun%20executiva%20tar%20la%20lescha%20da%20taglia%20per%20il%20chantun%20Grischun.md) | Ordinaziun executiva tar la lescha da taglia per il chantun Grischun |  | 2001-01-01 | 2001-01-01 |
 | [720.100](720.100%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20il%20scumond%20da%20cunvegnas%20da%20taglia.md) | Participaziun dal chantun Grischun al concordat davart il scumond da cunvegnas da taglia |  | 1963-05-28 | 1963-05-28 |
 | [720.110](720.110%20Concordat%20tranter%20ils%20chantuns%20da%20la%20confederaziun%20svizra%20davart%20l%27exclusiun%20da%20cunvegnas%20da%20taglia.md) | Concordat tranter ils chantuns da la confederaziun svizra davart l'exclusiun da cunvegnas da taglia |  | 1963-05-28 | 1963-05-28 |
 | [720.250](720.250%20Cunvegnas%20da%20dretg%20reciproc%20cun%20ils%20chantuns%20Turitg%2C%20Son%20Gagl%2C%20Appenzell%20dador%2C%20Friburg%2C%20Basilea%E2%80%A6.md) | Cunvegnas da dretg reciproc cun ils chantuns Turitg, Son Gagl, Appenzell dador, Friburg, Basilea Citad, Zug, Vad e Berna davart la liberaziun da la taglia sin l'ierta e sin donaziuns per contribuziuns per intents publics, d'utilitad publica e benefizients |  | 1955-10-13 | 1955-10-13 |
@@ -22,3 +23,5 @@
 | [720.310](720.310%20Cunvegna%20da%20dretg%20reciproc%20tranter%20il%20cussegl%20guvernativ%20dal%20chantun%20Argovia%20e%20la%20regenza%E2%80%A6.md) | Cunvegna da dretg reciproc tranter il cussegl guvernativ dal chantun Argovia e la regenza dal chantun Grischun davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1999-01-01 | 1999-01-01 |
 | [720.350](720.350%20Lescha%20davart%20la%20gulivaziun%20da%20finanzas%20intercommunala%20%28LGF%29.md) | Lescha davart la gulivaziun da finanzas intercommunala | LGF | 1999-02-07 | 1999-02-07 |
 | [720.360](720.360%20Ordinaziun%20executiva%20tar%20la%20lescha%20davart%20la%20gulivaziun%20da%20finanzas%20intercommunala%20%28OECGtLGF%29.md) | Ordinaziun executiva tar la lescha davart la gulivaziun da finanzas intercommunala | OECGtLGF | 1999-06-13 | 1999-06-13 |
+| [720.430](720.430%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20la%20taglia%20anticipada.md) | Ordinaziun executiva tar la lescha federala davart la taglia anticipada |  | 2001-01-01 | 2001-01-01 |
+| [720.550](720.550%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20la%20taglia%20federala%20directa.md) | Ordinaziun executiva tar la lescha federala davart la taglia federala directa |  | 2001-01-01 | 2001-01-01 |
