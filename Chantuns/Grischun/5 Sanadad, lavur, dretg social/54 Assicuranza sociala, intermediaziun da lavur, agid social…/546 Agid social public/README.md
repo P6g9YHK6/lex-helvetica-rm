@@ -2,13 +2,14 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
+![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [546.100](546.100%20Lescha%20davart%20l%27agid%20social%20public%20en%20il%20chantun%20Grischun.md) | Lescha davart l'agid social public en il chantun Grischun | lescha davart l'agid social | 1987-01-01 | 1987-01-01 |
+| [546.210](546.210%20Disposiziuns%20executivas%20tar%20la%20lescha%20davart%20l%27agid%20social%20public%20en%20il%20chantun%20Grischun.md) | Disposiziuns executivas tar la lescha davart l'agid social public en il chantun Grischun |  | 1998-12-01 | 1998-12-01 |
 | [546.250](546.250%20Lescha%20davart%20il%20sustegn%20da%20persunas%20basegnusas%20%28Lescha%20chantunala%20da%20sustegn%2C%20LS%29.md) | Lescha davart il sustegn da persunas basegnusas | Lescha chantunala da sustegn, LS | 1994-06-12 | 1994-06-12 |
 | [546.260](546.260%20Ordinaziun%20executiva%20tar%20la%20lescha%20chantunala%20da%20sustegn.md) | Ordinaziun executiva tar la lescha chantunala da sustegn |  | 1979-01-01 | 1979-01-01 |
 | [546.300](546.300%20Lescha%20davart%20la%20gulivaziun%20da%20grevezzas%20per%20prestaziuns%20socialas%20determinadas.md) | Lescha davart la gulivaziun da grevezzas per prestaziuns socialas determinadas |  | 1994-10-01 | 1994-10-01 |
