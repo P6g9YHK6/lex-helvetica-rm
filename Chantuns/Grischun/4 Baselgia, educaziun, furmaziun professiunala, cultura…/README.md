@@ -2,14 +2,14 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 27](https://img.shields.io/badge/Decrets-27-A3261F)
+![Decrets: 28](https://img.shields.io/badge/Decrets-28-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
 | [41](41%20Baselgia/) | Baselgia | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="41%20Baselgia/410%20Surveglianza%20da%20las%20administraziuns%20da%20las%20claustras/">410</a> Surveglianza da las administraziuns da las claustras (1)</details> |
-| [42](42%20Educaziun/) | Educaziun | <details><summary>10 decrets, mussar il cuntegn</summary>📂 <a href="42%20Educaziun/420%20Disposiziuns%20generalas/">420</a> Disposiziuns generalas (2)<br>📂 <a href="42%20Educaziun/421%20Scola%20populara/">421</a> Scola populara (3)<br>📂 <a href="42%20Educaziun/425%20Scola%20media/">425</a> Scola media (4)<br>📂 <a href="42%20Educaziun/427%20Scolas%20autas/">427</a> Scolas autas (1)</details> |
+| [42](42%20Educaziun/) | Educaziun | <details><summary>11 decrets, mussar il cuntegn</summary>📂 <a href="42%20Educaziun/420%20Disposiziuns%20generalas/">420</a> Disposiziuns generalas (3)<br>📂 <a href="42%20Educaziun/421%20Scola%20populara/">421</a> Scola populara (3)<br>📂 <a href="42%20Educaziun/425%20Scola%20media/">425</a> Scola media (4)<br>📂 <a href="42%20Educaziun/427%20Scolas%20autas/">427</a> Scolas autas (1)</details> |
 | [43](43%20Furmaziun%20professiunala/) | Furmaziun professiunala | <details><summary>5 decrets, mussar il cuntegn</summary>📂 <a href="43%20Furmaziun%20professiunala/430%20Furmaziun%20professiunala%20generala/">430</a> Furmaziun professiunala generala (3)<br>📂 <a href="43%20Furmaziun%20professiunala/433%20Perfecziunament%20da%20giuvenils%20e%20da%20persunas%20creschidas/">433</a> Perfecziunament da giuvenils e da persunas creschidas (2)</details> |
 | [45](45%20Instituziuns%20d%27agid%20per%20la%20scolaziun%20e%20per%20la%20furmaziun/) | Instituziuns d'agid per la scolaziun e per la furmaziun | <details><summary>2 decrets, mussar il cuntegn</summary>📄 <a href="45%20Instituziuns%20d%27agid%20per%20la%20scolaziun%20e%20per%20la%20furmaziun/450.200%20Lescha%20davart%20las%20contribuziuns%20da%20scolaziun%20%28lescha%20da%20stipendis%2C%20LStip%29.md">450.200</a> Lescha davart las contribuziuns da scolaziun<br>📄 <a href="45%20Instituziuns%20d%27agid%20per%20la%20scolaziun%20e%20per%20la%20furmaziun/450.210%20Ordinaziun%20executiva%20tar%20la%20lescha%20chantunala%20da%20stipendis.md">450.210</a> Ordinaziun executiva tar la lescha chantunala da stipendis</details> |
 | [47](47%20Gimnastica%20e%20sport/) | Gimnastica e sport | <details><summary>2 decrets, mussar il cuntegn</summary>📄 <a href="47%20Gimnastica%20e%20sport/470.100%20Ordinaziun%20davart%20la%20promoziun%20da%20gimnastica%20e%20sport.md">470.100</a> Ordinaziun davart la promoziun da gimnastica e sport<br>📄 <a href="47%20Gimnastica%20e%20sport/470.150%20Ordinaziun%20executiva%20davart%20la%20promoziun%20da%20gimnastica%20e%20sport.md">470.150</a> Ordinaziun executiva davart la promoziun da gimnastica e sport</details> |
