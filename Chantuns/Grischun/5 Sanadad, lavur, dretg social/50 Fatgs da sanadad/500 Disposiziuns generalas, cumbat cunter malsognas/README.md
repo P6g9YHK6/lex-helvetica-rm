@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
+![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
 
 ## Decrets
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [500.040](500.040%20Reglament%20per%20la%20cumissiun%20da%20sanitad.md) | Reglament per la cumissiun da sanitad |  | 1994-09-01 | 1994-09-01 |
 | [500.050](500.050%20Reglament%20per%20la%20cumissiun%20chantunala%20da%20psichiatria.md) | Reglament per la cumissiun chantunala da psichiatria |  | 1997-01-01 | 1997-01-01 |
+| [500.060](500.060%20Reglament%20per%20la%20cumissiun%20da%20drogas.md) | Reglament per la cumissiun da drogas |  | 1997-03-01 | 1997-03-01 |
 | [500.200](500.200%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20il%20cumbat%20cunter%20malsognas%20transmissiblas%E2%80%A6.md) | Ordinaziun executiva tar la lescha federala davart il cumbat cunter malsognas transmissiblas da l'uman (lescha d'epidemias) dals 18 da december 1970 e tar las ordinaziuns federalas relaschadas latiers |  | 1995-02-28 | 1995-02-28 |
 | [500.400](500.400%20Lescha%20davart%20las%20vaccinaziuns%20preventivas%20publicas%20cunter%20malsognas%E2%80%A6%20%28lescha%20da%20vaccinaziun%29.md) | Lescha davart las vaccinaziuns preventivas publicas cunter malsognas transmissiblas | lescha da vaccinaziun | 1958-01-01 | 1958-01-01 |
 | [500.700](500.700%20Augment%20da%20la%20contribuziun%20dal%20chantun%20Grischun%20a%20la%20fundaziun%20da%20l%27institut%20svizzer%E2%80%A6.md) | Augment da la contribuziun dal chantun Grischun a la fundaziun da l'institut svizzer per la climatologia alpina e per la medischina a Tavau |  | 1988-03-14 | 1988-03-14 |
