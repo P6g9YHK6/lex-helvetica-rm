@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
+![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
 
 ## Decrets
 
@@ -13,3 +13,4 @@
 | [320.200](320.200%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20ils%20cartels%20ed%20organisaziuns%20sumegliantas.md) | Ordinaziun executiva tar la lescha federala dals 20 da december 1962 davart ils cartels ed organisaziuns sumegliantas |  | 1964-05-26 | 1964-05-26 |
 | [320.300](320.300%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20ils%20fonds%20d%27investiziun.md) | Ordinaziun executiva tar la lescha federala davart ils fonds d'investiziun |  | 1968-05-30 | 1968-05-30 |
 | [320.400](320.400%20Concordat%20davart%20la%20dispensaziun%20da%20l%27obligaziun%20da%20prestar%20ina%20garanzia%20per%20ils%20custs%20da%20process.md) | Concordat davart la dispensaziun da l'obligaziun da prestar ina garanzia per ils custs da process |  | 1904-03-23 | 1904-03-23 |
+| [320.500](320.500%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20la%20responsabladad%20per%20l%27energia%20nucleara.md) | Ordinaziun executiva tar la lescha federala dals 18 da mars 1983 davart la responsabladad per l'energia nucleara |  | 1985-11-01 | 1985-11-01 |
