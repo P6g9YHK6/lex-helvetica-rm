@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
+![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [350.035](350.035%20Concordat%20davart%20l%27assistenza%20giudiziala%20e%20la%20collavuraziun%20interchantunala%20en%20chaussas%20penalas.md) | Concordat davart l'assistenza giudiziala e la collavuraziun interchantunala en chaussas penalas |  | 1996-08-06 | 1996-08-06 |
 | [350.070](350.070%20Ordinaziun%20davart%20la%20collavuraziun%20da%20las%20persunas%20medicinalas%20en%20la%20procedura%20penala%E2%80%A6.md) | Ordinaziun davart la collavuraziun da las persunas medicinalas en la procedura penala e davart il scleriment da mortoris extraordinaris |  | 1975-01-01 | 1975-01-01 |
 | [350.140](350.140%20Ordinaziun%20davart%20ils%20attestats%20da%20buna%20conduita.md) | Ordinaziun davart ils attestats da buna conduita |  | 1992-09-01 | 1992-09-01 |
 | [350.320](350.320%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20las%20materias%20explosivas.md) | Ordinaziun executiva tar la lescha federala davart las materias explosivas dals 25 da mars 1977 | OECG tar la lescha federala davart las materias explosivas | 1995-02-28 | 1995-02-28 |
