@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
+![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
 
 ## Decrets
 
@@ -11,6 +11,8 @@
 | [320.035](320.035%20Concordat%20davart%20l%27execuziun%20da%20sentenzias%20civilas.md) | Concordat davart l'execuziun da sentenzias civilas |  | 1988-01-26 | 1988-01-26 |
 | [320.060](320.060%20Concordat%20davart%20la%20giurisdicziun%20da%20cumpromiss.md) | Concordat davart la giurisdicziun da cumpromiss |  | 1975-05-01 | 1975-05-01 |
 | [320.067](320.067%20Concordat%20davart%20la%20concessiun%20d%27assistenza%20giudiziala%20vicendaivla%20en%20chaussas%20civilas.md) | Concordat davart la concessiun d'assistenza giudiziala vicendaivla en chaussas civilas |  | 1978-07-18 | 1978-07-18 |
+| [320.070](320.070%20Ordinaziun%20davart%20ils%20custs%20da%20procedura%20e%20las%20indemnisaziuns%20en%20la%20procedura%20civila.md) | Ordinaziun davart ils custs da procedura e las indemnisaziuns en la procedura civila |  | 1999-10-05 | 1999-10-05 |
+| [320.100](320.100%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20la%20concurrenza%20illoiala%20%28LCI%29.md) | Ordinaziun executiva tar la lescha federala davart la concurrenza illoiala | LCI | 1999-10-05 | 1999-10-05 |
 | [320.200](320.200%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20ils%20cartels%20ed%20organisaziuns%20sumegliantas.md) | Ordinaziun executiva tar la lescha federala dals 20 da december 1962 davart ils cartels ed organisaziuns sumegliantas |  | 1964-05-26 | 1964-05-26 |
 | [320.300](320.300%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20ils%20fonds%20d%27investiziun.md) | Ordinaziun executiva tar la lescha federala davart ils fonds d'investiziun |  | 1968-05-30 | 1968-05-30 |
 | [320.400](320.400%20Concordat%20davart%20la%20dispensaziun%20da%20l%27obligaziun%20da%20prestar%20ina%20garanzia%20per%20ils%20custs%20da%20process.md) | Concordat davart la dispensaziun da l'obligaziun da prestar ina garanzia per ils custs da process |  | 1904-03-23 | 1904-03-23 |
