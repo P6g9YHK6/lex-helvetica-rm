@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 21](https://img.shields.io/badge/Decrets-21-A3261F)
+![Decrets: 22](https://img.shields.io/badge/Decrets-22-A3261F)
 
 ## Secturs
 
@@ -15,4 +15,4 @@
 | [5](5%20Sanadad%2C%20lavur%2C%20dretg%20social/) | Sanadad, lavur, dretg social | <details><summary>2 decrets, mussar il cuntegn</summary>📂 <a href="5%20Sanadad%2C%20lavur%2C%20dretg%20social/50%20Fatgs%20da%20sanadad/">50</a> Fatgs da sanadad (2)</details> |
 | [7](7%20Finanzas%2C%20regals/) | Finanzas, regals | <details><summary>7 decrets, mussar il cuntegn</summary>📂 <a href="7%20Finanzas%2C%20regals/72%20Taglias/">72</a> Taglias (5)<br>📂 <a href="7%20Finanzas%2C%20regals/76%20Regal%20da%20pestga/">76</a> Regal da pestga (2)</details> |
 | [8](8%20Planisaziun%2C%20construcziun%2C%20economia%20da%20las%20auas%2C%20protecziun%E2%80%A6/) | Planisaziun, construcziun, economia da las auas, protecziun da las auas, protecziun da l'ambient, assicuranza d'edifizis ed assicuranza cunter donns elementars, stimaziuns, traffic | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="8%20Planisaziun%2C%20construcziun%2C%20economia%20da%20las%20auas%2C%20protecziun%E2%80%A6/80%20Planisaziun%2C%20construcziun/">80</a> Planisaziun, construcziun (1)</details> |
-| [9](9%20Economia%20publica/) | Economia publica | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="9%20Economia%20publica/93%20Promoziun%20da%20l%27economia%2C%20commerzi%2C%20industria%2C%20mastergn/">93</a> Promoziun da l&#x27;economia, commerzi, industria, mastergn (1)</details> |
+| [9](9%20Economia%20publica/) | Economia publica | <details><summary>2 decrets, mussar il cuntegn</summary>📂 <a href="9%20Economia%20publica/91%20Agricultura/">91</a> Agricultura (1)<br>📂 <a href="9%20Economia%20publica/93%20Promoziun%20da%20l%27economia%2C%20commerzi%2C%20industria%2C%20mastergn/">93</a> Promoziun da l&#x27;economia, commerzi, industria, mastergn (1)</details> |
