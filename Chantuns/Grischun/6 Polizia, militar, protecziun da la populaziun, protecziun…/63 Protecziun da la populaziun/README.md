@@ -2,11 +2,12 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [630.100](630.100%20Lescha%20davart%20l%27agid%20en%20cas%20da%20catastrofas%20%28LAC%29.md) | Lescha davart l'agid en cas da catastrofas | LAC | 2004-09-01 | 2004-09-01 |
 | [630.120](630.120%20Disposiziuns%20executivas%20tar%20la%20lescha%20davart%20l%27agid%20en%20cas%20da%20catastrofas.md) | Disposiziuns executivas tar la lescha davart l'agid en cas da catastrofas |  | 2001-01-01 | 2001-01-01 |
 | [630.150](630.150%20Ordinaziun%20davart%20las%20taxas%20per%20construir%20refugis%20obligatoris%20en%20la%20protecziun%20civila.md) | Ordinaziun davart las taxas per construir refugis obligatoris en la protecziun civila |  | 1995-01-01 | 1995-01-01 |
