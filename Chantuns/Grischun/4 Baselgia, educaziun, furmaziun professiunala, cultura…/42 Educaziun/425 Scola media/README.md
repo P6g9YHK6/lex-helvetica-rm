@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
+![Decrets: 4](https://img.shields.io/badge/Decrets-4-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [425.180](425.180%20Cunvegna%20tranter%20ils%20chantuns%20Son%20Gagl%20e%20Grischun%20davart%20la%20scolaziun%20dals%20magisters%20da%20las%20classas%E2%80%A6.md) | Cunvegna tranter ils chantuns Son Gagl e Grischun davart la scolaziun dals magisters da las classas finalas |  | 1977-08-01 | 1977-08-01 |
+| [425.185](425.185%20Renconuschientscha%20da%20l%27examen%20da%20qualificaziun%20per%20magisters%20secundars%20e%20magisters%20spezialisads%E2%80%A6.md) | Renconuschientscha da l'examen da qualificaziun per magisters secundars e magisters spezialisads dal stgalim da la scola secundara a l'universitad da Turitg |  | 1983-02-07 | 1983-02-07 |
 | [425.400](425.400%20Curs%20da%20rumantsch%20per%20na%20Rumantschs%20a%20la%20scola%20chantunala%20grischuna.md) | Curs da rumantsch per na Rumantschs a la scola chantunala grischuna |  | 1947-09-01 | 1947-09-01 |
 | [425.560](425.560%20Reglament%20per%20las%20bibliotecas%20da%20scolaras%20e%20da%20scolars%20a%20la%20scola%20chantunala%20grischuna.md) | Reglament per las bibliotecas da scolaras e da scolars a la scola chantunala grischuna |  | 1970-09-01 | 1970-09-01 |
