@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
+![Decrets: 4](https://img.shields.io/badge/Decrets-4-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [815.100](815.100%20Lescha%20introductiva%20tar%20la%20lescha%20federala%20davart%20la%20protecziun%20da%20las%20auas.md) | Lescha introductiva tar la lescha federala davart la protecziun da las auas | lescha chantunala davart la protecziun da las auas, LCPA | 2002-09-01 | 2002-09-01 |
 | [815.230](815.230%20Ordinaziun%20per%20pajar%20contribuziuns%20a%20stabiliments%20per%20auas%20persas%E2%80%A6%20%28ordinaziun%20da%20contribuziuns%29.md) | Ordinaziun per pajar contribuziuns a stabiliments per auas persas e per dismetter ils ruments | ordinaziun da contribuziuns | 1998-03-01 | 1998-03-01 |
 | [815.700](815.700%20Cunvegna%20interchantunala%20davart%20la%20colliaziun%20da%20las%20vischnancas%20da%20Fl%C3%A4sch%2C%20da%20Jenins%20e%20da%20Maiavilla%E2%80%A6.md) | Cunvegna interchantunala davart la colliaziun da las vischnancas da Fläsch, da Jenins e da Maiavilla a la serenera da Ragaz Bogn |  | 1985-04-01 | 1985-04-01 |
 | [815.710](815.710%20Cunvegna%20interchantunala%20tranter%20ils%20chantuns%20Tessin%20e%20Grischun%20davart%20la%20colliaziun%20da%20la%20part%20sut%E2%80%A6.md) | Cunvegna interchantunala tranter ils chantuns Tessin e Grischun davart la colliaziun da la part sut dal Mesauc a la serenera dal Consorzio depurazione acque di Bellinzona e dintorni |  | 1988-06-07 | 1988-06-07 |
