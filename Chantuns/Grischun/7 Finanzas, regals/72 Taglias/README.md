@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
+![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
 
 ## Decrets
 
@@ -16,3 +16,4 @@
 | [720.265](720.265%20Cunvegna%20da%20dretg%20reciproc%20tranter%20la%20republica%20federala%20tudestga%20ed%20il%20chantun%20Grischun%E2%80%A6.md) | Cunvegna da dretg reciproc tranter la republica federala tudestga ed il chantun Grischun davart la liberaziun da las taglias sin l'ierta e sin donaziuns per contribuziuns per intents d'utilitad publica e caritativs |  | 1975-08-01 | 1975-08-01 |
 | [720.270](720.270%20Cunvegna%20da%20dretg%20reciproc%20tranter%20il%20chantun%20Basilea-Champagna%20ed%20il%20chantun%20Grischun%E2%80%A6.md) | Cunvegna da dretg reciproc tranter il chantun Basilea-Champagna ed il chantun Grischun davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1976-08-10 | 1976-08-10 |
 | [720.275](720.275%20Cunvegna%20da%20dretg%20reciproc%20tranter%20il%20chantun%20Vallais%20ed%20il%20chantun%20Grischun%E2%80%A6%20%28dals%2021%20d%27avust%201978%29.md) | Cunvegna da dretg reciproc tranter il chantun Vallais ed il chantun Grischun davart la liberaziun da la taglia sin l'ierta e sin donaziuns (dals 21 d'avust 1978) |  | 1978-06-14 | 1978-08-21 |
+| [720.280](720.280%20Cunvegna%20da%20dretg%20reciproc%20tranter%20la%20regenza%20dal%20chantun%20Giura%20e%20la%20regenza%20dal%20chantun%20Grischun%E2%80%A6.md) | Cunvegna da dretg reciproc tranter la regenza dal chantun Giura e la regenza dal chantun Grischun davart la liberaziun da las taglias sin l'ierta e sin donaziuns per contribuziuns per intents publics, d'utilitad publica e caritativs |  | 1979-01-01 | 1979-01-01 |
