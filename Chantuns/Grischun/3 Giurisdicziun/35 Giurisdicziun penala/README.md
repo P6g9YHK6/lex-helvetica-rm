@@ -9,7 +9,7 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [350.035](350.035%20Concordat%20davart%20l%27assistenza%20giudiziala%20e%20la%20collavuraziun%20interchantunala%20en%20chaussas%20penalas.md) | Concordat davart l'assistenza giudiziala e la collavuraziun interchantunala en chaussas penalas |  | 1996-08-06 | 1996-08-06 |
-| [350.050](350.050%20Ordinaziun%20davart%20l%27organisaziun%20e%20la%20gestiun%20da%20la%20procura%20publica%20%28OO%29.md) | Ordinaziun davart l'organisaziun e la gestiun da la procura publica | OO | 1998-10-27 | 1998-10-27 |
+| [350.050](350.050%20Ordinaziun%20davart%20l%27organisaziun%20e%20la%20gestiun%20da%20la%20procura%20publica%20%28OO%29.md) | Ordinaziun davart l'organisaziun e la gestiun da la procura publica | OO | 1998-10-27 | 2000-03-27 |
 | [350.070](350.070%20Ordinaziun%20davart%20la%20collavuraziun%20da%20las%20persunas%20medicinalas%20en%20la%20procedura%20penala%E2%80%A6.md) | Ordinaziun davart la collavuraziun da las persunas medicinalas en la procedura penala e davart il scleriment da mortoris extraordinaris |  | 1975-01-01 | 1975-01-01 |
 | [350.100](350.100%20Ordinaziun%20davart%20l%27incassament%20da%20multas%20disciplinaras%20sin%20il%20lieu.md) | Ordinaziun davart l'incassament da multas disciplinaras sin il lieu |  | 1998-10-27 | 1998-10-27 |
 | [350.140](350.140%20Ordinaziun%20davart%20ils%20attestats%20da%20buna%20conduita.md) | Ordinaziun davart ils attestats da buna conduita |  | 1992-09-01 | 1992-09-01 |
