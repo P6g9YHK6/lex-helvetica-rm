@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
 | [80](80%20Planisaziun%2C%20construcziun/) | Planisaziun, construcziun | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="80%20Planisaziun%2C%20construcziun/807%20Construcziun%20da%20vias%2C%20rempars/">807</a> Construcziun da vias, rempars (1)</details> |
+| [81](81%20Economia%20da%20las%20auas%2C%20electricitad%2C%20protecziun%20da%20las%20auas%E2%80%A6/) | Economia da las auas, electricitad, protecziun da las auas, dismessa da rument | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="81%20Economia%20da%20las%20auas%2C%20electricitad%2C%20protecziun%20da%20las%20auas%E2%80%A6/810%20Economia%20da%20las%20auas/">810</a> Economia da las auas (1)</details> |
