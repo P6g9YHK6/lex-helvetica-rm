@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
 | [61](61%20Polizia/) | Polizia | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="61%20Polizia/613%20Corp%20da%20polizia/">613</a> Corp da polizia (1)</details> |
+| [62](62%20Militar/) | Militar | <details><summary>1 decrets, mussar il cuntegn</summary>📄 <a href="62%20Militar/620.200%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20la%20taglia%20d%27exemziun%20dal%20servetsch%20militar.md">620.200</a> Ordinaziun executiva tar la lescha federala davart la taglia d&#x27;exemziun dal servetsch militar</details> |
