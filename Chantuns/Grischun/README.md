@@ -2,13 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 14](https://img.shields.io/badge/Decrets-14-A3261F)
+![Decrets: 16](https://img.shields.io/badge/Decrets-16-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
-| [1](1%20Basa%2C%20dretg%20da%20burgais%2C%20organisaziun/) | Basa, dretg da burgais, organisaziun | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="1%20Basa%2C%20dretg%20da%20burgais%2C%20organisaziun/17%20Organisaziun%20dal%20chantun/">17</a> Organisaziun dal chantun (1)</details> |
+| [1](1%20Basa%2C%20dretg%20da%20burgais%2C%20organisaziun/) | Basa, dretg da burgais, organisaziun | <details><summary>3 decrets, mussar il cuntegn</summary>📂 <a href="1%20Basa%2C%20dretg%20da%20burgais%2C%20organisaziun/17%20Organisaziun%20dal%20chantun/">17</a> Organisaziun dal chantun (3)</details> |
 | [2](2%20Dretg%20civil%2C%20execuziun/) | Dretg civil, execuziun | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="2%20Dretg%20civil%2C%20execuziun/21%20Dretg%20civil/">21</a> Dretg civil (1)</details> |
 | [3](3%20Giurisdicziun/) | Giurisdicziun | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="3%20Giurisdicziun/32%20Giurisdicziun%20civila/">32</a> Giurisdicziun civila (1)</details> |
 | [4](4%20Baselgia%2C%20educaziun%2C%20furmaziun%20professiunala%2C%20cultura%E2%80%A6/) | Baselgia, educaziun, furmaziun professiunala, cultura, protecziun da la natira | <details><summary>2 decrets, mussar il cuntegn</summary>📂 <a href="4%20Baselgia%2C%20educaziun%2C%20furmaziun%20professiunala%2C%20cultura%E2%80%A6/41%20Baselgia/">41</a> Baselgia (1)<br>📂 <a href="4%20Baselgia%2C%20educaziun%2C%20furmaziun%20professiunala%2C%20cultura%E2%80%A6/42%20Educaziun/">42</a> Educaziun (1)</details> |
