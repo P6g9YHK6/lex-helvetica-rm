@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [320.035](320.035%20Concordat%20davart%20l%27execuziun%20da%20sentenzias%20civilas.md) | Concordat davart l'execuziun da sentenzias civilas |  | 1988-01-26 | 1988-01-26 |
 | [320.060](320.060%20Concordat%20davart%20la%20giurisdicziun%20da%20cumpromiss.md) | Concordat davart la giurisdicziun da cumpromiss |  | 1975-05-01 | 1975-05-01 |
 | [320.067](320.067%20Concordat%20davart%20la%20concessiun%20d%27assistenza%20giudiziala%20vicendaivla%20en%20chaussas%20civilas.md) | Concordat davart la concessiun d'assistenza giudiziala vicendaivla en chaussas civilas |  | 1978-07-18 | 1978-07-18 |
 | [320.200](320.200%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20ils%20cartels%20ed%20organisaziuns%20sumegliantas.md) | Ordinaziun executiva tar la lescha federala dals 20 da december 1962 davart ils cartels ed organisaziuns sumegliantas |  | 1964-05-26 | 1964-05-26 |
