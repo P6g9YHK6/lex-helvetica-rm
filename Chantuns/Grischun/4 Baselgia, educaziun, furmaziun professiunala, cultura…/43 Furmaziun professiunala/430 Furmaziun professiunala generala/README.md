@@ -2,12 +2,15 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
+![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [430.020](430.020%20Ordinaziun%20davart%20las%20taxas%20per%20l%27uffizi%20per%20la%20furmaziun%20professiunala.md) | Ordinaziun davart las taxas per l'uffizi per la furmaziun professiunala |  | 1998-10-27 | 1998-10-27 |
+| [430.025](430.025%20Directivas%20per%20manar%20las%20scolas%20da%20las%20instituziuns%20da%20furmaziun%20professiunala%20en%20il%20chantun%E2%80%A6.md) | Directivas per manar las scolas da las instituziuns da furmaziun professiunala en il chantun Grischun |  | 1998-10-27 | 1998-10-27 |
+| [430.450](430.450%20Ordinaziun%20davart%20il%20pajament%20da%20contribuziuns%20a%20chasas%20d%27emprendistas%20e%20d%27emprendists%20e%20da%20dimora%E2%80%A6.md) | Ordinaziun davart il pajament da contribuziuns a chasas d'emprendistas e d'emprendists e da dimora d'instituziuns per la scolaziun preprofessiunala en il chantun Grischun |  | 1998-10-27 | 1998-10-27 |
 | [430.470](430.470%20Contribuziun%20a%20participantas%20ed%20a%20participants%20da%20curs%20per%20patrunas%20e%20patruns%20d%27emprendistas%E2%80%A6.md) | Contribuziun a participantas ed a participants da curs per patrunas e patruns d'emprendistas e d'emprendists |  | 1996-01-01 | 1996-01-01 |
 | [430.475](430.475%20Contribuziun%20a%20participantas%20da%20curs%20per%20patrunas%20d%27economia%20da%20chasa.md) | Contribuziun a participantas da curs per patrunas d'economia da chasa |  | 1996-01-01 | 1996-01-01 |
 | [430.520](430.520%20Cunvegna%20davart%20la%20participaziun%20dal%20Vorarlberg%20al%20tecnicum%20per%20tecnica%20nova%20a%20Buchs.md) | Cunvegna davart la participaziun dal Vorarlberg al tecnicum per tecnica nova a Buchs |  | 1977-01-01 | 1977-01-01 |
