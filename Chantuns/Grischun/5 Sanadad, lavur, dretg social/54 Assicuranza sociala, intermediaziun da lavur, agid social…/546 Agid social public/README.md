@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
+![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
 
 ## Decrets
 
@@ -11,5 +11,6 @@
 | [546.100](546.100%20Lescha%20davart%20l%27agid%20social%20public%20en%20il%20chantun%20Grischun.md) | Lescha davart l'agid social public en il chantun Grischun | lescha davart l'agid social | 1987-01-01 | 1987-01-01 |
 | [546.250](546.250%20Lescha%20davart%20il%20sustegn%20da%20persunas%20basegnusas%20%28Lescha%20chantunala%20da%20sustegn%2C%20LS%29.md) | Lescha davart il sustegn da persunas basegnusas | Lescha chantunala da sustegn, LS | 1994-06-12 | 1994-06-12 |
 | [546.260](546.260%20Ordinaziun%20executiva%20tar%20la%20lescha%20chantunala%20da%20sustegn.md) | Ordinaziun executiva tar la lescha chantunala da sustegn |  | 1979-01-01 | 1979-01-01 |
+| [546.300](546.300%20Lescha%20davart%20la%20gulivaziun%20da%20grevezzas%20per%20prestaziuns%20socialas%20determinadas.md) | Lescha davart la gulivaziun da grevezzas per prestaziuns socialas determinadas |  | 1994-10-01 | 1994-10-01 |
 | [546.380](546.380%20Ordinaziun%20davart%20il%20fond%20da%20Winkelried%20per%20schuldads%20grischuns.md) | Ordinaziun davart il fond da Winkelried per schuldads grischuns |  | 1971-01-01 | 1971-01-01 |
 | [546.500](546.500%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20ils%20posts%20da%20consultaziun%20per%20dumondas%E2%80%A6.md) | Ordinaziun executiva tar la lescha federala davart ils posts da consultaziun per dumondas da gravidanza |  | 1985-01-01 | 1985-01-01 |
