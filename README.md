@@ -68,7 +68,7 @@ Decrets publitgads ma anc betg en vigur spetgan sco pull requests en [lex-helvet
 
 | Decrets | Istorgia dapi | Decrets da midada |
 |---|---|---|
-| 4 | 1904 | 4 |
+| 5 | 1904 | 5 |
 
 ## Licenza e responsabladad
 
@@ -80,4 +80,4 @@ Part da [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cuntegna
 
 | SR | Sectur | Decrets |
 |---|---|---|
-| [Chantuns](Chantuns/) | Chantuns | <details><summary>4 decrets, mussar il cuntegn</summary>📂 <a href="Chantuns/Grischun/">Grischun</a>  (4)</details> |
+| [Chantuns](Chantuns/) | Chantuns | <details><summary>5 decrets, mussar il cuntegn</summary>📂 <a href="Chantuns/Grischun/">Grischun</a>  (5)</details> |
