@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [807.710](807.710%20Ordinaziun%20executiva%20tar%20la%20lescha%20davart%20la%20construcziun%20da%20rempars%20e%20dustanzas%20cunter%20flums%E2%80%A6.md) | Ordinaziun executiva tar la lescha davart la construcziun da rempars e dustanzas cunter flums e torrents |  | 1995-02-28 | 1995-02-28 |
 | [807.800](807.800%20Repartiziun%20dals%20custs%20per%20la%20projectaziun%20e%20direcziun%20da%20construcziun%20tar%20ovras%20da%20protecziun.md) | Repartiziun dals custs per la projectaziun e direcziun da construcziun tar ovras da protecziun |  | 1913-12-23 | 1913-12-23 |
