@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
 
 ## Decrets
 
@@ -13,4 +13,3 @@
 | [425.185](425.185%20Renconuschientscha%20da%20l%27examen%20da%20qualificaziun%20per%20magisters%20secundars%20e%20magisters%20spezialisads%E2%80%A6.md) | Renconuschientscha da l'examen da qualificaziun per magisters secundars e magisters spezialisads dal stgalim da la scola secundara a l'universitad da Turitg |  | 1983-02-07 | 1983-02-07 |
 | [425.400](425.400%20Curs%20da%20rumantsch%20per%20na%20Rumantschs%20a%20la%20scola%20chantunala%20grischuna.md) | Curs da rumantsch per na Rumantschs a la scola chantunala grischuna |  | 1947-09-01 | 1947-09-01 |
 | [425.500](425.500%20Ordinaziun%20davart%20il%20diever%20e%20las%20taxas%20da%20las%20scolas%20medias%E2%80%A6%20%28ODT%20da%20las%20scolas%20medias%20chantunalas%29.md) | Ordinaziun davart il diever e las taxas da las scolas medias cun purtaders chantunals | ODT da las scolas medias chantunalas | 1998-08-01 | 1998-08-01 |
-| [425.560](425.560%20Reglament%20per%20las%20bibliotecas%20da%20scolaras%20e%20da%20scolars%20a%20la%20scola%20chantunala%20grischuna.md) | Reglament per las bibliotecas da scolaras e da scolars a la scola chantunala grischuna |  | 1970-09-01 | 1970-09-01 |

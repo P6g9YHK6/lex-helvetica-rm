@@ -2,12 +2,12 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
+![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
-| [61](61%20Polizia/) | Polizia | <details><summary>3 decrets, mussar il cuntegn</summary>📂 <a href="61%20Polizia/610%20Uffizi%20da%20polizia/">610</a> Uffizi da polizia (1)<br>📂 <a href="61%20Polizia/613%20Corp%20da%20polizia/">613</a> Corp da polizia (1)<br>📂 <a href="61%20Polizia/618%20Dretg%20da%20persunas%20estras/">618</a> Dretg da persunas estras (1)</details> |
+| [61](61%20Polizia/) | Polizia | <details><summary>4 decrets, mussar il cuntegn</summary>📂 <a href="61%20Polizia/610%20Uffizi%20da%20polizia/">610</a> Uffizi da polizia (1)<br>📂 <a href="61%20Polizia/613%20Corp%20da%20polizia/">613</a> Corp da polizia (1)<br>📂 <a href="61%20Polizia/618%20Dretg%20da%20persunas%20estras/">618</a> Dretg da persunas estras (2)</details> |
 | [62](62%20Militar/) | Militar | <details><summary>1 decrets, mussar il cuntegn</summary>📄 <a href="62%20Militar/620.200%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20la%20taglia%20d%27exemziun%20dal%20servetsch%20militar.md">620.200</a> Ordinaziun executiva tar la lescha federala davart la taglia d&#x27;exemziun dal servetsch militar</details> |
 | [63](63%20Protecziun%20da%20la%20populaziun/) | Protecziun da la populaziun | <details><summary>1 decrets, mussar il cuntegn</summary>📄 <a href="63%20Protecziun%20da%20la%20populaziun/630.150%20Ordinaziun%20davart%20las%20taxas%20per%20construir%20refugis%20obligatoris%20en%20la%20protecziun%20civila.md">630.150</a> Ordinaziun davart las taxas per construir refugis obligatoris en la protecziun civila</details> |
