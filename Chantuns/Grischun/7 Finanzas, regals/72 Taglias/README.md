@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
 
 ## Decrets
 
@@ -14,3 +14,4 @@
 | [720.255](720.255%20Cunvegna%20da%20dretg%20reciproc%20tranter%20la%20regenza%20dal%20Principadi%20da%20Liechtenstein%20e%20la%20regenza%E2%80%A6.md) | Cunvegna da dretg reciproc tranter la regenza dal Principadi da Liechtenstein e la regenza dal chantun Grischun davart la liberaziun da las taglias sin l'ierta e sin donaziuns per contribuziuns per intents publics, d'utilitad publica e caritativs |  | 1957-08-08 | 1957-08-08 |
 | [720.260](720.260%20Cunvegna%20da%20dretg%20reciproc%20tranter%20la%20regenza%20dal%20chantun%20Grischun%20ed%20il%20cussegl%20guvernativ%E2%80%A6.md) | Cunvegna da dretg reciproc tranter la regenza dal chantun Grischun ed il cussegl guvernativ dal chantun Turgovia davart la liberaziun da la taglia sin l'ierta e sin donaziuns per contribuziuns per intents publics, d'utilitad publica e caritativs |  | 1958-05-19 | 1958-05-19 |
 | [720.265](720.265%20Cunvegna%20da%20dretg%20reciproc%20tranter%20la%20republica%20federala%20tudestga%20ed%20il%20chantun%20Grischun%E2%80%A6.md) | Cunvegna da dretg reciproc tranter la republica federala tudestga ed il chantun Grischun davart la liberaziun da las taglias sin l'ierta e sin donaziuns per contribuziuns per intents d'utilitad publica e caritativs |  | 1975-08-01 | 1975-08-01 |
+| [720.270](720.270%20Cunvegna%20da%20dretg%20reciproc%20tranter%20il%20chantun%20Basilea-Champagna%20ed%20il%20chantun%20Grischun%E2%80%A6.md) | Cunvegna da dretg reciproc tranter il chantun Basilea-Champagna ed il chantun Grischun davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1976-08-10 | 1976-08-10 |
