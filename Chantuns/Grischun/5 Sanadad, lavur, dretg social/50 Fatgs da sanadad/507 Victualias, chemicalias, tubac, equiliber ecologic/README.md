@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
 
 ## Decrets
 
@@ -10,3 +10,6 @@
 |---|---|---|---|---|
 | [507.100](507.100%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20victualias%20ed%20objects%E2%80%A6%20%28ordinaziun%20da%20victualias%29.md) | Ordinaziun executiva tar la lescha federala davart victualias ed objects da diever | ordinaziun da victualias | 1996-07-01 | 1996-07-01 |
 | [507.210](507.210%20Ordinaziun%20davart%20ils%20bogns%20e%20whirlpools%20publics.md) | Ordinaziun davart ils bogns e whirlpools publics |  | 1998-12-01 | 1998-12-01 |
+| [507.400](507.400%20Ordinaziun%20chantunala%20davart%20l%27igiena%20da%20charn.md) | Ordinaziun chantunala davart l'igiena da charn |  | 2000-01-01 | 2000-01-01 |
+| [507.410](507.410%20Tariffa%20d%27indemnisaziun%20per%20la%20controlla%20dals%20animals%20da%20maz%20e%20da%20la%20charn.md) | Tariffa d'indemnisaziun per la controlla dals animals da maz e da la charn |  | 2000-01-01 | 2000-01-01 |
+| [507.420](507.420%20Ordinaziun%20davart%20la%20tariffa%20da%20taxas%20per%20la%20controlla%20dals%20animals%20da%20maz%20e%20da%20la%20charn%20sco%20er%E2%80%A6.md) | Ordinaziun davart la tariffa da taxas per la controlla dals animals da maz e da la charn sco er per las permissiuns da manaschi da stabiliments da maz e da manaschis da stagliar |  | 2000-01-01 | 2000-01-01 |
