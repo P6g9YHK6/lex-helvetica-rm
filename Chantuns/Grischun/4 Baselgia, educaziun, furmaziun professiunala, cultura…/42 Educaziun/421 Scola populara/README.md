@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 16](https://img.shields.io/badge/Decrets-16-A3261F)
+![Decrets: 17](https://img.shields.io/badge/Decrets-17-A3261F)
 
 ## Decrets
 
@@ -17,6 +17,7 @@
 | [421.150](421.150%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Participaziun dal chantun Grischun al concordat davart la coordinaziun da la scola |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Concordat davart la coordinaziun da la scola |  | 1971-06-09 | 1971-06-09 |
 | [421.180](421.180%20Ordinaziun%20davart%20la%20promoziun%20a%20las%20scolas%20popularas%20dal%20chantun%20Grischun%20%28ordinaziun%20da%20promoziun%29.md) | Ordinaziun davart la promoziun a las scolas popularas dal chantun Grischun | ordinaziun da promoziun | 2001-08-01 | 2001-08-01 |
+| [421.200](421.200%20Ordinaziun%20davart%20la%20procedura%20d%27admissiun%20al%20stgalim%20superiur%20da%20la%20scola%E2%80%A6%20%28ordinaziun%20d%27admissiun%29.md) | Ordinaziun davart la procedura d'admissiun al stgalim superiur da la scola populara | ordinaziun d'admissiun | 2004-10-15 | 2004-10-15 |
 | [421.210](421.210%20Ordinaziun%20davart%20las%20scolas%20secundaras%20da%20vallada%20cun%20pussaivla%20prescolaziun%20gimnasiala.md) | Ordinaziun davart las scolas secundaras da vallada cun pussaivla prescolaziun gimnasiala |  | 1999-08-01 | 1999-08-01 |
 | [421.300](421.300%20Ordinaziun%20davart%20il%20subvenziunament%20da%20stabiliments%20da%20scola%20e%20da%20sport%20da%20scola.md) | Ordinaziun davart il subvenziunament da stabiliments da scola e da sport da scola | ordinaziun davart la construcziun da scolas | 2004-04-01 | 2004-04-01 |
 | [421.350](421.350%20Ordinaziun%20davart%20il%20perfecziunament%20e%20la%20furmaziun%20supplementara%20da%20las%20persunas%20d%27instrucziun%E2%80%A6.md) | Ordinaziun davart il perfecziunament e la furmaziun supplementara da las persunas d'instrucziun da las scolas popularas e scolinas |  | 2001-08-01 | 2001-08-01 |
