@@ -2,11 +2,12 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [421.090](421.090%20Disposiziun%20executiva%20per%20conceder%20e%20subvenziunar%20congedis%20da%20perfecziunament%20dals%20magisters%20da%20las%E2%80%A6.md) | Disposiziun executiva per conceder e subvenziunar congedis da perfecziunament dals magisters da las scolas popularas |  | 1991-08-01 | 1991-08-01 |
 | [421.150](421.150%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Participaziun dal chantun Grischun al concordat davart la coordinaziun da la scola |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Concordat davart la coordinaziun da la scola |  | 1971-06-09 | 1971-06-09 |
