@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
+![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
 
 ## Decrets
 
@@ -20,3 +20,4 @@
 | [170.500](170.500%20Ordinaziun%20davart%20l%27informatica%20en%20l%27administraziun%20chantunala%20%28OInf%29.md) | Ordinaziun davart l'informatica en l'administraziun chantunala | OInf | 2001-07-01 | 2001-07-01 |
 | [170.600](170.600%20Ordinaziun%20davart%20l%27autorisaziun%20da%20suttascriver%20disposiziuns%20e%20decisiuns%20da%20recurs%20en%20ils%E2%80%A6.md) | Ordinaziun davart l'autorisaziun da suttascriver disposiziuns e decisiuns da recurs en ils departaments ed uffizis |  | 1995-03-01 | 1995-03-01 |
 | [170.700](170.700%20Ordinaziun%20davart%20il%20provediment%20da%20material%20da%20biro%20tar%20l%27administraziun%20chantunala.md) | Ordinaziun davart il provediment da material da biro tar l'administraziun chantunala |  | 2002-01-01 | 2002-01-01 |
+| [170.800](170.800%20Ordinaziun%20davart%20il%20management%20da%20las%20plazzas%20da%20parcar%20da%20l%27administraziun%20chantunala%20%28OMPP%29.md) | Ordinaziun davart il management da las plazzas da parcar da l'administraziun chantunala | OMPP | 2003-07-01 | 2003-07-01 ([GR 2003-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/547/pdf_file)) |
