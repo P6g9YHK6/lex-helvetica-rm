@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
 
 ## Decrets
 
@@ -12,5 +12,6 @@
 | [506.095](506.095%20Reglament%20da%20tariffas%20per%20organisaziuns%20da%20la%20tgira%20e%20da%20l%27assistenza%20a%20chasa.md) | Reglament da tariffas per organisaziuns da la tgira e da l'assistenza a chasa |  | 2004-07-01 | 2004-07-01 |
 | [506.100](506.100%20Reglament%20per%20il%20barat%20da%20persunas%20da%20tgira%20ed%20assistenza%20e%20per%20l%27engaschament%20d%27organisaziuns%E2%80%A6.md) | Reglament per il barat da persunas da tgira ed assistenza e per l'engaschament d'organisaziuns surregiunalas |  | 1998-07-01 | 1998-07-01 |
 | [506.110](506.110%20Reglament%20per%20distgargiar%20ed%20engaschar%20confamigliaras%20e%20confamigliars%20che%20tgiran.md) | Reglament per distgargiar ed engaschar confamigliaras e confamigliars che tgiran |  | 1998-07-01 | 1998-07-01 |
+| [506.160](506.160%20Disposiziuns%20executivas%20davart%20l%27organisaziun%20dal%20servetsch%20da%20salvament.md) | Disposiziuns executivas davart l'organisaziun dal servetsch da salvament |  | 2005-01-01 | 2005-01-01 |
 | [506.700](506.700%20Ordinaziun%20davart%20las%20cundiziuns%20d%27engaschament%20per%20ils%20schefmedis%20ed%20ils%20medis%20directurs%E2%80%A6.md) | Ordinaziun davart las cundiziuns d'engaschament per ils schefmedis ed ils medis directurs dals ospitals cun dretg da contribuziuns en il chantun Grischun |  | 2004-01-01 | 2004-01-01 |
 | [506.750](506.750%20Ordinaziun%20per%20manar%20pools%20en%20ils%20ospitals%20publics.md) | Ordinaziun per manar pools en ils ospitals publics |  | 2004-01-01 | 2004-01-01 |
