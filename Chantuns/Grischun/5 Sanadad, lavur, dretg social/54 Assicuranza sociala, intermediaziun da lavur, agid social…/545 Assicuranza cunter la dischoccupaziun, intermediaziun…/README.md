@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
+![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
 
 ## Decrets
 
@@ -13,3 +13,4 @@
 | [545.265](545.265%20Reglament%20da%20gestiun%20da%20la%20cumissiun%20tripartita.md) | Reglament da gestiun da la cumissiun tripartita |  | 1998-12-01 | 1998-12-01 |
 | [545.270](545.270%20Ordinaziun%20tar%20la%20lescha%20introductiva%20tar%20l%27intermediaziun%20da%20lavur%20e%20tar%20l%27assicuranza%E2%80%A6%20%28OtLItLIL-LADI%29.md) | Ordinaziun tar la lescha introductiva tar l'intermediaziun da lavur e tar l'assicuranza cunter la dischoccupaziun | OtLItLIL/LADI | 2002-03-01 | 2002-03-01 |
 | [545.280](545.280%20Reglament%20da%20la%20cassa%20da%20dischoccupaziun.md) | Reglament da la cassa da dischoccupaziun |  | 1984-01-01 | 1984-01-01 |
+| [545.290](545.290%20Ordinaziun%20davart%20il%20fond%20grischun%20per%20persunas%20dischoccupadas.md) | Ordinaziun davart il "fond grischun per persunas dischoccupadas" |  | 2002-11-12 | 2002-11-12 |
