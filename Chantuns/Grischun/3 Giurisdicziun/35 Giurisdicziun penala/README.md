@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
+![Decrets: 14](https://img.shields.io/badge/Decrets-14-A3261F)
 
 ## Decrets
 
@@ -16,6 +16,8 @@
 | [350.320](350.320%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20las%20materias%20explosivas.md) | Ordinaziun executiva tar la lescha federala davart las materias explosivas dals 25 da mars 1977 | OECG tar la lescha federala davart las materias explosivas | 1995-02-28 | 1995-02-28 |
 | [350.325](350.325%20Ordinaziun%20executiva%20tar%20il%20dretg%20federal%20davart%20las%20materias%20explosivas.md) | Ordinaziun executiva tar il dretg federal davart las materias explosivas | Ordinaziun chantunala davart las materias explosivas, OCExpl | 1998-10-27 | 1998-10-27 |
 | [350.330](350.330%20Ordinaziun%20per%20magasinar%20armas%2C%20materias%20explosivas%20e%20materias%20inflammablas.md) | Ordinaziun per magasinar armas, materias explosivas e materias inflammablas |  | 1983-03-24 | 1983-03-24 |
+| [350.340](350.340%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20las%E2%80%A6%20%28lescha%20davart%20las%20armas%2C%20LArm%2C%20OECGtLArm%29.md) | Ordinaziun executiva tar la lescha federala dals 20 da zercladur 1997 davart las armas, ils accessoris d'armas e la muniziun (lescha davart las armas, LArm) | OECGtLArm | 1999-01-01 | 1999-01-01 |
+| [350.345](350.345%20Disposiziuns%20executivas%20tar%20la%20lescha%20federala%20davart%20las%20armas%2C%20ils%20accessoris%20d%27armas%E2%80%A6%20%28DERtLArm%29.md) | Disposiziuns executivas tar la lescha federala davart las armas, ils accessoris d'armas e la muniziun | DERtLArm | 1999-01-01 | 1999-01-01 |
 | [350.400](350.400%20Concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%20davart%20l%27execuziun%20da%20chastis%20e%20da%20mesiras.md) | Concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 1989-01-01 | 1989-01-01 |
 | [350.410](350.410%20Disposiziuns%20executivas%20tar%20la%20cunvegna%20dals%20chantuns%20da%20la%20Svizra%20orientala%20davart%20l%27execuziun%E2%80%A6.md) | Disposiziuns executivas tar la cunvegna dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras che priveschan da la libertad |  | 1995-11-17 | 1995-11-17 |
 | [350.450](350.450%20Ordinaziun%20davart%20la%20collocaziun%20e%20la%20tgira%20da%20las%20praschunieras%20e%20dals%20praschuniers%20d%27inquisiziun.md) | Ordinaziun davart la collocaziun e la tgira da las praschunieras e dals praschuniers d'inquisiziun |  | 1995-05-01 | 1995-05-01 |
