@@ -1,0 +1,11 @@
+# 📂 GR 83: Assicuranza d'edifizis ed assicuranza cunter donns elementars
+
+[⬆️ Ordinatur superiur](../README.md)
+
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+
+## Secturs
+
+| SR | Sectur | Decrets |
+|---|---|---|
+| [835](835%20Donns%20elementars%20betg%20assicurabels/) | Donns elementars betg assicurabels | <details><summary>2 decrets, mussar il cuntegn</summary>📄 <a href="835%20Donns%20elementars%20betg%20assicurabels/835.100%20Lescha%20davart%20l%27indemnisaziun%20da%20donns%20elementars%20betg%20assicurabels%20%28LIDE%29.md">835.100</a> Lescha davart l&#x27;indemnisaziun da donns elementars betg assicurabels<br>📄 <a href="835%20Donns%20elementars%20betg%20assicurabels/835.110%20Ordinaziun%20executiva%20tar%20la%20lescha%20davart%20l%27indemnisaziun%20da%20donns%20elementars%20betg%E2%80%A6%20%28OECGtLIDE%29.md">835.110</a> Ordinaziun executiva tar la lescha davart l&#x27;indemnisaziun da donns elementars betg assicurabels</details> |
