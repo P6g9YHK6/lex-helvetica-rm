@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 17](https://img.shields.io/badge/Decrets-17-A3261F)
+![Decrets: 18](https://img.shields.io/badge/Decrets-18-A3261F)
 
 ## Decrets
 
@@ -23,5 +23,6 @@
 | [720.310](720.310%20Cunvegna%20da%20dretg%20reciproc%20tranter%20il%20cussegl%20guvernativ%20dal%20chantun%20Argovia%20e%20la%20regenza%E2%80%A6.md) | Cunvegna da dretg reciproc tranter il cussegl guvernativ dal chantun Argovia e la regenza dal chantun Grischun davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1999-01-01 | 1999-01-01 |
 | [720.350](720.350%20Lescha%20davart%20la%20gulivaziun%20da%20finanzas%20intercommunala%20--%20730.200%20%28LGF%29.md) | Lescha davart la gulivaziun da finanzas intercommunala --> 730.200 | LGF | 1999-02-07 | 1999-02-07 |
 | [720.360](720.360%20Ordinaziun%20executiva%20tar%20la%20lescha%20davart%20la%20gulivaziun%20da%20finanzas%20intercommunala%20%E2%80%A6%20%28OECGtLGF%29.md) | Ordinaziun executiva tar la lescha davart la gulivaziun da finanzas intercommunala --> 730.210 | OECGtLGF | 1999-06-13 | 1999-06-13 |
+| [720.400](720.400%20Lescha%20davart%20la%20taglia%20da%20cultus%20da%20las%20persunas%20giuridicas.md) | Lescha davart la taglia da cultus da las persunas giuridicas |  | 2004-01-01 | 2004-01-01 |
 | [720.430](720.430%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20la%20taglia%20anticipada.md) | Ordinaziun executiva tar la lescha federala davart la taglia anticipada |  | 2001-01-01 | 2001-01-01 |
 | [720.550](720.550%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20la%20taglia%20federala%20directa.md) | Ordinaziun executiva tar la lescha federala davart la taglia federala directa |  | 2001-01-01 | 2001-01-01 |

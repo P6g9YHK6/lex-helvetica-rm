@@ -2,11 +2,12 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [710.300](710.300%20Ordinaziun%20davart%20la%20controlla%20da%20finanzas%20dal%20chantun%20Grischun%20%281997%29.md) | Ordinaziun davart la controlla da finanzas dal chantun Grischun |  | 1997-01-01 | 1997-01-01 |
+| [710.500](710.500%20Ordinaziun%20davart%20la%20finanziaziun%20speziala%20sport.md) | Ordinaziun davart la finanziaziun speziala "sport" |  | 2004-01-01 | 2004-01-01 |
 | [710.600](710.600%20Reglament%20per%20pajar%20contribuziuns%20or%20da%20la%20finanziaziun%E2%80%A6%20%28reglament%20davart%20la%20lottaria%20naziunala%2C%20RLN%29.md) | Reglament per pajar contribuziuns or da la finanziaziun speziala "lottaria naziunala" | reglament davart la lottaria naziunala, RLN | 1998-01-01 | 1998-01-01 |

@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
+![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
 
 ## Decrets
 
@@ -11,6 +11,7 @@
 | [500.040](500.040%20Reglament%20per%20la%20cumissiun%20da%20sanitad.md) | Reglament per la cumissiun da sanitad |  | 1994-09-01 | 1994-09-01 |
 | [500.050](500.050%20Reglament%20per%20la%20cumissiun%20chantunala%20da%20psichiatria.md) | Reglament per la cumissiun chantunala da psichiatria |  | 1997-01-01 | 1997-01-01 |
 | [500.060](500.060%20Reglament%20per%20la%20cumissiun%20da%20drogas.md) | Reglament per la cumissiun da drogas |  | 1997-03-01 | 1997-03-01 |
+| [500.100](500.100%20Ordinaziun%20davart%20las%20taxas%20per%20il%20sectur%20da%20sanadad.md) | Ordinaziun davart las taxas per il sectur da sanadad |  | 2004-01-01 | 2004-01-01 |
 | [500.200](500.200%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20il%20cumbat%20cunter%20malsognas%20transmissiblas%E2%80%A6.md) | Ordinaziun executiva tar la lescha federala davart il cumbat cunter malsognas transmissiblas da l'uman (lescha d'epidemias) dals 18 da december 1970 e tar las ordinaziuns federalas relaschadas latiers |  | 1995-02-28 | 1995-02-28 |
 | [500.330](500.330%20Ordinaziun%20davart%20ils%20bogns%20e%20whirlpools%20publics%20--%20507.210.md) | Ordinaziun davart ils bogns e whirlpools publics --> 507.210 |  | 1998-12-01 | 1998-12-01 |
 | [500.400](500.400%20Lescha%20davart%20las%20vaccinaziuns%20preventivas%20publicas%20cunter%20malsognas%E2%80%A6%20%28lescha%20da%20vaccinaziun%29.md) | Lescha davart las vaccinaziuns preventivas publicas cunter malsognas transmissiblas | lescha da vaccinaziun | 1958-01-01 | 1958-01-01 |
