@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [502.100](502.100%20Ordinaziun%20davart%20las%20medias%20uffizialas%20ed%20ils%20medis%20uffizials.md) | Ordinaziun davart las medias uffizialas ed ils medis uffizials |  | 1991-01-01 | 1991-01-01 |
+| [502.120](502.120%20Ordinaziun%20davart%20l%27indemnisaziun%20da%20las%20medias%20e%20dals%20medis%20districtuals%20per%20l%27exercizi%E2%80%A6.md) | Ordinaziun davart l'indemnisaziun da las medias e dals medis districtuals per l'exercizi da funcziuns uffizialas |  | 2004-01-01 | 2004-01-01 |
