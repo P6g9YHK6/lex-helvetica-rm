@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
+![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
 
 ## Decrets
 
@@ -19,3 +19,4 @@
 | [720.280](720.280%20Cunvegna%20da%20dretg%20reciproc%20tranter%20la%20regenza%20dal%20chantun%20Giura%20e%20la%20regenza%20dal%20chantun%20Grischun%E2%80%A6.md) | Cunvegna da dretg reciproc tranter la regenza dal chantun Giura e la regenza dal chantun Grischun davart la liberaziun da las taglias sin l'ierta e sin donaziuns per contribuziuns per intents publics, d'utilitad publica e caritativs |  | 1979-01-01 | 1979-01-01 |
 | [720.290](720.290%20Cunvegna%20da%20dretg%20reciproc%20davart%20la%20liberaziun%20da%20la%20taglia%20sin%20l%27ierta%20e%20sin%20donaziuns.md) | Cunvegna da dretg reciproc davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1994-12-19 | 1994-12-19 |
 | [720.300](720.300%20Cunvegna%20da%20dretg%20reciproc%20davart%20la%20liberaziun%20da%20la%20taglia%20sin%20l%27ierta%20e%20sin%20donaziuns.md) | Cunvegna da dretg reciproc davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1998-04-21 | 1998-04-21 |
+| [720.310](720.310%20Cunvegna%20da%20dretg%20reciproc%20tranter%20il%20cussegl%20guvernativ%20dal%20chantun%20Argovia%20e%20la%20regenza%E2%80%A6.md) | Cunvegna da dretg reciproc tranter il cussegl guvernativ dal chantun Argovia e la regenza dal chantun Grischun davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1999-01-01 | 1999-01-01 |
