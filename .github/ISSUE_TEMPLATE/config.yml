@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report an error in lex-helvetica
+    url: https://github.com/P6g9YHK6/lex-helvetica/issues/new/choose
+    about: All issues are collected in the main repository.
+  - name: Fedlex (official publication of federal law)
+    url: https://www.fedlex.admin.ch
+    about: The legally binding federal text.
+  - name: LexFind (the cantons' collections)
+    url: https://www.lexfind.ch
+    about: Links to each canton's official collection, where its law is binding.
