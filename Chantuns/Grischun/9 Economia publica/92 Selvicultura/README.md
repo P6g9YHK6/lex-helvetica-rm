@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [920.120](920.120%20Disposiziuns%20executivas%20tar%20la%20lescha%20chantunala%20davart%20il%20guaud%20%28DERtLCG%29.md) | Disposiziuns executivas tar la lescha chantunala davart il guaud | DERtLCG | 2000-09-12 | 2000-09-12 |
 | [920.130](920.130%20Disposiziuns%20executivas%20tar%20la%20determinaziun%20dal%20guaud.md) | Disposiziuns executivas tar la determinaziun dal guaud |  | 1998-10-27 | 1998-10-27 |
 | [920.140](920.140%20Disposiziuns%20executivas%20tar%20la%20relaziun%20da%20servetsch%20dals%20selviculturs%20da%20revier.md) | Disposiziuns executivas tar la relaziun da servetsch dals selviculturs da revier |  | 1998-10-27 | 1998-10-27 |
 | [920.600](920.600%20Ordinaziun%20davart%20la%20planisaziun%20forestala%20%28OPF%29.md) | Ordinaziun davart la planisaziun forestala | OPF | 1998-10-27 | 1998-10-27 |
