@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report an error in lex-helvetica
+    url: https://github.com/P6g9YHK6/lex-helvetica/issues/new/choose
+    about: All issues are collected in the main repository.
+  - name: Fedlex (official publication)
+    url: https://www.fedlex.admin.ch
+    about: The legally binding text.
