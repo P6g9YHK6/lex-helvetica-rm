@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
+![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
 
 ## Decrets
 
@@ -19,3 +19,4 @@
 | [170.480](170.480%20Reglament%20davart%20il%20fond%20per%20ristgas%20betg%20assicuradas%20dals%20manaschis%20d%27administraziun%20e%20da%20scola%E2%80%A6.md) | Reglament davart il fond per ristgas betg assicuradas dals manaschis d'administraziun e da scola dal chantun sco er dals servetschs psichiatrics dal Grischun |  | 1999-10-26 | 1999-10-26 |
 | [170.500](170.500%20Ordinaziun%20davart%20l%27informatica%20en%20l%27administraziun%20chantunala%20%28OInf%29.md) | Ordinaziun davart l'informatica en l'administraziun chantunala | OInf | 2001-07-01 | 2001-07-01 |
 | [170.600](170.600%20Ordinaziun%20davart%20l%27autorisaziun%20da%20suttascriver%20disposiziuns%20e%20decisiuns%20da%20recurs%20en%20ils%E2%80%A6.md) | Ordinaziun davart l'autorisaziun da suttascriver disposiziuns e decisiuns da recurs en ils departaments ed uffizis |  | 1995-03-01 | 1995-03-01 |
+| [170.700](170.700%20Ordinaziun%20davart%20il%20provediment%20da%20material%20da%20biro%20tar%20l%27administraziun%20chantunala.md) | Ordinaziun davart il provediment da material da biro tar l'administraziun chantunala |  | 2002-01-01 | 2002-01-01 |
