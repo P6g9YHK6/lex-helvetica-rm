@@ -2,16 +2,19 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
+![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [350.035](350.035%20Concordat%20davart%20l%27assistenza%20giudiziala%20e%20la%20collavuraziun%20interchantunala%20en%20chaussas%20penalas.md) | Concordat davart l'assistenza giudiziala e la collavuraziun interchantunala en chaussas penalas |  | 1996-08-06 | 1996-08-06 |
+| [350.050](350.050%20Ordinaziun%20davart%20l%27organisaziun%20e%20la%20gestiun%20da%20la%20procura%20publica%20%28OO%29.md) | Ordinaziun davart l'organisaziun e la gestiun da la procura publica | OO | 1998-10-27 | 1998-10-27 |
 | [350.070](350.070%20Ordinaziun%20davart%20la%20collavuraziun%20da%20las%20persunas%20medicinalas%20en%20la%20procedura%20penala%E2%80%A6.md) | Ordinaziun davart la collavuraziun da las persunas medicinalas en la procedura penala e davart il scleriment da mortoris extraordinaris |  | 1975-01-01 | 1975-01-01 |
+| [350.100](350.100%20Ordinaziun%20davart%20l%27incassament%20da%20multas%20disciplinaras%20sin%20il%20lieu.md) | Ordinaziun davart l'incassament da multas disciplinaras sin il lieu |  | 1998-10-27 | 1998-10-27 |
 | [350.140](350.140%20Ordinaziun%20davart%20ils%20attestats%20da%20buna%20conduita.md) | Ordinaziun davart ils attestats da buna conduita |  | 1992-09-01 | 1992-09-01 |
 | [350.320](350.320%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20las%20materias%20explosivas.md) | Ordinaziun executiva tar la lescha federala davart las materias explosivas dals 25 da mars 1977 | OECG tar la lescha federala davart las materias explosivas | 1995-02-28 | 1995-02-28 |
+| [350.325](350.325%20Ordinaziun%20executiva%20tar%20il%20dretg%20federal%20davart%20las%20materias%20explosivas.md) | Ordinaziun executiva tar il dretg federal davart las materias explosivas | Ordinaziun chantunala davart las materias explosivas, OCExpl | 1998-10-27 | 1998-10-27 |
 | [350.330](350.330%20Ordinaziun%20per%20magasinar%20armas%2C%20materias%20explosivas%20e%20materias%20inflammablas.md) | Ordinaziun per magasinar armas, materias explosivas e materias inflammablas |  | 1983-03-24 | 1983-03-24 |
 | [350.400](350.400%20Concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%20davart%20l%27execuziun%20da%20chastis%20e%20da%20mesiras.md) | Concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 1989-01-01 | 1989-01-01 |
 | [350.410](350.410%20Disposiziuns%20executivas%20tar%20la%20cunvegna%20dals%20chantuns%20da%20la%20Svizra%20orientala%20davart%20l%27execuziun%E2%80%A6.md) | Disposiziuns executivas tar la cunvegna dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras che priveschan da la libertad |  | 1995-11-17 | 1995-11-17 |
