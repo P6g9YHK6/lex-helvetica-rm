@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
+![Decrets: 4](https://img.shields.io/badge/Decrets-4-A3261F)
 
 ## Decrets
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [427.100](427.100%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20interchantunala%20davart%20las%20universitads.md) | Participaziun dal chantun Grischun a la cunvegna interchantunala davart las universitads dals 20 da favrer 1997 |  | 1998-05-05 | 1998-05-05 |
 | [427.110](427.110%20Cunvegna%20interchantunala%20davart%20las%20universitads.md) | Cunvegna interchantunala davart las universitads |  | 1998-05-05 | 1998-05-05 |
+| [427.700](427.700%20Ordinaziun%20davart%20la%20renconuschientscha%20publica%20dals%20certificats%20da%20scola%20auta%20sco%20er%E2%80%A6.md) | Ordinaziun davart la renconuschientscha publica dals certificats da scola auta sco er davart la concessiun da contribuziuns a la scola auta teologica da Cuira |  | 2003-01-01 | 2003-01-01 |
 | [427.710](427.710%20Ordinaziun%20executiva%20davart%20la%20renconuschientscha%20publica%20dals%20certificats%20da%20la%20scola%20auta%E2%80%A6.md) | Ordinaziun executiva davart la renconuschientscha publica dals certificats da la scola auta teologica Cuira |  | 1976-03-01 | 1976-03-01 |
