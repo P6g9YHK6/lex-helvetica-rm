@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
+![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
 
 ## Decrets
 
@@ -12,6 +12,7 @@
 | [320.060](320.060%20Concordat%20davart%20la%20giurisdicziun%20da%20cumpromiss.md) | Concordat davart la giurisdicziun da cumpromiss |  | 1975-05-01 | 1975-05-01 |
 | [320.067](320.067%20Concordat%20davart%20la%20concessiun%20d%27assistenza%20giudiziala%20vicendaivla%20en%20chaussas%20civilas.md) | Concordat davart la concessiun d'assistenza giudiziala vicendaivla en chaussas civilas |  | 1978-07-18 | 1978-07-18 |
 | [320.070](320.070%20Ordinaziun%20davart%20ils%20custs%20da%20procedura%20e%20las%20indemnisaziuns%20en%20la%20procedura%20civila.md) | Ordinaziun davart ils custs da procedura e las indemnisaziuns en la procedura civila |  | 1999-10-05 | 1999-10-05 |
+| [320.075](320.075%20Tariffa%20da%20custs%20en%20la%20procedura%20civila.md) | Tariffa da custs en la procedura civila |  | 2002-08-13 | 2002-08-13 |
 | [320.100](320.100%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20la%20concurrenza%20illoiala%20%28LCI%29%20%281999%29.md) | Ordinaziun executiva tar la lescha federala davart la concurrenza illoiala | LCI | 1999-10-05 | 1999-10-05 |
 | [320.200](320.200%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20ils%20cartels%20ed%20organisaziuns%20sumegliantas.md) | Ordinaziun executiva tar la lescha federala dals 20 da december 1962 davart ils cartels ed organisaziuns sumegliantas |  | 1964-05-26 | 1964-05-26 |
 | [320.300](320.300%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20ils%20fonds%20d%27investiziun.md) | Ordinaziun executiva tar la lescha federala davart ils fonds d'investiziun |  | 1968-05-30 | 1968-05-30 |
