@@ -2,11 +2,12 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [910.000](910.000%20Lescha%20per%20mantegnair%20e%20promover%20l%27agricultura%20%28lescha%20d%27agricultura%29.md) | Lescha per mantegnair e promover l'agricultura | lescha d'agricultura | 2000-11-26 | 2000-11-26 |
+| [910.400](910.400%20Disposiziuns%20executivas%20tar%20l%27associaziun%20grischuna%20per%20credits%20a%20l%27agricultura%20%28DERtACA%29.md) | Disposiziuns executivas tar l'associaziun grischuna per credits a l'agricultura | DERtACA | 2001-05-31 | 2001-05-31 ([GR 2001-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/157/pdf_file)) |
 | [910.810](910.810%20Dretg%20da%20prefittanza%20per%20alps%20e%20dretg%20d%27utilisaziun%20per%20petents%20extrachantunals.md) | Dretg da prefittanza per alps e dretg d'utilisaziun per petents extrachantunals |  | 1996-09-03 | 1996-09-03 |
