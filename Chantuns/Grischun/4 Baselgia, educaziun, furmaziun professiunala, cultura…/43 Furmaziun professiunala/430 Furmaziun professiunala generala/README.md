@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
+![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [430.010](430.010%20Ordinaziun%20executiva%20tar%20la%20lescha%20chantunala%20davart%20la%20furmaziun%20professiunala.md) | Ordinaziun executiva tar la lescha chantunala davart la furmaziun professiunala |  | 2000-03-27 | 2000-03-27 |
 | [430.020](430.020%20Ordinaziun%20davart%20las%20taxas%20per%20l%27uffizi%20per%20la%20furmaziun%20professiunala.md) | Ordinaziun davart las taxas per l'uffizi per la furmaziun professiunala |  | 1998-10-27 | 1998-10-27 |
 | [430.025](430.025%20Directivas%20per%20manar%20las%20scolas%20da%20las%20instituziuns%20da%20furmaziun%20professiunala%20en%20il%20chantun%E2%80%A6.md) | Directivas per manar las scolas da las instituziuns da furmaziun professiunala en il chantun Grischun |  | 1998-10-27 | 1998-10-27 |
 | [430.450](430.450%20Ordinaziun%20davart%20il%20pajament%20da%20contribuziuns%20a%20chasas%20d%27emprendistas%20e%20d%27emprendists%20e%20da%20dimora%E2%80%A6.md) | Ordinaziun davart il pajament da contribuziuns a chasas d'emprendistas e d'emprendists e da dimora d'instituziuns per la scolaziun preprofessiunala en il chantun Grischun |  | 1998-10-27 | 1998-10-27 |
