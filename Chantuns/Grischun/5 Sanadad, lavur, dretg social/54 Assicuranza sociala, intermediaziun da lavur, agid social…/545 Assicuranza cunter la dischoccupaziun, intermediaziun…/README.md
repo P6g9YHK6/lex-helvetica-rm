@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
+![Decrets: 4](https://img.shields.io/badge/Decrets-4-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [545.100](545.100%20Lescha%20introductiva%20tar%20l%27intermediaziun%20da%20lavur%20e%20tar%20l%27assicuranza%20cunter%E2%80%A6%20%28LItLIL-LADI%29.md) | Lescha introductiva tar l'intermediaziun da lavur e tar l'assicuranza cunter la dischoccupaziun | LItLIL/LADI | 1996-01-01 | 1996-01-01 |
+| [545.260](545.260%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20l%27assicuranza%20obligatoria%20cunter%E2%80%A6.md) | Ordinaziun executiva tar la lescha federala davart l'assicuranza obligatoria cunter la dischoccupaziun e davart l'indemnisaziun per insolvenza |  | 2000-09-24 | 2000-09-24 |
 | [545.265](545.265%20Reglament%20da%20gestiun%20da%20la%20cumissiun%20tripartita.md) | Reglament da gestiun da la cumissiun tripartita |  | 1998-12-01 | 1998-12-01 |
 | [545.280](545.280%20Reglament%20da%20la%20cassa%20da%20dischoccupaziun.md) | Reglament da la cassa da dischoccupaziun |  | 1984-01-01 | 1984-01-01 |
