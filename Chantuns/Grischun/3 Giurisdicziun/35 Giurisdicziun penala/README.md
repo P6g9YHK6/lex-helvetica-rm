@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 14](https://img.shields.io/badge/Decrets-14-A3261F)
+![Decrets: 15](https://img.shields.io/badge/Decrets-15-A3261F)
 
 ## Decrets
 
@@ -22,3 +22,4 @@
 | [350.410](350.410%20Disposiziuns%20executivas%20tar%20la%20cunvegna%20dals%20chantuns%20da%20la%20Svizra%20orientala%20davart%20l%27execuziun%E2%80%A6.md) | Disposiziuns executivas tar la cunvegna dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras che priveschan da la libertad |  | 1995-11-17 | 1995-11-17 |
 | [350.450](350.450%20Ordinaziun%20davart%20la%20collocaziun%20e%20la%20tgira%20da%20las%20praschunieras%20e%20dals%20praschuniers%20d%27inquisiziun.md) | Ordinaziun davart la collocaziun e la tgira da las praschunieras e dals praschuniers d'inquisiziun |  | 1995-05-01 | 1995-05-01 |
 | [350.460](350.460%20Ordinaziun%20davart%20l%27execuziun%20giudiziala%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart l'execuziun giudiziala en il chantun Grischun | ordinaziun davart l'execuziun giudiziala | 1995-06-01 | 1995-06-01 |
+| [350.490](350.490%20Ordinaziun%20davart%20la%20procedura%20penala%20administrativa%20%28PPA%29.md) | Ordinaziun davart la procedura penala administrativa | PPA | 2000-04-01 | 2000-04-01 |
