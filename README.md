@@ -1,0 +1,82 @@
+<p align="center">
+  <img src=".github/logo.svg" alt="Lex Helvetica" width="320">
+</p>
+
+# Lex Helvetica: Dretg federal en rumantsch
+
+**Ils decrets federals translatads en rumantsch, mintga versiun dapi 1904, sco istorgia Git.**
+
+| | |
+|---|---|
+| **Dretg** | [![laws](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Flaws.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws) [![versions](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fversions.json)](https://p6g9yhk6.github.io/lex-helvetica/#/versions) [![articles](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Farticles.json)](https://p6g9yhk6.github.io/lex-helvetica/#/stats) [![ending](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fending.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?ending=1) |
+| **Istorgia** | [![commits](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fcommits.json)](https://github.com/P6g9YHK6/lex-helvetica-rm/commits/main) [![files](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Ffiles.json)](https://github.com/P6g9YHK6/lex-helvetica-rm/graphs/code-frequency) [![lines](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Flines.json)](https://github.com/P6g9YHK6/lex-helvetica-rm/graphs/code-frequency) [![tags](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Ftags.json)](https://github.com/P6g9YHK6/lex-helvetica-rm/tags) [![since](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fsince.json)](https://p6g9yhk6.github.io/lex-helvetica/#/go/first) [![last](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Flast.json)](https://github.com/P6g9YHK6/lex-helvetica-rm/commit/main) [![year](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fyear.json)](https://p6g9yhk6.github.io/lex-helvetica/#/go/year) |
+| **Democrazia** | [![votes](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fvotes.json)](https://p6g9yhk6.github.io/lex-helvetica/#/votes) [![bodies](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fbodies.json)](https://p6g9yhk6.github.io/lex-helvetica/#/bodies) |
+| **Vegnint** | [![upcoming](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fupcoming.json)](https://p6g9yhk6.github.io/lex-helvetica/#/upcoming) [![next](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fnext.json)](https://p6g9yhk6.github.io/lex-helvetica/#/upcoming) |
+| **Linguas** | [![translated](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Ftranslated.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?has=rm) [![stale](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fstale.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?stale=rm) |
+| **Datas** | [![words](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fwords.json)](https://p6g9yhk6.github.io/lex-helvetica/#/search) [![updated](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Frm%2Fupdated.json)](https://p6g9yhk6.github.io/lex-helvetica/#/status) [![repo size](https://img.shields.io/github/repo-size/P6g9YHK6/lex-helvetica-rm?color=555555)](https://github.com/P6g9YHK6/lex-helvetica-rm) |
+| **Colliaziuns** | [![pagina web: lex-helvetica](https://img.shields.io/badge/pagina%20web-lex--helvetica-A3261F)](https://p6g9yhk6.github.io/lex-helvetica/) [![funtauna: Fedlex](https://img.shields.io/badge/funtauna-Fedlex-555555)](https://www.fedlex.admin.ch) [![licenza: MPL-2.0](https://img.shields.io/badge/licenza-MPL--2.0-555555)](LICENSE.md) |
+
+Mo ina part dal dretg federal è translatada en rumantsch. Mintga commit è in decret da midada da la Collecziun uffiziala (AS), datà sin sia entrada en vigur, cun l'autoritad che l'ha relaschà sco autur.
+
+| | | |
+|---|---|---|
+| 📜 | **Tut l'istorgia** | mintga versiun da mintga decret translatà |
+| 🔎 | **Suandar in artitgel** | `git blame` mussa tge decret ha introducì ina lingia |
+| 📅 | **Il dretg a in termin** | tags `stand/AAAA-01-01` per il stadi al 1. da schaner |
+| 🗂️ | **Urden da la collecziun** | ordinaturs tenor la sistematica, cun ina survista en mintga ordinatur |
+
+## Tge che ti pos far
+
+Istorgia d'in decret:
+
+```sh
+git log --format="%as %s" -- "1 Stadi/10 Constituziun federala/101 Constituziun federala da la Confederaziun svizra (Cst.).md"
+```
+
+Tgi ha introducì tge lingia:
+
+```sh
+git blame "1 Stadi/10 Constituziun federala/101 Constituziun federala da la Confederaziun svizra (Cst.).md"
+```
+
+Il dretg al 1. da schaner 2010:
+
+```sh
+git switch --detach stand/2010-01-01
+```
+
+## Structura
+
+Ordinaturs e datotecas portan il numer ed il titel da la collecziun sistematica. Mintga datoteca cumenza cun metadatas, suandadas dal text en Markdown.
+
+```
+1 Stadi/
+  10 Constituziun federala/
+    101 Constituziun federala da la Confederaziun svizra (Cst.).md
+```
+
+## Leger ils commits
+
+L'autur è l'autoritad che ha relaschà il decret. La data da l'autur è l'entrada en vigur, la data dal commit la publicaziun.
+
+## Dretg futur
+
+Decrets publitgads ma anc betg en vigur spetgan sco pull requests en [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica/pulls).
+
+## En cifras
+
+| Decrets | Istorgia dapi | Decrets da midada |
+|---|---|---|
+| 1 | 1904 | 1 |
+
+## Licenza e responsabladad
+
+Ils decrets n'èn betg protegids dal dretg d'autur (art. 5 LDA). Structura, survistas e metadatas èn sut la [Mozilla Public License 2.0](LICENSE.md). Copia betg uffiziala: decisiva è mo la publicaziun sin [fedlex.admin.ch](https://www.fedlex.admin.ch).
+
+Part da [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cuntegna tut las linguas.
+
+## Secturs
+
+| SR | Sectur | Decrets |
+|---|---|---|
+| [Chantuns](Chantuns/) | Chantuns | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="Chantuns/Grischun/">Grischun</a> Grischun (1)</details> |
