@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
+![Decrets: 14](https://img.shields.io/badge/Decrets-14-A3261F)
 
 ## Decrets
 
@@ -15,6 +15,7 @@
 | [170.385](170.385%20Ordinaziun%20davart%20l%27assicuranza%20da%20spargn%20e%20la%20pensiun%20per%20ils%20commembers%20da%20la%20regenza.md) | Ordinaziun davart l'assicuranza da spargn e la pensiun per ils commembers da la regenza |  | 1993-05-26 | 1993-05-26 |
 | [170.390](170.390%20Ordinaziun%20davart%20la%20pensiun%20d%27anteriurs%20commembers%20da%20la%20regenza.md) | Ordinaziun davart la pensiun d'anteriurs commembers da la regenza |  | 1962-01-01 | 1962-01-01 |
 | [170.395](170.395%20Disposiziuns%20executivas%20tar%20l%27ordinaziun%20dal%20cussegl%20grond%20davart%20la%20pensiun%20d%27anteriurs%20commembers%E2%80%A6.md) | Disposiziuns executivas tar l'ordinaziun dal cussegl grond dals 22 da november 1961 davart la pensiun d'anteriurs commembers da la regenza |  | 1962-01-01 | 1962-01-01 |
+| [170.415](170.415%20Ordinaziun%20davart%20il%20temp%20da%20lavur%20%28OTL%29.md) | Ordinaziun davart il temp da lavur | OTL | 2004-12-01 | 2004-12-01 |
 | [170.420](170.420%20Ordinaziun%20davart%20las%20collavuraturas%20ed%20ils%20collavuraturs%20en%20uffizi%20accessoric%20dal%20chantun%20Grischun.md) | Ordinaziun davart las collavuraturas ed ils collavuraturs en uffizi accessoric dal chantun Grischun |  | 1992-01-01 | 1992-01-01 |
 | [170.480](170.480%20Reglament%20davart%20il%20fond%20per%20ristgas%20betg%20assicuradas%20dals%20manaschis%20d%27administraziun%20e%20da%20scola%E2%80%A6.md) | Reglament davart il fond per ristgas betg assicuradas dals manaschis d'administraziun e da scola dal chantun sco er dals servetschs psichiatrics dal Grischun |  | 1999-10-26 | 1999-10-26 |
 | [170.500](170.500%20Ordinaziun%20davart%20l%27informatica%20en%20l%27administraziun%20chantunala%20%28OInf%29.md) | Ordinaziun davart l'informatica en l'administraziun chantunala | OInf | 2001-07-01 | 2001-07-01 |
