@@ -2,12 +2,12 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
-| [80](80%20Planisaziun%2C%20construcziun/) | Planisaziun, construcziun | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="80%20Planisaziun%2C%20construcziun/807%20Construcziun%20da%20vias%2C%20rempars/">807</a> Construcziun da vias, rempars (1)</details> |
+| [80](80%20Planisaziun%2C%20construcziun/) | Planisaziun, construcziun | <details><summary>2 decrets, mussar il cuntegn</summary>📂 <a href="80%20Planisaziun%2C%20construcziun/803%20Expropriaziuns%2C%20perimeters%2C%20acquisiziuns/">803</a> Expropriaziuns, perimeters, acquisiziuns (1)<br>📂 <a href="80%20Planisaziun%2C%20construcziun/807%20Construcziun%20da%20vias%2C%20rempars/">807</a> Construcziun da vias, rempars (1)</details> |
 | [81](81%20Economia%20da%20las%20auas%2C%20electricitad%2C%20protecziun%20da%20las%20auas%E2%80%A6/) | Economia da las auas, electricitad, protecziun da las auas, dismessa da rument | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="81%20Economia%20da%20las%20auas%2C%20electricitad%2C%20protecziun%20da%20las%20auas%E2%80%A6/810%20Economia%20da%20las%20auas/">810</a> Economia da las auas (1)</details> |
 | [87](87%20Traffic/) | Traffic | <details><summary>4 decrets, mussar il cuntegn</summary>📂 <a href="87%20Traffic/870%20Traffic%20sin%20via/">870</a> Traffic sin via (1)<br>📂 <a href="87%20Traffic/873%20Viafiers%20e%20telefericas/">873</a> Viafiers e telefericas (3)</details> |
