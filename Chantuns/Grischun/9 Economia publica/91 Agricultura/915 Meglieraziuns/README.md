@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
 
 ## Decrets
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [915.100](915.100%20Lescha%20da%20meglieraziun%20dal%20chantun%20Grischun.md) | Lescha da meglieraziun dal chantun Grischun |  | 1995-06-25 | 1995-06-25 |
 | [915.110](915.110%20Ordinaziun%20executiva%20tar%20la%20lescha%20da%20meglieraziun%20dal%20chantun%20Grischun.md) | Ordinaziun executiva tar la lescha da meglieraziun dal chantun Grischun |  | 1995-02-28 | 1995-02-28 |
+| [915.120](915.120%20Disposiziuns%20executivas%20tar%20la%20lescha%20da%20meglieraziun%20dal%20chantun%20Grischun%20%28DEtLMG%29.md) | Disposiziuns executivas tar la lescha da meglieraziun dal chantun Grischun | DEtLMG | 2004-01-01 | 2004-01-01 |
