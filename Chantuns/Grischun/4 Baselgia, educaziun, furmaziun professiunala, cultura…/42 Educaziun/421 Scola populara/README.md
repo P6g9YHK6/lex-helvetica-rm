@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
+![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
 
 ## Decrets
 
@@ -17,4 +17,5 @@
 | [421.210](421.210%20Ordinaziun%20davart%20las%20scolas%20secundaras%20da%20vallada%20cun%20pussaivla%20prescolaziun%20gimnasiala.md) | Ordinaziun davart las scolas secundaras da vallada cun pussaivla prescolaziun gimnasiala |  | 1999-08-01 | 1999-08-01 |
 | [421.350](421.350%20Ordinaziun%20davart%20il%20perfecziunament%20e%20la%20furmaziun%20supplementara%20da%20las%20persunas%20d%27instrucziun%E2%80%A6.md) | Ordinaziun davart il perfecziunament e la furmaziun supplementara da las persunas d'instrucziun da las scolas popularas e scolinas |  | 2001-08-01 | 2001-08-01 |
 | [421.600](421.600%20Ordinaziun%20davart%20las%20prestaziuns%20d%27assicuranza%20per%20scolaras%20e%20scolars%20e%20per%20persunas%20d%27instrucziun.md) | Ordinaziun davart las prestaziuns d'assicuranza per scolaras e scolars e per persunas d'instrucziun |  | 2001-08-01 | 2001-08-01 |
+| [421.850](421.850%20Ordinaziun%20davart%20la%20tgira%20da%20dents%20en%20scola.md) | Ordinaziun davart la tgira da dents en scola |  | 2002-05-21 | 2002-05-21 |
 | [421.900](421.900%20Ordinaziun%20davart%20la%20promoziun%20linguistica%20d%27uffants%20da%20lingua%20estra%20en%20las%20scolinas%20e%20las%20scolas%E2%80%A6.md) | Ordinaziun davart la promoziun linguistica d'uffants da lingua estra en las scolinas e las scolas popularas dal chantun Grischun |  | 2001-04-24 | 2001-04-24 |
