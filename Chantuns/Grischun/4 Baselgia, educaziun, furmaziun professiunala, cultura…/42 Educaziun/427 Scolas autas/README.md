@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
+![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
 
 ## Decrets
 
@@ -11,5 +11,6 @@
 | [427.100](427.100%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20interchantunala%20davart%20las%20universitads.md) | Participaziun dal chantun Grischun a la cunvegna interchantunala davart las universitads dals 20 da favrer 1997 |  | 1998-05-05 | 1998-05-05 |
 | [427.110](427.110%20Cunvegna%20interchantunala%20davart%20las%20universitads.md) | Cunvegna interchantunala davart las universitads |  | 1998-05-05 | 1998-05-05 |
 | [427.230](427.230%20Ordinaziun%20davart%20il%20cussegl%20da%20la%20scola%20auta%20professiunala%20da%20pedagogia.md) | Ordinaziun davart il cussegl da la scola auta professiunala da pedagogia |  | 2003-08-01 | 2003-08-01 |
+| [427.240](427.240%20Ordinaziun%20davart%20las%20scolaziuns%20e%20davart%20ils%20examens%20a%20la%20scola%20auta%E2%80%A6%20%28ordinaziun%20da%20scolaziun%29.md) | Ordinaziun davart las scolaziuns e davart ils examens a la scola auta da pedagogia | ordinaziun da scolaziun | 2004-06-01 | 2004-06-01 |
 | [427.700](427.700%20Ordinaziun%20davart%20la%20renconuschientscha%20publica%20dals%20certificats%20da%20scola%20auta%20sco%20er%E2%80%A6.md) | Ordinaziun davart la renconuschientscha publica dals certificats da scola auta sco er davart la concessiun da contribuziuns a la scola auta teologica da Cuira |  | 2003-01-01 | 2003-01-01 |
 | [427.710](427.710%20Ordinaziun%20executiva%20davart%20la%20renconuschientscha%20publica%20dals%20certificats%20da%20la%20scola%20auta%E2%80%A6.md) | Ordinaziun executiva davart la renconuschientscha publica dals certificats da la scola auta teologica Cuira |  | 1976-03-01 | 1976-03-01 |

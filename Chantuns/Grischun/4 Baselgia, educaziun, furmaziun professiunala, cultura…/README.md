@@ -2,14 +2,14 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 71](https://img.shields.io/badge/Decrets-71-A3261F)
+![Decrets: 72](https://img.shields.io/badge/Decrets-72-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
 | [41](41%20Baselgia/) | Baselgia | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="41%20Baselgia/410%20Surveglianza%20da%20las%20administraziuns%20da%20las%20claustras/">410</a> Surveglianza da las administraziuns da las claustras (1)</details> |
-| [42](42%20Educaziun/) | Educaziun | <details><summary>31 decrets, mussar il cuntegn</summary>📂 <a href="42%20Educaziun/420%20Disposiziuns%20generalas/">420</a> Disposiziuns generalas (7)<br>📂 <a href="42%20Educaziun/421%20Scola%20populara/">421</a> Scola populara (14)<br>📂 <a href="42%20Educaziun/425%20Scola%20media/">425</a> Scola media (5)<br>📂 <a href="42%20Educaziun/427%20Scolas%20autas/">427</a> Scolas autas (5)</details> |
+| [42](42%20Educaziun/) | Educaziun | <details><summary>32 decrets, mussar il cuntegn</summary>📂 <a href="42%20Educaziun/420%20Disposiziuns%20generalas/">420</a> Disposiziuns generalas (7)<br>📂 <a href="42%20Educaziun/421%20Scola%20populara/">421</a> Scola populara (14)<br>📂 <a href="42%20Educaziun/425%20Scola%20media/">425</a> Scola media (5)<br>📂 <a href="42%20Educaziun/427%20Scolas%20autas/">427</a> Scolas autas (6)</details> |
 | [43](43%20Furmaziun%20professiunala/) | Furmaziun professiunala | <details><summary>14 decrets, mussar il cuntegn</summary>📂 <a href="43%20Furmaziun%20professiunala/430%20Furmaziun%20professiunala%20generala/">430</a> Furmaziun professiunala generala (11)<br>📂 <a href="43%20Furmaziun%20professiunala/433%20Perfecziunament%20da%20giuvenils%20e%20da%20persunas%20creschidas/">433</a> Perfecziunament da giuvenils e da persunas creschidas (3)</details> |
 | [44](44%20Promoziun%20da%20persunas%20cun%20impediments/) | Promoziun da persunas cun impediments | <details><summary>1 decrets, mussar il cuntegn</summary>📄 <a href="44%20Promoziun%20da%20persunas%20cun%20impediments/440.000%20Lescha%20davart%20la%20promoziun%20d%27uffants%20e%20da%20giuvenils%20cun%20impediments.md">440.000</a> Lescha davart la promoziun d&#x27;uffants e da giuvenils cun impediments</details> |
 | [45](45%20Instituziuns%20d%27agid%20per%20la%20scolaziun%20e%20per%20la%20furmaziun/) | Instituziuns d'agid per la scolaziun e per la furmaziun | <details><summary>3 decrets, mussar il cuntegn</summary>📄 <a href="45%20Instituziuns%20d%27agid%20per%20la%20scolaziun%20e%20per%20la%20furmaziun/450.200%20Lescha%20davart%20las%20contribuziuns%20da%20scolaziun%20%28lescha%20da%20stipendis%2C%20LStip%29.md">450.200</a> Lescha davart las contribuziuns da scolaziun<br>📄 <a href="45%20Instituziuns%20d%27agid%20per%20la%20scolaziun%20e%20per%20la%20furmaziun/450.210%20Ordinaziun%20executiva%20tar%20la%20lescha%20chantunala%20da%20stipendis.md">450.210</a> Ordinaziun executiva tar la lescha chantunala da stipendis<br>📄 <a href="45%20Instituziuns%20d%27agid%20per%20la%20scolaziun%20e%20per%20la%20furmaziun/450.360%20Reglament%20per%20il%20pajament%20da%20contribuziuns%20or%20dal%20fond%20Christian%20Schmid.md">450.360</a> Reglament per il pajament da contribuziuns or dal fond Christian Schmid</details> |
