@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
+![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
 
 ## Decrets
 
@@ -18,3 +18,4 @@
 | [720.275](720.275%20Cunvegna%20da%20dretg%20reciproc%20tranter%20il%20chantun%20Vallais%20ed%20il%20chantun%20Grischun%E2%80%A6%20%28dals%2021%20d%27avust%201978%29.md) | Cunvegna da dretg reciproc tranter il chantun Vallais ed il chantun Grischun davart la liberaziun da la taglia sin l'ierta e sin donaziuns (dals 21 d'avust 1978) |  | 1978-06-14 | 1978-08-21 |
 | [720.280](720.280%20Cunvegna%20da%20dretg%20reciproc%20tranter%20la%20regenza%20dal%20chantun%20Giura%20e%20la%20regenza%20dal%20chantun%20Grischun%E2%80%A6.md) | Cunvegna da dretg reciproc tranter la regenza dal chantun Giura e la regenza dal chantun Grischun davart la liberaziun da las taglias sin l'ierta e sin donaziuns per contribuziuns per intents publics, d'utilitad publica e caritativs |  | 1979-01-01 | 1979-01-01 |
 | [720.290](720.290%20Cunvegna%20da%20dretg%20reciproc%20davart%20la%20liberaziun%20da%20la%20taglia%20sin%20l%27ierta%20e%20sin%20donaziuns.md) | Cunvegna da dretg reciproc davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1994-12-19 | 1994-12-19 |
+| [720.300](720.300%20Cunvegna%20da%20dretg%20reciproc%20davart%20la%20liberaziun%20da%20la%20taglia%20sin%20l%27ierta%20e%20sin%20donaziuns.md) | Cunvegna da dretg reciproc davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1998-04-21 | 1998-04-21 |
