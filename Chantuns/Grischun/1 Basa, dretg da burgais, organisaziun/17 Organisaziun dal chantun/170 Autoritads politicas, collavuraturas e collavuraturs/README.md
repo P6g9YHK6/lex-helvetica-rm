@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
+![Decrets: 4](https://img.shields.io/badge/Decrets-4-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [170.385](170.385%20Ordinaziun%20davart%20l%27assicuranza%20da%20spargn%20e%20la%20pensiun%20per%20ils%20commembers%20da%20la%20regenza.md) | Ordinaziun davart l'assicuranza da spargn e la pensiun per ils commembers da la regenza |  | 1993-05-26 | 1993-05-26 |
 | [170.390](170.390%20Ordinaziun%20davart%20la%20pensiun%20d%27anteriurs%20commembers%20da%20la%20regenza.md) | Ordinaziun davart la pensiun d'anteriurs commembers da la regenza |  | 1962-01-01 | 1962-01-01 |
 | [170.395](170.395%20Disposiziuns%20executivas%20tar%20l%27ordinaziun%20dal%20cussegl%20grond%20davart%20la%20pensiun%20d%27anteriurs%20commembers%E2%80%A6.md) | Disposiziuns executivas tar l'ordinaziun dal cussegl grond dals 22 da november 1961 davart la pensiun d'anteriurs commembers da la regenza |  | 1962-01-01 | 1962-01-01 |
 | [170.420](170.420%20Ordinaziun%20davart%20las%20collavuraturas%20ed%20ils%20collavuraturs%20en%20uffizi%20accessoric%20dal%20chantun%20Grischun.md) | Ordinaziun davart las collavuraturas ed ils collavuraturs en uffizi accessoric dal chantun Grischun |  | 1992-01-01 | 1992-01-01 |
