@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
+![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
 
 ## Decrets
 
@@ -13,3 +13,4 @@
 | [170.390](170.390%20Ordinaziun%20davart%20la%20pensiun%20d%27anteriurs%20commembers%20da%20la%20regenza.md) | Ordinaziun davart la pensiun d'anteriurs commembers da la regenza |  | 1962-01-01 | 1962-01-01 |
 | [170.395](170.395%20Disposiziuns%20executivas%20tar%20l%27ordinaziun%20dal%20cussegl%20grond%20davart%20la%20pensiun%20d%27anteriurs%20commembers%E2%80%A6.md) | Disposiziuns executivas tar l'ordinaziun dal cussegl grond dals 22 da november 1961 davart la pensiun d'anteriurs commembers da la regenza |  | 1962-01-01 | 1962-01-01 |
 | [170.420](170.420%20Ordinaziun%20davart%20las%20collavuraturas%20ed%20ils%20collavuraturs%20en%20uffizi%20accessoric%20dal%20chantun%20Grischun.md) | Ordinaziun davart las collavuraturas ed ils collavuraturs en uffizi accessoric dal chantun Grischun |  | 1992-01-01 | 1992-01-01 |
+| [170.600](170.600%20Ordinaziun%20davart%20l%27autorisaziun%20da%20suttascriver%20disposiziuns%20e%20decisiuns%20da%20recurs%20en%20ils%E2%80%A6.md) | Ordinaziun davart l'autorisaziun da suttascriver disposiziuns e decisiuns da recurs en ils departaments ed uffizis |  | 1995-03-01 | 1995-03-01 |
