@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
+![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
 
 ## Decrets
 
@@ -13,3 +13,4 @@
 | [350.320](350.320%20Ordinaziun%20executiva%20tar%20la%20lescha%E2%80%A6%20%28OECG%20tar%20la%20lescha%20federala%20davart%20las%20materias%20explosivas%29.md) | Ordinaziun executiva tar la lescha federala davart las materias explosivas dals 25 da mars 1977 | OECG tar la lescha federala davart las materias explosivas | 1995-02-28 | 1995-02-28 |
 | [350.330](350.330%20Ordinaziun%20per%20magasinar%20armas%2C%20materias%20explosivas%20e%20materias%20inflammablas.md) | Ordinaziun per magasinar armas, materias explosivas e materias inflammablas |  | 1983-03-24 | 1983-03-24 |
 | [350.400](350.400%20Concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%20davart%20l%27execuziun%20da%20chastis%20e%20da%20mesiras.md) | Concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 1989-01-01 | 1989-01-01 |
+| [350.450](350.450%20Ordinaziun%20davart%20la%20collocaziun%20e%20la%20tgira%20da%20las%20praschunieras%20e%20dals%20praschuniers%20d%27inquisiziun.md) | Ordinaziun davart la collocaziun e la tgira da las praschunieras e dals praschuniers d'inquisiziun |  | 1995-05-01 | 1995-05-01 |
