@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
+![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
 
 ## Decrets
 
@@ -20,3 +20,4 @@
 | [720.290](720.290%20Cunvegna%20da%20dretg%20reciproc%20davart%20la%20liberaziun%20da%20la%20taglia%20sin%20l%27ierta%20e%20sin%20donaziuns.md) | Cunvegna da dretg reciproc davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1994-12-19 | 1994-12-19 |
 | [720.300](720.300%20Cunvegna%20da%20dretg%20reciproc%20davart%20la%20liberaziun%20da%20la%20taglia%20sin%20l%27ierta%20e%20sin%20donaziuns.md) | Cunvegna da dretg reciproc davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1998-04-21 | 1998-04-21 |
 | [720.310](720.310%20Cunvegna%20da%20dretg%20reciproc%20tranter%20il%20cussegl%20guvernativ%20dal%20chantun%20Argovia%20e%20la%20regenza%E2%80%A6.md) | Cunvegna da dretg reciproc tranter il cussegl guvernativ dal chantun Argovia e la regenza dal chantun Grischun davart la liberaziun da la taglia sin l'ierta e sin donaziuns |  | 1999-01-01 | 1999-01-01 |
+| [720.350](720.350%20Lescha%20davart%20la%20gulivaziun%20da%20finanzas%20intercommunala%20--%20730.200%20%28LGF%29.md) | Lescha davart la gulivaziun da finanzas intercommunala --> 730.200 | LGF | 1999-02-07 | 1999-02-07 |
