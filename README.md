@@ -68,7 +68,7 @@ Decrets publitgads ma anc betg en vigur spetgan sco pull requests en [lex-helvet
 
 | Decrets | Istorgia dapi | Decrets da midada |
 |---|---|---|
-| 260+ | 1904 | 170+ |
+| 270+ | 1904 | 180+ |
 
 ## Licenza e responsabladad
 
