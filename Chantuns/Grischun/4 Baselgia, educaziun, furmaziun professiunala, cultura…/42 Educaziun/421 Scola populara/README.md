@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 15](https://img.shields.io/badge/Decrets-15-A3261F)
+![Decrets: 16](https://img.shields.io/badge/Decrets-16-A3261F)
 
 ## Decrets
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [421.010](421.010%20Ordinaziun%20tar%20la%20Lescha%20davart%20las%20scolas%20popularas%20%28Ordinaziun%20davart%20las%20scolas%20popularas%2C%20OSP%29.md) | Ordinaziun tar la Lescha davart las scolas popularas | Ordinaziun davart las scolas popularas, OSP | 2002-08-01 | 2002-08-01 |
 | [421.015](421.015%20Ordinaziun%20per%20manar%20ed%20organisar%20il%20stgalim%20superiur%20da%20la%20scola%20populara.md) | Ordinaziun per manar ed organisar il stgalim superiur da la scola populara |  | 1998-12-01 | 1998-12-01 |
+| [421.020](421.020%20Ordinaziun%20davart%20l%27organisaziun%20da%20classas%20pitschnas.md) | Ordinaziun davart l'organisaziun da classas pitschnas |  | 2004-10-01 | 2004-10-01 |
 | [421.050](421.050%20Ordinaziun%20davart%20il%20servetsch%20psicologic%20da%20scola%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart il servetsch psicologic da scola en il chantun Grischun |  | 2004-03-01 | 2004-03-01 |
 | [421.070](421.070%20Ordinaziun%20davart%20l%27elegibladad%20da%20persunas%20d%27instrucziun%20per%20classas%20pitschnas%2C%20scolas%20realas%E2%80%A6.md) | Ordinaziun davart l'elegibladad da persunas d'instrucziun per classas pitschnas, scolas realas e scolas secundaras sco er da persunas d'instrucziun da roms spezials |  | 2001-08-01 | 2001-08-01 |
 | [421.090](421.090%20Disposiziun%20executiva%20per%20conceder%20e%20subvenziunar%20congedis%20da%20perfecziunament%20dals%20magisters%20da%20las%E2%80%A6.md) | Disposiziun executiva per conceder e subvenziunar congedis da perfecziunament dals magisters da las scolas popularas |  | 1991-08-01 | 1991-08-01 |
