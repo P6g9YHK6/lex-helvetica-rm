@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
+![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [170.340](170.340%20Ordinaziun%20davart%20la%20delegaziun%20da%20cumpetenzas%20da%20la%20regenza%20als%20departaments%20ed%20als%20posts%E2%80%A6.md) | Ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als posts da servetsch |  | 1998-10-27 | 1998-10-27 |
 | [170.360](170.360%20Ordinaziun%20da%20taxas%20per%20la%20chanzlia%20chantunala.md) | Ordinaziun da taxas per la chanzlia chantunala |  | 1998-07-01 | 1998-07-01 |
 | [170.380](170.380%20Lescha%20davart%20ils%20salaris%20e%20davart%20la%20prevenziun%20professiunala%20da%20las%20commembras%E2%80%A6%20%28LSPR%29.md) | Lescha davart ils salaris e davart la prevenziun professiunala da las commembras e dals commembers da la regenza | LSPR | 1994-09-29 | 1994-09-29 |
 | [170.385](170.385%20Ordinaziun%20davart%20l%27assicuranza%20da%20spargn%20e%20la%20pensiun%20per%20ils%20commembers%20da%20la%20regenza.md) | Ordinaziun davart l'assicuranza da spargn e la pensiun per ils commembers da la regenza |  | 1993-05-26 | 1993-05-26 |
