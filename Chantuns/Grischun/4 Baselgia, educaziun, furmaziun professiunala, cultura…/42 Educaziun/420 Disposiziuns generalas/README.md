@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [420.150](420.150%20Ordinaziun%20davart%20la%20registraziun%20d%27instituziuns%20da%20scolaziun%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart la registraziun d'instituziuns da scolaziun en il chantun Grischun |  | 2003-01-01 | 2003-01-01 |
 | [420.200](420.200%20Ordinaziun%20davart%20las%20chasas%20da%20dimora%20da%20las%20scolas%20dal%20chantun.md) | Ordinaziun davart las chasas da dimora da las scolas dal chantun |  | 2000-08-01 | 2000-08-01 |
 | [420.510](420.510%20Ordinaziun%20davart%20l%27admissiun%20d%27uffants%20da%20quatter%20onns%20en%20scolina.md) | Ordinaziun davart l'admissiun d'uffants da quatter onns en scolina |  | 2000-08-01 | 2000-08-01 |
 | [420.520](420.520%20Elegibladad%20da%20mussadras.md) | Elegibladad da mussadras |  | 1994-03-08 | 1994-03-08 |
