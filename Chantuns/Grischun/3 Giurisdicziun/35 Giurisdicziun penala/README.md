@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 17](https://img.shields.io/badge/Decrets-17-A3261F)
+![Decrets: 18](https://img.shields.io/badge/Decrets-18-A3261F)
 
 ## Decrets
 
@@ -15,6 +15,7 @@
 | [350.140](350.140%20Ordinaziun%20davart%20ils%20attestats%20da%20buna%20conduita.md) | Ordinaziun davart ils attestats da buna conduita |  | 1992-09-01 | 1992-09-01 |
 | [350.200](350.200%20Ordinaziun%20davart%20ils%20custs%20da%20la%20procedura%20penala.md) | Ordinaziun davart ils custs da la procedura penala |  | 2001-01-01 | 2001-01-01 |
 | [350.230](350.230%20Ordinaziun%20davart%20las%20taxas%20e%20l%27indemnisaziun%20da%20las%20persunas%20che%20coopereschan%20en%20la%20procedura%E2%80%A6.md) | Ordinaziun davart las taxas e l'indemnisaziun da las persunas che coopereschan en la procedura penala sco er davart la contabilitad |  | 2002-08-13 | 2002-08-13 |
+| [350.250](350.250%20Ordinaziun%20davart%20la%20communicaziun%20en%20scrit%20da%20decisiuns%20penalas.md) | Ordinaziun davart la communicaziun en scrit da decisiuns penalas |  | 2004-02-15 | 2004-02-15 |
 | [350.320](350.320%20Ordinaziun%20executiva%20tar%20la%20lescha%E2%80%A6%20%28OECG%20tar%20la%20lescha%20federala%20davart%20las%20materias%20explosivas%29.md) | Ordinaziun executiva tar la lescha federala davart las materias explosivas dals 25 da mars 1977 | OECG tar la lescha federala davart las materias explosivas | 1995-02-28 | 1995-02-28 |
 | [350.325](350.325%20Ordinaziun%20executiva%20tar%20il%20dretg%E2%80%A6%20%28Ordinaziun%20chantunala%20davart%20las%20materias%20explosivas%2C%20OCExpl%29.md) | Ordinaziun executiva tar il dretg federal davart las materias explosivas | Ordinaziun chantunala davart las materias explosivas, OCExpl | 1998-10-27 | 1998-10-27 |
 | [350.330](350.330%20Ordinaziun%20per%20magasinar%20armas%2C%20materias%20explosivas%20e%20materias%20inflammablas.md) | Ordinaziun per magasinar armas, materias explosivas e materias inflammablas |  | 1983-03-24 | 1983-03-24 |
