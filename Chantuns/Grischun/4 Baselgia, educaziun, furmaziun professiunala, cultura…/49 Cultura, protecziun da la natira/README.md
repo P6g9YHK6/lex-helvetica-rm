@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
 | [496](496%20Protecziun%20da%20la%20natira%20e%20da%20la%20patria/) | Protecziun da la natira e da la patria | <details><summary>2 decrets, mussar il cuntegn</summary>📄 <a href="496%20Protecziun%20da%20la%20natira%20e%20da%20la%20patria/496.100%20Ordinaziun%20chantunala%20davart%20la%20protecziun%20da%20la%20natira%20e%20da%20la%20patria%20%28ONPGR%29.md">496.100</a> Ordinaziun chantunala davart la protecziun da la natira e da la patria<br>📄 <a href="496%20Protecziun%20da%20la%20natira%20e%20da%20la%20patria/496.150%20Ordinaziun%20davart%20la%20protecziun%20da%20la%20cuntrada%20dals%20lais%20en%20Engiadin%27ota.md">496.150</a> Ordinaziun davart la protecziun da la cuntrada dals lais en Engiadin&#x27;ota</details> |
+| [498](498%20Protecziun%20da%20las%20plantas/) | Protecziun da las plantas | <details><summary>1 decrets, mussar il cuntegn</summary>📄 <a href="498%20Protecziun%20da%20las%20plantas/498.250%20Reglament%20per%20las%20survegliadras%20e%20per%20ils%20survegliaders%20auxiliars%20en%20servetsch%20da%20la%20protecziun%E2%80%A6.md">498.250</a> Reglament per las survegliadras e per ils survegliaders auxiliars en servetsch da la protecziun da las plantas e dals bulieus</details> |
