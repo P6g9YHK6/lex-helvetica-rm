@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [545.100](545.100%20Lescha%20introductiva%20tar%20l%27intermediaziun%20da%20lavur%20e%20tar%20l%27assicuranza%20cunter%E2%80%A6%20%28LItLIL-LADI%29.md) | Lescha introductiva tar l'intermediaziun da lavur e tar l'assicuranza cunter la dischoccupaziun | LItLIL/LADI | 1996-01-01 | 1996-01-01 |
 | [545.280](545.280%20Reglament%20da%20la%20cassa%20da%20dischoccupaziun.md) | Reglament da la cassa da dischoccupaziun |  | 1984-01-01 | 1984-01-01 |
