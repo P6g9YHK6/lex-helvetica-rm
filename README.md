@@ -80,4 +80,4 @@ Part da [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cuntegna
 | SR | Sectur | Decrets |
 |---|---|---|
 | [7](7%20Ovras%20publicas/) | Ovras publicas - Energia - Traffic | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="7%20Ovras%20publicas/70%20Planisaziun%20naziunala%2C%20regiunala%20e%20communala/">70</a> Planisaziun naziunala, regiunala e communala (1)</details> |
-| [Chantuns](Chantuns/) | Chantuns | <details><summary>230+ decrets, mussar il cuntegn</summary>📂 <a href="Chantuns/Grischun/">Grischun</a> Grischun (230+)</details> |
+| [Chantuns](Chantuns/) | Chantuns | <details><summary>240+ decrets, mussar il cuntegn</summary>📂 <a href="Chantuns/Grischun/">Grischun</a> Grischun (240+)</details> |
