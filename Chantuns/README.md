@@ -2,10 +2,10 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 39](https://img.shields.io/badge/Decrets-39-A3261F)
+![Decrets: 40](https://img.shields.io/badge/Decrets-40-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
-| [GR](Grischun/) | Grischun | <details><summary>39 decrets, mussar il cuntegn</summary>📂 <a href="Grischun/1%20Basa%2C%20dretg%20da%20burgais%2C%20organisaziun/">1</a> Basa, dretg da burgais, organisaziun (3)<br>📂 <a href="Grischun/2%20Dretg%20civil%2C%20execuziun/">2</a> Dretg civil, execuziun (1)<br>📂 <a href="Grischun/3%20Giurisdicziun/">3</a> Giurisdicziun (4)<br>📂 <a href="Grischun/4%20Baselgia%2C%20educaziun%2C%20furmaziun%20professiunala%2C%20cultura%E2%80%A6/">4</a> Baselgia, educaziun, furmaziun professiunala, cultura, protecziun da la natira (9)<br>📂 <a href="Grischun/5%20Sanadad%2C%20lavur%2C%20dretg%20social/">5</a> Sanadad, lavur, dretg social (6)<br>📂 <a href="Grischun/7%20Finanzas%2C%20regals/">7</a> Finanzas, regals (7)<br>📂 <a href="Grischun/8%20Planisaziun%2C%20construcziun%2C%20economia%20da%20las%20auas%2C%20protecziun%E2%80%A6/">8</a> Planisaziun, construcziun, economia da las auas, protecziun da las auas, protecziun da l&#x27;ambient, assicuranza d&#x27;edifizis ed assicuranza cunter donns elementars, stimaziuns, traffic (5)<br>📂 <a href="Grischun/9%20Economia%20publica/">9</a> Economia publica (4)</details> |
+| [GR](Grischun/) | Grischun | <details><summary>40 decrets, mussar il cuntegn</summary>📂 <a href="Grischun/1%20Basa%2C%20dretg%20da%20burgais%2C%20organisaziun/">1</a> Basa, dretg da burgais, organisaziun (3)<br>📂 <a href="Grischun/2%20Dretg%20civil%2C%20execuziun/">2</a> Dretg civil, execuziun (1)<br>📂 <a href="Grischun/3%20Giurisdicziun/">3</a> Giurisdicziun (5)<br>📂 <a href="Grischun/4%20Baselgia%2C%20educaziun%2C%20furmaziun%20professiunala%2C%20cultura%E2%80%A6/">4</a> Baselgia, educaziun, furmaziun professiunala, cultura, protecziun da la natira (9)<br>📂 <a href="Grischun/5%20Sanadad%2C%20lavur%2C%20dretg%20social/">5</a> Sanadad, lavur, dretg social (6)<br>📂 <a href="Grischun/7%20Finanzas%2C%20regals/">7</a> Finanzas, regals (7)<br>📂 <a href="Grischun/8%20Planisaziun%2C%20construcziun%2C%20economia%20da%20las%20auas%2C%20protecziun%E2%80%A6/">8</a> Planisaziun, construcziun, economia da las auas, protecziun da las auas, protecziun da l&#x27;ambient, assicuranza d&#x27;edifizis ed assicuranza cunter donns elementars, stimaziuns, traffic (5)<br>📂 <a href="Grischun/9%20Economia%20publica/">9</a> Economia publica (4)</details> |
