@@ -2,15 +2,19 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [421.015](421.015%20Ordinaziun%20per%20manar%20ed%20organisar%20il%20stgalim%20superiur%20da%20la%20scola%20populara.md) | Ordinaziun per manar ed organisar il stgalim superiur da la scola populara |  | 1998-12-01 | 1998-12-01 |
+| [421.070](421.070%20Ordinaziun%20davart%20l%27elegibladad%20da%20persunas%20d%27instrucziun%20per%20classas%20pitschnas%2C%20scolas%20realas%E2%80%A6.md) | Ordinaziun davart l'elegibladad da persunas d'instrucziun per classas pitschnas, scolas realas e scolas secundaras sco er da persunas d'instrucziun da roms spezials |  | 2001-08-01 | 2001-08-01 |
 | [421.090](421.090%20Disposiziun%20executiva%20per%20conceder%20e%20subvenziunar%20congedis%20da%20perfecziunament%20dals%20magisters%20da%20las%E2%80%A6.md) | Disposiziun executiva per conceder e subvenziunar congedis da perfecziunament dals magisters da las scolas popularas |  | 1991-08-01 | 1991-08-01 |
 | [421.150](421.150%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Participaziun dal chantun Grischun al concordat davart la coordinaziun da la scola |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Concordat davart la coordinaziun da la scola |  | 1971-06-09 | 1971-06-09 |
+| [421.180](421.180%20Ordinaziun%20davart%20la%20promoziun%20a%20las%20scolas%20popularas%20dal%20chantun%20Grischun%20%28ordinaziun%20da%20promoziun%29.md) | Ordinaziun davart la promoziun a las scolas popularas dal chantun Grischun | ordinaziun da promoziun | 2001-08-01 | 2001-08-01 |
 | [421.210](421.210%20Ordinaziun%20davart%20las%20scolas%20secundaras%20da%20vallada%20cun%20pussaivla%20prescolaziun%20gimnasiala.md) | Ordinaziun davart las scolas secundaras da vallada cun pussaivla prescolaziun gimnasiala |  | 1999-08-01 | 1999-08-01 |
+| [421.350](421.350%20Ordinaziun%20davart%20il%20perfecziunament%20e%20la%20furmaziun%20supplementara%20da%20las%20persunas%20d%27instrucziun%E2%80%A6.md) | Ordinaziun davart il perfecziunament e la furmaziun supplementara da las persunas d'instrucziun da las scolas popularas e scolinas |  | 2001-08-01 | 2001-08-01 |
+| [421.600](421.600%20Ordinaziun%20davart%20las%20prestaziuns%20d%27assicuranza%20per%20scolaras%20e%20scolars%20e%20per%20persunas%20d%27instrucziun.md) | Ordinaziun davart las prestaziuns d'assicuranza per scolaras e scolars e per persunas d'instrucziun |  | 2001-08-01 | 2001-08-01 |
 | [421.900](421.900%20Ordinaziun%20davart%20la%20promoziun%20linguistica%20d%27uffants%20da%20lingua%20estra%20en%20las%20scolinas%20e%20las%20scolas%E2%80%A6.md) | Ordinaziun davart la promoziun linguistica d'uffants da lingua estra en las scolinas e las scolas popularas dal chantun Grischun |  | 2001-04-24 | 2001-04-24 |
