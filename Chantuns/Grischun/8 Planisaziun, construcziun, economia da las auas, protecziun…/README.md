@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
 
 ## Secturs
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [80](80%20Planisaziun%2C%20construcziun/) | Planisaziun, construcziun | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="80%20Planisaziun%2C%20construcziun/807%20Construcziun%20da%20vias%2C%20rempars/">807</a> Construcziun da vias, rempars (1)</details> |
 | [81](81%20Economia%20da%20las%20auas%2C%20electricitad%2C%20protecziun%20da%20las%20auas%E2%80%A6/) | Economia da las auas, electricitad, protecziun da las auas, dismessa da rument | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="81%20Economia%20da%20las%20auas%2C%20electricitad%2C%20protecziun%20da%20las%20auas%E2%80%A6/810%20Economia%20da%20las%20auas/">810</a> Economia da las auas (1)</details> |
+| [87](87%20Traffic/) | Traffic | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="87%20Traffic/870%20Traffic%20sin%20via/">870</a> Traffic sin via (1)</details> |
