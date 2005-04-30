@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+![Decrets: 4](https://img.shields.io/badge/Decrets-4-A3261F)
 
 ## Decrets
 
@@ -10,3 +10,5 @@
 |---|---|---|---|---|
 | [210.200](210.200%20Lescha%20introductiva%20tar%20il%20dretg%20d%27obligaziuns%20svizzer%20%28LItDO%29.md) | Lescha introductiva tar il dretg d'obligaziuns svizzer | LItDO | 2005-01-01 | 2005-01-01 |
 | [210.300](210.300%20Lescha%20davart%20il%20notariat%20%28LNot%29.md) | Lescha davart il notariat | LNot | 2005-01-01 | 2005-01-01 |
+| [210.350](210.350%20Ordinaziun%20davart%20il%20notariat%20%28ONot%29.md) | Ordinaziun davart il notariat | ONot | 2005-05-01 | 2005-05-01 |
+| [210.370](210.370%20Ordinaziun%20davart%20las%20taxas%20da%20notariat%20%28OTNot%29.md) | Ordinaziun davart las taxas da notariat | OTNot | 2005-05-01 | 2005-05-01 |
