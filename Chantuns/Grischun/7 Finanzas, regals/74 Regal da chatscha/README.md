@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
+![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
 
 ## Decrets
 
@@ -18,3 +18,4 @@
 | [740.330](740.330%20Ordinaziun%20chantunala%20davart%20ils%20capricorns%20%28OCapr%29.md) | Ordinaziun chantunala davart ils capricorns | OCapr | 2005-01-01 | 2005-01-01 |
 | [740.350](740.350%20Ordinaziun%20chantunala%20davart%20ils%20chauns%20da%20chatscha%20%28OCCC%29.md) | Ordinaziun chantunala davart ils chauns da chatscha | OCCC | 2004-02-15 | 2004-02-15 |
 | [740.400](740.400%20Ordinaziun%20da%20servetsch%20per%20ils%20organs%20chantunals%20da%20surveglianza%20da%20chatscha%20e%20da%20pestga.md) | Ordinaziun da servetsch per ils organs chantunals da surveglianza da chatscha e da pestga |  | 2002-01-01 | 2002-01-01 |
+| [740.500](740.500%20Reglament%20per%20la%20cumissiun%20da%20chatscha%20%28RCC%29.md) | Reglament per la cumissiun da chatscha | RCC | 2005-08-01 | 2005-08-01 |
