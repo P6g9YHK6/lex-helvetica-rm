@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [219.100](219.100%20Ordinaziun%20davart%20la%20surveglianza%20da%20las%20fundaziuns.md) | Ordinaziun davart la surveglianza da las fundaziuns |  | 2005-11-01 | 2005-11-01 |
 | [219.110](219.110%20Tariffa%20da%20taxas%20per%20la%20surveglianza%20da%20las%20fundaziuns%20e%20da%20la%20prevenziun%20professiunala.md) | Tariffa da taxas per la surveglianza da las fundaziuns e da la prevenziun professiunala |  | 2003-07-01 | 2003-07-01 |
 | [219.200](219.200%20Ordinaziun%20davart%20la%20surveglianza%20dals%20uffants%20confidads.md) | Ordinaziun davart la surveglianza dals uffants confidads |  | 1998-10-27 | 1998-10-27 |
 | [219.300](219.300%20Ordinaziun%20davart%20las%20taxas%20per%20la%20procedura%20d%27ierta.md) | Ordinaziun davart las taxas per la procedura d'ierta |  | 1997-08-26 | 1997-08-26 |
