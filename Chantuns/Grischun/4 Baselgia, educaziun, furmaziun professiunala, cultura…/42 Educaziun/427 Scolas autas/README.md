@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
+![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
 
 ## Decrets
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [427.100](427.100%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20interchantunala%20davart%20las%20universitads.md) | Participaziun dal chantun Grischun a la cunvegna interchantunala davart las universitads dals 20 da favrer 1997 |  | 1998-05-05 | 1998-05-05 |
 | [427.110](427.110%20Cunvegna%20interchantunala%20davart%20las%20universitads.md) | Cunvegna interchantunala davart las universitads |  | 1998-05-05 | 2005-09-01 |
+| [427.200](427.200%20Lescha%20davart%20las%20scolas%20autas%20e%20la%20perscrutaziun%20%28LSAP%29.md) | Lescha davart las scolas autas e la perscrutaziun | LSAP | 2005-11-01 | 2005-11-01 |
 | [427.230](427.230%20Ordinaziun%20davart%20il%20cussegl%20da%20la%20scola%20auta%20professiunala%20da%20pedagogia.md) | Ordinaziun davart il cussegl da la scola auta professiunala da pedagogia |  | 2003-08-01 | 2003-08-01 |
 | [427.240](427.240%20Ordinaziun%20davart%20las%20scolaziuns%20e%20davart%20ils%20examens%20a%20la%20scola%20auta%E2%80%A6%20%28ordinaziun%20da%20scolaziun%29.md) | Ordinaziun davart las scolaziuns e davart ils examens a la scola auta da pedagogia | ordinaziun da scolaziun | 2004-06-01 | 2004-06-01 |
 | [427.500](427.500%20Lescha%20davart%20la%20scola%20auta%20da%20tecnica%20ed%20economia%20%28LSATE%29.md) | Lescha davart la scola auta da tecnica ed economia | LSATE | 2004-12-08 | 2004-12-08 |
