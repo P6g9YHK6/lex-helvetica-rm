@@ -2,14 +2,17 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
+![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [320.030](320.030%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20l%27execuziun%20da%20sentenzias%20civilas.md) | Participaziun dal chantun Grischun al concordat davart l'execuziun da sentenzias civilas |  | 2005-11-01 | 2005-11-01 |
 | [320.035](320.035%20Concordat%20davart%20l%27execuziun%20da%20sentenzias%20civilas.md) | Concordat davart l'execuziun da sentenzias civilas |  | 1988-01-26 | 1988-01-26 |
+| [320.050](320.050%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20la%20giurisdicziun%20da%20cumpromiss.md) | Participaziun dal chantun Grischun al concordat dals 27 da mars 1969 davart la giurisdicziun da cumpromiss |  | 2005-11-01 | 2005-11-01 |
 | [320.060](320.060%20Concordat%20davart%20la%20giurisdicziun%20da%20cumpromiss.md) | Concordat davart la giurisdicziun da cumpromiss |  | 1975-05-01 | 1975-05-01 |
+| [320.065](320.065%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20la%20concessiun%20d%27assistenza%20giudiziala%E2%80%A6.md) | Participaziun dal chantun Grischun al concordat davart la concessiun d'assistenza giudiziala vicendaivla en chaussas civilas |  | 2005-11-01 | 2005-11-01 |
 | [320.067](320.067%20Concordat%20davart%20la%20concessiun%20d%27assistenza%20giudiziala%20vicendaivla%20en%20chaussas%20civilas.md) | Concordat davart la concessiun d'assistenza giudiziala vicendaivla en chaussas civilas |  | 1978-07-18 | 1978-07-18 |
 | [320.070](320.070%20Ordinaziun%20davart%20ils%20custs%20da%20procedura%20e%20las%20indemnisaziuns%20en%20la%20procedura%20civila.md) | Ordinaziun davart ils custs da procedura e las indemnisaziuns en la procedura civila |  | 1999-10-05 | 1999-10-05 |
 | [320.075](320.075%20Tariffa%20da%20custs%20en%20la%20procedura%20civila.md) | Tariffa da custs en la procedura civila |  | 2002-08-13 | 2002-08-13 |
