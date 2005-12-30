@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
+![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
 
 ## Decrets
 
@@ -19,3 +19,4 @@
 | [500.800](500.800%20Lescha%20davart%20l%27agid%20per%20persunas%20toxicomanas%20en%20il%20chantun%E2%80%A6%20%28lescha%20d%27agid%20per%20persunas%20toxicomanas%29.md) | Lescha davart l'agid per persunas toxicomanas en il chantun Grischun | lescha d'agid per persunas toxicomanas | 2003-11-15 | 2003-11-15 |
 | [500.810](500.810%20Disposiziuns%20executivas%20tar%20la%20lescha%20d%27agid%20per%20persunas%20toxicomanas.md) | Disposiziuns executivas tar la lescha d'agid per persunas toxicomanas |  | 1997-07-01 | 1997-07-01 |
 | [500.900](500.900%20Lescha%20davart%20ils%20servetschs%20psichiatrics%20dal%20Grischun.md) | Lescha davart ils servetschs psichiatrics dal Grischun |  | 2002-01-01 | 2002-01-01 |
+| [500.920](500.920%20Ordinaziun%20tar%20la%20lescha%20davart%20ils%20servetschs%20psichiatrics%20dal%20Grischun%20%28OtLSPGR%29.md) | Ordinaziun tar la lescha davart ils servetschs psichiatrics dal Grischun | OtLSPGR | 2005-12-31 | 2005-12-31 |
