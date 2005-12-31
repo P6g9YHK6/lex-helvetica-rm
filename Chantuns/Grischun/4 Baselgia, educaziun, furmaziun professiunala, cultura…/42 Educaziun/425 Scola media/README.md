@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 15](https://img.shields.io/badge/Decrets-15-A3261F)
+![Decrets: 16](https://img.shields.io/badge/Decrets-16-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [425.000](425.000%20Lescha%20davart%20las%20scolas%20medias%20en%20il%20chantun%20Grischun%20%28lescha%20davart%20las%20scolas%20medias%2C%20LSM%29.md) | Lescha davart las scolas medias en il chantun Grischun | lescha davart las scolas medias, LSM | 2006-01-01 | 2006-01-01 |
 | [425.040](425.040%20Ordinaziun%20davart%20la%20cumissiun%20da%20surveglianza%20dals%20fatgs%20da%20scola%20media.md) | Ordinaziun davart la cumissiun da surveglianza dals fatgs da scola media |  | 2005-03-01 | 2005-03-01 ([GR 2005-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
 | [425.050](425.050%20Ordinaziun%20davart%20il%20gimnasi%20%28OGim%29.md) | Ordinaziun davart il gimnasi | OGim | 2005-03-01 | 2005-03-01 |
 | [425.100](425.100%20Ordinaziun%20davart%20l%27organisaziun%20da%20las%20scolas%20medias%20purtadas%20dal%20chantun.md) | Ordinaziun davart l'organisaziun da las scolas medias purtadas dal chantun | Ordinaziun davart l'organisaziun da las scolas medias, OOSM | 2005-09-01 | 2005-09-01 |
