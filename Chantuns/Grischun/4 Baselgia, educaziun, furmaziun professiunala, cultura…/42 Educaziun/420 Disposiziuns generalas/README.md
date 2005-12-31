@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
+![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
 
 ## Decrets
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [420.150](420.150%20Ordinaziun%20davart%20la%20registraziun%20d%27instituziuns%20da%20scolaziun%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart la registraziun d'instituziuns da scolaziun en il chantun Grischun |  | 2003-01-01 | 2003-01-01 |
 | [420.200](420.200%20Ordinaziun%20davart%20las%20chasas%20da%20dimora%20da%20las%20scolas%20dal%20chantun.md) | Ordinaziun davart las chasas da dimora da las scolas dal chantun |  | 2000-08-01 | 2000-08-01 |
+| [420.500](420.500%20Lescha%20davart%20las%20scolinas%20dal%20chantun%20Grischun%20%28lescha%20da%20scolina%29.md) | Lescha davart las scolinas dal chantun Grischun | lescha da scolina | 2006-01-01 | 2006-01-01 |
 | [420.510](420.510%20Ordinaziun%20davart%20l%27admissiun%20d%27uffants%20da%20quatter%20onns%20en%20scolina.md) | Ordinaziun davart l'admissiun d'uffants da quatter onns en scolina |  | 2000-08-01 | 2000-08-01 |
 | [420.520](420.520%20Elegibladad%20da%20mussadras.md) | Elegibladad da mussadras |  | 1994-03-08 | 1994-03-08 |
 | [420.525](420.525%20Ordinaziun%20davart%20la%20surveglianza%20da%20las%20scolinas%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart la surveglianza da las scolinas en il chantun Grischun |  | 1999-08-01 | 1999-08-01 |
