@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 20](https://img.shields.io/badge/Decrets-20-A3261F)
+![Decrets: 22](https://img.shields.io/badge/Decrets-22-A3261F)
 
 ## Decrets
 
@@ -10,6 +10,8 @@
 |---|---|---|---|---|
 | [170.010](170.010%20Lescha%20davart%20l%27incumpatibilitad%20d%27uffizis%20en%20il%20chantun%20Grischun%20%28lescha%20d%27incumpatibilitad%29.md) | Lescha davart l'incumpatibilitad d'uffizis en il chantun Grischun | lescha d'incumpatibilitad | 2000-03-12 | 2000-03-12 |
 | [170.050](170.050%20Lescha%20davart%20la%20responsabladad%20dal%20stadi%20%28LRS%29.md) | Lescha davart la responsabladad dal stadi | LRS | 2005-05-01 | 2005-05-01 |
+| [170.100](170.100%20Lescha%20davart%20il%20cussegl%20grond%20%28LCG%29.md) | Lescha davart il cussegl grond | LCG | 2006-06-01 | 2006-06-01 |
+| [170.140](170.140%20Urden%20da%20gestiun%20dal%20cussegl%20grond%20%28UGCG%29.md) | Urden da gestiun dal cussegl grond | UGCG | 2006-06-01 | 2006-06-01 |
 | [170.320](170.320%20Urden%20da%20gestiun%20per%20la%20regenza%20dal%20chantun%20Grischun.md) | Urden da gestiun per la regenza dal chantun Grischun |  | 2006-01-01 | 2006-01-01 |
 | [170.325](170.325%20Conclus%20davart%20l%27assegnaziun%20da%20secturs%20specifics%20als%20departaments.md) | Conclus davart l'assegnaziun da secturs specifics als departaments |  | 2005-01-01 | 2005-01-01 |
 | [170.340](170.340%20Ordinaziun%20davart%20la%20delegaziun%20da%20cumpetenzas%20da%20la%20regenza%20als%20departaments%20ed%20als%20posts%E2%80%A6.md) | Ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als posts da servetsch |  | 1998-10-27 | 1998-10-27 |
