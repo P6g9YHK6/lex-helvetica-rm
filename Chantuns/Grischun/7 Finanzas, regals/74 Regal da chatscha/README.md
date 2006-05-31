@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
+![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [740.000](740.000%20Lescha%20chantunala%20da%20chatscha%20%28LCC%29.md) | Lescha chantunala da chatscha | LCC | 2006-06-01 | 2006-06-01 |
 | [740.010](740.010%20Ordinaziun%20chantunala%20da%20chatscha%20%28OCC%29.md) | Ordinaziun chantunala da chatscha | OCC | 2003-12-01 | 2003-12-01 |
 | [740.020](740.020%20Ordinaziun%20da%20la%20regenza%20davart%20la%20chatscha%20%28ORCh%29.md) | Ordinaziun da la regenza davart la chatscha | ORCh | 2005-01-01 | 2005-01-01 |
 | [740.030](740.030%20Ordinaziun%20per%20incassar%20multas%20disciplinaras%20tar%20surpassaments%20dal%20dretg%20da%20chatscha%20%28OMC%29.md) | Ordinaziun per incassar multas disciplinaras tar surpassaments dal dretg da chatscha | OMC | 2004-09-01 | 2004-09-01 |
