@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
+![Decrets: 14](https://img.shields.io/badge/Decrets-14-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [500.000](500.000%20Lescha%20davart%20la%20protecziun%20da%20la%20sanadad%20en%20il%20chantun%20Grischun%20%28lescha%20da%20sanadad%29.md) | Lescha davart la protecziun da la sanadad en il chantun Grischun | lescha da sanadad | 2006-07-01 | 2006-07-01 |
 | [500.010](500.010%20Ordinaziun%20tar%20la%20lescha%20da%20sanadad%20%28OtLSan%29.md) | Ordinaziun tar la lescha da sanadad | OtLSan | 2006-04-01 | 2006-04-01 |
 | [500.040](500.040%20Reglament%20per%20la%20cumissiun%20da%20sanitad.md) | Reglament per la cumissiun da sanitad |  | 1994-09-01 | 1994-09-01 |
 | [500.050](500.050%20Reglament%20per%20la%20cumissiun%20chantunala%20da%20psichiatria.md) | Reglament per la cumissiun chantunala da psichiatria |  | 1997-01-01 | 1997-01-01 |
