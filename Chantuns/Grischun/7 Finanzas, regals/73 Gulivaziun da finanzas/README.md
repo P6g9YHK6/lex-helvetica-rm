@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
+![Decrets: 4](https://img.shields.io/badge/Decrets-4-A3261F)
 
 ## Decrets
 
@@ -11,3 +11,4 @@
 | [730.100](730.100%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20da%20basa%20per%20la%20collavuraziun%20interchantunala%E2%80%A6.md) | Participaziun dal chantun Grischun a la cunvegna da basa per la collavuraziun interchantunala cun gulivaziun da las grevezzas dals 24 da zercladur 2005 |  | 2006-08-29 | 2006-08-29 |
 | [730.200](730.200%20Lescha%20davart%20la%20gulivaziun%20da%20finanzas%20en%20il%20chantun%20Grischun.md) | Lescha davart la gulivaziun da finanzas en il chantun Grischun | lescha davart la gulivaziun da finanzas, LGF | 2007-01-01 | 2007-01-01 |
 | [730.210](730.210%20Ordinaziun%20executiva%20tar%20la%20lescha%20davart%20la%20gulivaziun%20da%20finanzas%20intercommunala%20%28OECGtLGF%29.md) | Ordinaziun executiva tar la lescha davart la gulivaziun da finanzas intercommunala | OECGtLGF | 2007-01-01 | 2007-01-01 |
+| [730.220](730.220%20Ordinaziun%20davart%20la%20gulivaziun%20da%20finanzas%20%28OGF%29.md) | Ordinaziun davart la gulivaziun da finanzas | OGF | 2007-01-01 | 2007-01-01 |
