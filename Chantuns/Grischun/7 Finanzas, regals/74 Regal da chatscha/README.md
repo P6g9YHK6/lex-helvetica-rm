@@ -11,7 +11,7 @@
 | [740.000](740.000%20Lescha%20chantunala%20da%20chatscha%20%28LCC%29.md) | Lescha chantunala da chatscha | LCC | 2006-06-01 | 2007-01-01 |
 | [740.010](740.010%20Ordinaziun%20chantunala%20da%20chatscha%20%28OCC%29.md) | Ordinaziun chantunala da chatscha | OCC | 2003-12-01 | 2007-01-01 ([GR 2006-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1294/pdf_file)) |
 | [740.020](740.020%20Ordinaziun%20da%20la%20regenza%20davart%20la%20chatscha%20%28ORCh%29.md) | Ordinaziun da la regenza davart la chatscha | ORCh | 2005-01-01 | 2005-01-01 |
-| [740.030](740.030%20Ordinaziun%20per%20incassar%20multas%20disciplinaras%20tar%20surpassaments%20dal%20dretg%20da%20chatscha%20%28OMC%29.md) | Ordinaziun per incassar multas disciplinaras tar surpassaments dal dretg da chatscha | OMC | 2004-09-01 | 2004-09-01 |
+| [740.030](740.030%20Ordinaziun%20per%20incassar%20multas%20disciplinaras%20tar%20surpassaments%20dal%20dretg%20da%20chatscha%20%28OMC%29.md) | Ordinaziun per incassar multas disciplinaras tar surpassaments dal dretg da chatscha | OMC | 2004-09-01 | 2007-01-01 |
 | [740.040](740.040%20Ordinaziun%20per%20prevegnir%20ed%20indemnisar%20donns%20da%20selvaschina%20en%20l%27agricultura.md) | Ordinaziun per prevegnir ed indemnisar donns da selvaschina en l'agricultura |  | 1999-04-01 | 2007-01-01 |
 | [740.050](740.050%20Ordinaziun%20per%20prevegnir%20ed%20indemnisar%20donns%20da%20selvaschina%20en%20il%20guaud.md) | Ordinaziun per prevegnir ed indemnisar donns da selvaschina en il guaud |  | 1999-04-01 | 2007-01-01 |
 | [740.100](740.100%20Ordinaziun%20chantunala%20davart%20ils%20examens%20da%20chatscha%20%28OCECh%29.md) | Ordinaziun chantunala davart ils examens da chatscha | OCECh | 2005-02-01 | 2005-02-01 |
