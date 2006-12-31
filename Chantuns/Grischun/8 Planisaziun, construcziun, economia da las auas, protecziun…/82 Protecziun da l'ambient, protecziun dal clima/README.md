@@ -12,6 +12,6 @@
 | [820.110](820.110%20Ordinaziun%20chantunala%20davart%20la%20protecziun%20da%20l%27ambient%20%28OCPAmb%29.md) | Ordinaziun chantunala davart la protecziun da l'ambient | OCPAmb | 2002-09-01 | 2007-01-01 |
 | [820.150](820.150%20Ordinaziun%20chantunala%20davart%20l%27examinaziun%20ecologica%20%28OCEE%29.md) | Ordinaziun chantunala davart l'examinaziun ecologica | OCEE | 1998-10-27 | 2007-01-01 |
 | [820.200](820.200%20Lescha%20d%27energia%20dal%20chantun%20Grischun%20%28LEG%29.md) | Lescha d'energia dal chantun Grischun | LEG | 2000-09-24 | 2000-09-24 |
-| [820.210](820.210%20Ordinaziun%20d%27energia%20dal%20chantun%20Grischun%20%28OEG%29.md) | Ordinaziun d'energia dal chantun Grischun | OEG | 2001-03-30 | 2001-03-30 |
+| [820.210](820.210%20Ordinaziun%20d%27energia%20dal%20chantun%20Grischun%20%28OEG%29.md) | Ordinaziun d'energia dal chantun Grischun | OEG | 2001-03-30 | 2007-01-01 |
 | [820.215](820.215%20Disposiziuns%20executivas%20davart%20las%20pretensiuns%20energeticas%20per%20edifizis%20e%20per%20indrizs%E2%80%A6%20%28PEI%29.md) | Disposiziuns executivas davart las pretensiuns energeticas per edifizis e per indrizs da la tecnica da chasa | PEI | 2001-07-01 | 2001-07-01 |
 | [820.220](820.220%20Disposiziuns%20executivas%20davart%20las%20pretensiuns%20energeticas%20per%20edifizis%20e%20per%20indrizs%E2%80%A6%20%28PEIC%29.md) | Disposiziuns executivas davart las pretensiuns energeticas per edifizis e per indrizs da la tecnica da chasa che appartegnan al chantun e che vegnan subvenziunads dal chantun | PEIC | 2001-07-01 | 2001-07-01 |
