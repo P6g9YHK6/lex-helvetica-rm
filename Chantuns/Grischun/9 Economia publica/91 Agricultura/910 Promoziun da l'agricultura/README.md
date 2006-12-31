@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [910.000](910.000%20Lescha%20per%20mantegnair%20e%20promover%20l%27agricultura%20%28lescha%20d%27agricultura%29.md) | Lescha per mantegnair e promover l'agricultura | lescha d'agricultura | 2000-11-26 | 2000-11-26 |
+| [910.000](910.000%20Lescha%20per%20mantegnair%20e%20promover%20l%27agricultura%20%28lescha%20d%27agricultura%29.md) | Lescha per mantegnair e promover l'agricultura | lescha d'agricultura | 2000-11-26 | 2007-01-01 |
 | [910.050](910.050%20Ordinaziun%20davart%20l%27agricultura.md) | Ordinaziun davart l'agricultura |  | 2004-04-01 | 2004-04-01 |
 | [910.100](910.100%20Lescha%20davart%20la%20participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20la%20construcziun%E2%80%A6.md) | Lescha davart la participaziun dal chantun Grischun al concordat davart la construcziun ed il manaschi d'ina scola tecnica d'agricultura |  | 2005-11-01 | 2005-11-01 |
 | [910.175](910.175%20Reglament%20davart%20l%27incassament%20da%20taxas%20per%20cussegliaziuns%20dal%20Plantahof.md) | Reglament davart l'incassament da taxas per cussegliaziuns dal Plantahof |  | 2003-09-01 | 2003-09-01 ([GR 2003-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/580/pdf_file)) |

@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [421.000](421.000%20Lescha%20davart%20las%20scolas%20popularas%20dal%20chantun%20Grischun%20%28Lescha%20davart%20las%20scolas%20popularas%2C%20LSP%29.md) | Lescha davart las scolas popularas dal chantun Grischun | Lescha davart las scolas popularas, LSP | 2006-01-01 | 2006-01-01 |
+| [421.000](421.000%20Lescha%20davart%20las%20scolas%20popularas%20dal%20chantun%20Grischun%20%28Lescha%20davart%20las%20scolas%20popularas%2C%20LSP%29.md) | Lescha davart las scolas popularas dal chantun Grischun | Lescha davart las scolas popularas, LSP | 2006-01-01 | 2007-01-01 |
 | [421.010](421.010%20Ordinaziun%20tar%20la%20Lescha%20davart%20las%20scolas%20popularas%20%28Ordinaziun%20davart%20las%20scolas%20popularas%2C%20OSP%29.md) | Ordinaziun tar la Lescha davart las scolas popularas | Ordinaziun davart las scolas popularas, OSP | 2002-08-01 | 2002-08-01 |
 | [421.015](421.015%20Ordinaziun%20per%20manar%20ed%20organisar%20il%20stgalim%20superiur%20da%20la%20scola%20populara.md) | Ordinaziun per manar ed organisar il stgalim superiur da la scola populara |  | 1998-12-01 | 1998-12-01 |
 | [421.020](421.020%20Ordinaziun%20davart%20l%27organisaziun%20da%20classas%20pitschnas.md) | Ordinaziun davart l'organisaziun da classas pitschnas |  | 2004-10-01 | 2004-10-01 |
@@ -19,7 +19,7 @@
 | [421.150](421.150%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Participaziun dal chantun Grischun al concordat davart la coordinaziun da la scola |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Concordat davart la coordinaziun da la scola |  | 1971-06-09 | 1971-06-09 |
 | [421.180](421.180%20Ordinaziun%20davart%20la%20promoziun%20a%20las%20scolas%20popularas%20dal%20chantun%20Grischun%20%28ordinaziun%20da%20promoziun%29.md) | Ordinaziun davart la promoziun a las scolas popularas dal chantun Grischun | ordinaziun da promoziun | 2001-08-01 | 2001-08-01 |
-| [421.200](421.200%20Ordinaziun%20davart%20la%20procedura%20d%27admissiun%20al%20stgalim%20superiur%20da%20la%20scola%E2%80%A6%20%28ordinaziun%20d%27admissiun%29.md) | Ordinaziun davart la procedura d'admissiun al stgalim superiur da la scola populara | ordinaziun d'admissiun | 2004-10-15 | 2004-10-15 |
+| [421.200](421.200%20Ordinaziun%20davart%20la%20procedura%20d%27admissiun%20al%20stgalim%20superiur%20da%20la%20scola%E2%80%A6%20%28ordinaziun%20d%27admissiun%29.md) | Ordinaziun davart la procedura d'admissiun al stgalim superiur da la scola populara | ordinaziun d'admissiun | 2004-10-15 | 2007-01-01 |
 | [421.210](421.210%20Ordinaziun%20davart%20las%20scolas%20secundaras%20da%20vallada%20cun%20pussaivla%20prescolaziun%20gimnasiala.md) | Ordinaziun davart las scolas secundaras da vallada cun pussaivla prescolaziun gimnasiala |  | 1999-08-01 | 1999-08-01 |
 | [421.300](421.300%20Ordinaziun%20davart%20il%20subvenziunament%20da%20stabiliments%E2%80%A6%20%28ordinaziun%20davart%20la%20construcziun%20da%20scolas%29.md) | Ordinaziun davart il subvenziunament da stabiliments da scola e da sport da scola | ordinaziun davart la construcziun da scolas | 2004-04-01 | 2004-04-01 |
 | [421.310](421.310%20Ordinaziun%20davart%20la%20renunzia%20a%20contribuziuns%20per%20stabiliments%20da%20scola%20e%20da%20sport%20da%20scola%E2%80%A6.md) | Ordinaziun davart la renunzia a contribuziuns per stabiliments da scola e da sport da scola en il sectur da la scola populara |  | 2005-01-01 | 2005-01-01 |
@@ -27,5 +27,5 @@
 | [421.400](421.400%20Ordinaziun%20davart%20la%20surveglianza%20da%20scola%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart la surveglianza da scola en il chantun Grischun |  | 2004-08-01 | 2004-08-01 |
 | [421.600](421.600%20Ordinaziun%20davart%20las%20prestaziuns%20d%27assicuranza%20per%20scolaras%20e%20scolars%20e%20per%20persunas%20d%27instrucziun.md) | Ordinaziun davart las prestaziuns d'assicuranza per scolaras e scolars e per persunas d'instrucziun |  | 2001-08-01 | 2001-08-01 |
 | [421.800](421.800%20Ordinaziun%20davart%20il%20servetsch%20medicinal%20da%20scola.md) | Ordinaziun davart il servetsch medicinal da scola |  | 2005-08-01 | 2005-08-01 |
-| [421.850](421.850%20Ordinaziun%20davart%20la%20tgira%20da%20dents%20en%20scola.md) | Ordinaziun davart la tgira da dents en scola |  | 2002-05-21 | 2002-05-21 |
+| [421.850](421.850%20Ordinaziun%20davart%20la%20tgira%20da%20dents%20en%20scola.md) | Ordinaziun davart la tgira da dents en scola |  | 2002-05-21 | 2007-01-01 |
 | [421.900](421.900%20Ordinaziun%20davart%20la%20promoziun%20linguistica%20d%27uffants%20da%20lingua%20estra%20en%20las%20scolinas%20e%20las%20scolas%E2%80%A6.md) | Ordinaziun davart la promoziun linguistica d'uffants da lingua estra en las scolinas e las scolas popularas dal chantun Grischun |  | 2001-04-24 | 2001-04-24 |
