@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [830.100](830.100%20Lescha%20davart%20l%27assicuranza%20d%27edifizis%20dal%20chantun%20Grischun.md) | Lescha davart l'assicuranza d'edifizis dal chantun Grischun | lescha davart l'assicuranza d'edifizis, LAE | 2000-11-26 | 2000-11-26 |
+| [830.100](830.100%20Lescha%20davart%20l%27assicuranza%20d%27edifizis%20dal%20chantun%20Grischun.md) | Lescha davart l'assicuranza d'edifizis dal chantun Grischun | lescha davart l'assicuranza d'edifizis, LAE | 2000-11-26 | 2007-01-01 |
 | [830.120](830.120%20Disposiziuns%20executivas%20tar%20la%20lescha%20davart%20l%27assicuranza%20d%27edifizis%20dal%20chantun%20Grischun.md) | Disposiziuns executivas tar la lescha davart l'assicuranza d'edifizis dal chantun Grischun |  | 2001-01-01 | 2001-01-01 |
 | [830.200](830.200%20Ordinaziun%20davart%20la%20finanziaziun%20da%20l%27assicuranza%20d%E2%80%99edifizis%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart la finanziaziun da l'assicuranza d’edifizis en il chantun Grischun |  | 2001-01-01 | 2002-01-01 |
 | [830.300](830.300%20Reglament%20da%20gestiun%20per%20la%20cumissiun%20administrativa%20da%20l%27institut%20d%27assicuranza%20d%27edifizis%E2%80%A6.md) | Reglament da gestiun per la cumissiun administrativa da l'institut d'assicuranza d'edifizis dal chantun Grischun |  | 1994-01-01 | 2001-01-01 |
