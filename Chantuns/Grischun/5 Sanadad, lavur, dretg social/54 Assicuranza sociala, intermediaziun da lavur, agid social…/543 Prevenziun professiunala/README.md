@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [543.100](543.100%20Lescha%20davart%20la%20prevenziun%20professiunala.md) | Lescha davart la prevenziun professiunala |  | 2005-01-01 | 2005-01-01 |
+| [543.100](543.100%20Lescha%20davart%20la%20prevenziun%20professiunala.md) | Lescha davart la prevenziun professiunala |  | 2005-01-01 | 2007-01-01 |
