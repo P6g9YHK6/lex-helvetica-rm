@@ -8,11 +8,11 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [803.100](803.100%20Lescha%20d%27expropriaziun%20dal%20chantun%20Grischun.md) | Lescha d'expropriaziun dal chantun Grischun |  | 2005-11-01 | 2005-11-01 |
-| [803.110](803.110%20Ordinaziun%20d%27expropriaziun%20dal%20chantun%20Grischun%20%28OExp%29.md) | Ordinaziun d'expropriaziun dal chantun Grischun | OExp | 2000-03-28 | 2000-03-28 |
+| [803.100](803.100%20Lescha%20d%27expropriaziun%20dal%20chantun%20Grischun.md) | Lescha d'expropriaziun dal chantun Grischun |  | 2005-11-01 | 2007-01-01 |
+| [803.110](803.110%20Ordinaziun%20d%27expropriaziun%20dal%20chantun%20Grischun%20%28OExp%29.md) | Ordinaziun d'expropriaziun dal chantun Grischun | OExp | 2000-03-28 | 2007-01-01 |
 | [803.200](803.200%20Lescha%20da%20perimeter%20dal%20chantun%20Grischun.md) | Lescha da perimeter dal chantun Grischun |  | 2005-11-01 | 2005-11-01 |
-| [803.210](803.210%20Directivas%20per%20las%20cumissiuns%20da%20perimeter%20numnadas%20da%20la%20regenza.md) | Directivas per las cumissiuns da perimeter numnadas da la regenza |  | 1981-01-01 | 1981-01-01 |
-| [803.300](803.300%20Lescha%20da%20submissiun%20%28LSub%29.md) | Lescha da submissiun | LSub | 2004-07-01 | 2004-07-01 |
+| [803.210](803.210%20Directivas%20per%20las%20cumissiuns%20da%20perimeter%20numnadas%20da%20la%20regenza.md) | Directivas per las cumissiuns da perimeter numnadas da la regenza |  | 1981-01-01 | 2007-01-01 |
+| [803.300](803.300%20Lescha%20da%20submissiun%20%28LSub%29.md) | Lescha da submissiun | LSub | 2004-07-01 | 2007-01-01 |
 | [803.310](803.310%20Ordinaziun%20da%20submissiun%20%28Osub%29.md) | Ordinaziun da submissiun | Osub | 2004-07-01 | 2004-07-01 |
 | [803.400](803.400%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20interchantunala%20davart%20las%20acquisiziuns%20publicas.md) | Participaziun dal chantun Grischun a la cunvegna interchantunala davart las acquisiziuns publicas dals 25 da november 1994 |  | 2004-07-01 | 2004-07-01 |
 | [803.410](803.410%20Cunvegna%20interchantunala%20davart%20las%20acquisiziuns%20publicas%20%28CIAP%29.md) | Cunvegna interchantunala davart las acquisiziuns publicas | CIAP | 1997-01-28 | 1997-01-28 |
