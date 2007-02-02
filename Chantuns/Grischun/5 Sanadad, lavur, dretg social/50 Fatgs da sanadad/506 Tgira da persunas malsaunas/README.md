@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
+![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
 
 ## Decrets
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [506.000](506.000%20Lescha%20per%20promover%20la%20tgira%20da%20persunas%E2%80%A6%20%28lescha%20per%20promover%20la%20tgira%20da%20persunas%20malsaunas%2C%20LTM%29.md) | Lescha per promover la tgira da persunas malsaunas e l'assistenza da persunas attempadas e da persunas che basegnan tgira | lescha per promover la tgira da persunas malsaunas, LTM | 2006-01-01 | 2006-01-01 |
 | [506.060](506.060%20Ordinaziun%20tar%20la%20lescha%E2%80%A6%20%28ordinaziun%20tar%20la%20lescha%20per%20promover%20la%20tgira%20da%20persunas%20malsaunas%2C%20OLTM%29.md) | Ordinaziun tar la lescha per promover la tgira da persunas malsaunas e l'assistenza da persunas attempadas e da persunas che basegnan tgira | ordinaziun tar la lescha per promover la tgira da persunas malsaunas, OLTM | 2006-01-01 | 2006-01-01 |
-| [506.070](506.070%20Reglament%20per%20la%20cumissiun%20chantunala%20per%20promover%20la%20tgira%20ed%20assistenza%20a%20chasa.md) | Reglament per la cumissiun chantunala per promover la tgira ed assistenza a chasa |  | 1998-12-01 | 1998-12-01 |
 | [506.095](506.095%20Reglament%20da%20tariffas%20per%20organisaziuns%20da%20la%20tgira%20e%20da%20l%27assistenza%20a%20chasa.md) | Reglament da tariffas per organisaziuns da la tgira e da l'assistenza a chasa |  | 2004-07-01 | 2007-01-01 |
 | [506.100](506.100%20Reglament%20per%20il%20barat%20da%20persunas%20da%20tgira%20ed%20assistenza%20e%20per%20l%27engaschament%20d%27organisaziuns%E2%80%A6.md) | Reglament per il barat da persunas da tgira ed assistenza e per l'engaschament d'organisaziuns surregiunalas |  | 1998-07-01 | 1998-07-01 |
 | [506.110](506.110%20Reglament%20per%20distgargiar%20ed%20engaschar%20confamigliaras%20e%20confamigliars%20che%20tgiran.md) | Reglament per distgargiar ed engaschar confamigliaras e confamigliars che tgiran |  | 1998-07-01 | 1998-07-01 |
