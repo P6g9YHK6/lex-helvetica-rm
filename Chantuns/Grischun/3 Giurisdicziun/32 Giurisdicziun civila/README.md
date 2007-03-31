@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [320.000](320.000%20Procedura%20civila%20dal%20chantun%20Grischun%20%28PC%29.md) | Procedura civila dal chantun Grischun | PC | 2006-07-01 | 2007-01-01 |
+| [320.000](320.000%20Procedura%20civila%20dal%20chantun%20Grischun%20%28PC%29.md) | Procedura civila dal chantun Grischun | PC | 2006-07-01 | 2007-04-01 |
 | [320.030](320.030%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20l%27execuziun%20da%20sentenzias%20civilas.md) | Participaziun dal chantun Grischun al concordat davart l'execuziun da sentenzias civilas |  | 2005-11-01 | 2005-11-01 |
 | [320.035](320.035%20Concordat%20davart%20l%27execuziun%20da%20sentenzias%20civilas.md) | Concordat davart l'execuziun da sentenzias civilas |  | 1988-01-26 | 1988-01-26 |
 | [320.050](320.050%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20la%20giurisdicziun%20da%20cumpromiss.md) | Participaziun dal chantun Grischun al concordat dals 27 da mars 1969 davart la giurisdicziun da cumpromiss |  | 2005-11-01 | 2005-11-01 |
