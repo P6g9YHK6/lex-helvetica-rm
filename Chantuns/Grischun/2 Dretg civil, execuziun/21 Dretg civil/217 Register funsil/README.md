@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [217.100](217.100%20Ordinaziun%20davart%20il%20register%20funsil%20en%20il%20chantun%20Grischun%20%28OCRF%29.md) | Ordinaziun davart il register funsil en il chantun Grischun | OCRF | 2000-03-29 | 2000-03-29 |
+| [217.100](217.100%20Ordinaziun%20davart%20il%20register%20funsil%20en%20il%20chantun%20Grischun%20%28OCRF%29.md) | Ordinaziun davart il register funsil en il chantun Grischun | OCRF | 2000-03-29 | 2007-04-01 |
 | [217.200](217.200%20Ordinaziun%20davart%20las%20taxas%20dals%20uffizis%20dal%20register%20funsil.md) | Ordinaziun davart las taxas dals uffizis dal register funsil |  | 2001-01-01 | 2007-01-01 ([GR 2006-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
 | [217.250](217.250%20Ordinaziun%20davart%20la%20mesiraziun%20uffiziala%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart la mesiraziun uffiziala en il chantun Grischun |  | 1994-09-01 | 2007-01-01 |
 | [217.260](217.260%20Ordinaziun%20davart%20las%20taxas%20per%20retrair%20extracts%20e%20valitaziuns%20da%20la%20mesiraziun%20uffiziala.md) | Ordinaziun davart las taxas per retrair extracts e valitaziuns da la mesiraziun uffiziala |  | 2006-05-01 | 2007-01-01 |
