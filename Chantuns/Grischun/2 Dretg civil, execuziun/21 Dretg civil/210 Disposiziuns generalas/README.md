@@ -8,8 +8,8 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [210.100](210.100%20Lescha%20introductiva%20tar%20il%20cudesch%20civil%20svizzer%20%28LItCCS%29.md) | Lescha introductiva tar il cudesch civil svizzer | LItCCS | 2005-11-01 | 2007-01-01 |
+| [210.100](210.100%20Lescha%20introductiva%20tar%20il%20cudesch%20civil%20svizzer%20%28LItCCS%29.md) | Lescha introductiva tar il cudesch civil svizzer | LItCCS | 2005-11-01 | 2007-04-01 |
 | [210.200](210.200%20Lescha%20introductiva%20tar%20il%20dretg%20d%27obligaziuns%20svizzer%20%28LItDO%29.md) | Lescha introductiva tar il dretg d'obligaziuns svizzer | LItDO | 2005-01-01 | 2005-01-01 |
-| [210.300](210.300%20Lescha%20davart%20il%20notariat%20%28LNot%29.md) | Lescha davart il notariat | LNot | 2005-01-01 | 2007-01-01 |
+| [210.300](210.300%20Lescha%20davart%20il%20notariat%20%28LNot%29.md) | Lescha davart il notariat | LNot | 2005-01-01 | 2007-04-01 |
 | [210.350](210.350%20Ordinaziun%20davart%20il%20notariat%20%28ONot%29.md) | Ordinaziun davart il notariat | ONot | 2005-05-01 | 2007-01-01 |
 | [210.370](210.370%20Ordinaziun%20davart%20las%20taxas%20da%20notariat%20%28OTNot%29.md) | Ordinaziun davart las taxas da notariat | OTNot | 2005-05-01 | 2007-04-01 ([GR 2007-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1465/pdf_file)) |
