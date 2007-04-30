@@ -9,7 +9,7 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [170.010](170.010%20Lescha%20davart%20l%27incumpatibilitad%20d%27uffizis%20en%20il%20chantun%20Grischun%20%28lescha%20d%27incumpatibilitad%29.md) | Lescha davart l'incumpatibilitad d'uffizis en il chantun Grischun | lescha d'incumpatibilitad | 2000-03-12 | 2007-01-01 |
-| [170.050](170.050%20Lescha%20davart%20la%20responsabladad%20dal%20stadi%20%28LRS%29.md) | Lescha davart la responsabladad dal stadi | LRS | 2005-05-01 | 2005-05-01 |
+| [170.050](170.050%20Lescha%20davart%20la%20responsabladad%20dal%20stadi%20%28LRS%29.md) | Lescha davart la responsabladad dal stadi | LRS | 2005-05-01 | 2007-05-01 |
 | [170.100](170.100%20Lescha%20davart%20il%20cussegl%20grond%20%28LCG%29.md) | Lescha davart il cussegl grond | LCG | 2006-06-01 | 2007-01-01 |
 | [170.140](170.140%20Urden%20da%20gestiun%20dal%20cussegl%20grond%20%28UGCG%29.md) | Urden da gestiun dal cussegl grond | UGCG | 2006-06-01 | 2007-01-01 |
 | [170.300](170.300%20Lescha%20davart%20l%27organisaziun%20da%20la%20regenza%20e%20da%20l%27administraziun%20%28LORA%29.md) | Lescha davart l'organisaziun da la regenza e da l'administraziun | LORA | 2007-01-01 | 2007-01-01 |
