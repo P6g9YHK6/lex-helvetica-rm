@@ -2,21 +2,22 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
+![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [740.000](740.000%20Lescha%20chantunala%20da%20chatscha%20%28LCC%29.md) | Lescha chantunala da chatscha | LCC | 2006-06-01 | 2007-01-01 |
+| [740.000](740.000%20Lescha%20chantunala%20da%20chatscha%20%28LCC%29.md) | Lescha chantunala da chatscha | LCC | 2006-06-01 | 2007-06-01 |
 | [740.010](740.010%20Ordinaziun%20chantunala%20da%20chatscha%20%28OCC%29.md) | Ordinaziun chantunala da chatscha | OCC | 2003-12-01 | 2007-01-01 ([GR 2006-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1294/pdf_file)) |
-| [740.020](740.020%20Ordinaziun%20da%20la%20regenza%20davart%20la%20chatscha%20%28ORCh%29.md) | Ordinaziun da la regenza davart la chatscha | ORCh | 2005-01-01 | 2005-01-01 |
+| [740.020](740.020%20Ordinaziun%20da%20la%20regenza%20davart%20la%20chatscha%20%28ORCh%29.md) | Ordinaziun da la regenza davart la chatscha | ORCh | 2005-01-01 | 2007-06-01 |
 | [740.030](740.030%20Ordinaziun%20per%20incassar%20multas%20disciplinaras%20tar%20surpassaments%20dal%20dretg%20da%20chatscha%20%28OMC%29.md) | Ordinaziun per incassar multas disciplinaras tar surpassaments dal dretg da chatscha | OMC | 2004-09-01 | 2007-01-01 |
 | [740.040](740.040%20Ordinaziun%20per%20prevegnir%20ed%20indemnisar%20donns%20da%20selvaschina%20en%20l%27agricultura.md) | Ordinaziun per prevegnir ed indemnisar donns da selvaschina en l'agricultura |  | 1999-04-01 | 2007-01-01 |
 | [740.050](740.050%20Ordinaziun%20per%20prevegnir%20ed%20indemnisar%20donns%20da%20selvaschina%20en%20il%20guaud.md) | Ordinaziun per prevegnir ed indemnisar donns da selvaschina en il guaud |  | 1999-04-01 | 2007-01-01 |
-| [740.100](740.100%20Ordinaziun%20chantunala%20davart%20ils%20examens%20da%20chatscha%20%28OCECh%29.md) | Ordinaziun chantunala davart ils examens da chatscha | OCECh | 2005-02-01 | 2005-02-01 |
-| [740.300](740.300%20Ordinaziun%20chantunala%20davart%20la%20tgira%20da%20la%20selvaschina%20%28OCTS%29.md) | Ordinaziun chantunala davart la tgira da la selvaschina | OCTS | 1998-10-27 | 2007-01-01 |
-| [740.330](740.330%20Ordinaziun%20chantunala%20davart%20ils%20capricorns%20%28OCapr%29.md) | Ordinaziun chantunala davart ils capricorns | OCapr | 2005-01-01 | 2005-01-01 |
+| [740.060](740.060%20Ordinaziun%20davart%20las%20taxas%20per%20las%20patentas%20da%20chatscha%20%28OTPCh%29.md) | Ordinaziun davart las taxas per las patentas da chatscha | OTPCh | 2007-06-01 | 2007-06-01 |
+| [740.100](740.100%20Ordinaziun%20chantunala%20davart%20ils%20examens%20da%20chatscha%20%28OCECh%29.md) | Ordinaziun chantunala davart ils examens da chatscha | OCECh | 2005-02-01 | 2007-06-01 |
+| [740.300](740.300%20Ordinaziun%20chantunala%20davart%20la%20tgira%20da%20la%20selvaschina%20%28OCTS%29.md) | Ordinaziun chantunala davart la tgira da la selvaschina | OCTS | 1998-10-27 | 2007-06-01 |
+| [740.330](740.330%20Ordinaziun%20chantunala%20davart%20ils%20capricorns%20%28OCapr%29.md) | Ordinaziun chantunala davart ils capricorns | OCapr | 2005-01-01 | 2007-06-01 |
 | [740.350](740.350%20Ordinaziun%20chantunala%20davart%20ils%20chauns%20da%20chatscha%20%28OCCC%29.md) | Ordinaziun chantunala davart ils chauns da chatscha | OCCC | 2004-02-15 | 2007-01-01 |
 | [740.400](740.400%20Ordinaziun%20da%20servetsch%20per%20ils%20organs%20chantunals%20da%20surveglianza%20da%20chatscha%20e%20da%20pestga.md) | Ordinaziun da servetsch per ils organs chantunals da surveglianza da chatscha e da pestga |  | 2002-01-01 | 2002-01-01 |
 | [740.500](740.500%20Reglament%20per%20la%20cumissiun%20da%20chatscha%20%28RCC%29.md) | Reglament per la cumissiun da chatscha | RCC | 2005-08-01 | 2005-08-01 |
