@@ -2,12 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
+![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [219.050](219.050%20Lescha%20davart%20ils%20uffants%20confidads.md) | Lescha davart ils uffants confidads |  | 2007-07-01 | 2007-07-01 ([GR 2007-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1537/pdf_file)) |
 | [219.100](219.100%20Ordinaziun%20davart%20la%20surveglianza%20da%20las%20fundaziuns.md) | Ordinaziun davart la surveglianza da las fundaziuns |  | 2005-11-01 | 2007-01-01 |
 | [219.110](219.110%20Tariffa%20da%20taxas%20per%20la%20surveglianza%20da%20las%20fundaziuns%20e%20da%20la%20prevenziun%20professiunala.md) | Tariffa da taxas per la surveglianza da las fundaziuns e da la prevenziun professiunala |  | 2003-07-01 | 2003-07-01 |
 | [219.150](219.150%20Approvaziun%20da%20la%20cunvegna%20interchantunala%20davart%20la%20surveglianza%20da%20la%20LPP%20e%20da%20las%20fundaziuns%E2%80%A6.md) | Approvaziun da la cunvegna interchantunala davart la surveglianza da la LPP e da las fundaziuns da la Svizra orientala dals 26 da settember 2005 tras il chantun Grischun (participaziun a la surveglianza da la LPP e da las fundaziuns da la Svizra orientala) |  | 2006-08-31 | 2006-08-31 |
