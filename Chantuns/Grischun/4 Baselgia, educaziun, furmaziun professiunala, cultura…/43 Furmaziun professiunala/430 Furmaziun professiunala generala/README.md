@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [430.000](430.000%20Lescha%20davart%20la%20furmaziun%20professiunala%20e%20davart%20purschidas%20da%20furmaziun%20cuntinuanta%20%28LFurm%29.md) | Lescha davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta | LFurm | 2004-08-15 | 2007-01-01 |
+| [430.000](430.000%20Lescha%20davart%20la%20furmaziun%20professiunala%20e%20davart%20purschidas%20da%20furmaziun%20cuntinuanta%20%28LFurm%29.md) | Lescha davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta | LFurm | 2004-08-15 | 2007-08-01 |
 | [430.010](430.010%20Ordinaziun%20executiva%20tar%20la%20lescha%20chantunala%20davart%20la%20furmaziun%20professiunala.md) | Ordinaziun executiva tar la lescha chantunala davart la furmaziun professiunala |  | 2000-03-27 | 2000-03-27 |
 | [430.015](430.015%20Ordinaziun%20davart%20la%20maturitad%20professiunala.md) | Ordinaziun davart la maturitad professiunala |  | 2004-08-15 | 2004-08-15 |
 | [430.020](430.020%20Ordinaziun%20davart%20las%20taxas%20per%20l%27uffizi%20per%20la%20furmaziun%20professiunala.md) | Ordinaziun davart las taxas per l'uffizi per la furmaziun professiunala |  | 1998-10-27 | 1998-10-27 |
