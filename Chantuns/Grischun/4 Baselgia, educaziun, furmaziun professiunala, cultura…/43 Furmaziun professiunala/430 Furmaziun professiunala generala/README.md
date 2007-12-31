@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
+![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
 
 ## Decrets
 
@@ -11,6 +11,7 @@
 | [430.000](430.000%20Lescha%20davart%20la%20furmaziun%20professiunala%20e%20davart%20purschidas%20da%20furmaziun%20cuntinuanta%20%28LFurm%29.md) | Lescha davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta | LFurm | 2004-08-15 | 2008-01-01 |
 | [430.030](430.030%20Ordinaziun%20davart%20la%20renconuschientscha%20d%27instituziuns%20per%20la%20scolaziun%20preprofessiunala.md) | Ordinaziun davart la renconuschientscha d'instituziuns per la scolaziun preprofessiunala |  | 2001-07-03 | 2001-07-03 |
 | [430.100](430.100%20Ordinaziun%20davart%20la%20furmaziun%20professiunala%20e%20davart%20purschidas%20da%20furmaziun%20cuntinuanta%20%28OFurm%29.md) | Ordinaziun davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta | OFurm | 2005-01-01 | 2008-01-01 |
+| [430.180](430.180%20Ordinaziun%20davart%20las%20taxas%20per%20l%27uffizi%20per%20la%20furmaziun%20professiunala%20%28OTUCFP%29.md) | Ordinaziun davart las taxas per l'uffizi per la furmaziun professiunala | OTUCFP | 2008-01-01 | 2008-01-01 ([GR 2008-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1753/pdf_file)) |
 | [430.200](430.200%20Ordinaziun%20davart%20la%20scolaziun%20e%20l%27instrucziun%20professiunala%2C%20ils%20praticums%20e%20l%27examen%20final%E2%80%A6%20%282005%29.md) | Ordinaziun davart la scolaziun e l'instrucziun professiunala, ils praticums e l'examen final d'emprendissadi dals spezialists e da las spezialistas d'hotel e da gastronomia |  | 2005-10-01 | 2005-10-01 |
 | [430.300](430.300%20Ordinaziun%20davart%20la%20finanziaziun%20dal%20deficit%20da%20las%20instituziuns%E2%80%A6%20%28ordinaziun%20da%20deficit%29.md) | Ordinaziun davart la finanziaziun dal deficit da las instituziuns da la furmaziun professiunala e da purschidas da furmaziun cuntinuanta | ordinaziun da deficit | 2008-01-01 | 2008-01-01 |
 | [430.500](430.500%20Participaziun%20dal%20chantun%20Grischun%20al%20tecnicum%20per%20tecnica%20nova%20a%20Buchs.md) | Participaziun dal chantun Grischun al tecnicum per tecnica nova a Buchs |  | 2005-11-01 | 2005-11-01 |
