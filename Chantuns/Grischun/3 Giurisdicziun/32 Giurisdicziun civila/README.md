@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
+![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
 
 ## Decrets
 
@@ -17,5 +17,6 @@
 | [320.067](320.067%20Concordat%20davart%20la%20concessiun%20d%27assistenza%20giudiziala%20vicendaivla%20en%20chaussas%20civilas.md) | Concordat davart la concessiun d'assistenza giudiziala vicendaivla en chaussas civilas |  | 1978-07-18 | 2008-01-01 |
 | [320.070](320.070%20Ordinaziun%20davart%20ils%20custs%20da%20procedura%20e%20las%20indemnisaziuns%20en%20la%20procedura%20civila.md) | Ordinaziun davart ils custs da procedura e las indemnisaziuns en la procedura civila |  | 1999-10-05 | 2008-01-01 |
 | [320.075](320.075%20Tariffa%20da%20custs%20en%20la%20procedura%20civila.md) | Tariffa da custs en la procedura civila |  | 2002-08-13 | 2008-01-01 |
+| [320.100](320.100%20Lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20civila%20svizzer%20%28LItCPC%29.md) | Lescha introductiva tar il cudesch da procedura civila svizzer | LItCPC | 2008-01-01 | 2008-01-01 |
 | [320.100](320.100%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20la%20concurrenza%20illoiala%20%28LCI%29%20%281999%29.md) | Ordinaziun executiva tar la lescha federala davart la concurrenza illoiala | LCI | 1999-10-05 | 2008-01-01 |
 | [320.400](320.400%20Concordat%20davart%20la%20dispensaziun%20da%20l%27obligaziun%20da%20prestar%20ina%20garanzia%20per%20ils%20custs%20da%20process.md) | Concordat davart la dispensaziun da l'obligaziun da prestar ina garanzia per ils custs da process |  | 1904-03-23 | 1904-03-23 |
