@@ -1,4 +1,4 @@
-# 📂 GR 543: Prevenziun professiunala
+# 📂 GR 492: Linguas
 
 [⬆️ Ordinatur superiur](../README.md)
 
@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [543.100](543.100%20Lescha%20davart%20la%20prevenziun%20professiunala.md) | Lescha davart la prevenziun professiunala |  | 2005-01-01 | 2007-01-01 |
+| [492.110](492.110%20Ordinaziun%20da%20linguas%20dal%20chantun%20Grischun%20%28OLing%29.md) | Ordinaziun da linguas dal chantun Grischun | OLing | 2008-01-01 | 2008-01-01 |
