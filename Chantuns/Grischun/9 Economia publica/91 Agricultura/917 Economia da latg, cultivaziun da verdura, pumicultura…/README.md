@@ -9,4 +9,4 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [917.200](917.200%20Reglament%20davart%20la%20premiaziun%20chantunala%20dal%20chaschiel%20d%27alp.md) | Reglament davart la premiaziun chantunala dal chaschiel d'alp |  | 2003-08-01 | 2003-08-01 |
-| [917.400](917.400%20Disposiziuns%20executivas%20tar%20l%27ordinaziun%20davart%20la%20viticultura%E2%80%A6%20%28ordinaziun%20chantunala%20davart%20il%20vin%29.md) | Disposiziuns executivas tar l'ordinaziun davart la viticultura e l'import da vin | ordinaziun chantunala davart il vin | 2004-10-01 | 2007-01-01 |
+| [917.400](917.400%20Disposiziuns%20executivas%20tar%20l%27ordinaziun%20davart%20la%20viticultura%E2%80%A6%20%28ordinaziun%20chantunala%20davart%20il%20vin%29.md) | Disposiziuns executivas tar l'ordinaziun davart la viticultura e l'import da vin | ordinaziun chantunala davart il vin | 2004-10-01 | 2008-03-01 |
