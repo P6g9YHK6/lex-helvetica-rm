@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [430.000](430.000%20Lescha%20davart%20la%20furmaziun%20professiunala%20e%20davart%20purschidas%20da%20furmaziun%20cuntinuanta%20%28LFurm%29.md) | Lescha davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta | LFurm | 2004-08-15 | 2008-01-01 |
+| [430.000](430.000%20Lescha%20davart%20la%20furmaziun%20professiunala%20e%20davart%20purschidas%20da%20furmaziun%20cuntinuanta%20%28LFurm%29.md) | Lescha davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta | LFurm | 2004-08-15 | 2008-09-01 |
 | [430.030](430.030%20Ordinaziun%20davart%20la%20renconuschientscha%20d%27instituziuns%20per%20la%20scolaziun%20preprofessiunala.md) | Ordinaziun davart la renconuschientscha d'instituziuns per la scolaziun preprofessiunala |  | 2001-07-03 | 2001-07-03 |
 | [430.100](430.100%20Ordinaziun%20davart%20la%20furmaziun%20professiunala%20e%20davart%20purschidas%20da%20furmaziun%20cuntinuanta%20%28OFurm%29.md) | Ordinaziun davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta | OFurm | 2005-01-01 | 2008-01-01 |
 | [430.180](430.180%20Ordinaziun%20davart%20las%20taxas%20per%20l%27uffizi%20per%20la%20furmaziun%20professiunala%20%28OTUCFP%29.md) | Ordinaziun davart las taxas per l'uffizi per la furmaziun professiunala | OTUCFP | 2008-01-01 | 2008-01-01 ([GR 2008-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1753/pdf_file)) |
