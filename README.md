@@ -83,4 +83,4 @@ Part da [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cuntegna
 | [1](1%20Stadi/) | Stadi - Pievel - Autoritads | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="1%20Stadi/16%20Dretgs%20politics/">16</a> Dretgs politics (1)</details> |
 | [7](7%20Ovras%20publicas/) | Ovras publicas - Energia - Traffic | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="7%20Ovras%20publicas/70%20Planisaziun%20naziunala%2C%20regiunala%20e%20communala/">70</a> Planisaziun naziunala, regiunala e communala (1)</details> |
 | [9](9%20Economia/) | Economia - Cooperaziun tecnica | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="9%20Economia/97%20Cooperaziun%20economica%20e%20tecnica%20internaziunala/">97</a> Cooperaziun economica e tecnica internaziunala (1)</details> |
-| [Chantuns](Chantuns/) | Chantuns | <details><summary>460+ decrets, mussar il cuntegn</summary>📂 <a href="Chantuns/Grischun/">Grischun</a>  (460+)</details> |
+| [Chantuns](Chantuns/) | Chantuns | <details><summary>470+ decrets, mussar il cuntegn</summary>📂 <a href="Chantuns/Grischun/">Grischun</a>  (470+)</details> |
