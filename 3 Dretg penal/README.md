@@ -1,0 +1,11 @@
+# 📂 SR 3: Dretg penal - Giurisdicziun penala - Execuziun
+
+[⬆️ Ordinatur superiur](../README.md)
+
+![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+
+## Secturs
+
+| SR | Sectur | Decrets |
+|---|---|---|
+| [36](36%20Coordinaziun%20e%20prestaziuns%20da%20servetsch%20da%20la%20polizia/) | Coordinaziun e prestaziuns da servetsch da la polizia | <details><summary>1 decrets, mussar il cuntegn</summary>📄 <a href="36%20Coordinaziun%20e%20prestaziuns%20da%20servetsch%20da%20la%20polizia/362%20Conclus%20federal%20davart%20l%27approvaziun%20e%20la%20realisaziun%20da%20las%20cunvegnas%20bilateralas%20tranter%20la%20Svizra%E2%80%A6.md">362</a> Conclus federal dals 17 da december 2004 davart l&#x27;approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l&#x27;associaziun a la reglamentaziun da Schengen e da Dublin</details> |
