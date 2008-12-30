@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
+![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
 
 ## Decrets
 
@@ -14,7 +14,6 @@
 | [500.050](500.050%20Reglament%20per%20la%20cumissiun%20chantunala%20da%20psichiatria.md) | Reglament per la cumissiun chantunala da psichiatria |  | 1997-01-01 | 2007-01-01 |
 | [500.100](500.100%20Ordinaziun%20davart%20las%20taxas%20per%20il%20sectur%20da%20sanadad.md) | Ordinaziun davart las taxas per il sectur da sanadad |  | 2004-01-01 | 2007-01-01 |
 | [500.200](500.200%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20il%20cumbat%20cunter%20malsognas%20transmissiblas%E2%80%A6.md) | Ordinaziun executiva tar la lescha federala davart il cumbat cunter malsognas transmissiblas da l'uman (lescha d'epidemias) dals 18 da december 1970 e tar las ordinaziuns federalas relaschadas latiers |  | 1995-02-28 | 2007-01-01 |
-| [500.330](500.330%20Ordinaziun%20davart%20ils%20bogns%20e%20whirlpools%20publics%20--%20507.210.md) | Ordinaziun davart ils bogns e whirlpools publics --> 507.210 |  | 1998-12-01 | 1998-12-01 |
 | [500.400](500.400%20Lescha%20davart%20las%20vaccinaziuns%20preventivas%20publicas%20cunter%20malsognas%E2%80%A6%20%28lescha%20da%20vaccinaziun%29.md) | Lescha davart las vaccinaziuns preventivas publicas cunter malsognas transmissiblas | lescha da vaccinaziun | 1958-01-01 | 1958-01-01 |
 | [500.700](500.700%20Augment%20da%20la%20contribuziun%20dal%20chantun%20Grischun%20a%20la%20fundaziun%20da%20l%27institut%20svizzer%E2%80%A6.md) | Augment da la contribuziun dal chantun Grischun a la fundaziun da l'institut svizzer per la climatologia alpina e per la medischina a Tavau |  | 1988-03-14 | 1988-03-14 |
 | [500.800](500.800%20Lescha%20davart%20l%27agid%20per%20persunas%20toxicomanas%20en%20il%20chantun%E2%80%A6%20%28lescha%20d%27agid%20per%20persunas%20toxicomanas%29.md) | Lescha davart l'agid per persunas toxicomanas en il chantun Grischun | lescha d'agid per persunas toxicomanas | 2003-11-15 | 2007-01-01 |
