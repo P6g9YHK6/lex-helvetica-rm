@@ -9,4 +9,4 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [850.100](850.100%20Lescha%20davart%20las%20valitaziuns%20uffizialas%20d%27immobiglias%20%28LVI%29.md) | Lescha davart las valitaziuns uffizialas d'immobiglias | LVI | 2004-01-01 | 2007-01-01 |
-| [850.110](850.110%20Ordinaziun%20davart%20las%20valitaziuns%20uffizialas%20d%27immobiglias%20%28OVI%29.md) | Ordinaziun davart las valitaziuns uffizialas d'immobiglias | OVI | 2004-07-01 | 2008-01-01 |
+| [850.110](850.110%20Ordinaziun%20davart%20las%20valitaziuns%20uffizialas%20d%27immobiglias%20%28OVI%29.md) | Ordinaziun davart las valitaziuns uffizialas d'immobiglias | OVI | 2004-07-01 | 2009-01-01 |
