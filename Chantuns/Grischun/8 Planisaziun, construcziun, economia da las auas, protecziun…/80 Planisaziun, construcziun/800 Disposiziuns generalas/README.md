@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [800.110](800.110%20Ordinaziun%20davart%20las%20immobiglias%20%28OIm%29.md) | Ordinaziun davart las immobiglias | OIm | 2006-06-01 | 2006-06-01 |
+| [800.110](800.110%20Ordinaziun%20davart%20las%20immobiglias%20%28OIm%29.md) | Ordinaziun davart las immobiglias | OIm | 2006-06-01 | 2009-01-01 |
