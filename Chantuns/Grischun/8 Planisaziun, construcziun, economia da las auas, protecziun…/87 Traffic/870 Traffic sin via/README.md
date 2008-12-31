@@ -10,6 +10,6 @@
 |---|---|---|---|---|
 | [870.100](870.100%20Lescha%20introductiva%20tar%20la%20Lescha%20federala%20davart%20il%20traffic%20sin%20via%20%28LItLTV%29.md) | Lescha introductiva tar la Lescha federala davart il traffic sin via | LItLTV | 1996-01-01 | 2009-01-01 |
 | [870.110](870.110%20Ordinaziun%20tar%20la%20Lescha%20introductiva%20tar%20la%20Lescha%20federala%20davart%20il%20traffic%20sin%20via%20%28ORtLItLTV%29.md) | Ordinaziun tar la Lescha introductiva tar la Lescha federala davart il traffic sin via | ORtLItLTV | 2002-04-30 | 2009-01-01 |
-| [870.120](870.120%20Ordinaziun%20davart%20la%20taglia%20da%20traffic%20per%20vehichels%20a%20motor%20e%20per%20chars%20annexs.md) | Ordinaziun davart la taglia da traffic per vehichels a motor e per chars annexs |  | 2001-10-09 | 2001-10-09 |
+| [870.120](870.120%20Ordinaziun%20davart%20la%20taglia%20da%20traffic%20per%20vehichels%20a%20motor%20e%20per%20chars%20annexs.md) | Ordinaziun davart la taglia da traffic per vehichels a motor e per chars annexs |  | 2001-10-09 | 2009-01-01 ([GR 2008-049](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1855/pdf_file)) |
 | [870.130](870.130%20Ordinaziun%20davart%20las%20taxas%20per%20il%20traffic%20sin%20via%20%28OTTV%29.md) | Ordinaziun davart las taxas per il traffic sin via | OTTV | 2006-01-01 | 2007-10-01 |
 | [870.300](870.300%20Reglamentaziun%20davart%20l%27utilisaziun%20da%20schlieusas%20a%20motor.md) | Reglamentaziun davart l'utilisaziun da schlieusas a motor |  | 1971-04-26 | 1971-04-26 |
