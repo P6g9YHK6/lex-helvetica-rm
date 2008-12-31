@@ -8,6 +8,6 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [807.100](807.100%20Lescha%20davart%20las%20vias%20dal%20chantun%20Grischun%20%28LVias%29.md) | Lescha davart las vias dal chantun Grischun | LVias | 2006-01-01 | 2008-01-01 |
+| [807.100](807.100%20Lescha%20davart%20las%20vias%20dal%20chantun%20Grischun%20%28LVias%29.md) | Lescha davart las vias dal chantun Grischun | LVias | 2006-01-01 | 2009-01-01 |
 | [807.110](807.110%20Ordinaziun%20davart%20las%20vias%20dal%20chantun%20Grischun%20%28OVias%29.md) | Ordinaziun davart las vias dal chantun Grischun | OVias | 2006-01-01 | 2008-01-01 |
 | [807.700](807.700%20Lescha%20davart%20la%20correcziun%20dals%20curs%20d%27aua%E2%80%A6%20%28lescha%20davart%20la%20correcziun%20dals%20curs%20d%27aua%2C%20LCCA%29.md) | Lescha davart la correcziun dals curs d'aua en il chantun Grischun | lescha davart la correcziun dals curs d'aua, LCCA | 1995-06-25 | 2007-01-01 |
