@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [440.000](440.000%20Lescha%20davart%20la%20promoziun%20d%27uffants%20e%20da%20giuvenils%20cun%20impediments.md) | Lescha davart la promoziun d'uffants e da giuvenils cun impediments |  | 2000-11-26 | 2008-01-01 |
 | [440.010](440.010%20Ordinaziun%20per%20promover%20l%27integraziun%20da%20persunas%20creschidas%20cun%20impediments.md) | Ordinaziun per promover l'integraziun da persunas creschidas cun impediments |  | 2004-07-01 | 2008-01-01 |
-| [440.020](440.020%20Ordinaziun%20davart%20la%20scolaziun%20speziala.md) | Ordinaziun davart la scolaziun speziala |  | 2008-01-01 | 2008-01-01 |
+| [440.020](440.020%20Ordinaziun%20davart%20la%20scolaziun%20speziala.md) | Ordinaziun davart la scolaziun speziala |  | 2008-01-01 | 2009-01-01 |
