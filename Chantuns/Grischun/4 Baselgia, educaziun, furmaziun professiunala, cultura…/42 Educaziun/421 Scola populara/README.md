@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 21](https://img.shields.io/badge/Decrets-21-A3261F)
+![Decrets: 22](https://img.shields.io/badge/Decrets-22-A3261F)
 
 ## Decrets
 
@@ -12,6 +12,7 @@
 | [421.010](421.010%20Ordinaziun%20tar%20la%20Lescha%20davart%20las%20scolas%20popularas%20%28Ordinaziun%20davart%20las%20scolas%20popularas%2C%20OSP%29.md) | Ordinaziun tar la Lescha davart las scolas popularas | Ordinaziun davart las scolas popularas, OSP | 2002-08-01 | 2009-01-01 ([GR 2010-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2131/pdf_file)) |
 | [421.015](421.015%20Ordinaziun%20per%20manar%20ed%20organisar%20il%20stgalim%20superiur%20da%20la%20scola%20populara.md) | Ordinaziun per manar ed organisar il stgalim superiur da la scola populara |  | 1998-12-01 | 1998-12-01 |
 | [421.020](421.020%20Ordinaziun%20davart%20l%27organisaziun%20da%20classas%20pitschnas.md) | Ordinaziun davart l'organisaziun da classas pitschnas |  | 2004-10-01 | 2004-10-01 |
+| [421.025](421.025%20Ordinaziun%20davart%20il%20pajament%20da%20contribuziuns%20per%20las%E2%80%A6%20%28ordinaziun%20davart%20las%20direcziuns%20da%20scolas%29.md) | Ordinaziun davart il pajament da contribuziuns per las direcziuns da scolas popularas e da scolinas en il chantun Grischun | ordinaziun davart las direcziuns da scolas | 2009-03-01 | 2009-03-01 |
 | [421.050](421.050%20Ordinaziun%20davart%20il%20servetsch%20psicologic%20da%20scola%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart il servetsch psicologic da scola en il chantun Grischun |  | 2004-03-01 | 2004-03-01 |
 | [421.070](421.070%20Ordinaziun%20davart%20l%27elegibladad%20da%20persunas%20d%27instrucziun%20per%20classas%20pitschnas%2C%20scolas%20realas%E2%80%A6.md) | Ordinaziun davart l'elegibladad da persunas d'instrucziun per classas pitschnas, scolas realas e scolas secundaras sco er da persunas d'instrucziun da roms spezials |  | 2001-08-01 | 2001-08-01 |
 | [421.080](421.080%20Ordinaziun%20davart%20la%20salarisaziun%20da%20las%20persunas%20d%27instrucziun%20da%20la%20scola%20populara%20e%20da%20las%E2%80%A6%20%28OSP%29.md) | Ordinaziun davart la salarisaziun da las persunas d'instrucziun da la scola populara e da las persunas d'instrucziun da la scolina en il chantun Grischun | OSP | 2005-08-01 | 2005-08-01 |
