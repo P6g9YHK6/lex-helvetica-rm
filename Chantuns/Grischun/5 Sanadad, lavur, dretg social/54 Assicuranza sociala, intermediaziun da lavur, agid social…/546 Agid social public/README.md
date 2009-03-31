@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
+![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
 
 ## Decrets
 
@@ -17,4 +17,5 @@
 | [546.320](546.320%20Disposiziuns%20executivas%20tar%20la%20lescha%20davart%20la%20gulivaziun%20da%20grevezzas%20per%20prestaziuns%20socialas%E2%80%A6.md) | Disposiziuns executivas tar la lescha davart la gulivaziun da grevezzas per prestaziuns socialas determinadas |  | 1998-10-27 | 2009-01-01 |
 | [546.380](546.380%20Ordinaziun%20davart%20il%20fond%20da%20Winkelried%20per%20schuldads%20grischuns.md) | Ordinaziun davart il fond da Winkelried per schuldads grischuns |  | 1971-01-01 | 1971-01-01 |
 | [546.500](546.500%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20ils%20posts%20da%20consultaziun%20per%20dumondas%E2%80%A6.md) | Ordinaziun executiva tar la lescha federala davart ils posts da consultaziun per dumondas da gravidanza |  | 1985-01-01 | 2009-01-01 |
+| [546.700](546.700%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20interchantunala%20davart%20las%20instituziuns%E2%80%A6%20%28CIIS%29.md) | Participaziun dal chantun Grischun a la cunvegna interchantunala davart las instituziuns socialas (CIIS) |  | 2009-04-01 | 2009-04-01 ([GR 2009-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1942/pdf_file)) |
 | [546.710](546.710%20Cunvegna%20interchantunala%20davart%20las%20instituziuns%20socialas%20%28CIIS%29.md) | Cunvegna interchantunala davart las instituziuns socialas | CIIS | 2009-04-01 | 2009-04-01 |
