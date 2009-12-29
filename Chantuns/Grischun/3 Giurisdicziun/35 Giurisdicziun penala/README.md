@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 21](https://img.shields.io/badge/Decrets-21-A3261F)
+![Decrets: 20](https://img.shields.io/badge/Decrets-20-A3261F)
 
 ## Decrets
 
@@ -27,5 +27,4 @@
 | [350.395](350.395%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%E2%80%A6.md) | Participaziun dal chantun Grischun al concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 2007-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.400](350.400%20Concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%20davart%20l%27execuziun%20da%20chastis%20e%20da%20mesiras.md) | Concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 1989-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.450](350.450%20Ordinaziun%20davart%20la%20collocaziun%20e%20la%20tgira%20da%20las%20praschunieras%20e%20dals%20praschuniers%20d%27inquisiziun.md) | Ordinaziun davart la collocaziun e la tgira da las praschunieras e dals praschuniers d'inquisiziun |  | 1995-05-01 | 2007-04-01 |
-| [350.460](350.460%20Ordinaziun%20davart%20l%27execuziun%20giudiziala%20en%20il%20chantun%20Grischun%20--%20350.510.md) | Ordinaziun davart l'execuziun giudiziala en il chantun Grischun --> 350.510 | ordinaziun davart l'execuziun giudiziala | 1995-06-01 | 2007-01-01 |
 | [350.490](350.490%20Ordinaziun%20davart%20la%20procedura%20penala%20administrativa%20%28PPA%29.md) | Ordinaziun davart la procedura penala administrativa | PPA | 2000-04-01 | 2000-04-01 |
