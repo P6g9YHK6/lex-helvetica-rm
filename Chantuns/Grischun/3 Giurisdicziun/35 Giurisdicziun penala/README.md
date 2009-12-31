@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 20](https://img.shields.io/badge/Decrets-20-A3261F)
+![Decrets: 21](https://img.shields.io/badge/Decrets-21-A3261F)
 
 ## Decrets
 
@@ -28,3 +28,4 @@
 | [350.400](350.400%20Concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%20davart%20l%27execuziun%20da%20chastis%20e%20da%20mesiras.md) | Concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 1989-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.490](350.490%20Ordinaziun%20davart%20la%20procedura%20penala%20administrativa%20%28PPA%29.md) | Ordinaziun davart la procedura penala administrativa | PPA | 2000-04-01 | 2000-04-01 |
 | [350.500](350.500%20Lescha%20davart%20l%27execuziun%20giudiziala%20en%20il%20chantun%20Grischun.md) | Lescha davart l'execuziun giudiziala en il chantun Grischun | lescha davart l'execuziun giudiziala, LExeG | 2010-01-01 | 2010-01-01 |
+| [350.510](350.510%20Ordinaziun%20davart%20l%27execuziun%20giudiziala%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart l'execuziun giudiziala en il chantun Grischun | Ordinaziun davart l'execuziun giudiziala, OExeG | 2010-01-01 | 2010-01-01 |
