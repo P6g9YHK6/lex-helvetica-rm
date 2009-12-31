@@ -16,7 +16,7 @@
 | [350.100](350.100%20Lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28LItCPP%29.md) | Lescha introductiva tar il cudesch da procedura penala svizzer | LItCPP | 2008-05-01 | 2008-05-01 |
 | [350.100](350.100%20Ordinaziun%20davart%20l%27incassament%20da%20multas%20disciplinaras%20sin%20il%20lieu%20%281998%29.md) | Ordinaziun davart l'incassament da multas disciplinaras sin il lieu |  | 1998-10-27 | 2008-05-01 |
 | [350.140](350.140%20Ordinaziun%20davart%20ils%20attestats%20da%20buna%20conduita.md) | Ordinaziun davart ils attestats da buna conduita |  | 1992-09-01 | 2007-04-01 |
-| [350.150](350.150%20Ordinaziun%20tar%20la%20legislaziun%20federala%20davart%20ils%20profils%20dal%20DNA.md) | Ordinaziun tar la legislaziun federala davart ils profils dal DNA |  | 2008-01-01 | 2008-01-01 |
+| [350.150](350.150%20Ordinaziun%20tar%20la%20legislaziun%20federala%20davart%20ils%20profils%20dal%20DNA.md) | Ordinaziun tar la legislaziun federala davart ils profils dal DNA |  | 2008-01-01 | 2010-01-01 |
 | [350.200](350.200%20Ordinaziun%20davart%20ils%20custs%20da%20la%20procedura%20penala.md) | Ordinaziun davart ils custs da la procedura penala |  | 2001-01-01 | 2001-01-01 |
 | [350.230](350.230%20Ordinaziun%20davart%20las%20taxas%20e%20l%27indemnisaziun%20da%20las%20persunas%20che%20coopereschan%20en%20la%20procedura%E2%80%A6.md) | Ordinaziun davart las taxas e l'indemnisaziun da las persunas che coopereschan en la procedura penala sco er davart la contabilitad |  | 2002-08-13 | 2009-04-01 |
 | [350.250](350.250%20Ordinaziun%20davart%20la%20communicaziun%20en%20scrit%20da%20decisiuns%20penalas.md) | Ordinaziun davart la communicaziun en scrit da decisiuns penalas |  | 2004-02-15 | 2010-01-01 |
