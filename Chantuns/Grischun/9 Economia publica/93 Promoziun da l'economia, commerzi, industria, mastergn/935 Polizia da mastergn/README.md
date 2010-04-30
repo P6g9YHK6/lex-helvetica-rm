@@ -9,7 +9,7 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [935.300](935.300%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20da%20metrologia.md) | Ordinaziun executiva tar la lescha federala da metrologia |  | 1994-07-01 | 2007-01-01 ([GR 2006-067](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1384/pdf_file)) |
-| [935.310](935.310%20Tariffa%20da%20taxas%20per%20la%20metrologia%20%28reglament%20da%20tariffas%29.md) | Tariffa da taxas per la metrologia | reglament da tariffas | 2003-05-01 | 2003-05-01 ([GR 2010-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2140/pdf_file)) |
+| [935.310](935.310%20Tariffa%20da%20taxas%20per%20la%20metrologia%20%28reglament%20da%20tariffas%29.md) | Tariffa da taxas per la metrologia | reglament da tariffas | 2003-05-01 | 2010-05-01 ([GR 2010-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2140/pdf_file)) |
 | [935.400](935.400%20Ordinaziun%20davart%20ils%20films.md) | Ordinaziun davart ils films |  | 2000-06-01 | 2000-06-01 |
 | [935.450](935.450%20Lescha%20davart%20las%20lottarias.md) | Lescha davart las lottarias |  | 2006-08-22 | 2007-01-01 |
 | [935.455](935.455%20Ordinaziun%20davart%20las%20lottarias.md) | Ordinaziun davart las lottarias |  | 2006-08-22 | 2006-08-22 |
