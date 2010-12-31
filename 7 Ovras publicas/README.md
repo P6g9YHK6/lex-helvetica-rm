@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
 | [70](70%20Planisaziun%20naziunala%2C%20regiunala%20e%20communala/) | Planisaziun naziunala, regiunala e communala | <details><summary>1 decrets, mussar il cuntegn</summary>📄 <a href="70%20Planisaziun%20naziunala%2C%20regiunala%20e%20communala/704%20Lescha%20federala%20davart%20vias%20e%20sendas%20da%20viandar%20%28LVS%29.md">704</a> Lescha federala dals 4 d&#x27;october 1985 davart vias e sendas da viandar (LVS)</details> |
+| [72](72%20Ovras%20publicas/) | Ovras publicas | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="72%20Ovras%20publicas/721%20Construcziun%20idraulica%20ed%20economia%20d%E2%80%99aua/">721</a> Construcziun idraulica ed economia d’aua (1)</details> |
