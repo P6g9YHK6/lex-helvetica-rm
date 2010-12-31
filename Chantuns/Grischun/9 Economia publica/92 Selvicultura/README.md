@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [920.100](920.100%20Lescha%20chantunala%20davart%20il%20guaud%20%28LCG%29.md) | Lescha chantunala davart il guaud | LCG | 2000-11-26 | 2008-01-01 |
+| [920.100](920.100%20Lescha%20chantunala%20davart%20il%20guaud%20%28LCG%29.md) | Lescha chantunala davart il guaud | LCG | 2000-11-26 | 2011-01-01 ([GR 2010-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2269/pdf_file)) |
 | [920.110](920.110%20Ordinaziun%20chantunala%20davart%20il%20guaud%20%28OCG%29.md) | Ordinaziun chantunala davart il guaud | OCG | 2005-11-01 | 2008-01-01 ([GR 2007-070](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1630/pdf_file)) |
 | [920.120](920.120%20Disposiziuns%20executivas%20tar%20la%20lescha%20chantunala%20davart%20il%20guaud%20%28DERtLCG%29.md) | Disposiziuns executivas tar la lescha chantunala davart il guaud | DERtLCG | 2000-09-12 | 2007-01-01 |
 | [920.130](920.130%20Disposiziuns%20executivas%20tar%20la%20determinaziun%20dal%20guaud.md) | Disposiziuns executivas tar la determinaziun dal guaud |  | 1998-10-27 | 2007-01-01 |
