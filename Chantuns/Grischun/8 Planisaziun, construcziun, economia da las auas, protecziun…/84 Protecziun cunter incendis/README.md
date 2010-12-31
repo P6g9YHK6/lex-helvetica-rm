@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [840.100](840.100%20Lescha%20davart%20la%20protecziun%20preventiva%20cunter%20incendis%20ed%20ils%20fatgs%20da%20pumpiers%20en%20il%20chantun%E2%80%A6.md) | Lescha davart la protecziun preventiva cunter incendis ed ils fatgs da pumpiers en il chantun Grischun | lescha davart la protecziun cunter incendis | 2011-01-01 | 2011-01-01 ([GR 2010-022](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2200/pdf_file)) |
+| [840.110](840.110%20Ordinaziun%20tar%20la%20lescha%20davart%20la%20protecziun%20cunter%20incendis.md) | Ordinaziun tar la lescha davart la protecziun cunter incendis |  | 2011-01-01 | 2011-01-01 ([GR 2010-028](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2215/pdf_file)) |
