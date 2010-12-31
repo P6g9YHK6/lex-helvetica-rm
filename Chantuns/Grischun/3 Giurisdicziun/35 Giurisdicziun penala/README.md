@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 22](https://img.shields.io/badge/Decrets-22-A3261F)
+![Decrets: 23](https://img.shields.io/badge/Decrets-23-A3261F)
 
 ## Decrets
 
@@ -19,6 +19,7 @@
 | [350.140](350.140%20Ordinaziun%20davart%20ils%20attestats%20da%20buna%20conduita.md) | Ordinaziun davart ils attestats da buna conduita |  | 1992-09-01 | 2007-04-01 |
 | [350.150](350.150%20Ordinaziun%20tar%20la%20legislaziun%20federala%20davart%20ils%20profils%20dal%20DNA.md) | Ordinaziun tar la legislaziun federala davart ils profils dal DNA |  | 2008-01-01 | 2010-01-01 |
 | [350.200](350.200%20Ordinaziun%20davart%20ils%20custs%20da%20la%20procedura%20penala.md) | Ordinaziun davart ils custs da la procedura penala |  | 2001-01-01 | 2001-01-01 |
+| [350.210](350.210%20Ordinaziun%20davart%20las%20taxas%20da%20dretgira%20en%20proceduras%20penalas%20%28OTDPP%29.md) | Ordinaziun davart las taxas da dretgira en proceduras penalas | OTDPP | 2011-01-01 | 2011-01-01 ([GR 2010-062](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2323/pdf_file)) |
 | [350.230](350.230%20Ordinaziun%20davart%20las%20taxas%20e%20l%27indemnisaziun%20da%20las%20persunas%20che%20coopereschan%20en%20la%20procedura%E2%80%A6.md) | Ordinaziun davart las taxas e l'indemnisaziun da las persunas che coopereschan en la procedura penala sco er davart la contabilitad |  | 2002-08-13 | 2009-04-01 |
 | [350.250](350.250%20Ordinaziun%20davart%20la%20communicaziun%20en%20scrit%20da%20decisiuns%20penalas.md) | Ordinaziun davart la communicaziun en scrit da decisiuns penalas |  | 2004-02-15 | 2010-01-01 |
 | [350.320](350.320%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20las%20materias%20explosivas.md) | Ordinaziun executiva tar la lescha federala davart las materias explosivas dals 25 da mars 1977 | OECG tar la lescha federala davart las materias explosivas | 1995-02-28 | 2007-01-01 |
