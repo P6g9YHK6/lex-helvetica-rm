@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [500.000](500.000%20Lescha%20davart%20la%20protecziun%20da%20la%20sanadad%20en%20il%20chantun%20Grischun%20%28lescha%20da%20sanadad%29.md) | Lescha davart la protecziun da la sanadad en il chantun Grischun | lescha da sanadad | 2006-07-01 | 2008-03-01 |
+| [500.000](500.000%20Lescha%20davart%20la%20protecziun%20da%20la%20sanadad%20en%20il%20chantun%20Grischun%20%28lescha%20da%20sanadad%29.md) | Lescha davart la protecziun da la sanadad en il chantun Grischun | lescha da sanadad | 2006-07-01 | 2011-01-01 ([GR 2010-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2272/pdf_file)) |
 | [500.010](500.010%20Ordinaziun%20tar%20la%20lescha%20da%20sanadad%20%28OtLSan%29.md) | Ordinaziun tar la lescha da sanadad | OtLSan | 2006-04-01 | 2010-05-01 |
 | [500.040](500.040%20Reglament%20per%20la%20cumissiun%20da%20sanitad.md) | Reglament per la cumissiun da sanitad |  | 1994-09-01 | 2007-01-01 |
 | [500.050](500.050%20Reglament%20per%20la%20cumissiun%20chantunala%20da%20psichiatria.md) | Reglament per la cumissiun chantunala da psichiatria |  | 1997-01-01 | 2007-01-01 |
