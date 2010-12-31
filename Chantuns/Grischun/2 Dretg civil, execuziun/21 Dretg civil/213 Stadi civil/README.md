@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [213.500](213.500%20Ordinaziun%20davart%20il%20stadi%20civil%20dal%20chantun%20Grischun%20%28OSCC%29.md) | Ordinaziun davart il stadi civil dal chantun Grischun | OSCC | 2006-10-01 | 2010-04-01 |
+| [213.500](213.500%20Ordinaziun%20davart%20il%20stadi%20civil%20dal%20chantun%20Grischun%20%28OSCC%29.md) | Ordinaziun davart il stadi civil dal chantun Grischun | OSCC | 2006-10-01 | 2011-01-01 ([GR 2010-064](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2329/pdf_file)) |
