@@ -2,10 +2,10 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
-| [721.1](721.1%20Gew%C3%A4sserkorrektion%20und%20Stauanlagen/) | Gewässerkorrektion und Stauanlagen | <details><summary>1 decrets, mussar il cuntegn</summary>📄 <a href="721.1%20Gew%C3%A4sserkorrektion%20und%20Stauanlagen/721.100%20Lescha%20federala%20davart%20la%20correcziun%20dals%20curs%20d%27aua.md">721.100</a> Lescha federala dals 21 da zercladur 1991 davart la correcziun dals curs d&#x27;aua</details> |
+| [721.1](721.1%20Gew%C3%A4sserkorrektion%20und%20Stauanlagen/) | Gewässerkorrektion und Stauanlagen | <details><summary>2 decrets, mussar il cuntegn</summary>📄 <a href="721.1%20Gew%C3%A4sserkorrektion%20und%20Stauanlagen/721.100%20Lescha%20federala%20davart%20la%20correcziun%20dals%20curs%20d%27aua.md">721.100</a> Lescha federala dals 21 da zercladur 1991 davart la correcziun dals curs d&#x27;aua<br>📄 <a href="721.1%20Gew%C3%A4sserkorrektion%20und%20Stauanlagen/721.100.1%20Ordinaziun%20davart%20la%20correcziun%20dals%20curs%20d%27aua%20%28OCCA%29%20%281994%29.md">721.100.1</a> Ordinaziun dals 2 da november 1994 davart la correcziun dals curs d&#x27;aua (OCCA)</details> |
