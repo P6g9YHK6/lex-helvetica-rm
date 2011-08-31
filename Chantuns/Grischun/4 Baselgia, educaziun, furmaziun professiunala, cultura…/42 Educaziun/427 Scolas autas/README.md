@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
+![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
 
 ## Decrets
 
@@ -17,5 +17,6 @@
 | [427.290](427.290%20Ordinaziun%20davart%20il%20curs%20preliminar%20per%20l%27admissiun%20al%20studi%20a%20la%20scola%20auta%20da%20pedagogia.md) | Ordinaziun davart il curs preliminar per l'admissiun al studi a la scola auta da pedagogia | ordinaziun davart il curs preliminar | 2006-08-01 | 2008-09-01 |
 | [427.500](427.500%20Lescha%20davart%20la%20scola%20auta%20da%20tecnica%20ed%20economia%20%28LSATE%29.md) | Lescha davart la scola auta da tecnica ed economia | LSATE | 2004-12-08 | 2008-09-01 |
 | [427.510](427.510%20Ordinaziun%20tar%20la%20lescha%20davart%20la%20scola%20auta%20da%20tecnica%20ed%20economia.md) | Ordinaziun tar la lescha davart la scola auta da tecnica ed economia |  | 2006-01-01 | 2008-01-01 |
+| [427.520](427.520%20Ordinaziun%20davart%20il%20studi%2C%20la%20perscrutaziun%20ed%20ils%20servetschs%20a%20la%20scola%E2%80%A6%20%28ordinaziun%20da%20studi%20SATE%29.md) | Ordinaziun davart il studi, la perscrutaziun ed ils servetschs a la scola auta da tecnica ed economia | ordinaziun da studi SATE | 2011-09-01 | 2011-09-01 |
 | [427.700](427.700%20Ordinaziun%20davart%20la%20renconuschientscha%20publica%20dals%20certificats%20da%20scola%20auta%20sco%20er%E2%80%A6.md) | Ordinaziun davart la renconuschientscha publica dals certificats da scola auta sco er davart la concessiun da contribuziuns a la scola auta teologica da Cuira |  | 2003-01-01 | 2003-01-01 |
 | [427.710](427.710%20Ordinaziun%20executiva%20davart%20la%20renconuschientscha%20publica%20dals%20certificats%20da%20la%20scola%20auta%E2%80%A6.md) | Ordinaziun executiva davart la renconuschientscha publica dals certificats da la scola auta teologica Cuira |  | 1976-03-01 | 2009-01-01 |
