@@ -68,7 +68,7 @@ Decrets publitgads ma anc betg en vigur spetgan sco pull requests en [lex-helvet
 
 | Decrets | Istorgia dapi | Decrets da midada |
 |---|---|---|
-| 450+ | 1904 | 680+ |
+| 450+ | 1904 | 690+ |
 
 ## Licenza e responsabladad
 
@@ -86,5 +86,6 @@ Part da [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cuntegna
 | [4](4%20Scola/) | Scola - Scienza - Cultura | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="4%20Scola/44%20Lingua/">44</a> Lingua. Art. Cultura (1)</details> |
 | [6](6%20Finanzas/) | Finanzas | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="6%20Finanzas/67%20Exclusiun%20da%20cunvegnas%20da%20taglia/">67</a> Exclusiun da cunvegnas da taglia. Imposiziun dubla da taglia (1)</details> |
 | [7](7%20Ovras%20publicas/) | Ovras publicas - Energia - Traffic | <details><summary>5 decrets, mussar il cuntegn</summary>📂 <a href="7%20Ovras%20publicas/70%20Planisaziun%20naziunala%2C%20regiunala%20e%20communala/">70</a> Planisaziun naziunala, regiunala e communala (1)<br>📂 <a href="7%20Ovras%20publicas/72%20Ovras%20publicas/">72</a> Ovras publicas (2)<br>📂 <a href="7%20Ovras%20publicas/78%20Traffic%20da%20posta%20e%20da%20telecommunicaziun/">78</a> Traffic da posta e da telecommunicaziun (2)</details> |
+| [8](8%20Sanadad/) | Sanadad - Lavur - Segirezza sociala | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="8%20Sanadad/83%20Assicuranza%20sociala/">83</a> Assicuranza sociala (1)</details> |
 | [9](9%20Economia/) | Economia - Cooperaziun tecnica | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="9%20Economia/97%20Cooperaziun%20economica%20e%20tecnica%20internaziunala/">97</a> Cooperaziun economica e tecnica internaziunala (1)</details> |
 | [Chantuns](Chantuns/) | Chantuns | <details><summary>430+ decrets, mussar il cuntegn</summary>📂 <a href="Chantuns/Grischun/">Grischun</a>  (430+)</details> |
