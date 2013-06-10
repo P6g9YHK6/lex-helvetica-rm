@@ -67,7 +67,7 @@ Decrets publitgads ma anc betg en vigur spetgan sco pull requests en [lex-helvet
 
 | Decrets | Istorgia dapi | Decrets da midada |
 |---|---|---|
-| 450+ | 1904 | 730+ |
+| 460+ | 1904 | 730+ |
 
 ## Licenza e responsabladad
 
@@ -82,7 +82,7 @@ Part da [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), che cuntegna
 | [0](0%20Dretg%20internaziunal/) | Dretg internaziunal | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="0%20Dretg%20internaziunal/0.4%20Scola/">0.4</a> Scola – scienza – cultura (1)</details> |
 | [1](1%20Stadi/) | Stadi - Pievel - Autoritads | <details><summary>6 decrets, mussar il cuntegn</summary>📂 <a href="1%20Stadi/14%20Dretg%20da%20burgais/">14</a> Dretg da burgais. Domicil. Dimora (2)<br>📂 <a href="1%20Stadi/15%20Dretgs%20fundamentals/">15</a> Dretgs fundamentals (1)<br>📂 <a href="1%20Stadi/16%20Dretgs%20politics/">16</a> Dretgs politics (2)<br>📂 <a href="1%20Stadi/17%20Autoritads%20federalas/">17</a> Autoritads federalas (1)</details> |
 | [3](3%20Dretg%20penal/) | Dretg penal - Giurisdicziun penala - Execuziun | <details><summary>2 decrets, mussar il cuntegn</summary>📂 <a href="3%20Dretg%20penal/31%20Dretg%20penal%20ordinari/">31</a> Dretg penal ordinari (1)<br>📂 <a href="3%20Dretg%20penal/36%20Coordinaziun%20e%20prestaziuns%20da%20servetsch%20da%20la%20polizia/">36</a> Coordinaziun e prestaziuns da servetsch da la polizia (1)</details> |
-| [4](4%20Scola/) | Scola - Scienza - Cultura | <details><summary>2 decrets, mussar il cuntegn</summary>📂 <a href="4%20Scola/44%20Lingua/">44</a> Lingua. Art. Cultura (2)</details> |
+| [4](4%20Scola/) | Scola - Scienza - Cultura | <details><summary>3 decrets, mussar il cuntegn</summary>📂 <a href="4%20Scola/44%20Lingua/">44</a> Lingua. Art. Cultura (3)</details> |
 | [6](6%20Finanzas/) | Finanzas | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="6%20Finanzas/67%20Exclusiun%20da%20cunvegnas%20da%20taglia/">67</a> Exclusiun da cunvegnas da taglia. Imposiziun dubla da taglia (1)</details> |
 | [7](7%20Ovras%20publicas/) | Ovras publicas - Energia - Traffic | <details><summary>6 decrets, mussar il cuntegn</summary>📂 <a href="7%20Ovras%20publicas/70%20Planisaziun%20naziunala%2C%20regiunala%20e%20communala/">70</a> Planisaziun naziunala, regiunala e communala (1)<br>📂 <a href="7%20Ovras%20publicas/72%20Ovras%20publicas/">72</a> Ovras publicas (3)<br>📂 <a href="7%20Ovras%20publicas/78%20Traffic%20da%20posta%20e%20da%20telecommunicaziun/">78</a> Traffic da posta e da telecommunicaziun (2)</details> |
 | [8](8%20Sanadad/) | Sanadad - Lavur - Segirezza sociala | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="8%20Sanadad/83%20Assicuranza%20sociala/">83</a> Assicuranza sociala (1)</details> |
