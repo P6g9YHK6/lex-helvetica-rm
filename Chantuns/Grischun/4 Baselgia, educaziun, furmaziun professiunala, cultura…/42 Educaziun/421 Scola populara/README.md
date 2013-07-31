@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [421.000](421.000%20Lescha%20davart%20las%20scolas%20popularas%20dal%20chantun%20Grischun%20%28Lescha%20davart%20las%20scolas%20popularas%2C%20LSP%29.md) | Lescha davart las scolas popularas dal chantun Grischun | Lescha davart las scolas popularas, LSP | 2006-01-01 | 2013-01-01 ([GR 2012-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2677/pdf_file)) |
+| [421.000](421.000%20Lescha%20davart%20las%20scolas%20popularas%20dal%20chantun%20Grischun%20%28lescha%20da%20scola%29.md) | Lescha davart las scolas popularas dal chantun Grischun | lescha da scola | 2006-01-01 | 2013-08-01 ([GR 2012-040](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2632/pdf_file)) |
 | [421.010](421.010%20Ordinaziun%20tar%20la%20lescha%20da%20scola%20%28ordinaziun%20da%20scola%29.md) | Ordinaziun tar la lescha da scola | ordinaziun da scola | 2002-08-01 | 2013-08-01 ([GR 2012-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2605/pdf_file)) |
 | [421.015](421.015%20Ordinaziun%20per%20manar%20ed%20organisar%20il%20stgalim%20superiur%20da%20la%20scola%20populara.md) | Ordinaziun per manar ed organisar il stgalim superiur da la scola populara |  | 1998-12-01 | 1998-12-01 |
 | [421.020](421.020%20Ordinaziun%20davart%20l%27organisaziun%20da%20classas%20pitschnas.md) | Ordinaziun davart l'organisaziun da classas pitschnas |  | 2004-10-01 | 2004-10-01 |
