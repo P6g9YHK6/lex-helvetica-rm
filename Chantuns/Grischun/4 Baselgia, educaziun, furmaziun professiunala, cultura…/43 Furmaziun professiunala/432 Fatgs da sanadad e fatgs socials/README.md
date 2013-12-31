@@ -9,4 +9,4 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [432.000](432.000%20Lescha%20davart%20lieus%20da%20scolaziun%20en%20ils%20fatgs%20da%20la%20sanadad%20e%20socials%20%28LLSS%29.md) | Lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials | LLSS | 2005-09-01 | 2008-01-01 |
-| [432.010](432.010%20Ordinaziun%20tar%20la%20lescha%20davart%20lieus%20da%20scolaziun%20en%20ils%20fatgs%20da%20la%20sanadad%20e%20socials%20%28OtLLSS%29.md) | Ordinaziun tar la lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials | OtLLSS | 2004-12-01 | 2012-12-01 ([GR 2012-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2611/pdf_file)) |
+| [432.010](432.010%20Ordinaziun%20tar%20la%20lescha%20davart%20lieus%20da%20scolaziun%20en%20ils%20fatgs%20da%20la%20sanadad%20e%20socials%20%28OtLLSS%29.md) | Ordinaziun tar la lescha davart lieus da scolaziun en ils fatgs da la sanadad e socials | OtLLSS | 2004-12-01 | 2014-01-01 ([GR 2013-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2824/pdf_file)) |
