@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [760.100](760.100%20Lescha%20chantunala%20da%20pestga%20%28LCP%29.md) | Lescha chantunala da pestga | LCP | 2004-02-01 | 2013-01-01 ([GR 2012-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2677/pdf_file)) |
+| [760.100](760.100%20Lescha%20chantunala%20da%20pestga%20%28LCP%29.md) | Lescha chantunala da pestga | LCP | 2004-02-01 | 2014-01-01 ([GR 2013-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2800/pdf_file)) |
 | [760.150](760.150%20Ordinaziun%20chantunala%20da%20pestga%20%28OCP%29.md) | Ordinaziun chantunala da pestga | OCP | 2005-01-01 | 2014-01-01 ([GR 2013-027](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2794/pdf_file)) |
 | [760.160](760.160%20Ordinanziun%20per%20incassar%20multas%20disciplinaras%20tar%20surpassaments%20dal%20dretg%20da%20pestga%20%28OMP%29.md) | Ordinanziun per incassar multas disciplinaras tar surpassaments dal dretg da pestga | OMP | 2004-02-01 | 2014-01-01 ([GR 2013-028](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2797/pdf_file)) |
 | [760.180](760.180%20Ordinaziun%20davart%20las%20taxas%20per%20la%20patenta%20da%20pestga%20%28OTP%29.md) | Ordinaziun davart las taxas per la patenta da pestga | OTP | 2002-01-01 | 2014-01-01 ([GR 2013-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2806/pdf_file)) |
