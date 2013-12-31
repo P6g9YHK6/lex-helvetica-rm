@@ -2,11 +2,10 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [504.160](504.160%20Tariffa%20chantunala%20da%20medicaments.md) | Tariffa chantunala da medicaments |  | 1998-12-01 | 1998-12-01 |
 | [504.300](504.300%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20da%20narcotics.md) | Ordinaziun executiva tar la lescha federala da narcotics |  | 1981-02-01 | 2007-01-01 |
