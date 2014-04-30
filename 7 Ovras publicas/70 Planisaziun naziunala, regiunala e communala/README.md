@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [700](700%20Lescha%20federala%20davart%20la%20planisaziun%20dal%20territori%20%28Lescha%20davart%20la%20planisaziun%20dal%20territori%E2%80%A6.md) | Lescha federala dals 22 da zercladur 1979 davart la planisaziun dal territori (Lescha davart la planisaziun dal territori, LPT) | LPT | 1980-01-01 | 2014-05-01 ([AS 2014 899](https://fedlex.data.admin.ch/eli/oc/2014/197)) |
 | [704](704%20Lescha%20federala%20davart%20vias%20e%20sendas%20da%20viandar%20%28LVS%29.md) | Lescha federala dals 4 d'october 1985 davart vias e sendas da viandar (LVS) | LVS | 1987-01-01 | 1996-02-01 ([AS 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
