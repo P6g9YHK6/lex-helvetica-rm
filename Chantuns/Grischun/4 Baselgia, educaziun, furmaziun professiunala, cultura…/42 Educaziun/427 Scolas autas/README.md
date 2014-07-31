@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
+![Decrets: 14](https://img.shields.io/badge/Decrets-14-A3261F)
 
 ## Decrets
 
@@ -12,6 +12,7 @@
 | [427.110](427.110%20Cunvegna%20interchantunala%20davart%20las%20universitads.md) | Cunvegna interchantunala davart las universitads |  | 1998-05-05 | 2005-09-01 |
 | [427.200](427.200%20Lescha%20davart%20las%20scolas%20autas%20e%20la%20perscrutaziun%20%28LSAP%29.md) | Lescha davart las scolas autas e la perscrutaziun | LSAP | 2005-11-01 | 2014-08-01 ([GR 2014-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2878/pdf_file)) |
 | [427.205](427.205%20Ordinaziun%20tar%20la%20lescha%20davart%20la%20scola%20auta%20da%20pedagogia.md) | Ordinaziun tar la lescha davart la scola auta da pedagogia |  | 2006-01-01 | 2012-12-01 |
+| [427.210](427.210%20Ordinaziun%20davart%20las%20scolas%20autas%20purtadas%20dal%20chantun%20%28OSA%29.md) | Ordinaziun davart las scolas autas purtadas dal chantun | OSA | 2014-08-01 | 2014-08-01 ([GR 2014-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2884/pdf_file)) |
 | [427.220](427.220%20Ordinaziun%20davart%20las%20scolas%20autas%20betg%20purtadas%20dal%20chantun%20e%20davart%20la%20perscrutaziun%20%28OSAP%29.md) | Ordinaziun davart las scolas autas betg purtadas dal chantun e davart la perscrutaziun | OSAP | 2014-08-01 | 2014-08-01 ([GR 2014-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2881/pdf_file)) |
 | [427.230](427.230%20Ordinaziun%20davart%20il%20cussegl%20da%20la%20scola%20auta%20professiunala%20da%20pedagogia.md) | Ordinaziun davart il cussegl da la scola auta professiunala da pedagogia |  | 2003-08-01 | 2014-01-01 |
 | [427.240](427.240%20Ordinaziun%20davart%20las%20scolaziuns%20e%20davart%20ils%20examens%20a%20la%20scola%20auta%E2%80%A6%20%28ordinaziun%20da%20scolaziun%29.md) | Ordinaziun davart las scolaziuns e davart ils examens a la scola auta da pedagogia | ordinaziun da scolaziun | 2004-06-01 | 2007-09-01 |
