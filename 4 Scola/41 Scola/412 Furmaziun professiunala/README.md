@@ -1,0 +1,11 @@
+# 📂 SR 412: Furmaziun professiunala
+
+[⬆️ Ordinatur superiur](../README.md)
+
+![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+
+## Decrets
+
+| SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
+|---|---|---|---|---|
+| [412.10](412.10%20Lescha%20federala%20davart%20la%20furmaziun%20professiunala%20%28LFPr%29.md) | Lescha federala dals 13 da december 2002 davart la furmaziun professiunala (LFPr) | LFPr | 2004-01-01 | 2015-01-01 ([AS 2014 4103](https://fedlex.data.admin.ch/eli/oc/2014/691)) |
