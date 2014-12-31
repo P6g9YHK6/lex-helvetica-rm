@@ -2,14 +2,15 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [421.000](421.000%20Lescha%20davart%20las%20scolas%20popularas%20dal%20chantun%20Grischun%20%28Lescha%20davart%20las%20scolas%20popularas%2C%20LSP%29.md) | Lescha davart las scolas popularas dal chantun Grischun | Lescha davart las scolas popularas, LSP | 2006-01-01 | 2010-08-01 |
-| [421.010](421.010%20Ordinaziun%20tar%20la%20Lescha%20davart%20las%20scolas%20popularas%20%28Ordinaziun%20davart%20las%20scolas%20popularas%2C%20OSP%29.md) | Ordinaziun tar la Lescha davart las scolas popularas | Ordinaziun davart las scolas popularas, OSP | 2002-08-01 | 2009-01-01 ([GR 2010-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2131/pdf_file)) |
+| [421.010](421.010%20Ordinaziun%20tar%20la%20Lescha%20davart%20las%20scolas%20popularas%20%28Ordinaziun%20davart%20las%20scolas%20popularas%2C%20OSP%29.md) | Ordinaziun tar la Lescha davart las scolas popularas | Ordinaziun davart las scolas popularas, OSP | 2002-08-01 | 2015-01-01 ([GR 2014-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2956/pdf_file)) |
+| [421.040](421.040%20Ordinaziun%20davart%20la%20procedura%20d%27admissiun%E2%80%A6%20%28Ordinaziun%20davart%20classas%20da%20talents%2C%20OCT%29.md) | Ordinaziun davart la procedura d'admissiun e la frequentaziun da classas da talents | Ordinaziun davart classas da talents, OCT | 2015-01-01 | 2015-01-01 ([GR 2014-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2956/pdf_file)) |
 | [421.150](421.150%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Participaziun dal chantun Grischun al concordat davart la coordinaziun da la scola |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Concordat davart la coordinaziun da la scola |  | 1971-06-09 | 1971-06-09 |
 | [421.800](421.800%20Ordinaziun%20davart%20il%20servetsch%20medicinal%20da%20scola.md) | Ordinaziun davart il servetsch medicinal da scola |  | 2005-08-01 | 2007-01-01 |
