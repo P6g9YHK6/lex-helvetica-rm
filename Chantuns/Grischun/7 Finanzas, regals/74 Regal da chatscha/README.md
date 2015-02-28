@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
+![Decrets: 14](https://img.shields.io/badge/Decrets-14-A3261F)
 
 ## Decrets
 
@@ -16,6 +16,7 @@
 | [740.050](740.050%20Ordinaziun%20per%20prevegnir%20ed%20indemnisar%20donns%20da%20selvaschina%20en%20il%20guaud.md) | Ordinaziun per prevegnir ed indemnisar donns da selvaschina en il guaud |  | 1999-04-01 | 2010-01-01 ([GR 2009-065](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2086/pdf_file)) |
 | [740.060](740.060%20Ordinaziun%20davart%20las%20taxas%20per%20las%20patentas%20da%20chatscha%20%28OTPCh%29.md) | Ordinaziun davart las taxas per las patentas da chatscha | OTPCh | 2007-06-01 | 2011-06-01 ([GR 2011-022](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2413/pdf_file)) |
 | [740.100](740.100%20Ordinaziun%20chantunala%20davart%20ils%20examens%20da%20chatscha%20%28OCECh%29.md) | Ordinaziun chantunala davart ils examens da chatscha | OCECh | 2005-02-01 | 2013-12-01 ([GR 2013-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2803/pdf_file)) |
+| [740.110](740.110%20Ordinaziun%20davart%20l%27obligaziun%20da%20tir%20per%20la%20chatscha%20%28OOTCh%29.md) | Ordinaziun davart l'obligaziun da tir per la chatscha | OOTCh | 2015-03-01 | 2015-03-01 ([GR 2015-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3004/pdf_file)) |
 | [740.300](740.300%20Ordinaziun%20chantunala%20davart%20la%20tgira%20da%20la%20selvaschina%20%28OCTS%29.md) | Ordinaziun chantunala davart la tgira da la selvaschina | OCTS | 1998-10-27 | 2010-12-01 ([GR 2010-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2221/pdf_file)) |
 | [740.330](740.330%20Ordinaziun%20chantunala%20davart%20ils%20capricorns%20%28OCapr%29.md) | Ordinaziun chantunala davart ils capricorns | OCapr | 2005-01-01 | 2010-01-01 ([GR 2009-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2095/pdf_file)) |
 | [740.350](740.350%20Ordinaziun%20davart%20il%20diever%20da%20chauns%20da%20chatscha%20%28OCCC%29.md) | Ordinaziun davart il diever da chauns da chatscha | OCCC | 2004-02-15 | 2015-01-01 ([GR 2014-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2935/pdf_file)) |
