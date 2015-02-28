@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
+![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
 
 ## Decrets
 
@@ -15,6 +15,7 @@
 | [430.250](430.250%20Ordinaziun%20davart%20la%20furmaziun%20fundamentala%20professiunala%20da%20la%20spezialista%20e%20dal%20spezialist%20d%27hotel%E2%80%A6.md) | Ordinaziun davart la furmaziun fundamentala professiunala da la spezialista e dal spezialist d'hotel e da gastronomia |  | 2008-08-01 | 2008-08-01 |
 | [430.300](430.300%20Ordinaziun%20davart%20la%20finanziaziun%20dal%20deficit%20da%20las%20instituziuns%E2%80%A6%20%28ordinaziun%20da%20deficit%29.md) | Ordinaziun davart la finanziaziun dal deficit da las instituziuns da la furmaziun professiunala e da purschidas da furmaziun cuntinuanta | ordinaziun da deficit | 2008-01-01 | 2008-01-01 |
 | [430.350](430.350%20Ordinaziun%20davart%20contribuziuns%20a%20furnituras%20ed%20a%20furniturs%E2%80%A6%20%28ordinaziun%20da%20contribuziuns%29.md) | Ordinaziun davart contribuziuns a furnituras ed a furniturs da prestaziuns senza finanziaziun da deficit en la furmaziun professiunala ed en purschidas da furmaziun cuntinuanta | ordinaziun da contribuziuns | 2008-01-01 | 2008-01-01 ([GR 2008-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1759/pdf_file)) |
+| [430.400](430.400%20Ordinaziun%20chantunala%20davart%20la%20maturitad%20professiunala%20%28OCMPr%29.md) | Ordinaziun chantunala davart la maturitad professiunala | OCMPr | 2015-03-01 | 2015-03-01 ([GR 2015-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3010/pdf_file)) |
 | [430.500](430.500%20Participaziun%20dal%20chantun%20Grischun%20al%20tecnicum%20per%20tecnica%20nova%20a%20Buchs.md) | Participaziun dal chantun Grischun al tecnicum per tecnica nova a Buchs |  | 2005-11-01 | 2005-11-01 |
 | [430.510](430.510%20Cunvegna%20davart%20la%20scol%27auta%20per%20tecnica%20a%20Buchs.md) | Cunvegna davart la scol'auta per tecnica a Buchs |  | 2001-10-20 | 2001-10-20 |
 | [430.520](430.520%20Cunvegna%20davart%20la%20participaziun%20dal%20Vorarlberg%20al%20tecnicum%20per%20tecnica%20nova%20a%20Buchs.md) | Cunvegna davart la participaziun dal Vorarlberg al tecnicum per tecnica nova a Buchs |  | 1977-01-01 | 1977-01-01 |
