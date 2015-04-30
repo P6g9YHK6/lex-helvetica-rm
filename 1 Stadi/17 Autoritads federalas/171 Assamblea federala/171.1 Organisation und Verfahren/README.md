@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [171.10](171.10%20Lescha%20federala%20davart%20l%27Assamblea%20federala%20%28Lescha%20dal%20parlament%2C%20LParl%29.md) | Lescha federala dals 13 da december 2002 davart l'Assamblea federala (Lescha dal parlament, LParl) | LParl | 2003-12-01 | 2013-11-25 ([AS 2013 3687](https://fedlex.data.admin.ch/eli/oc/2013/689)) |
+| [171.10](171.10%20Lescha%20federala%20davart%20l%27Assamblea%20federala%20%28Lescha%20dal%20parlament%2C%20LParl%29.md) | Lescha federala dals 13 da december 2002 davart l'Assamblea federala (Lescha dal parlament, LParl) | LParl | 2003-12-01 | 2015-05-01 ([AS 2015 969](https://fedlex.data.admin.ch/eli/oc/2015/177)) |
