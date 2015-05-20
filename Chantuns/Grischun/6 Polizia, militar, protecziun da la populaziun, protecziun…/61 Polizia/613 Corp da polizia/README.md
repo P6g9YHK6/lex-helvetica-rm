@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
+![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
 
 ## Decrets
 
@@ -13,3 +13,4 @@
 | [613.140](613.140%20Ordinaziun%20davart%20ils%20custs%20per%20acts%20uffizials%E2%80%A6%20%28ordinaziun%20davart%20ils%20custs%20da%20polizia%2C%20OCustsPol%29.md) | Ordinaziun davart ils custs per acts uffizials e per prestaziuns da la polizia chantunala | ordinaziun davart ils custs da polizia, OCustsPol | 2004-01-01 | 2008-01-01 |
 | [613.150](613.150%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20interchantunala%20davart%20la%20collavuraziun%E2%80%A6.md) | Participaziun dal chantun Grischun a la cunvegna interchantunala davart la collavuraziun da la polizia |  | 2005-11-01 | 2005-11-01 ([GR 2005-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1114/pdf_file)) |
 | [613.160](613.160%20Cunvegna%20interchantunala%20davart%20la%20collavuraziun%20da%20la%20polizia.md) | Cunvegna interchantunala davart la collavuraziun da la polizia |  | 1977-12-01 | 1977-12-01 |
+| [613.170](613.170%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20las%20mesiras%20cunter%20la%20violenza%20a%20chaschun%E2%80%A6.md) | Participaziun dal chantun Grischun al concordat davart las mesiras cunter la violenza a chaschun d'occurrenzas da sport |  | 2010-01-01 | 2015-05-21 |
