@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [425.000](425.000%20Lescha%20davart%20las%20scolas%20medias%20en%20il%20chantun%20Grischun%20%28lescha%20davart%20las%20scolas%20medias%2C%20LSM%29.md) | Lescha davart las scolas medias en il chantun Grischun | lescha davart las scolas medias, LSM | 2006-01-01 | 2013-08-01 ([GR 2005-015](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1027/pdf_file)) |
+| [425.000](425.000%20Lescha%20davart%20las%20scolas%20medias%20en%20il%20chantun%20Grischun%20%28lescha%20davart%20las%20scolas%20medias%2C%20LSM%29.md) | Lescha davart las scolas medias en il chantun Grischun | lescha davart las scolas medias, LSM | 2006-01-01 | 2015-08-01 ([GR 2015-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3046/pdf_file)) |
 | [425.040](425.040%20Ordinaziun%20davart%20la%20cumissiun%20da%20surveglianza%20dals%20fatgs%20da%20scola%20media.md) | Ordinaziun davart la cumissiun da surveglianza dals fatgs da scola media |  | 2005-03-01 | 2005-03-01 ([GR 2005-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
 | [425.050](425.050%20Ordinaziun%20davart%20il%20gimnasi%20%28OGim%29.md) | Ordinaziun davart il gimnasi | OGim | 2005-03-01 | 2009-08-01 |
 | [425.060](425.060%20Ordinaziun%20davart%20la%20procedura%20d%27admissiun%20a%20las%20scolas%E2%80%A6%20%28ordinaziun%20d%27admissiun%20a%20las%20scolas%20medias%29.md) | Ordinaziun davart la procedura d'admissiun a las scolas medias | ordinaziun d'admissiun a las scolas medias | 2006-03-01 | 2009-05-15 |
