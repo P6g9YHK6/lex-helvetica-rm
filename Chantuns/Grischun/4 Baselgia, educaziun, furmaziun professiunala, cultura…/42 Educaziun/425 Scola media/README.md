@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 16](https://img.shields.io/badge/Decrets-16-A3261F)
+![Decrets: 15](https://img.shields.io/badge/Decrets-15-A3261F)
 
 ## Decrets
 
@@ -15,7 +15,6 @@
 | [425.080](425.080%20Ordinaziun%20davart%20pajaments%20da%20contribuziuns%20e%20taxas%20en%20ils%20fatgs%20da%20scola%20media%20dal%20chantun%E2%80%A6%20%28OCTSM%29.md) | Ordinaziun davart pajaments da contribuziuns e taxas en ils fatgs da scola media dal chantun Grischun | OCTSM | 2015-08-01 | 2015-08-01 ([GR 2015-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3055/pdf_file)) |
 | [425.100](425.100%20Ordinaziun%20davart%20l%27organisaziun%20da%20la%20scola%20chantunala%20grischuna.md) | Ordinaziun davart l'organisaziun da la scola chantunala grischuna | Ordinaziun davart l'organisaziun da las scolas medias, OOSM | 2005-09-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
 | [425.110](425.110%20Urden%20da%20scola%20per%20la%20scola%20chantunala%20grischuna%20a%20Cuira%20%28urden%20da%20scola%20SCG%29.md) | Urden da scola per la scola chantunala grischuna a Cuira | urden da scola SCG | 2005-09-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
-| [425.120](425.120%20Ordinaziun%20davart%20ils%20daners%20da%20scola%20e%20las%20taxas%20per%20ils%20scolars%20da%20la%20scola%20chantunala%20grischuna.md) | Ordinaziun davart ils daners da scola e las taxas per ils scolars da la scola chantunala grischuna |  | 2004-08-01 | 2004-08-01 |
 | [425.130](425.130%20Ordinaziun%20davart%20la%20scola%20media%20commerziala%20%28OSMC%29.md) | Ordinaziun davart la scola media commerziala | OSMC | 2004-08-15 | 2011-11-08 |
 | [425.135](425.135%20Manar%20ina%20scola%20media%20da%20diplom%20a%20la%20scola%20chantunala%20grischuna.md) | Manar ina scola media da diplom a la scola chantunala grischuna |  | 1997-08-01 | 1997-08-01 |
 | [425.140](425.140%20Ordinaziun%20davart%20la%20scola%20media%20professiunala%20%28OSMP%29.md) | Ordinaziun davart la scola media professiunala | OSMP | 2005-08-01 | 2015-08-01 ([GR 2015-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3067/pdf_file)) |
