@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 15](https://img.shields.io/badge/Decrets-15-A3261F)
+![Decrets: 16](https://img.shields.io/badge/Decrets-16-A3261F)
 
 ## Decrets
 
@@ -12,6 +12,7 @@
 | [425.040](425.040%20Ordinaziun%20davart%20la%20cumissiun%20da%20surveglianza%20dals%20fatgs%20da%20scola%20media.md) | Ordinaziun davart la cumissiun da surveglianza dals fatgs da scola media |  | 2005-03-01 | 2005-03-01 ([GR 2005-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
 | [425.050](425.050%20Ordinaziun%20davart%20il%20gimnasi%20%28OGim%29.md) | Ordinaziun davart il gimnasi | OGim | 2005-03-01 | 2009-08-01 |
 | [425.060](425.060%20Ordinaziun%20davart%20la%20procedura%20d%27admissiun%20a%20las%20scolas%E2%80%A6%20%28ordinaziun%20d%27admissiun%20a%20las%20scolas%20medias%29.md) | Ordinaziun davart la procedura d'admissiun a las scolas medias | ordinaziun d'admissiun a las scolas medias | 2006-03-01 | 2009-05-15 |
+| [425.080](425.080%20Ordinaziun%20davart%20pajaments%20da%20contribuziuns%20e%20taxas%20en%20ils%20fatgs%20da%20scola%20media%20dal%20chantun%E2%80%A6%20%28OCTSM%29.md) | Ordinaziun davart pajaments da contribuziuns e taxas en ils fatgs da scola media dal chantun Grischun | OCTSM | 2015-08-01 | 2015-08-01 ([GR 2015-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3055/pdf_file)) |
 | [425.100](425.100%20Ordinaziun%20davart%20l%27organisaziun%20da%20las%E2%80%A6%20%28Ordinaziun%20davart%20l%27organisaziun%20da%20las%20scolas%20medias%2C%20OOSM%29.md) | Ordinaziun davart l'organisaziun da las scolas medias purtadas dal chantun | Ordinaziun davart l'organisaziun da las scolas medias, OOSM | 2005-09-01 | 2007-01-01 |
 | [425.110](425.110%20Urden%20da%20scola%20da%20la%20scola%20chantunala%20grischuna%20sco%20scola%20media%20chantunala%20situada%E2%80%A6%20%28urden%20da%20scola%20SCG%29.md) | Urden da scola da la scola chantunala grischuna sco scola media chantunala situada a Cuira | urden da scola SCG | 2005-09-01 | 2007-01-01 ([GR 2006-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
 | [425.120](425.120%20Ordinaziun%20davart%20ils%20daners%20da%20scola%20e%20las%20taxas%20per%20ils%20scolars%20da%20la%20scola%20chantunala%20grischuna.md) | Ordinaziun davart ils daners da scola e las taxas per ils scolars da la scola chantunala grischuna |  | 2004-08-01 | 2004-08-01 |
