@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [710.100](710.100%20Lescha%20da%20finanzas%20dal%20chantun%20Grischun%20%28lescha%20da%20finanzas%2C%20LFC%29.md) | Lescha da finanzas dal chantun Grischun | lescha da finanzas, LFC | 2005-01-01 | 2008-01-01 |
+| [710.100](710.100%20Lescha%20da%20finanzas%20dal%20chantun%20Grischun%20%28lescha%20da%20finanzas%2C%20LFC%29.md) | Lescha da finanzas dal chantun Grischun | lescha da finanzas, LFC | 2005-01-01 | 2015-12-31 ([GR 2015-049](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3124/pdf_file)) |
 | [710.110](710.110%20Ordinaziun%20da%20finanzas%20dal%20chantun%20Grischun%20%28OFC%29.md) | Ordinaziun da finanzas dal chantun Grischun | OFC | 2005-12-31 | 2015-01-01 ([GR 2014-039](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2962/pdf_file)) |
 | [710.200](710.200%20Ordinaziun%20da%20finanzas%20per%20las%20vischnancas.md) | Ordinaziun da finanzas per las vischnancas |  | 2012-12-01 | 2015-01-01 ([GR 2014-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2959/pdf_file)) |
 | [710.300](710.300%20Ordinaziun%20davart%20la%20controlla%20da%20finanzas%20dal%20chantun%20Grischun%20%281997%29.md) | Ordinaziun davart la controlla da finanzas dal chantun Grischun |  | 1997-01-01 | 2008-01-01 |
