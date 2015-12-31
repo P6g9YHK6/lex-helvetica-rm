@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [508.100](508.100%20Ordinaziun%20davart%20ils%20fatgs%20da%20sepultura.md) | Ordinaziun davart ils fatgs da sepultura |  | 1998-12-01 | 2007-01-01 |
+| [508.100](508.100%20Ordinaziun%20davart%20ils%20fatgs%20da%20sepultura.md) | Ordinaziun davart ils fatgs da sepultura |  | 1998-12-01 | 2016-01-01 |
