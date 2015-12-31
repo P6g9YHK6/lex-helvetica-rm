@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [500.000](500.000%20Lescha%20davart%20la%20protecziun%20da%20la%20sanadad%20en%20il%20chantun%20Grischun%20%28lescha%20da%20sanadad%29.md) | Lescha davart la protecziun da la sanadad en il chantun Grischun | lescha da sanadad | 2006-07-01 | 2008-03-01 |
+| [500.000](500.000%20Lescha%20davart%20la%20protecziun%20da%20la%20sanadad%20en%20il%20chantun%20Grischun%20%28lescha%20da%20sanadad%29.md) | Lescha davart la protecziun da la sanadad en il chantun Grischun | lescha da sanadad | 2006-07-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
 | [500.010](500.010%20Ordinaziun%20tar%20la%20lescha%20da%20sanadad%20%28OtLSan%29.md) | Ordinaziun tar la lescha da sanadad | OtLSan | 2006-04-01 | 2009-01-01 ([GR 2010-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2134/pdf_file)) |
 | [500.100](500.100%20Ordinaziun%20davart%20las%20taxas%20per%20il%20sectur%20da%20sanadad.md) | Ordinaziun davart las taxas per il sectur da sanadad |  | 2004-01-01 | 2009-01-01 |
 | [500.200](500.200%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20il%20cumbat%20cunter%20malsognas%20transmissiblas%E2%80%A6.md) | Ordinaziun executiva tar la lescha federala davart il cumbat cunter malsognas transmissiblas da l'uman (lescha d'epidemias) dals 18 da december 1970 e tar las ordinaziuns federalas relaschadas latiers |  | 1995-02-28 | 2011-01-01 |
