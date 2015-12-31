@@ -9,7 +9,7 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [820.100](820.100%20Lescha%20introductiva%20tar%20la%20lescha%E2%80%A6%20%28lescha%20chantunala%20davart%20la%20protecziun%20da%20l%27ambient%2C%20LCPAmb%29.md) | Lescha introductiva tar la lescha federala davart la protecziun da l'ambient | lescha chantunala davart la protecziun da l'ambient, LCPAmb | 2002-09-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
-| [820.110](820.110%20Ordinaziun%20chantunala%20davart%20la%20protecziun%20da%20l%27ambient%20%28OCPAmb%29.md) | Ordinaziun chantunala davart la protecziun da l'ambient | OCPAmb | 2002-09-01 | 2009-10-01 |
+| [820.110](820.110%20Ordinaziun%20chantunala%20davart%20la%20protecziun%20da%20l%27ambient%20%28OCPAmb%29.md) | Ordinaziun chantunala davart la protecziun da l'ambient | OCPAmb | 2002-09-01 | 2016-01-01 ([GR 2015-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3040/pdf_file)) |
 | [820.150](820.150%20Ordinaziun%20chantunala%20davart%20l%27examinaziun%20ecologica%20%28OCEE%29.md) | Ordinaziun chantunala davart l'examinaziun ecologica | OCEE | 1998-10-27 | 2015-12-28 ([GR 2015-052](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3133/pdf_file)) |
 | [820.200](820.200%20Lescha%20d%27energia%20dal%20chantun%20Grischun%20%28LEG%29.md) | Lescha d'energia dal chantun Grischun | LEG | 2000-09-24 | 2011-01-01 ([GR 2010-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2188/pdf_file)) |
 | [820.210](820.210%20Ordinaziun%20d%27energia%20dal%20chantun%20Grischun%20%28OEG%29.md) | Ordinaziun d'energia dal chantun Grischun | OEG | 2001-03-30 | 2007-01-01 |
