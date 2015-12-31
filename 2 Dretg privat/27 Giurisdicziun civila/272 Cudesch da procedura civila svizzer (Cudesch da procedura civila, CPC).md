@@ -3,8 +3,8 @@ sr: "272"
 title: "Cudesch da procedura civila svizzer dals 19 da december 2008 (Cudesch da procedura civila, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20140701/rm"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20160101/rm"
+version_date: "2016-01-01"
 type: "Lescha federala"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -17,7 +17,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 ## (Cudesch da procedura civila, CPC)
 
-dals 19 da december 2008 (versiun dal 1. da matg 2013) Attenziun: Las midadas per il 1-1-2017 n’èn betg anc integradas
+dals 19 da december 2008 (versiun dal 1. da matg 2013) Attenziun: Las midadas per il 1-1-2017 n’èn betg anc integradas Attenziun: Las midadas per il 1-1-2018 n’èn betg anc integradas
 
 L’Assamblea federala da la Confederaziun svizra,
 
