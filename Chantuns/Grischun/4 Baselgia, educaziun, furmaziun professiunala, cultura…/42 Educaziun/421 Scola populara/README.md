@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [421.000](421.000%20Lescha%20davart%20las%20scolas%20popularas%20dal%20chantun%20Grischun%20%28lescha%20da%20scola%29.md) | Lescha davart las scolas popularas dal chantun Grischun | lescha da scola | 2006-01-01 | 2013-08-01 ([GR 2012-040](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2632/pdf_file)) |
+| [421.000](421.000%20Lescha%20davart%20las%20scolas%20popularas%20dal%20chantun%20Grischun%20%28lescha%20da%20scola%29.md) | Lescha davart las scolas popularas dal chantun Grischun | lescha da scola | 2006-01-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
 | [421.010](421.010%20Ordinaziun%20tar%20la%20lescha%20da%20scola%20%28ordinaziun%20da%20scola%29.md) | Ordinaziun tar la lescha da scola | ordinaziun da scola | 2002-08-01 | 2015-01-01 ([GR 2014-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2956/pdf_file)) |
 | [421.030](421.030%20Ordinaziun%20davart%20ulteriuras%20structuras%20dal%20di%20%28ordinaziun%20davart%20structuras%20dal%20di%29.md) | Ordinaziun davart ulteriuras structuras dal di | ordinaziun davart structuras dal di | 2013-08-01 | 2013-08-01 ([GR 2013-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2728/pdf_file)) |
 | [421.040](421.040%20Ordinaziun%20davart%20la%20procedura%20d%27admissiun%20en%20classas%20da%20talent%20%28OACT%29.md) | Ordinaziun davart la procedura d'admissiun en classas da talent | OACT | 2015-01-01 | 2015-08-01 ([GR 2015-028](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3061/pdf_file)) |
