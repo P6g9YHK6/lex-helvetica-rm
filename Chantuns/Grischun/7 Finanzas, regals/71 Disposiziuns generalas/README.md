@@ -9,7 +9,7 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [710.100](710.100%20Lescha%20da%20finanzas%20dal%20chantun%20Grischun%20%28lescha%20da%20finanzas%3B%20LFC%29.md) | Lescha da finanzas dal chantun Grischun | lescha da finanzas; LFC | 2005-01-01 | 2016-01-01 ([GR 2015-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2992/pdf_file)) |
-| [710.110](710.110%20Ordinaziun%20da%20finanzas%20dal%20chantun%20Grischun%20%28OFC%29.md) | Ordinaziun da finanzas dal chantun Grischun | OFC | 2005-12-31 | 2015-12-31 ([GR 2015-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3127/pdf_file)) |
+| [710.110](710.110%20Ordinaziun%20da%20finanzas%20dal%20chantun%20Grischun%20%28OFC%29.md) | Ordinaziun da finanzas dal chantun Grischun | OFC | 2005-12-31 | 2016-01-01 ([GR 2015-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3127/pdf_file)) |
 | [710.150](710.150%20Reglament%20davart%20la%20tresoraria%20dal%20chantun%20Grischun.md) | Reglament davart la tresoraria dal chantun Grischun |  | 2013-04-01 | 2013-04-01 ([GR 2013-004](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2725/pdf_file)) |
 | [710.200](710.200%20Ordinaziun%20da%20finanzas%20per%20las%20vischnancas.md) | Ordinaziun da finanzas per las vischnancas |  | 2012-12-01 | 2015-01-01 ([GR 2014-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2959/pdf_file)) |
 | [710.300](710.300%20Lescha%20davart%20la%20surveglianza%20da%20las%20finanzas%20%28LSFi%29.md) | Lescha davart la surveglianza da las finanzas | LSFi | 2012-03-01 | 2012-03-01 ([GR 2012-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2536/pdf_file)) |
