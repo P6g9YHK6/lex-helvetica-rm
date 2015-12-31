@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
+![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
 
 ## Decrets
 
@@ -16,3 +16,4 @@
 | [350.345](350.345%20Disposiziuns%20executivas%20tar%20la%20lescha%20federala%20davart%20las%20armas%2C%20ils%20accessoris%20d%27armas%E2%80%A6%20%28DERtLArm%29.md) | Disposiziuns executivas tar la lescha federala davart las armas, ils accessoris d'armas e la muniziun | DERtLArm | 1999-01-01 | 2007-01-01 |
 | [350.395](350.395%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%E2%80%A6.md) | Participaziun dal chantun Grischun al concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 2007-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.400](350.400%20Concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%20davart%20l%27execuziun%20da%20chastis%20e%20da%20mesiras.md) | Concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 1989-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
+| [350.500](350.500%20Lescha%20davart%20l%27execuziun%20giudiziala%20en%20il%20chantun%E2%80%A6%20%28lescha%20davart%20l%27execuziun%20giudiziala%2C%20LExeG%29.md) | Lescha davart l'execuziun giudiziala en il chantun Grischun | lescha davart l'execuziun giudiziala, LExeG | 2010-01-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |

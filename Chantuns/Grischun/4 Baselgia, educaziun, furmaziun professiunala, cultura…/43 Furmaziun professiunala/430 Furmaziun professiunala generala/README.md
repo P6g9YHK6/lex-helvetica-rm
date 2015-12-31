@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [430.000](430.000%20Lescha%20davart%20la%20furmaziun%20professiunala%20e%20davart%20purschidas%20da%20furmaziun%20cuntinuanta%20%28LFurm%29.md) | Lescha davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta | LFurm | 2004-08-15 | 2008-09-01 |
+| [430.000](430.000%20Lescha%20davart%20la%20furmaziun%20professiunala%20e%20davart%20purschidas%20da%20furmaziun%20cuntinuanta%20%28LFurm%29.md) | Lescha davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta | LFurm | 2004-08-15 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
 | [430.100](430.100%20Ordinaziun%20davart%20la%20furmaziun%20professiunala%20e%20davart%20purschidas%20da%20furmaziun%20cuntinuanta%20%28OFurm%29.md) | Ordinaziun davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta | OFurm | 2005-01-01 | 2009-01-01 |
 | [430.180](430.180%20Ordinaziun%20davart%20las%20taxas%20per%20l%27uffizi%20per%20la%20furmaziun%20professiunala%20%28OTUCFP%29.md) | Ordinaziun davart las taxas per l'uffizi per la furmaziun professiunala | OTUCFP | 2008-01-01 | 2008-01-01 ([GR 2008-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1753/pdf_file)) |
 | [430.200](430.200%20Ordinaziun%20davart%20las%20soluziuns%20transitoricas%20en%20il%20chantun%20Grischun.md) | Ordinaziun davart las soluziuns transitoricas en il chantun Grischun |  | 2009-01-01 | 2009-01-01 ([GR 2008-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1843/pdf_file)) |
