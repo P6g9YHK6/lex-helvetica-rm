@@ -8,5 +8,5 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [110.100](110.100%20Constituziun%20dal%20chantun%20Grischun.md) | Constituziun dal chantun Grischun |  | 2005-01-01 | 2014-03-01 ([GR 2015-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2980/pdf_file)) |
+| [110.100](110.100%20Constituziun%20dal%20chantun%20Grischun.md) | Constituziun dal chantun Grischun |  | 2005-01-01 | 2016-01-01 ([GR 2015-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2980/pdf_file)) |
 | [110.200](110.200%20Lescha%20davart%20la%20divisiun%20dal%20chantun%20Grischun%20en%20regiuns.md) | Lescha davart la divisiun dal chantun Grischun en regiuns |  | 2001-01-01 | 2001-01-01 ([GR 2005-058](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1153/pdf_file)) |
