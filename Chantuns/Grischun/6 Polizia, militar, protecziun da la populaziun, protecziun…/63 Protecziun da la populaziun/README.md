@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 4](https://img.shields.io/badge/Decrets-4-A3261F)
+![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
 
 ## Decrets
 
@@ -10,5 +10,4 @@
 |---|---|---|---|---|
 | [630.000](630.000%20Lescha%20davart%20la%20protecziun%20da%20la%20populaziun%20en%20il%20chantun%20Grischun.md) | Lescha davart la protecziun da la populaziun en il chantun Grischun | lescha davart la protecziun da la populaziun, LPPC | 2016-01-01 | 2016-01-01 ([GR 2015-036](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3085/pdf_file)) |
 | [630.010](630.010%20Ordinaziun%20tar%20la%20lescha%20davart%20la%20protecziun%20da%20la%20populaziun%20%28ORtLPPC%29.md) | Ordinaziun tar la lescha davart la protecziun da la populaziun | ORtLPPC | 2016-01-01 | 2016-01-01 ([GR 2015-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3088/pdf_file)) |
-| [630.100](630.100%20Lescha%20davart%20l%27agid%20en%20cas%20da%20catastrofas%20%28LAC%29.md) | Lescha davart l'agid en cas da catastrofas | LAC | 2004-09-01 | 2016-01-01 |
 | [630.200](630.200%20Lescha%20introductiva%20chantunala%20per%20il%20provediment%20economic%20dal%20pajais.md) | Lescha introductiva chantunala per il provediment economic dal pajais |  | 2006-02-01 | 2006-02-01 |
