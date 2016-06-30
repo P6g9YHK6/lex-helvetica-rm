@@ -3,8 +3,8 @@ sr: "220"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160101/rm"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20160701/rm"
+version_date: "2016-07-01"
 type: "Lescha federala"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 # Lescha federala davart la cumplettaziun dal Cudesch civil svizzer (Tschintgavla part: Dretg d’obligaziuns) 
 
-dals 30 da mars 1911 (versiun dal 1. da schaner 2016) Attenziun: Las midadas per il 1.7.2016 n’èn betg anc integradas Attenziun: Las midadas per il 1.1.2017 n’èn betg anc integradas
+dals 30 da mars 1911 (versiun dal 1. da fanadur 2016) Attenziun: Las midadas per il 01-01-2017 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -441,7 +441,7 @@ Il client po revocar sia proposta da far in contract u sia decleraziun d’accep
 
 [^art_40b-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990, en vigur dapi il 1. da fanadur 1991 (CULF 1991 846 848; Fegl uffizial federal 1986 II 354). 
 [^art_40b-2]: Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805). 
-[^art_40b-3]: Integrà tras la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
+[^art_40b-3]: Integrà tras la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal  
 
 #### III. Excepziuns
 
@@ -465,8 +465,8 @@ Il client n’ha nagin dretg da revocaziun, sch’el:
 <sup>3</sup> Ellas ston vegnir transmessas al client uschia, ch’el las enconuscha, cur ch’el propona u accepta il contract.[^art_40d-3]
 
 [^art_40d-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990 (CULF 1991 846; Fegl uffizial federal 1986 II 354). Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805). 
-[^art_40d-2]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
-[^art_40d-3]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
+[^art_40d-2]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal  
+[^art_40d-3]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal  
 
 #### V. Revocaziun
 
@@ -486,9 +486,9 @@ Il client n’ha nagin dretg da revocaziun, sch’el:
 <sup>4</sup> Il termin è observà, sch’il client communitgescha sia revocaziun a l’offerent u surdat sia decleranza da revocaziun a la posta l’ultim di dal termin da revocaziun.[^art_40e-4]
 
 [^art_40e-1]: Integrà tras la cifra I da la LF dals 5 d’october 1990 (CULF 1991 846; Fegl uffizial federal 1986 II 354). Versiun tenor la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. da schaner 1994 (CULF 1993 3120 3121; Fegl uffizial federal 1993 I 805). 
-[^art_40e-2]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
-[^art_40e-3]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
-[^art_40e-4]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
+[^art_40e-2]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal  
+[^art_40e-3]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal  
+[^art_40e-4]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal  
 
 ##### 2. Consequenzas
 
@@ -707,7 +707,7 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 ### G. Surannaziun[^g_surannaziun-1]
 
-[^g_surannaziun-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CULF 2004 5085, Fegl uffizial federal 2001 5679). 
+[^g_surannaziun-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CULF 2004 5085, Fegl uffizial federal 
 
 #### Art. 60 <a id="art-60"></a>
 
@@ -719,7 +719,7 @@ Sch’in uman vegn mazzà e sch’el subescha blessuras corporalas, po il dersch
 
 ### H. Responsabladad da funcziunaris e d’emploiads publics[^h_responsabladad_da_funcziunaris_e_d_emp-1]
 
-[^h_responsabladad_da_funcziunaris_e_d_emp-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CULF 2004 5085; Fegl uffizial federal 2001 5679). 
+[^h_responsabladad_da_funcziunaris_e_d_emp-1]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CULF 2004 5085; Fegl uffizial federal 
 
 #### Art. 61 <a id="art-61"></a>
 
@@ -1636,8 +1636,6 @@ Sch’ina cundiziun vegn fixada cun l’intenziun da promover in act illegal u i
 
 <sup>3</sup> Sch’igl è vegnida concludida ina chaparra penala, po il pajader sa retrair dal contract renunziond a l’import pajà ed il retschavider pajond l’import dubel.
 
-#### B. …
-
 ##### Art. 159[^art_159-1] <a id="art-159"></a>
 
 [^art_159-1]: Abolì per il 1. da schaner 1972 tras la cifra II art. 6 cifra 1 da la LF dals 25 da zercladur 1971 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; CULF 1971 1465; Fegl uffizial federal 1967 II 241). 
@@ -1645,6 +1643,8 @@ Sch’ina cundiziun vegn fixada cun l’intenziun da promover in act illegal u i
 #### C. Chasti convenziunal
 
 ##### I. Dretg dal creditur
+
+###### 1. Relaziun tranter il chasti e l’adempliment dal contract
 
 ###### Art. 160 <a id="art-160"></a>
 
@@ -1670,7 +1670,7 @@ Sch’ina cundiziun vegn fixada cun l’intenziun da promover in act illegal u i
 
 <sup>2</sup> …[^art_162-1]
 
-[^art_162-1]: Abolì per il 1. da schaner 2003 tras la cifra II 1 da l’agiunta 2 tar la LF dals 23 da mars 2001 davart credits da consum (CULF 2002 3846; Fegl uffizial federal  
+[^art_162-1]: Abolì per il 1. da schaner 2003 tras la cifra II 1 da l’agiunta 2 tar la LF dals 23 da mars 2001 davart credits da consum (CULF 2002 3846; Fegl uffizial federal 1999 3155). 
 
 ##### II. Autezza, nunvalaivladad e reducziun dal chasti
 
@@ -3399,7 +3399,7 @@ Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun na fixescha 
 
 ### Otgavel titel<sup>bis</sup>:[^otgavel_titelbis_91_la_fittanza-1] La fittanza
 
-[^otgavel_titelbis_91_la_fittanza-1]: Integrà tras la cifra I da la LF dals 15 da december 1989, en vigur dapi il 1. da fanadur 1990 (CULF 1990 802 834; Fegl uffizial federal 1985 I 1389). Vesair er l’art. 5 da las disposiziuns finalas tar ils titels VIII ed VIIIbis a la fin dal DO 
+[^otgavel_titelbis_91_la_fittanza-1]: Integrà tras la cifra I da la LF dals 15 da december 1989, en vigur dapi il 1. da fanadur 1990 (CULF 1990 802 834; Fegl uffizial federal 1985 I 1389). Vesair er l’art. 5 da las disposiziuns finalas tar ils titels VIII ed VIIIbis a la fin dal DO. 
 
 #### A. Noziun e champ d’applicaziun
 
@@ -3426,7 +3426,7 @@ Las disposiziuns davart la fittanza da localitads d’abitar e da fatschenta val
 <sup>2</sup> Dal rest vala il Dretg d’obligaziuns, cun excepziun da las disposiziuns davart la fittanza da locals d’abitar e da fatschenta.[^art_276a-2]
 
 [^art_276a-1]: CS 221.213.2 
-[^art_276a-2]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221) 
+[^art_276a-2]: Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 december 2008, en vigur dapi il 1. da schaner 2011 (CULF 2010 1739; Fegl uffizial federal 2006 7221). 
 
 #### B. Inventarisaziun
 
@@ -3868,7 +3868,7 @@ Sch’il contract na fixescha ni ina tscherta data ni in termin da desditga e sc
 
 ## Dieschavel titel:[^dieschavel_titel_96_il_contract_da_lavur-1] Il contract da lavur
 
-[^dieschavel_titel_96_il_contract_da_lavur-1]: Versiun tenor la cifra I da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (CULF 1971 1465 1507; Fegl uffizial federal 1967 II 241). Vesair er l’art. 7 da las disposiziuns finalas e transitoricas dal titel X a la fin dal DO 
+[^dieschavel_titel_96_il_contract_da_lavur-1]: Versiun tenor la cifra I da la LF dals 25 da zercladur 1971, en vigur dapi il 1. da schaner 1972 (CULF 1971 1465 1507; Fegl uffizial federal 1967 II 241). Vesair er l’art. 7 da las disposiziuns finalas e transitoricas dal titel X a la fin dal DO. 
 
 ### Emprim chapitel: Il contract individual da lavur
 
@@ -4056,7 +4056,7 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 
 <sup>4</sup> Tras ina cunvegna en scrit, tras in contract normal u tras in contract collectiv da lavur poi vegnir concludida ina regulaziun che divergescha da las disposiziuns qua survart, sche quella è almain equivalenta per il lavurant.
 
-[^art_324a-1]: Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522,  
+[^art_324a-1]: Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522, 2003 1112 2923). 
 
 ###### b. Excepziuns
 
@@ -4155,7 +4155,7 @@ Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il cont
 
 <sup>2</sup> Per proteger la vita, la sanadad e l’integritad persunala dals lavurants sto el prender las mesiras ch’èn necessarias tenor l’experientscha, applitgablas tenor il stadi da la tecnica ed adattadas a las relaziuns en il manaschi u en la chasada, sche quai po vegnir pretendì raschunaivlamain dad el, resguardond la singula relaziun da lavur e la natira da la prestaziun pretendida[^art_328-2].[^art_328-3]
 
-[^art_328-1]: Integrà la segunda frasa tras la cifra 3 da l’agiunta tar la LF d’egualitad dals 24 da mars 1995, en vigur dapi il 1. da fanadur 1996 (CULF 1996 498; Fegl uffizial federal 1993 I 1248). 
+[^art_328-1]: Integrà la segunda frasa tras la cifra 3 da l’agiunta tar la LF d’egualitad dals 24 da mars 1995, en vigur dapi il 1. da fanadur 1996 (CULF 1996 498; Fegl uffizial federal  
 [^art_328-2]: Correctura da la Cumissiun da redacziun da l’Assamblea federala (CULF 1974 1051).
 [^art_328-3]: Versiun tenor la cifra 3 da l’agiunta tar la LF d’egualitad dals 24 da mars 1995, en vigur dapi il 1. da fanadur 1996 (CULF 1996 498; Fegl uffizial federal 1993 I 1248). 
 
@@ -4224,7 +4224,7 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 [^art_329b-1]: Versiun tenor l’art. 117 da la LF davart l’assicuranza cunter la dischoccupaziun, en vigur dapi il 1. da schaner 1984 (CULF 1982 2184; Fegl uffizial federal 1980 III 489). 
 [^art_329b-2]: Versiun tenor l’art. 13 da la LF dals 6 d’october 1989 davart la lavur cun giuvenils, en vigur dapi il 1. da schaner 1991 (CULF 1990 2007; Fegl uffizial federal 1988 I 825). 
 [^art_329b-3]: CS 834.1
-[^art_329b-4]: Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522,  
+[^art_329b-4]: Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522, 2003 1112 2923). 
 [^art_329b-5]: Integrà tras la cifra I da la LF dals 16 da december 1983, en vigur dapi il 1. da fanadur 1984 (CULF 1984 580 581; Fegl uffizial federal 1982 III 201). 
 
 ###### c. Coerenza e data
@@ -4267,7 +4267,7 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas datas concer
 
 Suenter la pagliola ha la lavuranta il dretg d’in congedi da maternitad d’almain 14 emnas.
 
-[^art_329f-1]: Integrà tras la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522,  
+[^art_329f-1]: Integrà tras la cifra 1 da l’agiunta tar la LF dals 3 d’october 2003, en vigur dapi il 1. da fanadur 2005 (CULF 2005 1429 1437; Fegl uffizial federal 2002 7522, 2003 1112 2923). 
 
 ##### IX. Ulteriuras obligaziuns
 
@@ -4721,7 +4721,7 @@ Las disposiziuns davart il plan social (art. 335h–335j) na valan betg per rela
 
 [^art_336c-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). 
 [^art_336c-2]: Versiun tenor la cifra 3 da l’agiunta tar la LF dals 6 d’october 1995 davart il servetsch civil, en vigur dapi il 1. d’october 1996 (CULF 1996 1455; Fegl uffizial federal  
-[^art_336c-3]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051] 
+[^art_336c-3]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051]. 
 
 ###### b. Tras il lavurant
 
@@ -4789,7 +4789,7 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain la relaz
 
 <sup>4</sup> …[^art_337d-2]
 
-[^art_337d-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). Cuntrari al sboz dal Cussegl federal ha l’Assamblea federala acceptà in text ch’è dal tuttafatg identic cun la versiun oriunda 
+[^art_337d-1]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). Cuntrari al sboz dal Cussegl federal ha l’Assamblea federala acceptà in text ch’è dal tuttafatg identic cun la versiun oriunda. 
 [^art_337d-2]: Abolì per il 1. da schaner 1989 tras la cifra I da la LF dals 18 da mars 1988 (CULF 1988 1472; Fegl uffizial federal 1984 II 551). 
 
 ##### V. Mort dal lavurant u dal patrun
@@ -5414,14 +5414,14 @@ Sch’in chantun relascha in contract normal da lavur en applicaziun da l’arti
 |---|---|
 | …[^art_361-2] artitgel 334: artitgel 335: artitgel 335k: artitgel 336: | alinea 3 (desditga d’ina relaziun da lavur da blers onns) (desditga da la relaziun da lavur) (plan social durant ina procedura da concurs u d’accumodament)[^art_361-3] alinea 1 (desditga abusiva) |
 | artitgel 336a: artitgel 336b: artitgel 336d: artitgel 337: artitgel 337b: artitgel 337d: artitgel 339: artitgel 339a: artitgel 340b: artitgel 342: | (indemnisaziun en cas d’ina desditga abusiva u nungiustifitgada) (far valair l’indemnisaziun) (desditga da temp maladattà tras il lavurant) alineas 1 e 2 (schliaziun immediata per motivs impurtants) alinea 1 (consequenzas en cas da schliaziun giustifitgada) (consequenzas, sch’il lavurant na cumpara betg a la lavur u banduna la lavur senza motivs giustifitgads) alinea 1 (pajament da las pretensiuns) (restituziun) alineas 1 e 2 (consequenzas dal surpassament dal scumond da concurrenza) alinea 2 (effects dal dretg public sin il dretg civil) |
-| …[^art_361-4] artitgel 346: artitgel 349c: artitgel 350: artitgel 350a: | (schliaziun anticipada dal contract d’emprendissadi) alinea 3 (impediment da viagiar) (desditga speziala) alinea 2 (restituziun)[^art_361-5]. |
+| …[^art_361-4] artitgel 346: artitgel 349c: artitgel 350: artitgel 350a: | (schliaziun anticipada dal contract d’emprendissadi) alinea 3 (impediment da viagiar) (desditga speziala) alinea 2 (restituziun).[^art_361-5] |
 
 <sup>2</sup> Cunvegnas e disposiziuns da contracts collectivs e da contracts normals da lavur che divergeschan da las prescripziuns numnadas qua survart a disfavur dal patrun u dal lavurant, èn nunvalaivlas.
 
 [^art_361-1]: Integrà tras la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun, en vigur dapi il 1. da schaner 1995 (CULF 1994 2386; Fegl uffizial federal 
 [^art_361-2]: Abolì per il 1. da schaner 1995 tras la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun (CULF 1994 2386; Fegl uffizial federal 
 [^art_361-3]: Integrà tras l’agiunta tar la LF dals 21 da zercladur 2013, en vigur dapi il 1. da schaner 2014 (CULF 2013 4111; Fegl uffizial federal 2010 6455). 
-[^art_361-4]: Abolì per il 1. da schaner 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2000 2355; Fegl uffizial federal 1999 2829). 
+[^art_361-4]: Abolì per il 1. da schaner 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas (CULF 2000 2355; Fegl uffizial federal  
 [^art_361-5]: Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schaner 1989 (CULF 1988 1472 1479; Fegl uffizial federal 1984 II 551). 
 
 #### B. Nunpussaivladad da midar las disposiziuns a disfavur dal lavurant
@@ -5432,7 +5432,7 @@ Sch’in chantun relascha in contract normal da lavur en applicaziun da l’arti
 
 ##### artitgel 331a: …[^artitgel_331a_artitgel_332_artitgel_333_-1] artitgel 332: artitgel 333: artitgel 335i: artitgel 335j: artitgel 336: artitgel 336c: artitgel 337a: artitgel 337c: artitgel 338: artitgel 338a: artitgel 339b: artitgel 339d: artitgel 340: artitgel 340a: artitgel 340c: artitgel 341:
 
-[^artitgel_331a_artitgel_332_artitgel_333_-1]: Abolì per il 1. da schaner 1995 tras la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun (CULF 1994 2386; Fegl uffizial federal 
+[^artitgel_331a_artitgel_332_artitgel_333_-1]: Abolì per il 1. da schaner 1995 tras la cifra 2 da l’agiunta tar la LF dals 17 da december 1993 davart la libra circulaziun (CULF 1994 2386; Fegl uffizial federal 1992 III 533). 
 
 ###### Art. 362 <a id="art-362"></a>
 
@@ -5865,6 +5865,8 @@ Sco acceptà vala in mandat che n’è betg vegnì refusà immediatamain, sch’
 
 <sup>1</sup> Sch’il mandant ha formulà ina prescripziun, co che la fatschenta surdada stoppia vegnir ademplida, dastga il mandatari divergiar da questa prescripziun mo, uschenavant ch’i n’è betg cunvegnent da dumandar ina permissiun dal mandant e sch’i po ultra da quai vegnir supponì ch’il mandant l’avess dada, sch’el avess gì enconuschientscha dals fatgs.
 
+<sup>2</sup> Sch’il mandatari è divergià da las prescripziuns dal mandant per dischavantatg da tal senza che questas premissas eran avant maun, vala il mandat mo alura sco ademplì, sch’il mandatari surpiglia il dischavantatg che resulta tras quai.
+
 ##### 1bis. Obligaziun d’annunzia
 
 ###### Art. 397a[^art_397a-1] <a id="art-397a"></a>
@@ -5896,6 +5898,8 @@ Sch’il mandant daventa probablamain permanentamain inabel da giuditgar, sto il
 <sup>2</sup> Sch’el era autorisà da sa laschar substituir, è el mo responsabel d’avair tschernì ed instruì la terza persuna cun la premura necessaria.
 
 <sup>3</sup> En tuts dus cas po il mandant far valair ils dretgs ch’il mandatari ha vers la terza persuna directamain cunter quella.
+
+##### 3. Rendaquint
 
 ###### Art. 400 <a id="art-400"></a>
 
@@ -6009,8 +6013,8 @@ Il contract è mo valaivel, sch’el vegn fixà en scrit e sch’el cuntegna las
 - 6.[^art_406d-2] il scumond per il mandatari d’acceptar in pajament avant la scadenza dal termin da 14 dis;
 - 7. il dretg dal mandant da desdir da tut temp il contract senza stuair pajar ina indemnisaziun, cun resalva da l’obligaziun da prestar ina indemnisaziun pervia d’ina desditga da temp maladattà.
 
-[^art_406d-1]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
-[^art_406d-2]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
+[^art_406d-1]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal  
+[^art_406d-2]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal  
 
 #### D. Entrada en vigur, revocaziun, desditga
 
@@ -6022,7 +6026,7 @@ Il contract è mo valaivel, sch’el vegn fixà en scrit e sch’el cuntegna las
 
 <sup>3</sup> La desditga sto vegnir fatga en scrit.
 
-[^art_406e-1]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal 
+[^art_406e-1]: Versiun tenor la cifra I da la LF dals 19 da zercladur 2015 (Revisiun dal dretg da revocaziun), en vigur dapi il 1. da schaner 2016 (CULF 2015 4107; Fegl uffizial federal  
 
 #### E. …
 
@@ -6068,7 +6072,7 @@ Sch’igl èn vegnids concludids indemnisaziuns u custs sproporziunads, po la dr
 
 <sup>2</sup> Per questa obligaziun dovri la decleraziun en scrit dal mandant.
 
-##### II. Inabilitad da la terza persuna da far in contract
+##### II. Inabilitad da la terza persuna
 
 ###### Art. 409 <a id="art-409"></a>
 
@@ -6080,7 +6084,7 @@ Il mandant na po betg far l’objecziun vers il mandatari che la terza persuna n
 
 La responsabladad dal mandant extingua, sch’il mandatari ha concedì arbitrariamain ina prorogaziun a la terza persuna u sch’el ha tralaschà da proceder cunter quella tenor las directivas dal mandant.
 
-##### IV. Relaziun tranter il mandant e la
+##### IV. Relaziun tranter il mandant e la terza persuna
 
 ###### Art. 411 <a id="art-411"></a>
 
@@ -6120,6 +6124,8 @@ Sche l’import da l’indemnisaziun na vegn betg fixà, vala ina taxa, nua ch�
 
 Sche l’intermediatur è stà activ per l’auter en ina moda che cuntrafa al contract ubain sch’el è sa laschà empermetter er da l’auter in salari en in cas, che cuntrafa a la buna fai, na po el pretender da ses mandant ni il salari ni l’indemnisaziun da las expensas.
 
+##### IV. …
+
 ###### Art. 416[^art_416-1] <a id="art-416"></a>
 
 [^art_416-1]: Abolì per il 1. da schaner 2000 tras la cifra 2 da l’agiunta tar la LF dals 26 da zercladur 1998 (CULF 1999 1118; Fegl uffizial federal 1996 I 1). 
@@ -6140,7 +6146,7 @@ I resta resalvà als chantuns da far prescripziuns spezialas davart las activita
 
 ### Quart chapitel:[^quart_chapitel_220_il_contract_d_agentur-1] Il contract d’agentura
 
-[^quart_chapitel_220_il_contract_d_agentur-1]: Integrà tras la cifra I da la LF dals 4 da favrer 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 802 808; Fegl uffizial federal 1947 III 661). Vesair las disposiziuns finalas tar quest chapitel (quart chapitel dal titel XIII) a la fin dal DO 
+[^quart_chapitel_220_il_contract_d_agentur-1]: Integrà tras la cifra I da la LF dals 4 da favrer 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 802 808; Fegl uffizial federal 1947 III 661). Vesair las disposiziuns finalas tar quest chapitel (quart chapitel dal titel XIII) a la fin dal DO. 
 
 #### A. En general
 
@@ -6162,7 +6168,7 @@ I resta resalvà als chantuns da far prescripziuns spezialas davart las activita
 
 <sup>2</sup> …[^art_418b-1]
 
-[^art_418b-1]: Abolì per il 1. da schaner 1989 tras la cifra I litera b da l’agiunta tar la LF dals 18 da december 1987 davart il dretg internaziunal privat (CULF 1988 1776; Fegl uffizial federal 1983 I 263). 
+[^art_418b-1]: Abolì per il 1. da schaner 1989 tras la cifra I litera b da l’agiunta tar la LF dals 18 da december 1987 davart il dretg internaziunal privat (CULF 1988 1776; Fegl uffizial federal 
 
 #### B. Obligaziuns da l’agent
 
@@ -6308,7 +6314,7 @@ Uschenavant ch’i n’exista betg ina cunvegna u ina isanza cuntraria, vegn la 
 
 <sup>2</sup> Las disposiziuns davart il contract da servetsch èn applitgablas correspundentamain.
 
-##### III. Mort, inabilitad d’agir,
+##### III. Mort, inabilitad d’agir, concurs
 
 ###### Art. 418s <a id="art-418s"></a>
 
@@ -6458,7 +6464,7 @@ Sche la gestiun vegn approvada posteriuramain dal patrun, vegnan applitgadas las
 
 #### III. Dretgs dal cumissiunari
 
-##### 1. Indemnisaziun per pajaments anticipads e per expensas
+##### 1. Indemnisaziun per pajaments anticipads e
 
 ###### Art. 431 <a id="art-431"></a>
 
@@ -6502,7 +6508,7 @@ Il cumissiunari ha in dretg da retenziun vi da la rauba en cumissiun sco er vi d
 
 ##### 5. Cumissiunari sco cumprader u sco vendider en atgna fatschenta
 
-###### a. Calculaziun dal pretsch e provisiun
+###### a. Calculaziun
 
 ###### Art. 436 <a id="art-436"></a>
 
@@ -6690,8 +6696,6 @@ Il transportader da rauba ha d’annunziar al retschavider immediatamain che la 
 <sup>2</sup> Cunvegnas divergentas tranter il transportader da rauba u il speditur ed il mandant restan dentant resalvadas.
 
 <sup>3</sup> Quest artitgel n’è betg applitgabel per transports al domicil (per camiunists).
-
-### E. Responsabladad dal speditur
 
 #### Art. 457 <a id="art-457"></a>
 
@@ -7011,7 +7015,7 @@ Sche pliras persunas han deposità ina chaussa, da la quala las relaziuns giurid
 
 ## Ventgavel titel:[^ventgavel_titel_229_la_garanzia-1] La garanzia
 
-[^ventgavel_titel_229_la_garanzia-1]: Versiun tenor la cifra I da la LF dals 10 da december 1941, en vigur dapi il 1. da fanadur 1942 (CULF 58 279 290 644; Fegl uffizial federal 1939 II 841). Vesair las disposiziuns transitoricas da quest titel a la fin dal DO 
+[^ventgavel_titel_229_la_garanzia-1]: Versiun tenor la cifra I da la LF dals 10 da december 1941, en vigur dapi il 1. da fanadur 1942 (CULF 58 279 290 644; Fegl uffizial federal 1939 II 841). Vesair las disposiziuns transitoricas da quest titel a la fin dal DO. 
 
 ### A. Premissas
 
@@ -7057,7 +7061,7 @@ Sche pliras persunas han deposità ina chaussa, da la quala las relaziuns giurid
 
 <sup>4</sup> Per partenadis registrads vala la medema regulaziun confurm al senn.[^art_494-2]
 
-[^art_494-1]: Abolì per il 1. da december 2005 tras la cifra I da la LF dals 17 da zercladur 2005 (garanzias; consentiment dal conjugal; CULF 2005 5097 5098; Fegl uffizial federal 2004 4955 4965)  
+[^art_494-1]: Abolì per il 1. da december 2005 tras la cifra I da la LF dals 17 da zercladur 2005 (garanzias; consentiment dal conjugal; CULF 2005 5097 5098; Fegl uffizial federal  
 [^art_494-2]: Versiun tenor la cifra 11 da l’agiunta tar la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288). 
 
 ### B. Cuntegn
@@ -7610,7 +7614,7 @@ Nagins dals associads na dastgan far fatschentas per lur avantatg persunal che i
 
 - 1. sche la finamira, per la quala ella è vegnida fundada, è cuntanschida u sch’igl è daventà nunpussaivel da la cuntanscher;
 - 2. sch’in associà mora e sch’i n’è betg vegnì concludì gia ordavant per quest cas, che la societad duaja vegnir cuntinuada cun ils ertavels;
-- 3.[^art_545-1] sche la part da liquidaziun d’in associà è l’object d’ina utilisaziun sfurzada u sch’in associà fa concurs e vegn mess sut curatella cumplessiva;
+- 3.[^art_545-1]   sche la part da liquidaziun d’in associà è l’object d’ina utilisaziun sfurzada u sch’in associà fa concurs e vegn mess sut curatella cumplessiva;
 - 4. tras ina cunvegna reciproca;
 - 5. sch’il temp è scadì, per il qual la societad è vegnida fundada;
 - 6. tras la desditga d’in dals associads, sch’ina tala desditga è resalvada en il contract da societad u sche la societad è vegnida fundada per ina durada illimitada u per il temp da vita d’in dals associads;
@@ -8156,11 +8160,11 @@ Sch’il commanditari fa fatschentas per la societad senza declerar ex-pressivam
 
 Sche la societad ha fatg fatschentas avant che s’inscriver en il register da commerzi, è il commanditari responsabel per las obligaziuns ch’èn resultadas fin a l’inscripziun vers terzas persunas sco in associà cun responsabladad illimitada, nun ch’el cumprovia che las terzas persunas enconuschevan la limitaziun da sia responsabladad.
 
-##### III. Num dal commanditari en la firma
+##### III. …
 
-###### Art. 607 <a id="art-607"></a>
+###### Art. 607[^art_607-1] <a id="art-607"></a>
 
-Sch’il num dal commanditari è vegnì recepì en la firma da la societad, è il commanditari responsabel vers ils crediturs da la societad sco in associà cun responsabladad illimitada.
+[^art_607-1]: Abolì tras la cifra I da la LF dals 25 da settember 2015 (Dretg da firmas), en vigur dapi il 1. da fanadur 2016 (CULF 2016 1507; Fegl uffizial federal 2014 9305). 
 
 ##### IV. Extensiun da la responsabladad
 
@@ -8262,9 +8266,9 @@ En il concurs dal commanditari n’han ni ils crediturs da la societad ni la soc
 
 [^art_619-1]: Versiun da la segunda frasa tenor la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
 
-## Ventgasisavel titel:[^ventgasisavel_titel_251_la_societad_anon-1] La societad anonima
+## Ventgasisavel titel:[^ventgasisavel_titel_252_la_societad_anon-1] La societad anonima
 
-[^ventgasisavel_titel_251_la_societad_anon-1]: Vesair er las disposiziuns finalas tar quest titel a la fin dal DO
+[^ventgasisavel_titel_252_la_societad_anon-1]: Vesair er las disposiziuns finalas tar quest titel a la fin dal DO.
 
 ### Emprim chapitel: Disposiziuns generalas
 
@@ -8278,7 +8282,7 @@ En il concurs dal commanditari n’han ni ils crediturs da la societad ni la soc
 
 <sup>3</sup> La societad anonima po vegnir fundada er per intents betg economics.
 
-[^art_620-1]: Expressiun tenor la cifra II 1 da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Questa midada è resguardada en l’entir decret 
+[^art_620-1]: Expressiun tenor la cifra II 1 da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Questa midada è resguardada en l’entir decret. 
 
 #### B. Chapital minimal
 
@@ -8306,8 +8310,8 @@ Il chapital d’aczias sto importar almain 100 000 francs.
 
 [^art_622-1]: CS 957.1 
 [^art_622-2]: Versiun tenor la cifra 3 da l’agiunta a la LF davart las vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
-[^art_622-3]: Versiun tenor la cifra I da la LF dals 15 da december 2000, en vigur dapi il 1. da matg 2001 (CULF 2001 1047; Fegl uffizial federal 2000 4337 cifra 2.2.1 5501)  
-[^art_622-4]: Expressiun tenor la cifra II 3 da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Questa midada è resguardada en l’entir decret 
+[^art_622-3]: Versiun tenor la cifra I da la LF dals 15 da december 2000, en vigur dapi il 1. da matg 2001 (CULF 2001 1047; Fegl uffizial federal 2000 4337 cifra 2.2.1 5501). 
+[^art_622-4]: Expressiun tenor la cifra II 3 da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Questa midada è resguardada en l’entir decret. 
 
 ##### II. Divisiun e reuniun
 
@@ -8366,14 +8370,14 @@ Per esser liantas ston esser fixadas en ils statuts disposiziuns davart:
 - 3. la garanzia da tschains da construcziun;
 - 4. la limitaziun da la durada da la societad; 5. ils chastis convenziunals, en cas che l’apport na vegn betg prestà a temp;
 - 6. l’augment dal chapital approvà e l’augment dal chapital cundiziunà;
-- 7.[^art_627-2] …
+- 7.[^art_627-2]  …
 - 8. la restricziun da la transferibilitad d’aczias al num;
 - 9. ils privilegis da singulas categorias d’aczias, ils certificats da participaziun, ils certificats da giudida e la concessiun d’avantatgs spezials;
 - 10. la limitaziun dal dretg da votar dals acziunaris e da lur dretg da sa laschar represchentar;
 - 11. ils cas che n’èn betg previs en la lescha, en ils quals la radunanza generala po concluder mo cun maioritad qualifitgada;
 - 12. l’autorisaziun da transferir la gestiun a singuls commembers dal cussegl d’administraziun u a terzas persunas;
 - 13. l’organisaziun e las incumbensas dal post da revisiun, sche questas disposiziuns surpassan las prescripziuns legalas.
-- 14.[^art_627-3] la pussaivladad da transfurmar aczias emessas en ina furma en in’autra furma e la repartiziun dals custs che quai chaschuna, tant enavant ch’ellas devieschan da las directivas da la Lescha davart las vaglias contabilisadas dals 3 d’october 2008[^art_627-4].
+- 14.[^art_627-3]  la pussaivladad da transfurmar aczias emessas en ina furma en in’autra furma e la repartiziun dals custs che quai chaschuna, tant enavant ch’ellas devieschan da las directivas da la Lescha dals 3 d’october 2008[^art_627-4] davart las vaglias contabilisadas.
 
 [^art_627-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 [^art_627-2]: Abolì tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
@@ -8807,7 +8811,8 @@ En in rapport en scrit renda il cussegl d’administraziun quint davart:
 - 2. il dumber, la valur nominala e la spezia da las aczias;
 - 3. il circul dals possessurs d’in dretg da conversiun u d’opziun;
 - 4. l’aboliziun dals dretgs da suttascripziun dals acziunaris vertents;
-- 5. ils privilegis da singulas categorias d’aczias; 6. la restricziun da la transferibilitad da novas aczias al num.
+- 5. ils privilegis da singulas categorias d’aczias;
+- 6. la restricziun da la transferibilitad da novas aczias al num.
 
 <sup>2</sup> Sche las obligaziuns d’emprest u sche las obligaziuns sumegliantas che cuntegnan dretgs da conversiun u d’opziun na vegnan betg offridas l’emprim als acziunaris per la suttascripziun, ston ils statuts inditgar ultra da quai:
 
@@ -8986,6 +8991,8 @@ Ils statuts pon conceder als participants il dretg d’avair in represchentant e
 
 ###### 4. Dretgs da facultad
 
+###### a. En general
+
 ###### Art. 656f [^art_656f-1] <a id="art-656f"></a>
 
 <sup>1</sup> Tar la repartiziun dal gudogn che resulta tras la bilantscha, tar la repartiziun dal retgav da la liquidaziun e tar la suttascripziun da novas aczias na dastgan ils statuts betg dischavantagiar ils participants en cumparegliaziun cun ils acziunaris.
@@ -9110,7 +9117,7 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 ###### 1. Indemnisaziuns
 
-###### Art. 663b<sup>bis 340</sup> <a id="art-663bbis"></a>
+###### Art. 663b<sup>bis 341</sup> <a id="art-663bbis"></a>
 
 <sup>1</sup> Las societads cun aczias ch’èn quotadas ad ina bursa han d’inditgar en l’agiunta da la bilantscha:
 
@@ -9159,7 +9166,7 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 <sup>3</sup> D’inditgar èn plinavant las participaziuns vi da la societad sco er ils dretgs da conversiun e d’opziun da mintga commember actual dal cussegl d’administraziun, da la direcziun e dal cussegl consultativ, inclusiv las participaziuns da las persunas che stattan en ina stretga relaziun cun quests commembers, inditgond il num e la funcziun dals commembers respectivs.[^art_663c-3]
 
 [^art_663c-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
-[^art_663c-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051] 
+[^art_663c-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051]. 
 [^art_663c-3]: Integrà tras la cifra I da la LF dals 7 d’october 2005 (Transparenza concernent las indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la direcziun), en vigur dapi il 1. da schaner 2007 (CULF 2006 2629 2632; Fegl uffizial federal 2004 4471). 
 
 ###### Art. 663d–663h[^art_663d-1] <a id="art-663d"></a> <a id="art-663e"></a> <a id="art-663f"></a> <a id="art-663g"></a> <a id="art-663h"></a>
@@ -9203,8 +9210,6 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 ##### I. Reservas legalas
 
-###### 1. Reserva generala
-
 ###### Art. 671[^art_671-1] <a id="art-671"></a>
 
 <sup>1</sup> 5 pertschient dal gudogn annual sto vegnir attribuì a la reserva generala, fin che quella cuntanscha 20 pertschient dal chapital d’aczias liberà.
@@ -9212,7 +9217,8 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 <sup>2</sup> Er suenter che questa reserva ha cuntanschì l’autezza legala, la ston vegnir attribuids:
 
 - 1. in retgav supplementar che deriva da l’emissiun d’aczias, che surpassa lur valur nominala e che resta suenter la cuvrida dals custs d’emissiun, nun che quel vegnia duvrà per far amortisaziuns u per intents da prevenziun;
-- 2. il saldo dals pajaments prestads sin aczias annulladas, suenter ch’in eventual retgav pli pitschen, che fiss resultà tras las aczias ch’èn vegnidas emessas per quest intent, è vegnì cuvert; 3. 10 pertschient dals imports che vegnan pajads sco quota dal gudogn suenter il pajament d’ina dividenda da 5 pertschient.
+- 2. il saldo dals pajaments prestads sin aczias annulladas, suenter ch’in eventual retgav pli pitschen, che fiss resultà tras las aczias ch’èn vegnidas emessas per quest intent, è vegnì cuvert;
+- 3. 10 pertschient dals imports che vegnan pajads sco quota dal gudogn suenter il pajament d’ina dividenda da 5 pertschient.
 
 <sup>3</sup> Uschenavant che la reserva generala na surpassa betg la mesadad dal chapital d’aczias, dastga ella vegnir duvrada mo per cuvrir perditas u per prender mesiras che permettan a l’interpresa da sa mantegnair en temps d’in nausch andament da las fatschentas, d’evitar la dischoccupaziun u da mitigiar sias consequenzas.
 
@@ -9364,9 +9370,11 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>3</sup> L’acziunari tardivant è responsabel vers la societad per l’import che n’è betg cuvrì tras las prestaziuns dal nov acziunari.
 
-#### G. Emissiun e transferiment
+#### G. Emissiun e transferiment da las aczias
 
-##### Art. 683 <a id="art-683"></a>
+##### I. Aczias al possessur
+
+###### Art. 683 <a id="art-683"></a>
 
 <sup>1</sup> Las aczias al possessur dastgan vegnir emessas pir suenter che l’entira valur nominala è vegnida pajada.
 
@@ -9455,7 +9463,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 <sup>3</sup> Sche aczias al num ch’èn quotadas a la bursa[^art_685d-2] èn vegnidas acquistadas tras ierta, tras ina partiziun d’ierta u tras il dretg dals bains matrimonials, na po l’acquistader betg vegnir refusà.
 
 [^art_685d-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
-[^art_685d-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051] 
+[^art_685d-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051]. 
 
 ###### b. Obligaziun d’annunzia
 
@@ -9504,7 +9512,7 @@ Sche la societad na refusa betg entaifer 20 dis la renconuschientscha da l’acq
 <sup>5</sup> Ils mussaments che resultan d’ina inscripziun ston vegnir conservads durant 10 onns suenter ch’il proprietari u il giudider è vegnì stritgà or dal register da las aczias.[^art_686-3]
 
 [^art_686-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
-[^art_686-2]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
+[^art_686-2]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal  
 [^art_686-3]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 ###### b. Stritgada
@@ -9650,8 +9658,7 @@ Sche la societad propona als acziunaris in commember da ses organs u in’autra 
 
 - 1. eleger il post da revisiun;
 - 2. nominar experts per laschar controllar la gestiun u singulas parts da la gestiun;
-- 3. decider davart l’introducziun d’ina controlla speziala;
-- 4. decider, sch’i duai vegnir purtà in plant da responsabladad.[^art_693-2]
+- 3. decider davart l’introducziun d’ina controlla speziala; 4. decider, sch’i duai vegnir purtà in plant da responsabladad.[^art_693-2]
 
 [^art_693-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 [^art_693-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
@@ -9814,39 +9821,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>2</sup> L’acziunari sto annunziar a la societad mintga midada dal prenum u dal num u da l’adressa da la persuna che ha il dretg economic.
 
-<sup>3</sup> Betg suttamessas a l’obligaziun d’annunzia n’èn las aczias ch’èn concepidas sco titels contabels tenor la Lescha federala dals 3 d’october 2008[^art_697j-2] davart las vaglias contabilisadas. La societad designescha il lieu da deposit, nua che las aczias vegnan depositadas u inscrittas en il register principal; il lieu da deposit sto esser en Svizra.
-
 [^art_697j-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
-[^art_697j-2]: CS 957.1
-
-##### III. Annunzia ad in intermediari finanzial ed obligaziun da l’intermediari finanzial da dar infurmaziuns
-
-###### Art. 697k[^art_697k-1] <a id="art-697k"></a>
-
-<sup>1</sup> La radunanza generala po prevair che las annunzias tenor ils artitgels 697i e 697j che concernan aczias al possessur, na stoppian betg vegnir fatgas a la societad, mabain ad in intermediari finanzial en il senn da la Lescha dals 10 d’october 1997[^art_697k-2] davart la lavada da daners suspectus.
-
-<sup>2</sup> Il cussegl d’administraziun designescha l’intermediari finanzial e communitgescha als acziunaris l’identitad da tal.
-
-<sup>3</sup> L’intermediari finanzial sto infurmar da tut temp la societad, per tge aczias al possessur che las annunzias prescrittas èn vegnidas fatgas e ch’il possess è vegnì cumprovà.
-
-[^art_697k-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
-[^art_697k-2]: CS 955.0
-
-##### IV. Glista
-
-###### Art. 697l[^art_697l-1] <a id="art-697l"></a>
-
-<sup>1</sup> La societad maina ina glista davart ils possessurs d’aczias al possessur sco er davart las persunas che han il dretg economic e ch’èn vegnidas annunziadas a la societad.
-
-<sup>2</sup> Questa glista cuntegna il prenum ed il num u la firma sco er l’adressa dals possessurs d’aczias al possessur e da las persunas che han il dretg economic. Ella cuntegna la naziunalitad e la data da naschientscha dals possessurs d’aczias al possessur.
-
-<sup>3</sup> Ils mussaments che resultan d’ina annunzia tenor ils artitgels 697i e 697j ston vegnir conservads durant 10 onns suenter che la persuna è vegnida stritgada da la glista.
-
-<sup>4</sup> Sche la societad ha designà in intermediari finanzial tenor l’artitgel 697k, ha quel l’incumbensa da manar la glista e da conservar ils mussaments.
-
-<sup>5</sup> La glista sto vegnir manada uschia, ch’igl è pussaivel d’acceder da tut temp a tala en Svizra.
-
-[^art_697l-1]: Integrà tras la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 ##### V. Inobservanza da las obligaziuns d’annunzia
 
@@ -9898,7 +9873,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>4</sup> Sch’il cussegl d’administraziun n’accepta betg questa dumonda entaifer in termin adequat, ha il derschader d’ordinar la convocaziun sin proposta dals petents.
 
-[^art_699-1]: Expressiun tenor la cifra II 2 da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Questa midada è resguardada en l’entir decret 
+[^art_699-1]: Expressiun tenor la cifra II 2 da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). Questa midada è resguardada en l’entir decret. 
 [^art_699-2]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 ##### 2. Furma
@@ -9941,7 +9916,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 [^art_702-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
-#### IV. Participaziun dals commem-
+#### IV. Participaziun dals commembers dal cussegl d’administraziun
 
 ##### Art. 702a[^art_702a-1] <a id="art-702a"></a>
 
@@ -9971,8 +9946,7 @@ La radunanza generala prenda ses conclus e fa sias elecziuns cun la maioritad ab
 - 4.[^art_704-2] per effectuar in augment da chapital approvà u cundiziunà ubain per stgaffir chapital da reserva tenor l’artitgel 12 da la Lescha da bancas dals 8 da november 1934[^art_704-3];
 - 5. augmentar il chapital tras agen chapital, cunter in apport en natiralias u per surpigliar bains, e conceder avantatgs spezials;
 - 6. restrenscher u abolir il dretg da suttascripziun;
-- 7. spustar la sedia da la societad;
-- 8.[^art_704-4] dissolver la societad.
+- 7. spustar la sedia da la societad; 8.[^art_704-4] dissolver la societad.
 
 <sup>2</sup> Disposiziuns statutaras che fixeschan maioritads pli grondas che quellas ch’èn prescrittas da la lescha per prender tscherts conclus, pon vegnir introducidas mo cun la maioritad previsa.
 
@@ -10052,9 +10026,9 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 [^art_706b-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
-### B. Il cussegl d’administraziun[^b_il_cussegl_d_administraziun436-1]
+### B. Il cussegl d’administraziun[^b_il_cussegl_d_administraziun433-1]
 
-[^b_il_cussegl_d_administraziun436-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^b_il_cussegl_d_administraziun433-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
 
 #### I. En general
 
@@ -10182,7 +10156,8 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 <sup>1</sup> Il cussegl d’administraziun ha las suandantas incumbensas intransferiblas e nunprivablas:
 
 - 1. exequir la direcziun superiura da la societad e dar las directivas necessarias;
-- 2. fixar l’organisaziun; 3. concepir la contabilitad, la controlla da finanzas sco er la planisaziun da finanzas, sche quella è necessaria per manar la societad;
+- 2. fixar l’organisaziun;
+- 3. concepir la contabilitad, la controlla da finanzas sco er la planisaziun da finanzas, sche quella è necessaria per manar la societad;
 - 4. nominar e revocar las persunas ch’èn incumbensadas cun la gestiun e cun la represchentanza;
 - 5. exequir la surveglianza suprema da las persunas ch’èn incumbensadas cun la gestiun, en spezial en vista a l’observaziun da las leschas, dals statuts, dals reglaments e da las directivas;
 - 6. far il rapport da gestiun[^art_716a-2] sco er preparar la radunanza generala ed exequir ses conclus;
@@ -10191,7 +10166,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 <sup>2</sup> Il cussegl d’administraziun po surdar la preparaziun e l’execuziun da ses conclus u la surveglianza da fatschentas a giuntas u a singuls commembers. El ha da procurar che ses commembers vegnian infurmads adequatamain.
 
 [^art_716a-1]: Integrà tras la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
-[^art_716a-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051] 
+[^art_716a-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC; CULF 1974 1051]. 
 
 ##### 3. Delegaziun da la gestiun
 
@@ -10230,7 +10205,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 <sup>4</sup> La societad sto pudair vegnir represchentada tras ina persuna ch’è domiciliada en Svizra. Questa persuna sto appartegnair al cussegl d’administraziun u esser directura. Ella sto avair access al register da las aczias sco er a la glista tenor l’artitgel 697l, nun che questa glista vegnia manada d’in intermediari finanzial.[^art_718-2]
 
 [^art_718-1]: Versiun tenor la cifra I da la LF dals 4 d’october 1991, en vigur dapi il 1. da fanadur 1992 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
-[^art_718-2]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas; CULF 2007 4791; Fegl uffizial federal 2002 3148, 
+[^art_718-2]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas; CULF 2007 4791; Fegl uffizial federal 2002 3148, 2004 3969). Versiun tenor la cifra I 2 da la LF dals 12 da december 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fanadur 2015 (CULF 2015 1389; Fegl uffizial federal 2014 605). 
 
 ##### 2. Dimensiun e restricziun
 
@@ -10330,9 +10305,9 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 <sup>3</sup> Las pretensiuns d’indemnisaziun da las persunas ch’èn vegnidas revocadas u ch’èn vegnidas suspendidas da lur funcziuns restan resalvadas.
 
-### C.[^c_472_il_post_da_revisiun-1] Il post da revisiun
+### C.[^c_469_il_post_da_revisiun-1] Il post da revisiun
 
-[^c_472_il_post_da_revisiun-1]: Versiun tenor la cifra I 1 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^c_469_il_post_da_revisiun-1]: Versiun tenor la cifra I 1 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### I. Obligaziun da revisiun
 
@@ -10343,8 +10318,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 <sup>1</sup> Las suandantas societads ston laschar far in post da revisiun ina controlla ordinaria da lur quint annual ed eventualmain da lur quint dal concern:
 
 - 1. societads ch’èn avertas per il public, quai vul dir societads che:
-- a. han quotà ils titels da participaziun ad ina bursa,
-- b. han da pajar obligaziuns d’emprest,
+- a. han quotà ils titels da participaziun ad ina bursa, b. han da pajar obligaziuns d’emprest,
 - c. che contribueschan almain 20 pertschient da las activas u da la svieuta al quint dal concern d’ina societad tenor la litera a u b;
 - 2.[^art_727-1] societads che surpassan durant dus onns da gestiun consecutivs duas da las suandantas grondezzas:
 - a. ina summa da bilantscha da 20 milliuns francs,
@@ -10356,7 +10330,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 <sup>3</sup> Sche la lescha na pretenda betg ina revisiun ordinaria dal quint annual, pon ils statuts prevair u po la radunanza generala concluder ch’il quint annual vegnia suttamess ad ina controlla ordinaria.
 
-[^art_727-1]: Versiun tenor la cifra 1 da la LF dals 17 da zercladur 2011 (Dretg da revisiun), en vigur dapi il 1. da schaner 2012 (CULF 2011 5863; Fegl uffizial federal 2008 159). Vair er las disposiziuns transitoricas tar questa midada 
+[^art_727-1]: Versiun tenor la cifra 1 da la LF dals 17 da zercladur 2011 (Dretg da revisiun), en vigur dapi il 1. da schaner 2012 (CULF 2011 5863; Fegl uffizial federal 2008 159). Vesair er las disposiziuns transitoricas tar questa midada. 
 
 ##### 2. Revisiun limitada
 
@@ -10405,8 +10379,7 @@ Las societads che han l’obligaziun da far ina revisiun limitada ston designar 
 - 1. l’appartegnientscha en il cussegl d’administraziun, in’autra funcziun da decisiun en la societad u ina relaziun da lavur cun la societad;
 - 2. ina participaziun directa u ina participaziun indirecta impurtanta al chapital d’aczias ubain ina pretensiun u in debit considerabel vers la societad;
 - 3. in stretga relaziun tranter la persuna che maina la controlla ed in commember dal cussegl d’administraziun, in’autra persuna cun ina funcziun da decisiun u in acziunari impurtant;
-- 4. la cooperaziun a la contabilitad sco er la furniziun da prestaziuns che cuntegnan il privel da stuair controllar atgnas lavurs sco post da revisiun;
-- 5. la surpigliada d’ina incumbensa che chaschuna ina dependenza economica;
+- 4. la cooperaziun a la contabilitad sco er la furniziun da prestaziuns che cuntegnan il privel da stuair controllar atgnas lavurs sco post da revisiun; 5. la surpigliada d’ina incumbensa che chaschuna ina dependenza economica;
 - 6. la conclusiun d’in contract a cundiziuns che na correspundan betg al martgà u la conclusiun d’in contract, tras il qual il post da revisiun survegn in interess vi dal resultat da la controlla;
 - 7. l’acceptaziun da regals custaivels u d’avantatgs spezials.
 
@@ -10568,9 +10541,9 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 
 <sup>3</sup> La radunanza generala po nominar experts per laschar controllar la gestiun u singulas parts da la gestiun.
 
-### D.[^d_476_mancanzas_en_l_organisaziun_da_la_-1] Mancanzas en l’organisaziun da la societad
+### D.[^d_473_mancanzas_en_l_organisaziun_da_la_-1] Mancanzas en l’organisaziun da la societad
 
-[^d_476_mancanzas_en_l_organisaziun_da_la_-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^d_473_mancanzas_en_l_organisaziun_da_la_-1]: Integrà tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 #### Art. 731b <a id="art-731b"></a>
 
@@ -10812,8 +10785,9 @@ Sch’igl èn – a chaschun da la fundaziun d’ina societad u a chaschun da l�
 
 ###### Art. 753[^art_753-1] <a id="art-753"></a>
 
-Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas che coopereschan a la fundaziun, daventan responsabels tant vers la societad sco er vers ils singuls acziunaris e crediturs da la societad per il donn, sch’els: 1. inditgeschan en moda faussa u en ina moda che maina en errur, taschentan u zuppentan intenziunadamain u per negligientscha apports en natiralias, surpigliadas da bains u la concessiun d’avantatgs spezials a favur d’acziunaris u d’autras persunas, en ils statuts, en in rapport da fundaziun u en in rapport davart l’augment dal chapital, ubain cuntrafan en autra moda a la lescha a chaschun da l’approvaziun d’ina tala mesira;
+Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas che coopereschan a la fundaziun, daventan responsabels tant vers la societad sco er vers ils singuls acziunaris e crediturs da la societad per il donn, sch’els:
 
+- 1. inditgeschan en moda faussa u en ina moda che maina en errur, taschentan u zuppentan intenziunadamain u per negligientscha apports en natiralias, surpigliadas da bains u la concessiun d’avantatgs spezials a favur d’acziunaris u d’autras persunas, en ils statuts, en in rapport da fundaziun u en in rapport davart l’augment dal chapital, ubain cuntrafan en autra moda a la lescha a chaschun da l’approvaziun d’ina tala mesira;
 - 2. fan inscriver intenziunadamain u per negligientscha la societad en il register da commerzi sin basa d’ina attestaziun u d’in document che cuntegnan indicaziuns faussas;
 - 3. contribueschan sapientivamain al fatg che suttascripziuns da persunas insolventas vegnan acceptadas.
 
@@ -10925,7 +10899,9 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 ## Ventgasettavel titel: La societad acziunara commanditara
 
-### Art. 764 <a id="art-764"></a>
+### A. Noziun
+
+#### Art. 764 <a id="art-764"></a>
 
 <sup>1</sup> La societad acziunara commanditara è ina societad, da la quala il chapital è dividì en aczias e tar la quala in u plirs commembers èn responsabels illimitadamain e solidaricamain vers ils crediturs da la societad, sumegliantamain als associads d’ina societad collectiva.
 
@@ -11001,9 +10977,9 @@ Conclus da la radunanza generala davart la midada da l’intent da la societad, 
 
 <sup>2</sup> Sch’in da plirs associads che stattan buns illimitadamain fa diever da ses dretg da desditga, vegn la societad cuntinuada dals auters, nun ch’ils statuts disponian autramain.
 
-## Ventgotgavel titel:[^ventgotgavel_titel_512-1]
+## Ventgotgavel titel:[^ventgotgavel_titel_509-1]
 
-[^ventgotgavel_titel_512-1]: Versiun tenor la cifra I 2 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^ventgotgavel_titel_509-1]: Versiun tenor la cifra I 2 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ### La societad cun responsabladad limitada Emprim chapitel: Disposiziuns generalas 
 
@@ -11043,7 +11019,7 @@ Ina societad cun responsabladad limitada po vegnir fundada dad ina u da pliras p
 
 #### F. Statuts
 
-##### I. Disposiziuns
+##### I. Disposiziuns prescrittas da la lescha
 
 ###### Art. 776 <a id="art-776"></a>
 
@@ -11075,7 +11051,8 @@ Ils statuts ston cuntegnair disposiziuns davart:
 - 13. la cumpetenza dals mainagestiun da nominar directurs, procurists sco er mandataris;
 - 14. il pajament da tantiemas als mainagestiun;
 - 15. la garanzia da tschains da construcziun;
-- 16. l’organisaziun e las incumbensas dal post da revisiun, sche questas disposiziuns surpassan en quest connex las prescripziuns legalas; 17. l’introducziun d’in dretg statutar da sortir da la societad, las cundiziuns per l’execuziun da quest dretg e l’indemnisaziun correspundenta;
+- 16. l’organisaziun e las incumbensas dal post da revisiun, sche questas disposiziuns surpassan en quest connex las prescripziuns legalas;
+- 17. l’introducziun d’in dretg statutar da sortir da la societad, las cundiziuns per l’execuziun da quest dretg e l’indemnisaziun correspundenta;
 - 18. ils motivs spezials d’excluder associads da la societad;
 - 19. ils auters motivs da dissoluziun che quels che vegnan previs da la lescha.
 
@@ -11101,8 +11078,7 @@ Ils statuts ston cuntegnair disposiziuns davart:
 <sup>2</sup> En quest act da constituziun suttascrivan ils fundaturs las quotas da basa e constateschan:
 
 - 1. che tut las quotas da basa èn suttascrittas en moda valaivla;
-- 2. ch’ils apports correspundan a l’entir import d’emissiun;
-- 3. che las pretensiuns da la lescha e dals statuts per pajar apports èn ademplidas;
+- 2. ch’ils apports correspundan a l’entir import d’emissiun; 3. che las pretensiuns da la lescha e dals statuts per pajar apports èn ademplidas;
 - 4. ch’els acceptan l’obligaziun statutara da far pajaments supplementars u da furnir prestaziuns accessoricas.
 
 ##### II. Suttascripziun da las quotas da basa
@@ -11221,7 +11197,7 @@ Mintga conclus da la radunanza dals associads davart ina midada dals statuts sto
 
 <sup>4</sup> Dal rest vegnan applitgadas correspundentamain las prescripziuns davart la reducziun dal chapital d’aczias.
 
-#### N. Acquist da quotas da basa proprias
+#### N. Acquist da quotas da
 
 ##### Art. 783 <a id="art-783"></a>
 
@@ -11266,8 +11242,7 @@ Mintga conclus da la radunanza dals associads davart ina midada dals statuts sto
 <sup>2</sup> Ils statuts pon divergiar da questa regulaziun:
 
 - 1. renunziond a la necessitad d’approvar la cessiun;
-- 2. fixond ils motivs che giustifitgeschan da refusar l’approvaziun;
-- 3. prevesend che l’approvaziun po vegnir refusada, sche la societad offra a l’alienader da surpigliar las quotas da basa a la valur reala;
+- 2. fixond ils motivs che giustifitgeschan da refusar l’approvaziun; 3. prevesend che l’approvaziun po vegnir refusada, sche la societad offra a l’alienader da surpigliar las quotas da basa a la valur reala;
 - 4. excludend la cessiun;
 - 5. prevesend che l’approvaziun po vegnir refusada, sch’i vegn dubità che las obligaziuns statutaras da far pajaments supplementars u da furnir prestaziuns accessoricas vegnian ademplidas e sch’i na vegn betg prestada ina segirezza che la societad pretenda.
 
@@ -11458,9 +11433,7 @@ L’introducziun posteriura u l’extensiun da las obligaziuns statutaras da far
 
 #### E. Dividendas, tschains, tantiemas
 
-##### I. Dividendas
-
-###### Art. 798 <a id="art-798"></a>
+##### Art. 798 <a id="art-798"></a>
 
 <sup>1</sup> Las dividendas dastgan mo vegnir pajadas cun il gudogn che resulta da la bilantscha e cun reservas ch’èn vegnidas constituidas per quest intent.
 
@@ -11546,23 +11519,41 @@ Per las reservas èn applitgablas correspundentamain las prescripziuns dal dretg
 
 <sup>2</sup> La radunanza dals associads ha las suandantas cumpetenzas intransferiblas:
 
-- 1. modifitgar ils statuts;
-- 2. nominar e revocar ils mainagestiun;
-- 3. nominar e revocar ils commembers dal post da revisiun ed il revisur da quints dal concern;
-- 4.[^art_804-1] approvar il rapport da situaziun ed il quint dal concern;
-- 5. approvar il quint annual sco er decider davart il diever dal gudogn che resulta da la bilantscha, en spezial fixar la dividenda e la tantiema;
-- 6. fixar l’indemnisaziun dals mainagestiun;
-- 7. distgargiar ils mainagestiun; 8. approvar la cessiun da las quotas da basa respectivamain renconuscher ils associads cun dretg da votar;
-- 9. approvar l’installaziun d’in dretg da pegn sin las quotas da basa, sch’ils statuts prevesan quai;
-- 10. decider davart l’execuziun dals dretgs statutars da preferenza, da precumpra e da cumpra;
-- 11. autorisar ils mainagestiun d’acquistar atgnas quotas da basa tras la societad u d’approvar in tal acquist;
-- 12. reglar pli detagliadamain las obligaziuns da furnir prestaziuns accessoricas en in reglament, sch’ils statuts renvieschan ad in reglament;
-- 13. approvar activitads dals mainagestiun e dals associads che cuntrafan a l’obligaziun da fidaivladad u al scumond da concurrenza, sch’ils statuts desistan da la necessitad che tut ils associads ston approvar talas activitads;
-- 14. decider davart la dumonda, sch’i duai vegnir pretendì da la dretgira d’excluder in associà per motivs impurtants;
-- 15. excluder in associà per motivs ch’èn previs en ils statuts;
-- 16. dissolver la societad;
-- 17. approvar las fatschentas dals mainagestiun, las qualas ston vegnir approvadas da la radunanza dals associads tenor ils statuts;
-- 18. decider davart ils objects che la lescha u ch’ils statuts resalvan per la radunanza dals associads u ch’ils mainagestiun suttamettan ad ella.
+<sup>1.</sup> modifitgar ils statuts;
+
+<sup>2.</sup> nominar e revocar ils mainagestiun;
+
+<sup>3.</sup> nominar e revocar ils commembers dal post da revisiun ed il revisur da quints dal concern;
+
+4.[^art_804-1] approvar il rapport da situaziun ed il quint dal concern;
+
+<sup>5.</sup> approvar il quint annual sco er decider davart il diever dal gudogn che resulta da la bilantscha, en spezial fixar la dividenda e la tantiema;
+
+<sup>6.</sup> fixar l’indemnisaziun dals mainagestiun;
+
+<sup>7.</sup> distgargiar ils mainagestiun;
+
+<sup>8.</sup> approvar la cessiun da las quotas da basa respectivamain renconuscher ils associads cun dretg da votar;
+
+<sup>9.</sup> approvar l’installaziun d’in dretg da pegn sin las quotas da basa, sch’ils statuts prevesan quai;
+
+<sup>10.</sup> decider davart l’execuziun dals dretgs statutars da preferenza, da precumpra e da cumpra;
+
+<sup>11.</sup> autorisar ils mainagestiun d’acquistar atgnas quotas da basa tras la societad u d’approvar in tal acquist;
+
+<sup>12.</sup> reglar pli detagliadamain las obligaziuns da furnir prestaziuns accessoricas en in reglament, sch’ils statuts renvieschan ad in reglament;
+
+<sup>13.</sup> approvar activitads dals mainagestiun e dals associads che cuntrafan a l’obligaziun da fidaivladad u al scumond da concurrenza, sch’ils statuts desistan da la necessitad che tut ils associads ston approvar talas activitads;
+
+<sup>14.</sup> decider davart la dumonda, sch’i duai vegnir pretendì da la dretgira d’excluder in associà per motivs impurtants;
+
+<sup>15.</sup> excluder in associà per motivs ch’èn previs en ils statuts;
+
+<sup>16.</sup> dissolver la societad;
+
+<sup>17.</sup> approvar las fatschentas dals mainagestiun, las qualas ston vegnir approvadas da la radunanza dals associads tenor ils statuts;
+
+<sup>18.</sup> decider davart ils objects che la lescha u ch’ils statuts resalvan per la radunanza dals associads u ch’ils mainagestiun suttamettan ad ella.
 
 <sup>3</sup> La radunanza dals associads nominescha ils directurs, ils procurists sco er ils mandataris. Ils statuts pon conceder questa cumpetenza er als mainagestiun.
 
@@ -11696,7 +11687,8 @@ Per contestar ils conclus da la radunanza dals associads èn applitgablas corres
 
 <sup>2</sup> Cun resalva da las disposiziuns che suondan qua sutvart, han ils mainagestiun las suandantas incumbensas intransferiblas e nunprivablas:
 
-- 1. exequir la direcziun superiura da la societad e dar las directivas ch’èn necessarias; 2. determinar l’organisaziun en il rom da la lescha e dals statuts;
+- 1. exequir la direcziun superiura da la societad e dar las directivas ch’èn necessarias;
+- 2. determinar l’organisaziun en il rom da la lescha e dals statuts;
 - 3. concepir la contabilitad e la controlla da finanzas sco er la planisaziun da finanzas, premess che quella saja necessaria per manar la societad;
 - 4. survegliar las persunas ch’èn incaricadas cun parts da la gestiun, en spezial en vista a l’observaziun da las leschas, dals statuts, dals reglaments e da las directivas;
 - 5. elavurar il rapport da gestiun (il quint annual, il rapport annual ed eventualmain il quint dal concern);
@@ -11794,7 +11786,7 @@ La societad stat buna per il donn che resulta tras acts illegals ch’ina persun
 
 En cas da mancanzas en l’organisaziun da la societad èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
 
-#### E. Perdita da chapital e surdebitaziun
+#### E. Perdita da chapital e
 
 ##### Art. 820 <a id="art-820"></a>
 
@@ -12432,8 +12424,8 @@ Disposiziuns dals statuts che restrenschan la responsabladad ad in tschert temp 
 <sup>2</sup> Ella ha las suandantas cumpetenzas intransmissiblas:
 
 - 1. fixar e midar ils statuts;
-- 2.[^art_879-1] eleger l’administraziun ed il post da revisiun;
-- 3.[^art_879-2] approvar il rapport da situaziun ed il quint dal concern;
+- 2.[^art_879-1]  eleger l’administraziun ed il post da revisiun;
+- 3.[^art_879-2]  approvar il rapport da situaziun ed il quint dal concern;
 - 4. distgargiar l’administraziun;
 - 5. decider davart fatschentas ch’èn resalvadas a la radunanza generala tras la lescha u tras ils statuts.
 
@@ -12506,7 +12498,7 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 <sup>1</sup> En cas da conclus davart la distgargia da l’administraziun n’han las persunas ch’èn sa participadas en ina moda u l’autra a la gestiun nagin dretg da votar.
 
-<sup>2</sup> … [^art_887-1]
+<sup>2</sup> …[^art_887-1]
 
 [^art_887-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
@@ -12726,7 +12718,7 @@ Las persunas ch’èn autorisadas da represchentar l’associaziun ston vegnir a
 
 [^art_906-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
-##### II. Controlla dal register
+##### II. Controlla dal register d’associads
 
 ###### Art. 907[^art_907-1] <a id="art-907"></a>
 
@@ -12780,8 +12772,6 @@ Sche la dissoluziun da l’associaziun na vegn betg fatga tras concurs, ha l’a
 <sup>4</sup> Sch’ils statuts na cuntegnan naginas prescripziuns davart la repartiziun tranter ils associads, sto il surpli da la liquidaziun vegnir duvrà per intents da l’associaziun u per promover finamiras d’utilitad publica.
 
 <sup>5</sup> La decisiun en questa chaussa cumpeta a la radunanza generala, nun ch’ils statuts disponian insatge auter.
-
-#### D. …
 
 ##### Art. 914[^art_914-1] <a id="art-914"></a>
 
@@ -12890,17 +12880,13 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 [^art_926-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 [^art_926-2]: Versiun da l'emprima frasa tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
-### Quarta partiziun:[^quarta_partiziun_557_il_register_da_comm-1] Il register da commerzi, las firmas
+### Quarta partiziun:[^quarta_partiziun_554_il_register_da_comm-1] Il register da commerzi, las firmas
 
-[^quarta_partiziun_557_il_register_da_comm-1]: Versiun tenor la LF dals 18 da december 1936, en vigur dapi il 1. da fanadur 1937 (CULF 53 185; Fegl uffizial federal 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO 
+[^quarta_partiziun_554_il_register_da_comm-1]: Versiun tenor la LF dals 18 da december 1936, en vigur dapi il 1. da fanadur 1937 (CULF 53 185; Fegl uffizial federal 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO. 
 
 ### commerzialas e la contabilitad commerziala Trentavel titel: Il register da commerzi 
 
-#### A. Intent ed organisaziun
-
-##### I. En general
-
-###### Art. 927 <a id="art-927"></a>
+#### Art. 927 <a id="art-927"></a>
 
 <sup>1</sup> En mintga chantun sto vegnir manà in register da commerzi.
 
@@ -12908,9 +12894,9 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 <sup>3</sup> Ils chantuns han da designar ils uffizis ch’èn incumbensads da manar il register da commerzi sco er in’autoritad chantunala da surveglianza.
 
-##### II. Responsabladad
+#### II. Responsabladad
 
-###### Art. 928 <a id="art-928"></a>
+##### Art. 928 <a id="art-928"></a>
 
 <sup>1</sup> Ils administraturs dal register da commerzi e las autoritads da surveglianza, a las qualas els èn suttamess directamain, èn persunalmain responsabels per tut ils donns che vegnan chaschunads tras lur sbagls u tras ils sbagls dals emploiads ch’els han nominà sezs.
 
@@ -12920,9 +12906,9 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 [^art_928-1]: Abolì tras la cifra 10 da l’agiunta tar la LF dals 19 da december 2008 (Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schaner 2013 (CULF 2011 725; Fegl uffizial federal 2006 7001). 
 
-##### III. Ordinaziun
+#### III. Ordinaziun
 
-###### 1. En general[^1_en_general-2]
+##### 1. En general[^1_en_general-2]
 
 [^1_en_general-2]: Versiun tenor la cifra 2 da l'agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CULF 2004 5085; Fegl uffizial federal 
 
@@ -12934,7 +12920,7 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 [^art_929-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
-###### 2. En cas da la gestiun dal register da commerzi cun agid da l’informatica
+##### 2. En cas da la gestiun dal register da commerzi cun agid da l’informatica
 
 ###### Art. 929a[^art_929a-1] <a id="art-929a"></a>
 
@@ -12944,15 +12930,15 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 [^art_929a-1]: Integrà tras la cifra 2 da l'agiunta tar la LF dals 19 da december 2003 davart la signatura electronica, en vigur dapi il 1. da schaner 2005 (CULF 2004 5085; Fegl uffizial federal 
 
-##### IV. Publicitad
+#### IV. Publicitad
 
-###### Art. 930 <a id="art-930"></a>
+##### Art. 930 <a id="art-930"></a>
 
 Il register da commerzi è public; il medem vala er per las annunzias e per ils mussaments.
 
-##### V. Fegl uffizial da commerzi
+#### V. Fegl uffizial da commerzi
 
-###### Art. 931 <a id="art-931"></a>
+##### Art. 931 <a id="art-931"></a>
 
 <sup>1</sup> Las inscripziuns en il register da commerzi vegnan fatgas enconuschentas entiramain e senza retard tras il Fegl uffizial svizzer da commerzi, uschenavant che la lescha u ch’ina ordinaziun na prescriva betg mo ina publicaziun parziala u en extracts.
 
@@ -13034,7 +13020,7 @@ Il Cussegl federal relascha las prescripziuns detagliadas davart l’obligaziun 
 
 <sup>3</sup> Il Cussegl federal relascha las prescripziuns executivas. El po prevair ch’il numer d’identificaziun sto vegnir inditgà – ultra da la firma – sin las brevs, sin ils formulars d’empustaziun e sin ils quints.
 
-[^art_936a-1]: Integrà tras la cifra 2 da l’agiunta tar la Lescha da fusiun dals 3 october 2003 (CULF 2004 2617; Fegl uffizial federal 2000 4337). Versiun tenor la cifra 1 da la LF dals 18 fanadur 2010 davart il numer d’identificaziun da las fatschentas, en vigur dapi il 1. da schaner 2011 (CULF 2010 4989; Fegl uffizial federal 2009 7855).  
+[^art_936a-1]: Integrà tras la cifra 2 da l’agiunta tar la Lescha da fusiun dals 3 october 2003 (CULF 2004 2617; Fegl uffizial federal 2000 4337). Versiun tenor la cifra 1 da la LF dals 18 fanadur 2010 davart il numer d’identificaziun da las fatschentas, en vigur dapi il 1. da schaner 2011 (CULF 2010 4989; Fegl uffizial federal 2009 7855). 
 [^art_936a-2]: CS 431.03 
 
 ##### V. Midadas [^v_midadas-1]
@@ -13161,11 +13147,11 @@ Tgi ch’è obligà d’annunziar ina inscripziun en il register da commerzi e t
 
 <sup>1</sup> Tgi che maina ina fatschenta sco possessur sulet, sto furmar il cuntegn essenzial da sia firma or dal num da famiglia cun u senza il prenum.
 
-<sup>2</sup> …[^art_945-1]
+<sup>2</sup> Sche la firma cuntegna ulteriurs nums da famiglia, stoi resortir, tgenin ch’è il num da famiglia dal possessur.[^art_945-1]
 
 <sup>3</sup> I n’è betg permess d’agiuntar a la firma insatge che fa presumar l’existenza d’ina societad.
 
-[^art_945-1]: Abolì per il 1. da fanadur 1992 tras la cifra I da la LF dals 4 d’october 1991 (CULF 1992 733; Fegl uffizial federal 1983 II 745). 
+[^art_945-1]: Versiun tenor la cifra I da la LF dals 25 da settember 2015 (Dretg da firmas), en vigur dapi il 1. da fanadur 2016 (CULF 2016 1507; Fegl uffizial federal 2014 9305) 
 
 ##### 2. Exclusivitad da la firma inscritta
 
@@ -13180,51 +13166,33 @@ Tgi ch’è obligà d’annunziar ina inscripziun en il register da commerzi e t
 [^art_946-1]: Ussa: firma
 [^art_946-2]: Ussa: firma
 
-#### III. Firmas da societads
+###### Art. 947 e 948[^art_947-1] <a id="art-947"></a> <a id="art-948"></a>
 
-##### 1. Societad collectiva, societad commanditara e societad acziunara commanditara
-
-###### a. Furmaziun da la firma
-
-###### Art. 947 <a id="art-947"></a>
-
-<sup>1</sup> La firma d’ina societad collectiva sto, nun che tut ils associads vegnian menziunads, cuntegnair il num da famiglia d’almain in dals associads cun in’agiunta che inditgescha l’existenza d’ina societad.
-
-<sup>2</sup> La societad collectiva po mantegnair sia firma senza far midadas en cas ch’i vegnian admess novs associads.
-
-<sup>3</sup> La firma d’ina societad commanditara u d’ina societad acziunara commanditara sto cuntegnair almain il num da famiglia d’in associà cun responsabladad illimitada e cun in’agiunta che inditgescha l’existenza d’ina societad.
-
-<sup>4</sup> Ils nums d’autras persunas che quels dals associads cun responsabladad illimitada na dastgan betg esser cuntegnids en la firma d’ina societad collectiva, d’ina societad commanditara u d’ina societad acziunara commanditara.
-
-###### b. Midada da la firma
-
-###### Art. 948 <a id="art-948"></a>
-
-<sup>1</sup> Sch’ina persuna, da la quala il num è cuntegnì en la firma d’ina societad collectiva, d’ina societad commanditara u d’ina societad acziunara commanditara extrescha da la societad, na dastga ses num betg pli vegnir mantegnì en la firma da la societad, e quai er betg cun il consentiment da questa persuna u da ses ertavels.
-
-<sup>2</sup> Excepziuns pon vegnir permessas, sche l’existenza d’ina societad vegn exprimida tras ina relaziun da parentella, uschè ditg ch’igl exista almain tranter dus dals associads cun responsabladad illimitada anc ina parentella u quinanza e ch’in dad els porta il num da famiglia che fa part da la firma.
+[^art_947-1]: Abolì tras la cifra I da la LF dals 25 da settember 2015 (Dretg da firmas), en vigur dapi il 1. da fanadur 2016 (CULF 2016 1507; Fegl uffizial federal 2014 9305). Vesair dentant la disposiziun transitorica da questa midada a la fin dal text. 
 
 ###### Art. 949[^art_949-1] <a id="art-949"></a>
 
 [^art_949-1]: Abolì tras la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
-##### 2. Societad anonima, societad cun responsabladad limitada ed associaziun
+#### III. Firmas societaras
+
+##### 1. Furmaziun da la firma
 
 ###### Art. 950[^art_950-1] <a id="art-950"></a>
 
-Societads anonimas, societads cun responsabladad limitada ed associaziuns pon eleger libramain lur firma, cun la cundiziun ch’ellas observian ils princips generals davart la furmaziun d’ina firma. En la firma sto vegnir inditgada la furma giuridica da la firma.
+<sup>1</sup> Societads commerzialas ed associaziuns pon eleger libramain lur firma, cun la cundiziun ch’ellas observian ils princips generals davart la furmaziun d’ina firma. En la firma sto vegnir inditgada la furma giuridica.
 
-[^art_950-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+<sup>2</sup> Il Cussegl federal fixescha, tge scursanidas ch’èn admissiblas per las furmas giuridicas.
 
-##### 3. Exclusivitad da la firma inscritta
+[^art_950-1]: Versiun tenor la cifra I da la LF dals 25 da settember 2015 (Dretg da firmas), en vigur dapi il 1. da fanadur 2016 (CULF 2016 1507; Fegl uffizial federal 2014 9305). 
+
+##### 2. Exclusivitad da la firma inscritta
 
 ###### Art. 951[^art_951-1] <a id="art-951"></a>
 
-<sup>1</sup> Las prescripziuns davart l’exclusivitad da la firma inscritta d’inter-presas singulas valan er per la firma da la societad collectiva, da la societad commanditara e da la societad acziunara commanditara.
+La firma d’ina societad commerziala u d’ina associaziun sto sa distinguer cleramain da tut las firmas da societads commerzialas u d’associaziuns ch’èn gia inscrittas en Svizra.
 
-<sup>2</sup> Las firmas da las societads anonimas, da las societads cun responsabladad limitada e da las associaziuns ston sa distinguer cleramain da tut las firmas da societads che han ina da questas furmas giuridicas e ch’èn gia inscrittas en Svizra.
-
-[^art_951-1]: Versiun tenor la cifra I 3 da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^art_951-1]: Versiun tenor la cifra I da la LF dals 25 da settember 2015 (Dretg da firmas), en vigur dapi il 1. da fanadur 2016 (CULF 2016 1507; Fegl uffizial federal 2014 9305). Vesair dentant la disposiziun transitorica da questa midada a la fin dal text. 
 
 #### IV. Filialas
 
@@ -13234,13 +13202,11 @@ Societads anonimas, societads cun responsabladad limitada ed associaziuns pon el
 
 <sup>2</sup> La firma da la filiala d’ina interpresa cun sedia a l’exteriur sto ultra da quai cuntegnair il lieu da la sedia principala, il lieu da la sedia da la filiala e la designaziun expressiva sco filiala.
 
-#### V. Surpigliada d’ina fatschenta
+#### V. …
 
-##### Art. 953 <a id="art-953"></a>
+##### Art. 953[^art_953-1] <a id="art-953"></a>
 
-<sup>1</sup> Tgi che surpiglia ina fatschenta existenta, è lià vi da las prescripziuns ch’èn vegnidas fixadas per furmar e per manar ina firma.
-
-<sup>2</sup> Cun il consentiment expressiv u taciturn dals anteriurs possessurs u da lur ertavels dastga il surpigliader dentant manar vinavant la firma vertenta, uschenavant ch’ina agiunta exprima la relaziun da successiun ed il nov possessur.
+[^art_953-1]: Abolì tras la cifra I da la LF dals 25 da settember 2015 (Dretg da firmas), en vigur dapi il 1. da fanadur 2016 (CULF 2016 1507; Fegl uffizial federal 2014 9305). 
 
 #### VI. Midada dal num
 
@@ -13276,9 +13242,9 @@ L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils
 
 <sup>2</sup> Tgi che vegn pregiuditgà tras l’utilisaziun nunautorisada d’ina firma, po dumandar dal derschader da metter ina fin a quest abus; en cas da culpa po el purtar plant per pretender ina indemnisaziun.
 
-## Trentadusavel titel:[^trentadusavel_titel_587-1]
+## Trentadusavel titel:[^trentadusavel_titel_586-1]
 
-[^trentadusavel_titel_587-1]: Versiun tenor la cifra I 2 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). Vesair er las disposiziuns transitoricas da questa midada a la fin dal text 
+[^trentadusavel_titel_586-1]: Versiun tenor la cifra I 2 da la LF dals 23 da december 2011 (Dretg da rendaquint), en vigur dapi il 1. da schaner 2013 (CULF 2012 6679; Fegl uffizial federal 2008 1589). Vesair er las disposiziuns transitoricas da questa midada a la fin dal text. 
 
 ### Contabilitad commerziala e rendaquint Emprim chapitel: Disposiziuns generalas 
 
@@ -13345,7 +13311,7 @@ L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils
 
 <sup>3</sup> Divergenzas da la supposiziun da la cuntinuaziun da l’interpresa ston vegnir remartgadas en l’agiunta; i sto vegnir preschentà, tge influenza ch’ellas han sin la situaziun economica da l’interpresa.
 
-###### 2. Cunfinaziun temporala e materiala
+###### 2. Cunfinaziun temporala e
 
 ###### Art. 958b <a id="art-958b"></a>
 
@@ -13439,7 +13405,8 @@ L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils
 - c. autras pretensiuns a curta vista,
 - d. provisiuns e servetschs betg facturads,
 - e. cudeschaziuns transitoricas activas;
-- 2. facultad d’investiziun: a. investiziuns finanzialas, b. participaziuns,
+- 2. facultad d’investiziun: a. investiziuns finanzialas,
+- b. participaziuns,
 - c. investiziuns materialas,
 - d. investiziuns immaterialas,
 - e. chapital da basa, chapital da la societad u chapital da la fundaziun betg pajà.
@@ -13463,7 +13430,7 @@ L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils
 
 <sup>4</sup> Pretensiuns e debits envers persunas participadas directamain u indirectamain, envers organs ed envers interpresas, vi da las qualas l’interpresa è participada directamain u indirectamain, ston mintgamai vegnir preschentads separadamain en la bilantscha u en l’agiunta.
 
-#### B. Quint economic; structura
+#### B. Quint economic; structura minimala
 
 ##### Art. 959b <a id="art-959b"></a>
 
@@ -13738,8 +13705,7 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 <sup>1</sup> Il quint dal concern da las suandantas interpresas sto vegnir fatg tenor in standard da rendaquint renconuschì:
 
 - 1. societads, sche lur titels da participaziun èn quotads ad ina bursa e sche la bursa pretenda quai;
-- 2. associaziuns cun almain 2000 commembers;
-- 3. fundaziuns ch’èn obligadas tras lescha da laschar far ina revisiun ordinaria.
+- 2. associaziuns cun almain 2000 commembers; 3. fundaziuns ch’èn obligadas tras lescha da laschar far ina revisiun ordinaria.
 
 <sup>2</sup> L’artitgel 962a alineas 1–3 e 5 è applitgabel confurm al senn.
 
@@ -13747,16 +13713,17 @@ Il quint da la circulaziun dals daners preschenta mintgamai separadamain la mida
 
 <sup>4</sup> In quint dal concern sto tuttina vegnir fatg tenor in standard da rendaquint renconuschì, sche:
 
-- 1. quai vegn pretendì dad associads che represchentan almain 20 pertschient dal chapital da basa, da 10 pertschient dals commembers da l’associaziun u da 20 pertschient dals commembers da l’uniun; 2. quai vegn pretendì d’in associà u d’in commember da l’uniun ch’è suttamess ad ina responsabladad persunala u ad in’obligaziun da far pajaments supplementars; u
+- 1. quai vegn pretendì dad associads che represchentan almain 20 pertschient dal chapital da basa, da 10 pertschient dals commembers da l’associaziun u da 20 pertschient dals commembers da l’uniun;
+- 2. quai vegn pretendì d’in associà u d’in commember da l’uniun ch’è suttamess ad ina responsabladad persunala u ad in’obligaziun da far pajaments supplementars; u
 - 3. quai vegn pretendì da l’autoritad da surveglianza da la fundaziun.
 
 ##### Art. 964[^art_964-1] <a id="art-964"></a>
 
 [^art_964-1]: Abolì tras la cifra I da la LF dals 22 da december 1999, en vigur dapi il 1. da zercladur 2002 (CULF 2002 949; Fegl uffizial federal 1999 5149). 
 
-### Tschintgavla partiziun:[^tschintgavla_partiziun_590_las_vaglias-1] Las vaglias
+### Tschintgavla partiziun:[^tschintgavla_partiziun_589_las_vaglias-1] Las vaglias
 
-[^tschintgavla_partiziun_590_las_vaglias-1]: Versiun tenor la LF dals 18 da december 1936, en vigur dapi il 1. da fanadur 1937 (CULF 53 185; Fegl uffizial federal 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO 
+[^tschintgavla_partiziun_589_las_vaglias-1]: Versiun tenor la LF dals 18 da december 1936, en vigur dapi il 1. da fanadur 1937 (CULF 53 185; Fegl uffizial federal 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII a la fin dal DO. 
 
 ## Trentatraisavel titel: Ils titels nominals, ils titels al possessur ed ils titels a l’ordra Emprim chapitel: Disposiziuns generalas 
 
@@ -13846,7 +13813,7 @@ Resalvadas restan las prescripziuns spezialas davart las vaglias, sco en spezial
 
 <sup>3</sup> Il depositur ha en mintga mument il dretg da survegnir sia cumpart da vaglias or dal deposit collectiv, independentamain da l’agir u dal consentiment d’auters depositurs.
 
-[^art_973a-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
+[^art_973a-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal  
 
 #### II. Certificat global
 
@@ -13856,7 +13823,7 @@ Resalvadas restan las prescripziuns spezialas davart las vaglias, sco en spezial
 
 <sup>2</sup> Il certificat global è ina vaglia dal medem tip ch’ils singuls dretgs ch’el represchenta. Ils depositurs ch’èn participads al certificat global possedan mintgamai ina cumpart en relaziun a lur participaziun. Per il status ed ils dretgs dals possessurs dal certificat global vala analogamain l’artitgel 973a.
 
-[^art_973b-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
+[^art_973b-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal  
 
 #### III. Dretgs da vaglias
 
@@ -13870,7 +13837,7 @@ Resalvadas restan las prescripziuns spezialas davart las vaglias, sco en spezial
 
 <sup>4</sup> Per la transmissiun da dretgs da vaglias dovri ina decleraziun da cessiun en scrit. Lur impegnaziun sa drizza tenor las prescripziuns dal dretg da pegn sin pretensiuns.
 
-[^art_973c-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal 2006 9315). 
+[^art_973c-1]: Integrà tras la cifra 3 da l’agiunta tar la Lescha da vaglias contabilisadas dals 3 d’october 2008, en vigur dapi il 1. da schaner 2010 (CULF 2009 3577; Fegl uffizial federal  
 
 ### Segund chapitel: Ils titels nominals
 
@@ -14065,7 +14032,7 @@ La cambiala tratga cuntegna:
 
 #### 4. Lieus da
 
-##### pajament.
+##### pajament. Midada dal domicil
 
 ###### Art. 994 <a id="art-994"></a>
 
@@ -14155,7 +14122,8 @@ Sch’ina cambiala, ch’è stada incumpletta il mument da l’emissiun, è vegn
 
 <sup>2</sup> Sch’i sa tracta d’in indossament en blanco, po il possessur:
 
-- 1. emplenir or l’indossament sin ses num u sin il num d’in auter; 2. indossar la cambiala cun in indossament en blanco u l’indossar vinavant ad ina persuna determinada;
+- 1. emplenir or l’indossament sin ses num u sin il num d’in auter;
+- 2. indossar la cambiala cun in indossament en blanco u l’indossar vinavant ad ina persuna determinada;
 - 3. dar vinavant la cambiala ad ina terza persuna senza emplenir or l’indossament en blanco e senza l’indossar.
 
 ##### b. Funcziun da garanzia
@@ -14431,8 +14399,7 @@ Sche la cambiala na vegn betg preschentada per il pajament entaifer il termin fi
 <sup>2</sup> Il medem dretg ha il possessur gia avant la scadenza:
 
 - 1. sche l’acceptaziun è vegnida refusada per part u dal tuttafatg;
-- 2. sch’igl è vegnì declerà il concurs sin la facultad dal trassà, ch’el haja acceptà u refusà la cambiala, u sch’il trassà ha er mo suspendì ses pajaments u sch’ina execuziun sfurzada cunter sia facultad è vegnida fatga senza success;
-- 3. sch’igl è vegnì declerà il concurs sin la facultad da l’emittent d’ina cambiala che n’è betg acceptabla.
+- 2. sch’igl è vegnì declerà il concurs sin la facultad dal trassà, ch’el haja acceptà u refusà la cambiala, u sch’il trassà ha er mo suspendì ses pajaments u sch’ina execuziun sfurzada cunter sia facultad è vegnida fatga senza success; 3. sch’igl è vegnì declerà il concurs sin la facultad da l’emittent d’ina cambiala che n’è betg acceptabla.
 
 [^art_1033-1]: En il text franzos e talian consista quest artitgel d'in unic alinea. 
 
@@ -14506,8 +14473,7 @@ Sch’ina prestaziun che deriva da la cambiala sto vegnir pretendida da plirs ob
 <sup>2</sup> Sin questa copia ston vegnir inditgads:
 
 - 1. l’import da la cambiala;
-- 2. la scadenza;
-- 3. il lieu e la data da l’emissiun da la cambiala;
+- 2. la scadenza; 3. il lieu e la data da l’emissiun da la cambiala;
 - 4. l’emittent da la cambiala, il trassà sco er il num da la persuna u da la firma, a la quala u a l’ordra da la quala il pajament sto vegnir fatg;
 - 5. il num da la persuna u da la firma che ha da far il pajament, sch’ella n’è betg identica cun il trassà;
 - 6. ils pajaders en cas d’urgenza ed ils acceptaders per intervenziun.
@@ -14567,8 +14533,7 @@ Sche la protesta è vegnida suttascritta d’in funcziunari da documentaziun u d
 <sup>1</sup> Il possessur po pretender sin via dal regress:
 
 - 1. la summa da la cambiala betg acceptada u betg pajada, inclusiv ils tschains ch’èn eventualmain vegnids fixads;
-- 2. ils tschains per ina tariffa da 6 pertschient dapi il di da scadenza;
-- 3. ils custs da la protesta e da las infurmaziuns sco er las autras expensas;
+- 2. ils tschains per ina tariffa da 6 pertschient dapi il di da scadenza; 3. ils custs da la protesta e da las infurmaziuns sco er las autras expensas;
 - 4. ina provisiun da maximalmain 1/3 pertschient.
 
 <sup>2</sup> Sch’i vegn prendì regress avant la scadenza, vegnan ils tschains deducids da la summa da la cambiala. Quests tschains vegnan calculads sin basa da la tariffa da discont publitgada uffizialmain (tariffa da la banca naziunala svizra) che vala il di dal regress al domicil dal possessur.
@@ -14579,7 +14544,8 @@ Sche la protesta è vegnida suttascritta d’in funcziunari da documentaziun u d
 
 Tgi che ha pajà la cambiala, po pretender da quels che han suttascrit la cambiala avant el:
 
-- 1. l’import entir ch’el ha pajà; 2. ils tschains da quest import per la tariffa da 6 pertschient dapi il di dal pajament;
+- 1. l’import entir ch’el ha pajà;
+- 2. ils tschains da quest import per la tariffa da 6 pertschient dapi il di dal pajament;
 - 3. sias expensas;
 - 4. ina provisiun da maximalmain 2 permilli.
 
@@ -14615,7 +14581,9 @@ En cas d’in regress suenter in’acceptaziun parziala po quel che ha pajà la 
 
 <sup>1</sup> Tralaschond ils termins
 
-per preschentar ina cambiala ch’è vegnida emessa a vista u a vista per in tschert temp, per far protesta pervia da mancanza d’acceptaziun u pervia da mancanza da pajament,
+per preschentar ina cambiala ch’è vegnida emessa a vista u a vista per in tschert temp,
+
+per far protesta pervia da mancanza d’acceptaziun u pervia da mancanza da pajament,
 
 per preschentar ina cambiala per il pajament en cas da la remartga «senza spesas»
 
@@ -15092,7 +15060,8 @@ Il schec cuntegna:
 - 2. il cumond da pajar senza cundiziuns ina summa determinada;
 - 3. il num da quel che duai pajar (trassà);
 - 4. l’indicaziun dal lieu da pajament;
-- 5. l’indicaziun dal di e dal lieu da l’emissiun; 6. la suttascripziun da l’emittent.
+- 5. l’indicaziun dal di e dal lieu da l’emissiun;
+- 6. la suttascripziun da l’emittent.
 
 #### 2. Mancanza da parts dal cuntegn
 
@@ -15417,7 +15386,7 @@ Schecs che n’èn betg emess sin il possessur e ch’èn pajabels en in au-ter 
 
 ##### Art. 1135 <a id="art-1135"></a>
 
-Cun la noziun «banchier» en quest chapitel èn manegiadas las firmas che suttastattan a la Lescha davart las bancas dals 8 da november 1934[^art_1135-1].
+Cun la noziun «banchier» en quest chapitel èn manegiadas las firmas che suttastattan a la Lescha dals 8 da november 1934[^art_1135-1] davart las bancas.
 
 [^art_1135-1]: CS 952.0 
 
@@ -15429,7 +15398,7 @@ Cun la noziun «banchier» en quest chapitel èn manegiadas las firmas che sutta
 
 <sup>1</sup> La preschentaziun e la protesta d’in schec pon mo vegnir fatgas in lavurdi.
 
-<sup>2</sup> Sche l’ultim di d’in termin, entaifer il qual in dals acts en connex cun il schec sto vegnir exequì – en spezial la preschentaziun, la protesta u ina constataziun equivalenta –, croda sin ina dumengia u sin in auter firà uffizial[^art_1136-1], vegn il termin prolungà fin al proxim lavurdi.Firads che han lieu en il decurs d’in termin vegnan dumbrads tar la calculaziun dal termin.
+<sup>2</sup> Sche l’ultim di d’in termin, entaifer il qual in dals acts en connex cun il schec sto vegnir exequì – en spezial la preschentaziun, la protesta u ina constataziun equivalenta –, croda sin ina dumengia u sin in auter firà uffizial[^art_1136-1], vegn il termin prolungà fin al proxim lavurdi. Firads che han lieu en il decurs d’in termin vegnan dumbrads tar la calculaziun dal termin.
 
 [^art_1136-1]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (Art. 1 da la LF dals 21 da zercladur 1963 davart il curs dals termins las sondas; CS 173.110.3). 
 
@@ -15645,9 +15614,9 @@ Ils titels da martganzia che vegnan emess d’in possessur d’in magasin u d’
 
 <sup>3</sup> Sche obligaziuns èn vegnidas emessas senza preschentar in prospect confurm a las prescripziuns precedentas u sche quest prospect cuntegna indicaziuns betg correctas u indicaziuns che na correspundan betg a las pretensiuns legalas, ston las persunas che han agì sapientivamain u per greva negligientscha star bunas solidaricamain per il donn.
 
-### Segund chapitel:[^segund_chapitel_607_la_cuminanza_dals_cr-1] La cuminanza dals crediturs en cas
+### Segund chapitel:[^segund_chapitel_606_la_cuminanza_dals_cr-1] La cuminanza dals crediturs en cas
 
-[^segund_chapitel_607_la_cuminanza_dals_cr-1]: Versiun tenor la cifra I da la LF dal 1. d'avrigl 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 791 801; Fegl uffizial federal 1947 III 869). Vesair las disposiziuns finalas tar quest chapitel (segund chapitel dal titel XXXIV) a la fin dal DO 
+[^segund_chapitel_606_la_cuminanza_dals_cr-1]: Versiun tenor la cifra I da la LF dal 1. d'avrigl 1949, en vigur dapi il 1. da schaner 1950 (CULF 1949 I 791 801; Fegl uffizial federal 1947 III 869). Vesair las disposiziuns finalas tar quest chapitel (segund chapitel dal titel XXXIV) a la fin dal DO. 
 
 ### d’obligaziuns d’emprest
 
@@ -16023,9 +15992,9 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 ### Disposiziuns transitoricas da la midada dals
 
-#### 16 da december 2005[^16_da_december_2005620-1]
+#### 16 da december 2005[^16_da_december_2005619-1]
 
-[^16_da_december_2005620-1]: Integrà tras la cifra III da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
+[^16_da_december_2005619-1]: Integrà tras la cifra III da la LF dals 16 da december 2005 (Dretg da ScRL sco er adattaziuns en il dretg d'aczias, en il dretg d'associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schaner 2008 (CULF 2007 4791, 4839; Fegl uffizial federal 2002 3148, 2004 3969). 
 
 ##### A. Regla generala
 
@@ -16117,11 +16086,11 @@ L’exclusivitad da firmas ch’èn vegnidas inscrittas en il register da commer
 
 ### Disposiziun transitorica da la midada dals
 
-#### 17 da zercladur 2011[^17_da_zercladur_2011623-1]
+#### 17 da zercladur 2011[^17_da_zercladur_2011622-1]
 
 La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che cumenza cun l’entrada en vigur da questa midada u suenter.
 
-[^17_da_zercladur_2011623-1]: CULF 2011 5863; Fegl uffizial federal 2008 1589.
+[^17_da_zercladur_2011622-1]: CULF 2011 5863; Fegl uffizial federal 2008 1589.
 
 ### Disposiziuns transitoricas da la midada dals 23 da december 2011[^disposiziuns_transitoricas_da_la_midada-1] 
 
@@ -16151,9 +16120,9 @@ La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che c
 
 ### Disposiziuns transitoricas da la midada dals
 
-#### 12 da december 2014[^12_da_december_2014626-1]
+#### 12 da december 2014[^12_da_december_2014625-1]
 
-[^12_da_december_2014626-1]: CULF 2015 1389; Fegl uffizial federal 2014 605.
+[^12_da_december_2014625-1]: CULF 2015 1389; Fegl uffizial federal 2014 605.
 
 ##### A. Regla generala
 
@@ -16181,17 +16150,43 @@ La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che c
 
 <sup>2</sup> Il termin per la perdita dals dretgs da facultad (art. 697m al. 3) scada en quest cas 6 mais suenter l’entrada en vigur da la midada dals 12 da december 2014.
 
+### Disposiziuns transitoricas da la midada dals 25 da settember 2015[^disposiziuns_transitoricas_da_la_midada-2] 
+
+[^disposiziuns_transitoricas_da_la_midada-2]: CULF 2016 1507; Fegl uffizial federal 2014 9305
+
+#### A. Regla generala
+
+##### Art. 1 <a id="art-1-6"></a>
+
+<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^art_1-6] valan per questa lescha, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
+
+<sup>2</sup> A partir dal mument che las disposiziuns da la midada dals 25 da settember 2015 entran en vigur, èn ellas applitgablas per las unitads giuridicas existentas.
+
+[^art_1-6]: CS 210
+
+#### B. Adattaziun da firmas inscrittas
+
+##### Art. 2 <a id="art-2-6"></a>
+
+Societads collectivas, societads commanditaras e societads acziunaras commanditaras, las qualas èn inscrittas en il register da commerzi il mument da l’entrada en vigur da la midada dals 25 da settember 2015 e da las qualas la firma na correspunda betg a las prescripziuns da questa midada dals 25 da settember 2015, pon manar vinavant lur firma senza midadas, uschè ditg ch’ils artitgels 947 e 948 dal dretg vertent na pretendan betg ina midada.
+
+#### C. Exclusivitad da la firma inscritta
+
+##### Art. 3 <a id="art-3-5"></a>
+
+Sche la firma d’ina societad collectiva, d’ina societad commanditara u d’ina societad acziunara commanditara era vegnida inscritta en il register da commerzi avant l’entrada en vigur da la midada dals 25 da settember 2015, vegn sia exclusivitad giuditgada tenor l’artitgel 946 dretg actual e tenor l’artitgel 951 dal dretg anteriur.
+
 ### Disposiziuns finalas da l’otgavel titel e da l’otgavel titel<sup>bis</sup>[^disposiziuns_finalas_da_l_otgavel_titel_-1]
 
 [^disposiziuns_finalas_da_l_otgavel_titel_-1]: Integrà tras la cifra II da la LF dals 15 da december 1989, en vigur dapi il 1. da fanadur 1990 (CULF 1990 802 834; Fegl uffizial federal 1985 I 1389). 
 
-#### Art. 1 <a id="art-1-6"></a>
+#### Art. 1 <a id="art-1-7"></a>
 
-Il Conclus federal dals 30 da zercladur 1972[^art_1-6] davart mesiras cunter l’abus en ils fatgs da locaziun vegn abolì.
+Il Conclus federal dals 30 da zercladur 1972[^art_1-7] davart mesiras cunter l’abus en ils fatgs da locaziun vegn abolì.
 
-[^art_1-6]: [CULF 1972 1502, 1977 1269, 1982 1234, 1987 1189] 
+[^art_1-7]: [CULF 1972 1502, 1977 1269, 1982 1234, 1987 1189] 
 
-#### Art. 2–4 <a id="art-2-6"></a> <a id="art-3-5"></a> <a id="art-4-4"></a>
+#### Art. 2–4 <a id="art-2-7"></a> <a id="art-3-6"></a> <a id="art-4-4"></a>
 
 …[^art_2-2]
 
@@ -16215,13 +16210,15 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-6] davart mesiras cunter l�
 
 #### Midada dal DO
 
-##### Art. 1 <a id="art-1-7"></a>
+##### Art. 1 <a id="art-1-8"></a>
 
-…[^art_1-7]
+…[^art_1-8]
 
-[^art_1-7]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465.
+[^art_1-8]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465.
 
-##### Art. 2 <a id="art-2-7"></a>
+#### Midada dal CCS
+
+##### Art. 2 <a id="art-2-8"></a>
 
 …[^art_2-3]
 
@@ -16229,13 +16226,11 @@ Il Conclus federal dals 30 da zercladur 1972[^art_1-6] davart mesiras cunter l�
 
 #### Midada da la Lescha davart il contract d’assicuranza
 
-##### Art. 3 <a id="art-3-6"></a>
+##### Art. 3 <a id="art-3-7"></a>
 
 …[^art_3-3]
 
 [^art_3-3]: Las modificaziuns pon vegnir consultadas en la CULF 1971 1465. 
-
-#### Midada da la Lescha davart l’agricultura
 
 ##### Art. 4 <a id="art-4-5"></a>
 
@@ -16280,7 +16275,7 @@ Cun l’entrada en vigur da questa lescha vegnan abolids:
 [^art_6-8]: CS 221.215.311 
 [^art_6-9]: [CULF 1962 1089, 1964 487 art. 22 al. 2 lit. b, 1968 1025 art. 35, 1969 310 cifra III, 
 [^art_6-10]: [CULF 1965 321 428, 1968 86, 1972 1681, 1975 1078 cifra III, 1977 2249 cifra I 331. CULF 1979 1687 art. 75] 
-[^art_6-11]: Quest artitgel è ussa abolì
+[^art_6-11]: Quest artitgel è ussa abolì.
 [^art_6-12]: CS 822.11 
 
 #### Adattaziun da relaziuns giuridicas ch’èn naschidas sut il dretg vegl
@@ -16294,8 +16289,6 @@ Cun l’entrada en vigur da questa lescha vegnan abolids:
 [^art_7-1]: Il 1. da schaner 1972 
 [^art_7-2]: Versiun tenor la cifra I da la LF dals 25 da zercladur 1976, en vigur dapi il 1. da schaner 1977 (CULF 1976 1972 1974; Fegl uffizial federal 1976 I 1269). 
 
-#### Entrada en vigur da la lescha
-
 ##### Art. 8 <a id="art-8-3"></a>
 
 Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
@@ -16306,7 +16299,7 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 #### A. Dretg transitoric
 
-##### Art. 1 <a id="art-1-8"></a>
+##### Art. 1 <a id="art-1-9"></a>
 
 <sup>1</sup> Per ils contracts d’agentura ch’existan gia il mument, ch’il nov dretg entra en vigur, vegnan applitgads immediatamain ils artitgels 418d alinea 1, 418f alinea 1, 418k alinea 2, 418o, 418p, 418r e 418s.
 
@@ -16316,13 +16309,15 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 #### B. Privilegi da concurs
 
-##### Art. 2 <a id="art-2-8"></a>
+##### Art. 2 <a id="art-2-9"></a>
 
 …[^art_2-4]
 
 [^art_2-4]: Las modificaziuns pon vegnir consultadas en la CULF 1949 I 802. 
 
-##### Art. 3 <a id="art-3-7"></a>
+#### C. Entrada en vigur
+
+##### Art. 3 <a id="art-3-8"></a>
 
 Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
@@ -16332,8 +16327,7 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 <sup>2</sup> Per garanzias ch’èn vegnidas surpigliadas avant che questa lescha è entrada en vigur vegnan applitgadas las disposiziuns dal nov dretg mo pertutgant ils fatgs ch’èn succedids pli tard e cun las suandantas restricziuns:
 
-- 1. betg applitgabels en ils novs artitgels 492 alinea 3, 496 alinea 2, 497 alineas 3 e 4, 499, 500, 501 alinea 4, 507 alineas 4 e 6, 511 alinea 1;
-- 2. las prescripziuns dals novs artitgels 493 davart la furma e 494 davart la necessitad dal consentiment dal conjugal èn applitgablas per garanzias tenor il dretg vegl mo, sch’ellas sa refereschan a midadas posteriuras da la garanzia;
+- 1. betg applitgabels en ils novs artitgels 492 alinea 3, 496 alinea 2, 497 alineas 3 e 4, 499, 500, 501 alinea 4, 507 alineas 4 e 6, 511 alinea 1; 2. las prescripziuns dals novs artitgels 493 davart la furma e 494 davart la necessitad dal consentiment dal conjugal èn applitgablas per garanzias tenor il dretg vegl mo, sch’ellas sa refereschan a midadas posteriuras da la garanzia;
 - 3. l’artitgel 496 alinea 1 vala cun la norma ch’il garant na po betg mo vegnir persequità avant il debitur principal ed avant ch’ils pegns immobigliars vegnian realisads, mabain er avant la realisaziun dals ulteriurs dretgs da pegn, uschenavant ch’il debitur principal è en retard cun il pajament da ses debit ed uschenavant ch’el è vegnì admonì senza success u sche sia insolvenza è evidenta;
 - 4. per communitgar il retard tenor l’artitgel 505 alinea 1 vegni concedì al creditur in termin da 6 mais suenter il cumenzament dal retard, però almain in tal da 3 mais dapi l’entrada en vigur da la lescha;
 - 5. la disposiziun da l’artitgel 505 alinea 2 vegn applitgada mo per concurs ch’èn vegnids introducids almain 3 mais suenter l’entrada en vigur da la lescha, sco er sin moratoris ch’èn vegnids permess almain 3 mais suenter l’entrada en vigur da la lescha;
@@ -16353,17 +16347,17 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 #### A. Applitgabladad dal titel final
 
-##### Art. 1 <a id="art-1-9"></a>
+##### Art. 1 <a id="art-1-10"></a>
 
-Las prescripziuns dal titel final dal Cudesch civil svizzer[^art_1-8] vegnan er applitgadas per questa lescha.
+Las prescripziuns dal titel final dal Cudesch civil svizzer[^art_1-9] vegnan er applitgadas per questa lescha.
 
-[^art_1-8]: CS 210 
+[^art_1-9]: CS 210 
 
 #### B. Adattaziun da veglias societads al dretg nov
 
 ##### I. En general
 
-###### Art. 2 <a id="art-2-9"></a>
+###### Art. 2 <a id="art-2-10"></a>
 
 <sup>1</sup> Societads anonimas, societads acziunaras commanditaras ed associaziuns ch’èn inscrittas en il register da commerzi il mument che questa lescha entra en vigur, che na correspundan dentant betg a las prescripziuns legalas, han dad adattar lur statuts a las novas disposiziuns entaifer 5 onns.
 
@@ -16375,7 +16369,7 @@ Las prescripziuns dal titel final dal Cudesch civil svizzer[^art_1-8] vegnan er 
 
 ##### II. Fonds da prevenziun
 
-###### Art. 3 <a id="art-3-8"></a>
+###### Art. 3 <a id="art-3-9"></a>
 
 Sche societads anonimas, sche societads acziunaras commanditaras e sche associaziuns han – avant l’entrada en vigur da questa lescha – destinà en moda evidenta parts da lur facultad per fundar e per sustegnair instituziuns da prevenziun, han ellas d’adattar quests fonds entaifer 5 onns a las disposiziuns dals artitgels 673[^art_3-4] ed 862[^art_3-5].
 
@@ -16395,8 +16389,6 @@ Sche societads anonimas, sche societads acziunaras commanditaras e sche associaz
 <sup>1</sup> Il Cussegl federal ha il dretg, sche relaziuns economicas extraordinarias pretendan quai, da relaschar disposiziuns che permettan a las persunas, ch’èn obligadas da far ina bilantscha, da betg stuair observar tuttas disposiziuns da questa lescha che pertutgan las prescripziuns concernent la bilantscha. In tal conclus dal Cussegl federal sto vegnir publitgà.
 
 <sup>2</sup> Sch’in tal conclus dal Cussegl federal è vegnì applitgà per far la bilantscha, sto quai vegnir remartgà en la bilantscha.
-
-##### II. …
 
 ###### Art. 6[^art_6-13] <a id="art-6-5"></a>
 
@@ -16464,9 +16456,11 @@ Las disposiziuns da l’Ordinaziun dals 20 da favrer 1918[^art_13-2] davart la c
 [^art_13-2]: [CULF 34 231, 35 297, 36 623 893] 
 [^art_13-3]: [CULF 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342] 
 
+#### H. …
+
 ##### Art. 14[^art_14-3] <a id="art-14-2"></a>
 
-[^art_14-3]: Abolì per il 1. da schaner 1989 tras la cifra I litera c da l'agiunta tar la LF dals 18 da december 1987 davart il dretg internaziunal privat (CULF 1988 1776; Fegl uffizial federal 1983 I 263). 
+[^art_14-3]: Abolì per il 1. da schaner 1989 tras la cifra I litera c da l'agiunta tar la LF dals 18 da december 1987 davart il dretg internaziunal privat (CULF 1988 1776; Fegl uffizial federal 
 
 #### J. Midada da la Lescha federala davart scussiun e concurs
 
@@ -16476,11 +16470,9 @@ Las disposiziuns da l’Ordinaziun dals 20 da favrer 1918[^art_13-2] davart la c
 
 [^art_15-1]: Las modificaziuns pon vegnir consultadas en la CULF 53 185. 
 
-#### K. Relaziun tar la Lescha da bancas
+#### K. Relaziun tar la Lescha
 
-##### I. Resalva generala
-
-###### Art. 16 <a id="art-16-2"></a>
+##### Art. 16 <a id="art-16-2"></a>
 
 Las prescripziuns da la Lescha federala dals 8 da november 1934[^art_16-1] davart las bancas e cassas da spargn restan resalvadas.
 
@@ -16520,17 +16512,17 @@ Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns dal d
 
 #### A. Titel final dal Cudesch civil svizzer
 
-##### Art. 1 <a id="art-1-10"></a>
+##### Art. 1 <a id="art-1-11"></a>
 
-Il titel final dal Cudesch civil svizzer[^art_1-9] vala per questa lescha.
+Il titel final dal Cudesch civil svizzer[^art_1-10] vala per questa lescha.
 
-[^art_1-9]: CS 210 
+[^art_1-10]: CS 210 
 
 #### B. Adattaziuns al dretg nov
 
 ##### I. En general
 
-###### Art. 2 <a id="art-2-10"></a>
+###### Art. 2 <a id="art-2-11"></a>
 
 <sup>1</sup> Societads anonimas e societads acziunaras commanditaras ch’èn inscrittas en il register da commerzi il mument, che questa lescha entra en vigur, che na correspundan dentant betg a las novas prescripziuns legalas, ston adattar lur statuts a las novas disposiziuns entaifer 5 onns.
 
@@ -16542,7 +16534,7 @@ Il titel final dal Cudesch civil svizzer[^art_1-9] vala per questa lescha.
 
 ###### 1. Certificats da participaziun e certificats da giudida
 
-###### Art. 3 <a id="art-3-9"></a>
+###### Art. 3 <a id="art-3-10"></a>
 
 <sup>1</sup> Cun l’entrada en vigur da questa lescha valan ils artitgels 656a, 656b alineas 2 e 3, 656c e 656d sco er 656g per societads existentas, er sch’ils statuts u sche las cundiziuns d’emissiun stattan en cuntradicziun cun els. Els valan per titels ch’èn designads sco certificats da participaziun e sco certificats da giudida, che han ina valur nominala e ch’èn declerads tar las passivas da la bilantscha.
 
@@ -16570,7 +16562,9 @@ Societads che han – applitgond l’artitgel 10 da las disposiziuns finalas e t
 
 Sch’ina societad ha integrà – e quai mo cun repeter disposiziuns dal dretg vertent – prescripziuns en ils statuts che prevesan maioritads qualifitgadas per tscherts conclus, po la radunanza dals associads concluder entaifer 1 onn dapi l’entrada en vigur da questa lescha cun la maioritad absoluta da tut las vuschs d’aczias represchentadas che questas disposiziuns vegnian adattadas al nov dretg.
 
-###### Art. 7 <a id="art-7-5"></a>
+#### C. Midada da leschas federalas
+
+##### Art. 7 <a id="art-7-5"></a>
 
 …[^art_7-4]
 
@@ -16608,9 +16602,7 @@ Dal rest èn applitgablas las disposiziuns finalas e transitoricas da la Lescha 
 [^disposiziuns_finalas_dal_segund_chapitel-3]: Las modificaziuns pon vegnir consultadas en la CULF 1949 I 791. 
 [^disposiziuns_finalas_dal_segund_chapitel-4]: [CULF 34 231, 35 297, 36 623 893] 
 
-### Cuntegn
-
-### Emprima partiziun: Disposiziuns generalas Emprim titel: L’origin da las obligaziuns 
+### Cuntegn Emprima partiziun: Disposiziuns generalas Emprim titel: L’origin da las obligaziuns 
 
 ### Emprim chapitel: Obligaziuns che resultan tras contract A. Conclusiun dal contract 
 
@@ -16619,7 +16611,8 @@ I. Voluntad concordanta e vicendaivla
 | 1. En general | Art. 1 |
 |---|---|
 | 2. Concernent puncts secundars | Art. 2 |
-| II. Offerta ed acceptaziun 1. Offerta cun termin per l’acceptaziun 2. Offerta senza termin per l’acceptaziun a. Tranter persunas preschentas b. Tranter persunas absentas 3. Acceptaziun taciturna 3a. Furniziun da chaussas betg empustadas 4. Offerta betg lianta, offerta publica, exposiziun 5. Offerta publica e concurrenzas 6. Revocaziun da l’offerta e da l’acceptaziun | Art. 3 Art. 4 Art. 5 Art. 6 Art. 6a Art. 7 Art. 8 Art. 9 |
+| II. Offerta ed acceptaziun 1. Offerta cun termin per l’acceptaziun 2. Offerta senza termin per l’acceptaziun a. Tranter persunas preschentas b. Tranter persunas absentas 3. Acceptaziun taciturna 3a. Furniziun da chaussas betg empustadas 4. Offerta betg lianta, offerta publica, exposiziun 5. Offerta publica e concurrenzas | Art. 3 Art. 4 Art. 5 Art. 6 Art. 6a Art. 7 Art. 8 |
+| 6. Revocaziun da l’offerta e da l’acceptaziun | Art. 9 |
 | III. Cumenzament da l’effect d’in contract fatg tranter persunas absentas | Art. 10 |
 | B. Furma dals contracts I. Premissa ed impurtanza en general II. Furma scritta 1. Furma prescritta da la lescha a. Impurtanza b. Premissas c. Suttascripziun d. Remplazzament da la suttascripziun 2. Furma resalvada en il contract | Art. 11 Art. 12 Art. 13 Art. 14 Art. 15 Art. 16 |
 
@@ -16652,13 +16645,13 @@ I. Errur
 I. Cun autorisaziun
 
 - 1. En general
+- a. Effect da la represchentanza Art. 32
+- b. Dimensiun da l’autorisaziun Art. 33
+- 2. Sin basa d’in act giuridic
+- a. Limitaziun e revocaziun Art. 34
 
-| a. Effect da la represchentanza | Art. 32 |
-|---|---|
-| b. Dimensiun da l’autorisaziun | Art. 33 |
-| 2. Sin basa d’in act giuridic |  |
-| a. Limitaziun e revocaziun | Art. 34 |
 | b. Influenza da la mort, da l’inabilitad d’agir e.u.v. | Art. 35 |
+|---|---|
 | c. Restituziun dal document da plainpudair | Art. 36 |
 | d. Mument, a partir dal qual l’extincziun dal plainpudair s’effectuescha | Art. 37 |
 | II. Senza autorisaziun 1. Approvaziun 2. Refusa da l’approvaziun | Art. 38 Art. 39 |
@@ -16687,21 +16680,25 @@ I. Cun autorisaziun
 | VII. Responsabladad en cas da defensiun legitima, en cas d’urgenza ed en cas d’agid a sasez | Art. 52 |
 | VIII. Relaziun cun il dretg penal | Art. 53 |
 
-### B. Responsabladad da persunas che n’èn betg ablas da giuditgar Art. 54 C. Responsabladad dal patrun d’in manaschi Art. 55 D. Responsabladad per animals 
+### B. Responsabladad da persunas che n’èn betg ablas da
 
-| I. Obligaziun da prestar indemnisaziuns | Art. 56 |
+| giuditgar | Art. 54 |
 |---|---|
-| II. Pendrada da l’animal | Art. 57 |
+| C. Responsabladad dal patrun d’in manaschi | Art. 55 |
+| D. Responsabladad per animals I. Obligaziun da prestar indemnisaziuns II. Pendrada da l’animal | Art. 56 Art. 57 |
 | E. Responsabladad dal proprietari d’ina ovra I. Obligaziun da prestar indemnisaziuns II. Mesiras da segirezza | Art. 58 Art. 59 |
+| F. Responsabladad per la clav da signatura | Art. 59a |
+| G. Surannaziun | Art. 60 |
+| H. Responsabladad da funcziunaris e d’emploiads publics | Art. 61 |
 
-### F. Responsabladad per la clav da signatura Art. 59a G. Surannaziun Art. 60 H. Responsabladad da funcziunaris e d’emploiads publics Art. 61 Terz chapitel: Obligaziuns che resultan tras enritgiment nungiustifitgà A. Premissas 
+### Terz chapitel: Obligaziuns che resultan tras enritgiment nungiustifitgà A. Premissas 
 
 | I. En general | Art. 62 |
 |---|---|
 | II. Pajament d’in nundebit | Art. 63 |
 | B. Dimensiun da la restituziun I. Obligaziun da la persuna enritgida II. Dretgs che resultan tras las expensas | Art. 64 Art. 65 |
-
-### C. Exclusiun da la restituziun Art. 66 D. Surannaziun Art. 67 
+| C. Exclusiun da la restituziun | Art. 66 |
+| D. Surannaziun | Art. 67 |
 
 ## Segund titel: L’effect da las obligaziuns
 
@@ -16713,16 +16710,17 @@ I. Cun autorisaziun
 
 ### B. Lieu da l’adempliment Art. 74 C. Temp da l’adempliment 
 
-| I. Obligaziun senza termin | Art. 75 |
+I. Obligaziun senza termin Art. 75 II. Obligaziun sin termin
+
+| 1. Termin mensil | Art. 76 |
 |---|---|
-| II. Obligaziun sin termin 1. Termin mensil 2. Auters termins 3. Dumengias e firads | Art. 76 Art. 77 Art. 78 |
+| 2. Auters termins | Art. 77 |
+| 3. Dumengias e firads | Art. 78 |
 | III. Adempliment durant las uras da fatschenta | Art. 79 |
 | IV. Prolungaziun dal termin | Art. 80 |
 | V. Adempliment anticipà | Art. 81 |
 | VI. En cas da contracts bilaterals 1. Moda da l’adempliment 2. Insolvenza d’ina partida | Art. 82 Art. 83 |
-| D. Pajament I. Valuta dal pajais II. Imputaziun 1. En cas d’in pajament parzial 2. En cas da plirs debits a. Tenor la decleraziun dal debitur u dal creditur b. Tenor la lescha | Art. 84 Art. 85 Art. 86 Art. 87 |
-| III. Quittanza e restituziun dal certificat da debit 1. Dretg dal debitur 2. Effect | Art. 88 Art. 89 |
-| 3. Nunpussaivladad da la restituziun | Art. 90 |
+| D. Pajament I. Valuta dal pajais II. Imputaziun 1. En cas d’in pajament parzial 2. En cas da plirs debits a. Tenor la decleraziun dal debitur u dal creditur b. Tenor la lescha III. Quittanza e restituziun dal certificat da debit 1. Dretg dal debitur 2. Effect 3. Nunpussaivladad da la restituziun | Art. 84 Art. 85 Art. 86 Art. 87 Art. 88 Art. 89 Art. 90 |
 | E. Retard dal creditur I. Premissa II. Effect 1. En cas da prestaziuns materialas a. Dretg da depositar b. Dretg da vender c. Dretg da prender enavos 2. En cas d’autras prestaziuns | Art. 91 Art. 92 Art. 93 Art. 94 Art. 95 |
 
 ### F. Impediment da l’adempliment per auters motivs Art. 96 Segund chapitel: Las consequenzas, sche las obligaziuns na vegnan betg ademplidas A. Nunadempliment 
@@ -16732,14 +16730,17 @@ I. Obligaziun dal debitur da prestar indemnisaziuns
 | 1. En general | Art. 97 |
 |---|---|
 | 2. Obligaziuns da far u da betg far insatge | Art. 98 |
-| II. Dimensiun da la responsabladad e da l’indemnisaziun 1. En general 2. Exclusiun da la responsabladad 3. Responsabladad per persunas auxiliaras | Art. 99 Art. 100 Art. 101 |
+| II. Dimensiun da la responsabladad e da l’indemnisaziun 1. En general | Art. 99 |
+| 2. Exclusiun da la responsabladad | Art. 100 |
+| 3. Responsabladad per persunas auxiliaras | Art. 101 |
 | B. Retard dal debitur I. Premissa II. Effect 1. Responsabladad per casualitad 2. Tschains da retard a. En general b. En cas da tschains, da rentas e da donaziuns 3. Ulteriur donn 4. Retratga ed indemnisaziun a. Cun fixar in termin b. Senza fixar in termin c. Effect da la retratga | Art. 102 Art. 103 Art. 104 Art. 105 Art. 106 Art. 107 Art. 108 Art. 109 |
 
-### Terz chapitel: Effects da las obligaziuns vers terzas persunas A. Cuntentada d’ina terza persuna Art. 110 B. Contract sin donn e cust d’ina terza persuna Art. 111 C. Contract a favur d’ina terza persuna 
+### Terz chapitel: Effects da las obligaziuns vers terzas persunas 
 
-I. En general Art. 112
-
-II. En cas d’ina assicuranza da responsabladad Art. 113
+| A. Cuntentada d’ina terza persuna | Art. 110 |
+|---|---|
+| B. Contract sin donn e cust d’ina terza persuna | Art. 111 |
+| C. Contract a favur d’ina terza persuna I. En general II. En cas d’ina assicuranza da responsabladad | Art. 112 Art. 113 |
 
 ## Terz titel: L’extincziun da las obligaziuns
 
@@ -16758,9 +16759,7 @@ I. Premissa
 - 3. En cas da contracts a favur da terzas persunas Art. 122
 - 4. En cas da concurs dal debitur Art. 123
 
-II. Effect da la scuntrada Art. 124
-
-III. Cas d’exclusiun Art. 125
+II. Effect da la scuntrada Art. 124 III. Cas d’exclusiun Art. 125
 
 IV. Renunzia Art. 126
 
@@ -16793,7 +16792,9 @@ I. Termins
 | II. Relaziun tranter debitur e creditur 1. Effect a. Responsabladad dals debiturs b. Objecziuns dals debiturs c. Act persunal d’in debitur 2. Extincziun dal debit solidaric | Art. 144 Art. 145 Art. 146 Art. 147 |
 | III. Relaziun tranter ils debiturs solidarics 1. Participaziun 2. Transiziun dals dretgs dals crediturs | Art. 148 Art. 149 |
 
-### B. Pretensiun solidarica Art. 150 Segund chapitel: Las cundiziuns A. Cundiziun suspensiva 
+### B. Pretensiun solidarica Art. 150
+
+### Segund chapitel: Las cundiziuns A. Cundiziun suspensiva 
 
 I. En general Art. 151
 
@@ -16814,7 +16815,8 @@ III. Cundiziuns scumandadas Art. 157
 I. Dretg dal creditur
 
 - 1. Relaziun tranter il chasti e l’adempliment dal contract Art. 160
-- 2. Relaziun tranter il chasti ed il donn Art. 161 3. Scadenza da pajaments parzials Art. 162
+- 2. Relaziun tranter il chasti ed il donn Art. 161
+- 3. Scadenza da pajaments parzials Art. 162
 
 II. Autezza, nunvalaivladad e reducziun dal chasti Art. 163
 
@@ -16830,14 +16832,16 @@ I. Premissas
 |---|---|
 | b. Furma dal contract | Art. 165 |
 | 2. Transferiment pervia d’ina lescha e pervia d’ina sentenzia giudiziala | Art. 166 |
-| II. Effect da la cessiun 1. Posiziun dal debitur a. Pajament en buna fai b. Refusa dal pajament e deposit c. Objecziuns dal debitur 2. Transferiment dals dretgs da privilegi e dals dretgs accessorics, da documents e da meds da cumprova 3. Garanzia a. En general b. En cas d’ina cessiun per dar en pajament la pretensiun c. Dimensiun da la responsabladad | Art. 167 Art. 168 Art. 169 Art. 170 Art. 171 Art. 172 Art. 173 |
+| II. Effect da la cessiun 1. Posiziun dal debitur a. Pajament en buna fai b. Refusa dal pajament e deposit c. Objecziuns dal debitur 2. Transferiment dals dretgs da privilegi e dals dretgs accessorics, da documents e da meds da cumprova | Art. 167 Art. 168 Art. 169 Art. 170 |
+
+- 3. Garanzia
+
+| a. En general | Art. 171 |
+|---|---|
+| b. En cas d’ina cessiun per dar en pajament la pretensiun | Art. 172 |
+| c. Dimensiun da la responsabladad | Art. 173 |
 | III. Disposiziuns spezialas | Art. 174 |
-| B. Surpigliada dal debit I. Debitur e surpigliader dal debit II. Contract cun il creditur 1. Offerta ed acceptaziun 2. Scadenza da l’offerta | Art. 175 Art. 176 Art. 177 |
-| III. Effect da la midada dal debitur 1. Dretgs accessorics 2. Objecziuns | Art. 178 Art. 179 |
-| IV. Annullaziun dal contract davart la surpigliada dal debit | Art. 180 |
-| V. Surpigliada d’ina facultad u d’ina fatschenta | Art. 181 |
-| VI. … | Art. 182 |
-| VII. Partiziun d’ierta ed alienaziun da bains immobigliars | Art. 183 |
+| B. Surpigliada dal debit I. Debitur e surpigliader dal debit II. Contract cun il creditur 1. Offerta ed acceptaziun 2. Scadenza da l’offerta III. Effect da la midada dal debitur 1. Dretgs accessorics 2. Objecziuns IV. Annullaziun dal contract davart la surpigliada dal debit V. Surpigliada d’ina facultad u d’ina fatschenta VI. … VII. Partiziun d’ierta ed alienaziun da bains immobigliars | Art. 175 Art. 176 Art. 177 Art. 178 Art. 179 Art. 180 Art. 181 Art. 182 Art. 183 |
 
 ### Segunda partiziun: Las singulas relaziuns contractualas Sisavel titel: Cumpra e barat 
 
@@ -16851,27 +16855,25 @@ I. Surdada
 | 3. Retard da la surdada |  |
 | a. Retratga en il traffic commerzial | Art. 190 |
 | b. Obligaziun da prestar ina indemnisaziun e calculaziun dal donn | Art. 191 |
-| II. Garanzia areguard la privaziun 1. Obligaziun da dar garanzia 2. Procedura a. Denunzia da la dispita b. Renconuschientscha dal dretg d’ina terza persuna senza decisiun giudiziala 3. Dretgs dal cumprader a. En cas d’ina privaziun totala b. En cas d’ina privaziun parziala c. En cas da bains culturals | Art. 192 Art. 193 Art. 194 Art. 195 Art. 196 Art. 196a |
-| III. Garanzia pervia da mancanzas da la chaussa 1. Object da la garanzia a. En general b. Tar il commerzi da muvel 2. Exclusiun da la garanzia 3. Mancanzas ch’il cumprader ha enconuschì 4. Reclamaziun da mancanzas a. En general b. Tar il commerzi da muvel 5. Engion intenziunà | Art. 197 Art. 198 Art. 199 Art. 200 Art. 201 Art. 202 Art. 203 |
-| 6. Procedura tar la vendita a distanza | Art. 204 |
-| 7. Cuntegn dal plant dal cumprader |  |
-| a. Annullaziun da la vendita u reducziun dal pretsch | Art. 205 |
-| b. Prestaziun d’ina indemnisaziun | Art. 206 |
-| c. Annullaziun da la vendita en cas che la chaussa va a perder | Art. 207 |
-| 8. Effects da l’annullaziun da la vendita |  |
-| a. En general | Art. 208 |
-| b. En cas d’ina vendita da pliras chaussas | Art. 209 |
-| 9. Surannaziun | Art. 210 |
+| II. Garanzia areguard la privaziun 1. Obligaziun da dar garanzia | Art. 192 |
+
+- 2. Procedura
+
+| a. Denunzia da la dispita | Art. 193 |
+|---|---|
+| b. Renconuschientscha dal dretg d’ina terza persuna senza decisiun giudiziala | Art. 194 |
+| 3. Dretgs dal cumprader |  |
+| a. En cas d’ina privaziun totala | Art. 195 |
+| b. En cas d’ina privaziun parziala | Art. 196 |
+| c. En cas da bains culturals | Art. 196a |
+| III. Garanzia pervia da mancanzas da la chaussa 1. Object da la garanzia a. En general b. Tar il commerzi da muvel 2. Exclusiun da la garanzia 3. Mancanzas ch’il cumprader ha enconuschì 4. Reclamaziun da mancanzas a. En general b. Tar il commerzi da muvel 5. Engion intenziunà 6. Procedura tar la vendita a distanza 7. Cuntegn dal plant dal cumprader a. Annullaziun da la vendita u reducziun dal pretsch b. Prestaziun d’ina indemnisaziun c. Annullaziun da la vendita en cas che la chaussa va a perder 8. Effects da l’annullaziun da la vendita a. En general b. En cas d’ina vendita da pliras chaussas 9. Surannaziun | Art. 197 Art. 198 Art. 199 Art. 200 Art. 201 Art. 202 Art. 203 Art. 204 Art. 205 Art. 206 Art. 207 Art. 208 Art. 209 Art. 210 |
 | C. Obligaziuns dal cumprader I. Pajar il pretsch e surpigliar la chaussa II. Fixar il pretsch da cumpra III. Scadenza e tschainsida dal pretsch da cumpra IV. Retard dal cumprader 1. Dretg dal vendider da sa retrair 2. Indemnisaziun e calculaziun dal donn | Art. 211 Art. 212 Art. 213 Art. 214 Art. 215 |
 
-### Terz chapitel: La cumpra da bains immobigliars
+### Terz chapitel: La cumpra da bains immobigliars A. Prescripziuns da la furma dal contract Art. 216 A<sup>bis</sup>. Limitaziun temporara e prenotaziun Art. 216a 
 
-| A. Prescripziuns da la furma dal contract | Art. 216 |
-|---|---|
-| A<sup>bis</sup>. Limitaziun temporara e prenotaziun | Art. 216a |
 | A<sup>ter</sup>. Transmissibladad tras ierta e cessiun | Art. 216b |
-| A<sup>quater</sup>. Dretg da precumpra |  |
-| I. Cas da precumpra II. Effects dal cas da precumpra, cundiziuns III. Diever dal dretg, perdita | Art. 216c Art. 216d Art. 216e |
+|---|---|
+| A<sup>quater</sup>. Dretg da precumpra I. Cas da precumpra II. Effects dal cas da precumpra, cundiziuns III. Diever dal dretg, perdita | Art. 216c Art. 216d Art. 216e |
 | B. Cumpra cun cundiziuns e resalva da la proprietad | Art. 217 |
 | C. Bains immobigliars agriculs | Art. 218 |
 | D. Garanzia | Art. 219 |
@@ -16882,27 +16884,11 @@ I. Surdada
 
 | A. Cumpra tenor muster | Art. 222 |
 |---|---|
-| B. Cumpra sin emprova u sin examinaziun I. Noziun II. Examinaziun tar il vendider III. Examinaziun tar il cumprader | Art. 223 Art. 224 Art. 225 |
-
-### C. … Art. 226–228 D. Ingiant 
-
-| I. Conclusiun da la cumpra | Art. 229 |
-|---|---|
-| II. Contestaziun | Art. 230 |
-| III. Co che l’offerent è lià 1. En general 2. Tar bains immobigliars | Art. 231 Art. 232 |
-| IV. Pajament en daner blut | Art. 233 |
-| V. Garanzia | Art. 234 |
-| VI. Transiziun da la proprietad | Art. 235 |
-| VII. Prescripziuns chantunalas | Art. 236 |
-
-### Tschintgavel chapitel: Il contract da barat A. Renviament a la cumpra Art. 237 B. Garanzia Art. 238 
-
-## Settavel titel: La donaziun
-
-### A. Cuntegn da la donaziun Art. 239 B. Abilitad persunala 
-
-| I. Dal donatur | Art. 240 |
-|---|---|
+| B. Cumpra sin emprova u sin examinaziun I. Noziun II. Examinaziun tar il vendider III. Examinaziun tar il cumprader Abolì | Art. 223 Art. 224 Art. 225 Art. 226 |
+| C. … | Art. 226a–228 |
+| D. Ingiant I. Conclusiun da la cumpra II. Contestaziun III. Co che l’offerent è lià 1. En general 2. Tar bains immobigliars IV. Pajament en daner blut V. Garanzia VI. Transiziun da la proprietad VII. Prescripziuns chantunalas | Art. 229 Art. 230 Art. 231 Art. 232 Art. 233 Art. 234 Art. 235 Art. 236 |
+| Tschintgavel chapitel: Il contract da barat A. Renviament a la cumpra B. Garanzia | Art. 237 Art. 238 |
+| Settavel titel: La donaziun A. Cuntegn da la donaziun B. Abilitad persunala I. Dal donatur | Art. 239 Art. 240 |
 | II. Dal donatari | Art. 241 |
 | C. Constituziun da la donaziun I. Donaziun da maun a maun II. Empermischun da donaziun III. Effects da l’acceptaziun | Art. 242 Art. 243 Art. 244 |
 | D. Cundiziuns e pretensiuns I. En general II. Execuziun da las cundiziuns III. Cunvegna concernent il return | Art. 245 Art. 246 Art. 247 |
@@ -16924,9 +16910,14 @@ IV. Mort dal donatur Art. 252
 | I. Noziun | Art. 253 |
 |---|---|
 | II. Champ d’applicaziun 1. Localitads d’abitar e da fatschenta 2. Disposiziuns davart la protecziun cunter tschains da locaziun abusivs | Art. 253a Art. 253b |
-| B. Fatschentas cumbinadas | Art. 254 |
-| C. Durada da la relaziun da locaziun | Art. 255 |
-| D. Obligaziuns dal locatur I. En general II. Obligaziun da dar infurmaziuns III. Taxas e grevezzas | Art. 256 Art. 256a Art. 256b |
+
+### B. Fatschentas cumbinadas Art. 254 C. Durada da la relaziun da locaziun Art. 255 D. Obligaziuns dal locatur 
+
+I. En general Art. 256
+
+II. Obligaziun da dar infurmaziuns Art. 256a
+
+III. Taxas e grevezzas Art. 256b
 
 ### E. Obligaziuns dal locatari
 
@@ -16953,13 +16944,7 @@ I. Obligaziuns dal locatari da far pitschnas lavurs da nette-
 
 | giament e da reparatura | Art. 259 |
 |---|---|
-| II. Dretgs dal locatari 1. En general 2. Eliminaziun da la mancanza a. Princip b. Excepziun 3. Reducziun dal tschains da locaziun | Art. 259a Art. 259b Art. 259c Art. 259d |
-| 4. Indemnisaziun | Art. 259e |
-| 5. Surpigliada da la dispita giuridica | Art. 259f |
-| 6. Deposit dal tschains da locaziun |  |
-| a. Princip | Art. 259g |
-| b. Restituziun dals tschains da locaziun depositads | Art. 259h |
-| c. Procedura | Art. 259i |
+| II. Dretgs dal locatari 1. En general 2. Eliminaziun da la mancanza a. Princip b. Excepziun 3. Reducziun dal tschains da locaziun 4. Indemnisaziun 5. Surpigliada da la dispita giuridica 6. Deposit dal tschains da locaziun a. Princip b. Restituziun dals tschains da locaziun depositads c. Procedura | Art. 259a Art. 259b Art. 259c Art. 259d Art. 259e Art. 259f Art. 259g Art. 259h Art. 259i |
 | H. Renovaziuns e midadas I. Tras il locatur II. Tras il locatari | Art. 260 Art. 260a |
 | J. Midada dal proprietari I. Alienaziun da la chaussa II. Concessiun da dretgs reals limitads III. Prenotaziun en il register funsil | Art. 261 Art. 261a Art. 261b |
 
@@ -16967,10 +16952,14 @@ I. Obligaziuns dal locatari da far pitschnas lavurs da nette-
 
 | I. Scadenza da la durada fixada | Art. 266 |
 |---|---|
-| II. Termins da desditga 1. En general 2. Chaussas immoviblas e construcziuns moviblas 3. Abitaziuns 4. Localitads da fatschenta 5. Chombras mobigliadas e plazzas da parcar 6. Chaussas moviblas | Art. 266a Art. 266b Art. 266c Art. 266d Art. 266e Art. 266f |
+| II. Termins da desditga 1. En general | Art. 266a |
+| 2. Chaussas immoviblas e construcziuns moviblas | Art. 266b |
+| 3. Abitaziuns | Art. 266c |
+| 4. Localitads da fatschenta | Art. 266d |
+| 5. Chombras mobigliadas e plazzas da parcar | Art. 266e |
+| 6. Chaussas moviblas | Art. 266f |
 | III. Desditga extraordinaria 1. Per motivs impurtants 2. Concurs dal locatari 3. Mort dal locatari 4. Chaussas moviblas | Art. 266g Art. 266h Art. 266i Art. 266k |
-| IV. Furma da la desditga en cas da localitads d’abitar e da fatschenta 1. En general 2. Abitaziun da la famiglia a. Desditga tras il locatari b. Desditga tras il locatur | Art. 266l Art. 266m Art. 266n |
-| 3. Desditga nunvalaivla | Art. 266o |
+| IV. Furma da la desditga en cas da localitads d’abitar e da fatschenta 1. En general 2. Abitaziun da la famiglia a. Desditga tras il locatari b. Desditga tras il locatur 3. Desditga nunvalaivla | Art. 266l Art. 266m Art. 266n Art. 266o |
 | P. Restituziun da la chaussa I. En general II. Examinaziun da la chaussa ed annunzia al locatari | Art. 267 Art. 267a |
 | Q. Dretg da retenziun dal locatur I. Dimensiun II. Chaussas da terzas persunas III. Far valair il dretg | Art. 268 Art. 268a Art. 268b |
 
@@ -16982,22 +16971,29 @@ I. Obligaziuns dal locatari da far pitschnas lavurs da nette-
 | B. Tschains da locaziun indexads | Art. 269b |
 | C. Tschains da locaziun graduads | Art. 269c |
 | D. Augments dals tschains da locaziun ed autras midadas unilateralas dal contract tras il locatur | Art. 269d |
-| E. Contestaziun dal tschains da locaziun I. Dumonda da reducziun 1. Tschains da locaziun inizial 2. Durant la locaziun II. Contestaziun d’augments dal tschains da locaziun e d’autras midadas unilateralas dal contract III. Contestaziun da tschains da locaziun indexads IV. Contestaziun da tschains da locaziun graduads | Art. 270 Art. 270a Art. 270b Art. 270c Art. 270d |
-| F. Valaivladad dal contract da locaziun durant la procedura da contestaziun | Art. 270e |
 
-### Terz chapitel: Protecziun cunter la desditga abusiva en cas d’ina locaziun da localitads d’abitar e da fatschenta A. Contestabladad da la desditga 
+### E. Contestaziun dal tschains da locaziun
+
+I. Dumonda da reducziun
+
+| 1. Tschains da locaziun inizial | Art. 270 |
+|---|---|
+| 2. Durant la locaziun | Art. 270a |
+| II. Contestaziun d’augments dal tschains da locaziun e d’autras midadas unilateralas dal contract | Art. 270b |
+| III. Contestaziun da tschains da locaziun indexads | Art. 270c |
+| IV. Contestaziun da tschains da locaziun graduads | Art. 270d |
+
+### F. Valaivladad dal contract da locaziun durant la procedura da contestaziun Art. 270e Terz chapitel: Protecziun cunter la desditga abusiva en cas d’ina locaziun da localitads d’abitar e da fatschenta A. Contestabladad da la desditga 
 
 | I. En general | Art. 271 |
 |---|---|
 | II. Desditga tras il locatur | Art. 271a |
-| B. Prolungaziun da la relaziun da locaziun I. Dretg dal locatari II. Exclusiun da la prolungaziun | Art. 272 Art. 272a |
-| III. Durada da la prolungaziun | Art. 272b |
-| IV. Valaivladad dal contract da locaziun | Art. 272c |
-| V. Desditga durant la prolungaziun | Art. 272d |
-
-### C. Termins e proceduras Art. 273 D. Abitaziun da la famiglia Art. 273a E. Sutlocaziun Art. 273b F. Disposiziuns stringentas Art. 273c Quart chapitel: … 
-
-#### Art. 274 –274g <a id="art-274-2"></a>
+| B. Prolungaziun da la relaziun da locaziun I. Dretg dal locatari II. Exclusiun da la prolungaziun III. Durada da la prolungaziun IV. Valaivladad dal contract da locaziun V. Desditga durant la prolungaziun | Art. 272 Art. 272a Art. 272b Art. 272c Art. 272d |
+| C. Termins e proceduras | Art. 273 |
+| D. Abitaziun da la famiglia | Art. 273a |
+| E. Sutlocaziun | Art. 273b |
+| F. Disposiziuns stringentas | Art. 273c |
+| Quart chapitel: ... | Art. 274‒274g |
 
 ### Otgavel titel<sup>bis</sup>: La fittanza
 
@@ -17011,9 +17007,7 @@ I. Obligaziuns dal locatari da far pitschnas lavurs da nette-
 
 I. Surdada da la chaussa Art. 278
 
-II. Reparaturas principalas Art. 279
-
-III. Taxas e grevezzas Art. 280
+II. Reparaturas principalas Art. 279 III. Taxas e grevezzas Art. 280
 
 ### D. Obligaziuns dal fittadin
 
@@ -17041,7 +17035,9 @@ II. Tras il fittadin Art. 289a
 | IV. Furma da la desditga en cas da localitads d’abitar e da fatschenta | Art. 298 |
 | N. Restituziun da la chaussa I. En general II. Examinaziun da la chaussa ed annunzia al fittadin III. Remplazzament d’objects inventarisads | Art. 299 Art. 299a Art. 299b |
 
-### O. Dretg da retenziun Art. 299c P. Protecziun cunter la desditga abusiva en cas d’ina fittanza da localitads d’abitar e da fatschenta Art. 300 Q. Procedura Art. 301 R. Fittanza ed affittaziun da muvel 
+### O. Dretg da retenziun Art. 299c P. Protecziun cunter la desditga abusiva en cas d’ina fittanza da localitads d’abitar e da fatschenta Art. 300 
+
+### Q. Procedura Art. 301 R. Fittanza ed affittaziun da muvel 
 
 I. Dretgs ed obligaziuns dal fittadin Art. 302
 
@@ -17057,9 +17053,7 @@ III. Desditga Art. 304
 |---|---|
 | II. Custs da mantegniment | Art. 307 |
 | III. Responsabladad da plirs emprestants | Art. 308 |
-| C. Terminaziun I. En cas d’in diever determinà | Art. 309 |
-| II. En cas d’in diever betg determinà | Art. 310 |
-| III. Mort da l’emprestant | Art. 311 |
+| C. Terminaziun I. En cas d’in diever determinà II. En cas d’in diever betg determinà III. Mort da l’emprestant | Art. 309 Art. 310 Art. 311 |
 
 ### Segund chapitel: L’emprest da daners A. Noziun Art. 312 B. Effect 
 
@@ -17081,7 +17075,10 @@ III. Insolvenza da l’emprestant Art. 316
 | I. Noziun | Art. 319 |
 |---|---|
 | II. Furmaziun | Art. 320 |
-| B. Obligaziuns dal lavurant I. Lavur persunala II. Quità e fidaivladad III. Pled e fatg, consegna IV. Lavur supplementara V. Observar ordinaziuns e directivas VI. Responsabladad dal lavurant | Art. 321 Art. 321a Art. 321b Art. 321c Art. 321d Art. 321e |
+| B. Obligaziuns dal lavurant I. Lavur persunala II. Quità e fidaivladad III. Pled e fatg, consegna | Art. 321 Art. 321a Art. 321b |
+| IV. Lavur supplementara | Art. 321c |
+| V. Observar ordinaziuns e directivas | Art. 321d |
+| VI. Responsabladad dal lavurant | Art. 321e |
 
 ### C. Obligaziuns dal patrun
 
@@ -17094,34 +17091,42 @@ I. Salari
 | a. Cumenzament dal dretg | Art. 322b |
 | b. Rendaquint | Art. 322c |
 | 4. Gratificaziun | Art. 322d |
-| II. Pajament dal salari 1. Termins da pajament | Art. 323 |
-| 2. Retenziun dal salari | Art. 323a |
-| 3. Garanzia dal salari | Art. 323b |
+| II. Pajament dal salari 1. Termins da pajament 2. Retenziun dal salari 3. Garanzia dal salari | Art. 323 Art. 323a Art. 323b |
 | III. Salari en cas d’impediment da lavurar 1. En cas da retard dal patrun 2. En cas da retard dal lavurant a. Princip b. Excepziuns | Art. 324 Art. 324a Art. 324b |
 | IV. Cessiun ed impegnaziun da pretensiuns da salari | Art. 325 |
 | V. Lavur en accord 1. Assegnaziun da lavur 2. Salari | Art. 326 Art. 326a |
 | VI. Utensils da lavur, material ed expensas 1. Utensils da lavur e material 2. Expensas a. En general b. Vehichel a motor c. Pajament | Art. 327 Art. 327a Art. 327b Art. 327c |
 | VII. Protecziun da la persunalitad dal lavurant 1. En general 2. En la chasada dal patrun 3. A chaschun da l’elavuraziun da datas da persunas | Art. 328 Art. 328a Art. 328b |
-| VIII. Temp liber, vacanzas, congedi per lavur cun giuvenils e congedi da maternitad 1. Temp liber 2. Vacanzas a. Durada b. Reducziun c. Coerenza e data d. Salari 3. Congedi per la lavur cun giuvenils ordaifer la scola 4. Congedi da maternitad | Art. 329 Art. 329a Art. 329b Art. 329c Art. 329d Art. 329e Art. 329f |
+| VIII. Temp liber, vacanzas, congedi per lavur cun giuvenils e congedi da maternitad 1. Temp liber | Art. 329 |
+
+- 2. Vacanzas
+
+| a. Durada | Art. 329a |
+|---|---|
+| b. Reducziun | Art. 329b |
+| c. Coerenza e data | Art. 329c |
+| d. Salari | Art. 329d |
+| 3. Congedi per la lavur cun giuvenils ordaifer la scola | Art. 329e |
+| 4. Congedi da maternitad | Art. 329f |
 | IX. Ulteriuras obligaziuns 1. Cauziun 2. Attestat 3. Obligaziun da dar infurmaziuns | Art. 330 Art. 330a Art. 330b |
-| D. Prevenziun dal persunal I. Obligaziuns dal patrun II. Cumenzament e fin da la prevenziun | Art. 331 Art. 331a |
-| III. Cessiun ed impegnaziun | Art. 331b |
-| IV. Resalvas per motivs da sanadad | Art. 331c |
-| V. Promoziun da la proprietad d’abitaziuns 1. Impegnaziun 2. Retratga anticipada 3. Restricziuns durant che l’instituziun da prevenziun n’è betg cuvrida suffizientamain | Art. 331d Art. 331e Art. 331f |
+| D. Prevenziun dal persunal I. Obligaziuns dal patrun II. Cumenzament e fin da la prevenziun III. Cessiun ed impegnaziun IV. Resalvas per motivs da sanadad V. Promoziun da la proprietad d’abitaziuns 1. Impegnaziun 2. Retratga anticipada 3. Restricziuns durant che l’instituziun da prevenziun n’è betg cuvrida suffizientamain | Art. 331 Art. 331a Art. 331b Art. 331c Art. 331d Art. 331e Art. 331f |
 | E. Dretgs sin invenziuns e sin designs Abolì | Art. 332 Art. 332a |
 | F. Transferiment da la relaziun da lavur 1. Effects 2. Consultaziun da la represchentanza dals lavurants 3. Transferiment dal manaschi en cas d’insolvenza | Art. 333 Art. 333a Art. 333b |
-| G. Fin da la relaziun da lavur I. Relaziun da lavur limitada II. Relaziun da lavur illimitada 1. Desditga en general 2. Termins da desditga a. En general b. Durant il temp d’emprova c. Suenter il temp d’emprova II<sup>bis</sup>. Relaschada en massa 1. Noziun 2. Champ d’applicaziun 3. Consultaziun da la represchentanza dals lavurants 4. Procedura 5. Plan social a. Noziun e princips b. Obligaziun da manar tractativas c. Fixaziun tras ina dretgira da cumpromiss d. Durant ina procedura da concurs u d’accumodament III. Protecziun cunter la desditga 1. Desditga abusiva a. Princip b. Sancziuns c. Procedura 2. Desditga da temp maladattà a. Tras il patrun | Art. 334 Art. 335 Art. 335a Art. 335b Art. 335c Art. 335d Art. 335e Art. 335f Art. 335g Art. 335h Art. 335i Art. 335j Art. 335k Art. 336 Art. 336a Art. 336b Art. 336c |
-| b. Tras il lavurant | Art. 336d |
+| G. Fin da la relaziun da lavur I. Relaziun da lavur limitada II. Relaziun da lavur illimitada 1. Desditga en general 2. Termins da desditga a. En general b. Durant il temp d’emprova c. Suenter il temp d’emprova II<sup>bis</sup>. Relaschada en massa 1. Noziun 2. Champ d’applicaziun | Art. 334 Art. 335 Art. 335a Art. 335b Art. 335c Art. 335d Art. 335e |
+| 3. Consultaziun da la represchentanza dals lavurants | Art. 335f |
+| 4. Procedura | Art. 335g |
+| 5. Plan social |  |
+| a. Noziun e princips | Art. 335h |
+| b. Obligaziun da manar tractativas | Art. 335i |
+| c. Fixaziun tras ina dretgira da cumpromiss | Art. 335j |
+| d. Durant ina procedura da concurs u d’accumodament | Art. 335k |
+| III. Protecziun cunter la desditga 1. Desditga abusiva a. Princip b. Sancziuns c. Procedura 2. Desditga da temp maladattà a. Tras il patrun b. Tras il lavurant | Art. 336 Art. 336a Art. 336b Art. 336c Art. 336d |
 | IV. Schliaziun immediata 1. Premissas a. Per motivs impurtants b. Pervia d’insolvenza dal patrun 2. Consequenzas a. En cas da schliaziun giustifitgada b. En cas da relaschada nungiustifitgada c. Betg cumparair a la lavur u bandunar la lavur senza motivs giustifitgads | Art. 337 Art. 337a Art. 337b Art. 337c Art. 337d |
 | V. Mort dal lavurant u dal patrun 1. Mort dal lavurant 2. Mort dal patrun | Art. 338 Art. 338a |
 | VI. Consequenzas da la fin da la relaziun da lavur 1. Pajament da las pretensiuns 2. Restituziun 3. Indemnisaziun da partenza a. Premissas b. Autezza e pajament c. Prestaziuns da cumpensaziun | Art. 339 Art. 339a Art. 339b Art. 339c Art. 339d |
 | VII. Scumond da concurrenza 1. Premissas 2. Restricziuns 3. Consequenzas dal surpassament 4. Scrudada dal scumond | Art. 340 Art. 340a Art. 340b Art. 340c |
 
-### H. Nunpussaivladad da renunziar a la surannaziun Art. 341 I. Resalva dal dretg public e ses effects sin il dretg civil Art. 342 
-
-Abolì Art. 343
-
-### Segund chapitel: Ils contracts individuals spezials da lavur A. Il contract d’emprendissadi 
+### H. Nunpussaivladad da renunziar a la surannaziun Art. 341 I. Resalva dal dretg public e ses effects sin il dretg civil Art. 342 Abolì Art. 343 Segund chapitel: Ils contracts individuals spezials da lavur A. Il contract d’emprendissadi 
 
 I. Noziun e furmaziun
 
@@ -17129,11 +17134,7 @@ I. Noziun e furmaziun
 |---|---|
 | 2. Furmaziun e cuntegn | Art. 344a |
 | II. Effects 1. Obligaziuns spezialas da l’emprendist e da sia represchentanza legala 2. Obligaziuns spezialas dal patrun | Art. 345 Art. 345a |
-
-III. Fin dal contract
-
-- 1. Schliaziun anticipada Art. 346
-- 2. Attestat d’emprendissadi Art. 346a
+| III. Fin dal contract 1. Schliaziun anticipada 2. Attestat d’emprendissadi | Art. 346 Art. 346a |
 
 ### B. Il contract d’engaschament dal viagiatur da commerzi 
 
@@ -17172,7 +17173,16 @@ I. Noziun, cuntegn, furma e durada
 | 4. Furma e durada | Art. 356c |
 | II. Effects 1. Per ils patruns e per ils lavurants participads 2. Per las partidas contrahentas 3. Execuziun communabla | Art. 357 Art. 357a Art. 357b |
 | III. Relaziun cun il dretg stringent | Art. 358 |
-| B. Il contract normal da lavur I. Noziun e cuntegn II. Cumpetenza e procedura III. Effects IV. Salaris minimals 1. Premissas 2. Cumissiuns tripartitas 3. Secret d’uffizi 4. Effects 5. Dretg da las federaziuns da purtar plant 6. Communicaziun | Art. 359 Art. 359a Art. 360 Art. 360a Art. 360b Art. 360c Art. 360d Art. 360e Art. 360f |
+
+### B. Il contract normal da lavur
+
+| I. Noziun e cuntegn | Art. 359 |
+|---|---|
+| II. Cumpetenza e procedura | Art. 359a |
+| III. Effects | Art. 360 |
+| IV. Salaris minimals 1. Premissas 2. Cumissiuns tripartitas 3. Secret d’uffizi 4. Effects | Art. 360a Art. 360b Art. 360c Art. 360d |
+| 5. Dretg da las federaziuns da purtar plant | Art. 360e |
+| 6. Communicaziun | Art. 360f |
 
 ### Quart chapitel: Prescripziuns stringentas A. Nunpussaivladad da midar las disposiziuns a disfavur dal lavurant e dal patrun Art. 361 B. Nunpussaivladad da midar las disposiziuns a disfavur dal lavurant Art. 362 
 
@@ -17192,14 +17202,14 @@ I. Obligaziuns da l’interprendider
 | c. Responsabladad da l’empustader | Art. 369 |
 | d. Approvaziun da l’ovra | Art. 370 |
 | e. Surannaziun | Art. 371 |
-| II. Obligaziuns da l’empustader 1. Scadenza da la bunificaziun 2. Autezza da la bunificaziun a. Surpigliada pauschala b. Fixaziun tenor la valur da la lavur C. Fin dal contract I. Retratga, perquai ch’il preventiv è vegnì surpassà II. Perdita da l’ovra III. Retratga da l’empustader cunter indemnisaziun IV. Nunpussaivladad d’exequir la lavur pervia da l’empustader | Art. 372 Art. 373 Art. 374 Art. 375 Art. 376 Art. 377 Art. 378 |
-| V. Mort ed inabilitad da l’interprendider | Art. 379 |
+| II. Obligaziuns da l’empustader 1. Scadenza da la bunificaziun 2. Autezza da la bunificaziun a. Surpigliada pauschala b. Fixaziun tenor la valur da la lavur | Art. 372 Art. 373 Art. 374 |
+| C. Fin dal contract I. Retratga, perquai ch’il preventiv è vegnì surpassà II. Perdita da l’ovra III. Retratga da l’empustader cunter indemnisaziun IV. Nunpussaivladad d’exequir la lavur pervia da l’empustader V. Mort ed inabilitad da l’interprendider | Art. 375 Art. 376 Art. 377 Art. 378 Art. 379 |
 
 ## Dudeschavel titel: Il contract d’ediziun
 
 ### A. Noziun Art. 380
 
-B. Effects
+### B. Effects
 
 | I. Transferiment e garanzia dal dretg d’autur | Art. 381 |
 |---|---|
@@ -17209,10 +17219,8 @@ B. Effects
 | V. Meglieraziuns e rectificaziuns | Art. 385 |
 | VI. Ediziuns cumplettas ed ediziuns singulas | Art. 386 |
 | VII. Dretg da translatar | Art. 387 |
-| VIII. Onurari da l’autur 1. Autezza da l’onurari 2. Scadenza, rendaquint ed exemplars gratuits C. Fin dal contract | Art. 388 Art. 389 |
-| I. Perdita da l’ovra | Art. 390 |
-| II. Perdita da l’ediziun | Art. 391 |
-| III. Motivs che sa chattan en la persuna da l’autur e da l’editur | Art. 392 |
+| VIII. Onurari da l’autur 1. Autezza da l’onurari 2. Scadenza, rendaquint ed exemplars gratuits | Art. 388 Art. 389 |
+| C. Fin dal contract I. Perdita da l’ovra II. Perdita da l’ediziun III. Motivs che sa chattan en la persuna da l’autur e da l’editur | Art. 390 Art. 391 Art. 392 |
 
 ### D. Elavuraziun d’ina ovra tenor il plan da l’editur Art. 393
 
@@ -17231,48 +17239,33 @@ B. Effects
 I. Motivs
 
 - 1. Revocaziun, desditga Art. 404
-- 2. Mort, inabilitad d’agir, concurs Art. 405
+- 2. Mort, inabilitad d’agir, concurs Art. 405 II. Effect da l’extincziun Art. 406
 
-II. Effect da l’extincziun Art. 406
+### Emprim chapitel<sup>bis</sup>: Mandat per l’intermediaziun da maridaglias u da partenadis 
 
-### Emprim chapitel<sup>bis</sup>: Mandat per l’intermediaziun da maridaglias u da partenadis A. Noziun e dretg applitgabel Art. 406a B. Intermediaziun da persunas da l’exteriur u a persunas da l’exteriur 
+| A. Noziun e dretg applitgabel | Art. 406a |
+|---|---|
+| B. Intermediaziun da persunas da l’exteriur u a persunas da l’exteriur I. Custs dal viadi da return II. Obligaziun da dumandar ina permissiun | Art. 406b Art. 406c |
+| C. Furma e cuntegn | Art. 406d |
+| D. Entrada en vigur, revocaziun, desditga | Art. 406e |
+| E. … | Art. 406f |
+| F. Infurmaziun e protecziun da datas | Art. 406g |
+| G. Reducziun | Art. 406h |
 
-I. Custs dal viadi da return Art. 406b
+### Segund chapitel: La brev da credit ed il mandat da credit
 
-II. Obligaziun da dumandar ina permissiun Art. 406c
+| A. La brev da credit | Art. 407 |
+|---|---|
+| B. Il mandat da credit I. Noziun e furma II. Inabilitad da la terza persuna da far in contract III. Prorogaziun arbitrara IV. Relaziun tranter il mandant e la terza persuna | Art. 408 Art. 409 Art. 410 Art. 411 |
+| Terz chapitel: Il contract d’intermediaziun A. Noziun e furma B. Salari da l’intermediatur I. Furmaziun II. Fixaziun III. Perdita dal dretg da survegnir in salari IV. … V. Reducziun C. Resalva dal dretg chantunal | Art. 412 Art. 413 Art. 414 Art. 415 Art. 416 Art. 417 Art. 418 |
 
-### C. Furma e cuntegn Art. 406d D. Entrada en vigur, revocaziun, desditga Art. 406e E. … Art. 406f F. Infurmaziun e protecziun da datas Art. 406g 
-
-### G. Reducziun Art. 406h Segund chapitel: La brev da credit ed il mandat da credit A. La brev da credit Art. 407 
-
-B. Il mandat da credit
-
-I. Noziun e furma Art. 408
-
-II. Inabilitad da la terza persuna da far in contract Art. 409
-
-III. Prorogaziun arbitrara Art. 410
-
-IV. Relaziun tranter il mandant e la terza persuna Art. 411
-
-### Terz chapitel: Il contract d’intermediaziun A. Noziun e furma Art. 412 B. Salari da l’intermediatur 
-
-I. Furmaziun Art. 413
-
-II. Fixaziun Art. 414
-
-III. Perdita dal dretg da survegnir in salari Art. 415
-
-IV. … Art. 416
-
-V. Reducziun Art. 417
-
-### C. Resalva dal dretg chantunal Art. 418 Quart chapitel: Il contract d’agentura A. En general 
+### Quart chapitel: Il contract d’agentura A. En general 
 
 | I. Noziun | Art. 418a |
 |---|---|
 | II. Dretg applitgabel | Art. 418b |
-| B. Obligaziuns da l’agent I. En general e delcredere II. Obligaziun da discreziun e scumond da far concurrenza | Art. 418c Art. 418d |
+| B. Obligaziuns da l’agent I. En general e delcredere | Art. 418c |
+| II. Obligaziun da discreziun e scumond da far concurrenza | Art. 418d |
 
 ### C. Autorisaziun da represchentanza Art. 418e D. Obligaziuns dal mandant 
 
@@ -17296,81 +17289,106 @@ V. Reducziun Art. 417
 
 ## Quindeschavel titel: La cumissiun
 
-A. Cumissiun da cumpra e da vendita
+### A. Cumissiun da cumpra e da vendita
 
-| I. Noziun | Art. 425 |
+I. Noziun Art. 425 II. Obligaziuns dal cumissiunari
+
+| 1. Obligaziun d’annunzia, assicuranza | Art. 426 |
 |---|---|
-| II. Obligaziuns dal cumissiunari 1. Obligaziun d’annunzia, assicuranza 2. Tractament da la rauba en cumissiun 3. Tariffa da pretsch dal committent 4. Concessiun da pajaments anticipads e da credits a terzas persunas 5. Delcredere | Art. 426 Art. 427 Art. 428 Art. 429 Art. 430 |
-| III. Dretgs dal cumissiunari 1. Indemnisaziun per pajaments anticipads e per expensas 2. Provisiun a. Dretg da survegnir la provisiun b. Perdita da quest dretg e midada en in’atgna fatschenta 3. Dretg da retenziun | Art. 431 Art. 432 Art. 433 Art. 434 |
-| 4. Ingiant da la rauba en cumissiun | Art. 435 |
-| 5. Cumissiunari sco cumprader u sco vendider en atgna fatschenta |  |
-| a. Calculaziun dal pretsch e provisiun | Art. 436 |
-| b. Surpigliada presumada dal cumissiunari | Art. 437 |
-| c. Scrudada da la surpigliada | Art. 438 |
-| B. Contract da spediziun | Art. 439 |
+| 2. Tractament da la rauba en cumissiun | Art. 427 |
+| 3. Tariffa da pretsch dal committent | Art. 428 |
+| 4. Concessiun da pajaments anticipads e da credits a terzas persunas | Art. 429 |
+| 5. Delcredere | Art. 430 |
+| III. Dretgs dal cumissiunari 1. Indemnisaziun per pajaments anticipads e per expensas 2. Provisiun a. Dretg da survegnir la provisiun b. Perdita da quest dretg e midada en in’atgna fatschenta 3. Dretg da retenziun 4. Ingiant da la rauba en cumissiun 5. Cumissiunari sco cumprader u sco vendider en atgna fatschenta a. Calculaziun dal pretsch e provisiun b. Surpigliada presumada dal cumissiunari c. Scrudada da la surpigliada | Art. 431 Art. 432 Art. 433 Art. 434 Art. 435 Art. 436 Art. 437 Art. 438 |
+
+### B. Contract da spediziun Art. 439
 
 ## Sedeschavel titel: Il contract da transport
 
-| A. Noziun | Art. 440 |
+### A. Noziun Art. 440 B. Effects 
+
+I. Posiziun dal speditur
+
+| 1. Indicaziuns necessarias | Art. 441 |
 |---|---|
-| B. Effects |  |
-| I. Posiziun dal speditur 1. Indicaziuns necessarias 2. Emballadi 3. Dretg da disponer da la rauba transportada | Art. 441 Art. 442 Art. 443 |
-| II. Posiziun dal transportader da rauba 1. Tractament da la martganzia a. Procedura en cas d’impediments da la furniziun b. Vendita c. Responsabladad 2. Responsabladad dal transportader da rauba a. Martganzia ida a perder u en malura b. Martganzia furnida cun retard, martganzia donnegiada, martganzia ida per part en malura c. Responsabladad per il transportader intermediar da rauba 3. Obligaziun d’annunzia 4. Dretg da retenziun 5. Extincziun da las pretensiuns e da la responsabladad 6. Procedura 7. Surannaziun dals plants d’indemnisaziun | Art. 444 Art. 445 Art. 446 Art. 447 Art. 448 Art. 449 Art. 450 Art. 451 Art. 452 Art. 453 Art. 454 |
-| C. Instituziuns da transport concessiunadas e statalas | Art. 455 |
-| D. Cooperaziun d’ina instituziun da transport publica | Art. 456 |
-| E. Responsabladad dal speditur | Art. 457 |
+| 2. Emballadi | Art. 442 |
+| 3. Dretg da disponer da la rauba transportada | Art. 443 |
+| II. Posiziun dal transportader da rauba 1. Tractament da la martganzia a. Procedura en cas d’impediments da la furniziun b. Vendita c. Responsabladad 2. Responsabladad dal transportader da rauba a. Martganzia ida a perder u en malura b. Martganzia furnida cun retard, martganzia donnegiada, martganzia ida per part en malura c. Responsabladad per il transportader intermediar da rauba 3. Obligaziun d’annunzia | Art. 444 Art. 445 Art. 446 Art. 447 Art. 448 Art. 449 Art. 450 |
+| 4. Dretg da retenziun | Art. 451 |
+| 5. Extincziun da las pretensiuns e da la responsabladad | Art. 452 |
+| 6. Procedura | Art. 453 |
+| 7. Surannaziun dals plants d’indemnisaziun | Art. 454 |
+
+### C. Instituziuns da transport concessiunadas e statalas Art. 455 D. Cooperaziun d’ina instituziun da transport publica Art. 456 E. Responsabladad dal speditur Art. 457 
 
 ## Deschsettavel titel: La procura ed auters mandats commerzials 
 
-A. Procura
+### A. Procura
 
-I. Noziun e constituziun Art. 458
-
-II. Extensiun da la procura Art. 459
-
-III. Limitaziun Art. 460 IV. Extincziun da la procura Art. 461
-
-B. Auters mandats commerzials Art. 462
-
-C. … Art. 463
-
-D. Scumond da concurrenza Art. 464
-
-E. Extincziun da la procura e dals auters mandats commerzials Art. 465
+| I. Noziun e constituziun | Art. 458 |
+|---|---|
+| II. Extensiun da la procura | Art. 459 |
+| III. Limitaziun | Art. 460 |
+| IV. Extincziun da la procura | Art. 461 |
+| B. Auters mandats commerzials | Art. 462 |
+| C. … | Art. 463 |
+| D. Scumond da concurrenza | Art. 464 |
+| E. Extincziun da la procura e dals auters mandats commerzials | Art. 465 |
 
 ## Deschdotgavel titel: L’assegnaziun
 
-| A. Noziun | Art. 466 |
+### A. Noziun Art. 466 B. Effects 
+
+I. Relaziun tranter l’assegnader ed il retschavider da
+
+| l’assegnaziun | Art. 467 |
 |---|---|
-| B. Effects |  |
-| I. Relaziun tranter l’assegnader ed il retschavider da l’assegnaziun | Art. 467 |
 | II. Obligaziun da l’assegnà | Art. 468 |
 | III. Obligaziun d’annunzia, en cas ch’il pajament è vegnì refusà | Art. 469 |
-| C. Revocaziun | Art. 470 |
-| D. Assegnaziun en cas da vaglias | Art. 471 |
+
+### C. Revocaziun Art. 470 D. Assegnaziun en cas da vaglias Art. 471 
 
 ## Deschnovavel titel: Il contract da deposit
 
-A. Il deposit en general
+### A. Il deposit en general
 
 | I. Noziun | Art. 472 |
 |---|---|
 | II. Obligaziuns dal depositur | Art. 473 |
-| III. Obligaziuns dal conservader 1. Scumond da duvrar la chaussa depositada 2. Restituziun a. Dretg dal depositur b. Dretgs dal conservader c. Lieu da la restituziun 3. Responsabladad da plirs conservaturs 4. Pretensiuns da proprietad da terzas persunas | Art. 474 Art. 475 Art. 476 Art. 477 Art. 478 Art. 479 |
-| IV. Sequester | Art. 480 |
-| B. Il deposit da chaussas remplazzablas | Art. 481 |
-| C. Magasin da deposit |  |
-| 1. Dretg d’emetter attests da rauba | Art. 482 |
-| II. Obligaziun da conservaziun dal possessur d’in magasin | Art. 483 |
-| III. Maschaida da la rauba | Art. 484 |
-| IV. Dretg dal possessur d’in magasin | Art. 485 |
-| V. Restituziun da la rauba | Art. 486 |
-| D. Ustiers e possessurs da stallas publicas |  |
-| I. Responsabladad dals ustiers 1. Premissa ed extensiun | Art. 487 |
-| 2. Responsabladad en spezial per preziusadads | Art. 488 |
-| 3. Fin da la responsabladad | Art. 489 |
-| II. Responsabladad dals possessurs da stallas publicas | Art. 490 |
-| III. Dretg da retenziun | Art. 491 |
+| III. Obligaziuns dal conservader 1. Scumond da duvrar la chaussa depositada | Art. 474 |
+
+- 2. Restituziun
+- a. Dretg dal depositur Art. 475
+- b. Dretgs dal conservader Art. 476
+- c. Lieu da la restituziun Art. 477
+- 3. Responsabladad da plirs conservaturs Art. 478
+- 4. Pretensiuns da proprietad da terzas persunas Art. 479
+
+IV. Sequester Art. 480
+
+### B. Il deposit da chaussas remplazzablas Art. 481 C. Magasin da deposit 
+
+- 1. Dretg d’emetter attests da rauba Art. 482
+
+II. Obligaziun da conservaziun dal possessur d’in magasin Art. 483
+
+III. Maschaida da la rauba Art. 484
+
+IV. Dretg dal possessur d’in magasin Art. 485
+
+V. Restituziun da la rauba Art. 486
+
+### D. Ustiers e possessurs da stallas publicas
+
+I. Responsabladad dals ustiers
+
+- 1. Premissa ed extensiun Art. 487
+- 2. Responsabladad en spezial per preziusadads Art. 488
+- 3. Fin da la responsabladad Art. 489
+
+II. Responsabladad dals possessurs da stallas publicas Art. 490
+
+III. Dretg da retenziun Art. 491
 
 ## Ventgavel titel: La garanzia
 
@@ -17391,7 +17409,16 @@ I. Particularitads da las singulas spezias da garanzia
 | 2. Garanzia solidarica | Art. 496 |
 | 3. Cungaranzia | Art. 497 |
 | 4. Garanzia per il garant e cuntragaranzia | Art. 498 |
-| II. Disposiziuns cuminaivlas 1. Relaziun dal garant vers il creditur a. Extensiun da la responsabladad b. Reducziun legala da l’import da garanzia c. Obligaziun dal garant da pajar d. Objecziuns e. Obligaziun dal creditur d’avair quità e da consegnar ils documents f. Obligaziun dal creditur d’acceptar il pajament g. Obligaziun dal creditur da communitgar e d’annunziar al garant, sch’il debitur ha fatg concurs e sch’i dat ina pro-cedura da relasch cunter el 2. Relaziun tranter il garant ed il debitur principal a. Dretg da pretender segirezza e deliberaziun b. Dretg dal garant da prender regress aa. En general bb. Obligaziun d’annunzia dal garant | Art. 499 Art. 500 Art. 501 Art. 502 Art. 503 Art. 504 Art. 505 Art. 506 Art. 507 Art. 508 |
+| II. Disposiziuns cuminaivlas 1. Relaziun dal garant vers il creditur a. Extensiun da la responsabladad b. Reducziun legala da l’import da garanzia c. Obligaziun dal garant da pajar | Art. 499 Art. 500 Art. 501 |
+| d. Objecziuns | Art. 502 |
+| e. Obligaziun dal creditur d’avair quità e da consegnar ils documents | Art. 503 |
+| f. Obligaziun dal creditur d’acceptar il pajament | Art. 504 |
+| g. Obligaziun dal creditur da communitgar e d’annunziar al garant, sch’il debitur ha fatg concurs e sch’i dat ina pro-cedura da relasch cunter el | Art. 505 |
+| 2. Relaziun tranter il garant ed il debitur principal |  |
+| a. Dretg da pretender segirezza e deliberaziun | Art. 506 |
+| b. Dretg dal garant da prender regress |  |
+| aa. En general | Art. 507 |
+| bb. Obligaziun d’annunzia dal garant | Art. 508 |
 | C. Finiziun da la garanzia I. Sin fundament da la lescha II. Garanzia per in temp limità; revocaziun III. Garanzia per in temp nundeterminà IV. Garanzia per uffizis publics e per servetschs publics | Art. 509 Art. 510 Art. 511 Art. 512 |
 
 ## Ventginavel titel: Gieu e scumessa
@@ -17411,7 +17438,12 @@ I. Particularitads da las singulas spezias da garanzia
 | II. Furma | Art. 517 |
 | III. Dretgs dal creditur 1. Far valair il dretg 2. Transferibilitad | Art. 518 Art. 519 |
 | IV. Rentas vitalizias tenor la Lescha federala davart il contract d’assicuranza | Art. 520 |
-| B. Contract da vitalizi I. Noziun II. Furmaziun 1. Furma 2. Garanzia III. Cuntegn IV. Contestaziun e reducziun V. Aboliziun 1. Desditga 2. Aboliziun unilaterala 3. Mort dal vitaliziari VI. Intransferibilitad, validaziun da pretensiuns en cas da concurs e da sequestraziun | Art. 521 Art. 522 Art. 523 Art. 524 Art. 525 Art. 526 Art. 527 Art. 528 Art. 529 |
+| B. Contract da vitalizi I. Noziun II. Furmaziun 1. Furma | Art. 521 Art. 522 |
+| 2. Garanzia | Art. 523 |
+| III. Cuntegn | Art. 524 |
+| IV. Contestaziun e reducziun | Art. 525 |
+| V. Aboliziun 1. Desditga 2. Aboliziun unilaterala 3. Mort dal vitaliziari | Art. 526 Art. 527 Art. 528 |
+| VI. Intransferibilitad, validaziun da pretensiuns en cas da concurs e da sequestraziun | Art. 529 |
 
 ## Ventgatraisavel titel: La societad simpla
 
@@ -17432,12 +17464,16 @@ I. Particularitads da las singulas spezias da garanzia
 
 I. Motivs da dissoluziun
 
-| 1. En general | Art. 545 |
-|---|---|
-| 2. Societad da durada illimitada | Art. 546 |
-| II. Effect da la dissoluziun per la gestiun | Art. 547 |
-| III. Liquidaziun 1. Tractament dals apports 2. Repartiziun dal surpli e dal deficit 3. Proceder tar la liquidaziun | Art. 548 Art. 549 Art. 550 |
-| IV. Responsabladad vers terzas persunas | Art. 551 |
+- 1. En general Art. 545
+- 2. Societad da durada illimitada Art. 546
+
+II. Effect da la dissoluziun per la gestiun Art. 547 III. Liquidaziun
+
+- 1. Tractament dals apports Art. 548
+- 2. Repartiziun dal surpli e dal deficit Art. 549
+- 3. Proceder tar la liquidaziun Art. 550
+
+IV. Responsabladad vers terzas persunas Art. 551
 
 ### Terza partiziun: Las societads commerzialas e l’associaziun Ventgaquatteravel titel: La societad collectiva 
 
@@ -17448,40 +17484,36 @@ I. Motivs da dissoluziun
 | B. Societad betg commerziala | Art. 553 |
 | C. Inscripziun en il register da commerzi I. Lieu II. Represchentanza III. Pretensiuns formalas | Art. 554 Art. 555 Art. 556 |
 
-### Segund chapitel: Relaziun dals associads tranter sai A. Libertad contractuala, renviament a la societad simpla Art. 557 B. Rendaquint Art. 558 C. Dretg sin il gudogn, sin ils tschains e sin ils onuraris Art. 559 D. Perditas Art. 560 E. Scumond da concurrenza Art. 561 Terz chapitel: Relaziun da la societad vers terzas persunas 
+### Segund chapitel: Relaziun dals associads tranter sai A. Libertad contractuala, renviament a la societad simpla Art. 557 B. Rendaquint Art. 558 C. Dretg sin il gudogn, sin ils tschains e sin ils onuraris Art. 559 D. Perditas Art. 560 E. Scumond da concurrenza Art. 561 Terz chapitel: Relaziun da la societad vers terzas persunas A. En general Art. 562 B. Represchentanza 
 
-| A. En general | Art. 562 |
+| I. Princip | Art. 563 |
 |---|---|
-| B. Represchentanza I. Princip II. Extensiun III. Retratga IV. Procura e mandat commerzial V. Acts giuridics e responsabladad per acts illegals | Art. 563 Art. 564 Art. 565 Art. 566 Art. 567 |
-| C. Posiziun dals crediturs da la societad I. Responsabladad dals associads II. Responsabladad da novs associads III. Concurs da la societad IV. Concurs da la societad e dals associads | Art. 568 Art. 569 Art. 570 Art. 571 |
-| D. Posiziun dal creditur privat d’in associà | Art. 572 |
-| E. Cumpensaziun | Art. 573 |
+| II. Extensiun | Art. 564 |
+| III. Retratga | Art. 565 |
+| IV. Procura e mandat commerzial | Art. 566 |
+| V. Acts giuridics e responsabladad per acts illegals | Art. 567 |
+| C. Posiziun dals crediturs da la societad I. Responsabladad dals associads II. Responsabladad da novs associads III. Concurs da la societad | Art. 568 Art. 569 Art. 570 |
+| IV. Concurs da la societad e dals associads | Art. 571 |
 
-### Quart chapitel: Dissoluziun da la societad ed extrada dals associads 
+### D. Posiziun dal creditur privat d’in associà Art. 572 E. Cumpensaziun Art. 573 Quart chapitel: Dissoluziun da la societad ed extrada dals associads 
 
 | A. En general | Art. 574 |
 |---|---|
 | B. Desditga tras ils crediturs d’in associà | Art. 575 |
 | C. Extrada d’associads I. Cunvegna II. Exclusiun tras il derschader III. Exclusiun tras ils ulteriurs associads IV. En cas da dus associads V. Fixaziun da l’import VI. Inscripziun | Art. 576 Art. 577 Art. 578 Art. 579 Art. 580 Art. 581 |
-| Tschintgavel chapitel: Liquidaziun A. Princip | Art. 582 |
-| B. Liquidaturs | Art. 583 |
-| C. Represchentanza d’ertavels | Art. 584 |
-| D. Dretgs ed obligaziuns dals liquidaturs | Art. 585 |
-| E. Repartiziun provisorica | Art. 586 |
-| F. Regulaziun dals quints I. Bilantscha II. Restituziun dal chapital e repartiziun dal surpli | Art. 587 Art. 588 |
-| G. Extincziun en il register da commerzi | Art. 589 |
-| H. Conservaziun dals cudeschs e dals documents | Art. 590 |
+| Tschintgavel chapitel: Liquidaziun A. Princip B. Liquidaturs C. Represchentanza d’ertavels D. Dretgs ed obligaziuns dals liquidaturs E. Repartiziun provisorica F. Regulaziun dals quints I. Bilantscha II. Restituziun dal chapital e repartiziun dal surpli G. Extincziun en il register da commerzi H. Conservaziun dals cudeschs e dals documents | Art. 582 Art. 583 Art. 584 Art. 585 Art. 586 Art. 587 Art. 588 Art. 589 Art. 590 |
 
 ### Sisavel chapitel: Surannaziun A. Object e termin Art. 591 B. Cas spezials Art. 592 C. Interrupziun Art. 593 
 
 ## Ventgatschintgavel titel: La societad commanditara
 
-### Emprim chapitel: Noziun e constituziun
+### Emprim chapitel: Noziun e constituziun A. Societad commerziala Art. 594 B. Societad betg commerziala Art. 595 
 
-| A. Societad commerziala | Art. 594 |
-|---|---|
-| B. Societad betg commerziala | Art. 595 |
-| C. Inscripziun en il register da commerzi I. Lieu ed apport en natiralias II. Pretensiuns formalas | Art. 596 Art. 597 |
+### C. Inscripziun en il register da commerzi
+
+I. Lieu ed apport en natiralias Art. 596
+
+II. Pretensiuns formalas Art. 597
 
 ### Segund chapitel: Relaziun dals associads tranter sai A. Libertad contractuala. Renviament a la societad collectiva Art. 598 B. Gestiun Art. 599 C. Posiziun dal commanditari Art. 600 D. Participaziun al gudogn ed a la perdita Art. 601 Terz chapitel: Relaziun da la societad vers terzas persunas 
 
@@ -17489,25 +17521,10 @@ I. Motivs da dissoluziun
 |---|---|
 | B. Represchentanza | Art. 603 |
 | C. Responsabladad da l’associà cun responsabladad illimitada | Art. 604 |
-| D. Responsabladad dal commanditari |  |
-| I. Fatschentas per la societad | Art. 605 |
-| II. Mancanza da l’inscripziun | Art. 606 |
-| III. Num dal commanditari en la firma | Art. 607 |
-| IV. Extensiun da la responsabladad | Art. 608 |
-| V. Reducziun da la summa commanditara | Art. 609 |
-| VI. Dretg dals crediturs da purtar plant | Art. 610 |
-| VII. Retratga da tschains e da gudogns | Art. 611 |
-| VIII. Participaziun ad ina societad | Art. 612 |
-
-### E. Posiziun dals crediturs privats Art. 613 F. Cumpensaziun Art. 614 G. Concurs 
-
-I. En general Art. 615
-
-II. Concurs da la societad Art. 616
-
-III. Proceder cunter l’associà cun responsabladad illimitada Art. 617
-
-IV. Concurs dal commanditari Art. 618
+| D. Responsabladad dal commanditari I. Fatschentas per la societad II. Mancanza da l’inscripziun III. … IV. Extensiun da la responsabladad V. Reducziun da la summa commanditara VI. Dretg dals crediturs da purtar plant VII. Retratga da tschains e da gudogns VIII. Participaziun ad ina societad | Art. 605 Art. 606 Art. 607 Art. 608 Art. 609 Art. 610 Art. 611 Art. 612 |
+| E. Posiziun dals crediturs privats | Art. 613 |
+| F. Cumpensaziun | Art. 614 |
+| G. Concurs I. En general II. Concurs da la societad III. Proceder cunter l’associà cun responsabladad illimitada IV. Concurs dal commanditari | Art. 615 Art. 616 Art. 617 Art. 618 |
 
 ### Quart chapitel: Dissoluziun, liquidaziun, surannaziun
 
@@ -17533,11 +17550,10 @@ III. Import d’emissiun Art. 624
 
 I. Act da constituziun
 
-- 1. Cuntegn Art. 629
-- 2. Suttascripziun d’aczias Art. 630
-
-| II. Mussaments | Art. 631 |
+| 1. Cuntegn | Art. 629 |
 |---|---|
+| 2. Suttascripziun d’aczias | Art. 630 |
+| II. Mussaments | Art. 631 |
 | III. Apports 1. Apport minimal 2. Prestaziun dals apports a. Pajaments b. Apports en natiralias c. Prestaziun posteriura 3. Controlla dals apports a. Rapport da fundaziun b. Conferma da la controlla | Art. 632 Art. 633 Art. 634 Art. 634a Art. 635 Art. 635a |
 | Abolì | Art. 636–639 |
 
@@ -17547,7 +17563,9 @@ I. Act da constituziun
 |---|---|
 | II. Filialas | Art. 641 |
 | III. Apports en natiralias, surpigliadas da bains, avantatgs spezials | Art. 642 |
-| H. Acquist da la persunalitad I. Termin; mancanza da premissas II. Aczias emessas avant l’inscripziun III. Obligaziuns surpigliadas avant l’inscripziun Abolì | Art. 643 Art. 644 Art. 645 Art. 646 |
+| H. Acquist da la persunalitad I. Termin; mancanza da premissas | Art. 643 |
+| II. Aczias emessas avant l’inscripziun | Art. 644 |
+| III. Obligaziuns surpigliadas avant l’inscripziun Abolì | Art. 645 Art. 646 |
 | J. Midada dals statuts | Art. 647 |
 | Abolì | Art. 648–649 |
 
@@ -17555,24 +17573,24 @@ I. Act da constituziun
 
 I. Augment dal chapital ordinari ed approvà
 
-- 1. Augment dal chapital ordinari Art. 650
-- 2. Augment dal chapital approvà
-- a. Basa statutara Art. 651
-- b. Adattaziun dals statuts Art. 651a
-- 3. Prescripziuns cuminaivlas
-- a. Suttascripziun d’aczias Art. 652
-- b. Prospect d’emissiun Art. 652a
-- c. Dretg da suttascripziun Art. 652b
-- d. Prestaziun dals apports Art. 652c
-- e. Augment tras agen chapital Art. 652d
-- f. Rapport davart l’augment dal chapital Art. 652e
-- g. Conferma da la controlla Art. 652f
-- h. Midada dals statuts e constataziuns Art. 652g i. Inscripziun en il register da commerzi, nunvalaivladad
-
-| d’aczias emessas avant l’inscripziun | Art. 652h |
+| 1. Augment dal chapital ordinari | Art. 650 |
 |---|---|
+| 2. Augment dal chapital approvà |  |
+| a. Basa statutara | Art. 651 |
+| b. Adattaziun dals statuts | Art. 651a |
+| 3. Prescripziuns cuminaivlas |  |
+| a. Suttascripziun d’aczias | Art. 652 |
+| b. Prospect d’emissiun | Art. 652a |
+| c. Dretg da suttascripziun | Art. 652b |
+| d. Prestaziun dals apports | Art. 652c |
+| e. Augment tras agen chapital | Art. 652d |
+| f. Rapport davart l’augment dal chapital | Art. 652e |
+| g. Conferma da la controlla | Art. 652f |
+| h. Midada dals statuts e constataziuns | Art. 652g |
+| i. Inscripziun en il register da commerzi, nunvalaivladad d’aczias emessas avant l’inscripziun | Art. 652h |
 | II. Augment dal chapital cundiziunà 1. Princip 2. Limits 3. Basa statutara 4. Protecziun dals acziunaris 5. Protecziun dals possessurs d’in dretg da conversiun u d’opziun 6. Execuziun da l’augment dal chapital a. Execuziun dals dretgs; apport b. Conferma da la controlla c. Adattaziun dals statuts d. Inscripziun en il register da commerzi 7. Stritgada | Art. 653 Art. 653a Art. 653b Art. 653c Art. 653d Art. 653e Art. 653f Art. 653g Art. 653h Art. 653i |
-| III. Aczias privilegiadas 1. Premissas Abolì 2. Posiziun da las aczias privilegiadas | Art. 654 Art. 655 Art. 656 |
+| III. Aczias privilegiadas 1. Premissas Abolì | Art. 654 Art. 655 |
+| 2. Posiziun da las aczias privilegiadas | Art. 656 |
 | L. Certificats da participaziun I. Noziun; prescripziuns applitgablas II. Chapital da participaziun e chapital d’aczias III. Posiziun giuridica dal participant 1. En general 2. Communicaziun da la convocaziun e dals conclus da la radunanza generala 3. Represchentanza en il cussegl d’administraziun 4. Dretgs da facultad a. En general b. Dretgs da suttascripziun | Art. 656a Art. 656b Art. 656c Art. 656d Art. 656e Art. 656f Art. 656g |
 | M. Certificats da giudida Abolì | Art. 657 Art. 658 |
 | N. Atgnas aczias I. Restricziun da l’acquist II. Consequenzas da l’acquist III. Acquist tras filialas | Art. 659 Art. 659a Art. 659b |
@@ -17604,37 +17622,23 @@ I. Reservas legalas
 |---|---|
 | 2. Reserva per atgnas aczias | Art. 671a |
 | 3. Reserva per l’augment da la valur | Art. 671b |
-| II. Reservas statutaras 1. En general 2. Per intents da prevenziun a favur dals lavurants | Art. 672 Art. 673 |
+| II. Reservas statutaras 1. En general | Art. 672 |
+| 2. Per intents da prevenziun a favur dals lavurants | Art. 673 |
 | III. Relaziun tranter quota dal gudogn e reservas | Art. 674 |
 | D. Dividendas, tschains da construcziun e tantiemas I. Dividendas II. Tschains da construcziun III. Tantiemas | Art. 675 Art. 676 Art. 677 |
 | E. Restituziun da prestaziuns I. En general II. Tantiemas en cas da concurs | Art. 678 Art. 679 |
 | F. Prestaziuns da l’acziunari I. Object II. Consequenzas dal retard 1. Tenor lescha e tenor statuts 2. Appel al pajament | Art. 680 Art. 681 Art. 682 |
 | G. Emissiun e transferiment da las aczias I. Aczias al possessur II. Aczias al num | Art. 683 Art. 684 |
-| H. Restricziun da la transferibilitad I. Restricziun legala II. Restricziun statutara | Art. 685 |
-| 1. Princips | Art. 685a |
-
-- 2. Aczias al num betg quotadas a la bursa
-- a. Motivs per ina refusa Art. 685b
-- b. Effect Art. 685c
-- 3. Aczias al num quotadas a la bursa
-- a. Motivs per ina refusa Art. 685d
-- b. Obligaziun d’annunzia Art. 685e
-- c. Transferiment dals dretgs Art. 685f
-- d. Termin da refusa Art. 685g
-- 4. Register da las aczias
-- a. Inscripziun Art. 686
-- b. Stritgada Art. 686a
-- 5. Aczias al num betg pajadas entiramain Art. 687
-
-III. Certificat provisoric Art. 688
+| H. Restricziun da la transferibilitad I. Restricziun legala II. Restricziun statutara 1. Princips 2. Aczias al num betg quotadas a la bursa a. Motivs per ina refusa b. Effect 3. Aczias al num quotadas a la bursa a. Motivs per ina refusa b. Obligaziun d’annunzia c. Transferiment dals dretgs d. Termin da refusa 4. Register da las aczias a. Inscripziun b. Stritgada 5. Aczias al num betg pajadas entiramain III. Certificat provisoric | Art. 685 Art. 685a Art. 685b Art. 685c Art. 685d Art. 685e Art. 685f Art. 685g Art. 686 Art. 686a Art. 687 Art. 688 |
 
 ### J. Dretgs persunals ch’èn colliads cun la commembranza
 
 I. Participaziun a la radunanza generala
 
-| 1. Princip | Art. 689 |
-|---|---|
+- 1. Princip Art. 689
+
 | 2. Legitimaziun vers la societad | Art. 689a |
+|---|---|
 | 3. Represchentanza da l’acziunari |  |
 | a. En general | Art. 689b |
 | b. Tras in commember d’in organ da la societad | Art. 689c |
@@ -17644,18 +17648,16 @@ I. Participaziun a la radunanza generala
 | II. Participaziun nunautorisada | Art. 691 |
 | III. Dretg da votar a la radunanza generala 1. Princip 2. Aczias cun dretg da votar 3. Cumenzament dal dretg da votar 4. Exclusiun dal dretg da votar | Art. 692 Art. 693 Art. 694 Art. 695 |
 | IV. Dretgs da controlla dals acziunaris 1. Communicaziun dal rapport da gestiun 2. Infurmaziun ed invista | Art. 696 Art. 697 |
-| V. Dretg sin l’introducziun d’ina controlla speziala 1. Cun l’approvaziun da la radunanza generala 2. En cas da refusa tras la radunanza generala 3. Designaziun 4. Activitad | Art. 697a Art. 697b Art. 697c Art. 697d |
-| 5. Rapport | Art. 697e |
-| 6. Deliberaziun e communicaziun | Art. 697f |
-| 7. Adossament dals custs | Art. 697g |
-| Abolì | Art. 697h |
+| V. Dretg sin l’introducziun d’ina controlla speziala 1. Cun l’approvaziun da la radunanza generala 2. En cas da refusa tras la radunanza generala 3. Designaziun 4. Activitad 5. Rapport 6. Deliberaziun e communicaziun 7. Adossament dals custs Abolì | Art. 697a Art. 697b Art. 697c Art. 697d Art. 697e Art. 697f Art. 697g Art. 697h |
 | K. Obligaziun d’annunzia da l’acziunari I. Annunzia da l’acquist d’aczias al possessur II. Annunzia da la persuna che ha il dretg economic da las aczias III. Annunzia ad in intermediari finanzial ed obligaziun da l’intermediari finanzial da dar infurmaziuns IV. Glista V. Inobservanza da las obligaziuns d’annunzia | Art. 697i Art. 697j Art. 697k Art. 697l Art. 697m |
 
 ### Terz chapitel: Organisaziun da la societad anonima A. La radunanza generala 
 
 | I. Cumpetenzas | Art. 698 |
 |---|---|
-| II. Convocaziun ed inscripziun en la glista da tractandas 1. Dretg ed obligaziun 2. Furma 3. Radunanza da tut ils acziunaris | Art. 699 Art. 700 Art. 701 |
+| II. Convocaziun ed inscripziun en la glista da tractandas 1. Dretg ed obligaziun | Art. 699 |
+| 2. Furma | Art. 700 |
+| 3. Radunanza da tut ils acziunaris | Art. 701 |
 | III. Mesiras preparatoricas; protocol | Art. 702 |
 | IV. Participaziun dals commembers dal cussegl d’administraziun | Art. 702a |
 | V. Conclus ed elecziuns 1. En general 2. Conclus impurtants 3. Conversiun d’aczias al num en aczias al possessur | Art. 703 Art. 704 Art. 704a |
@@ -17667,19 +17669,18 @@ I. Participaziun a la radunanza generala
 
 I. En general
 
-- 1. Elegibladad Art. 707
-
-Abolì Art. 708
-
-- 2. Represchentanza da categorias e da gruppas d’acziunaris Art. 709
-- 3. Perioda d’uffizi Art. 710
-
-| Abolì | Art. 711 |
+| 1. Elegibladad | Art. 707 |
 |---|---|
+| Abolì | Art. 708 |
+| 2. Represchentanza da categorias e da gruppas d’acziunaris | Art. 709 |
+| 3. Perioda d’uffizi | Art. 710 |
+| Abolì | Art. 711 |
 | II. Organisaziun 1. President e secretari 2. Conclus 3. Conclus nunvalaivels 4. Dretg da convocaziun 5. Dretg da survegnir infurmaziuns u da prender invista da documents | Art. 712 Art. 713 Art. 714 Art. 715 Art. 715a |
 | III. Incumbensas 1. En general 2. Incumbensas intransferiblas 3. Delegaziun da la gestiun | Art. 716 Art. 716a Art. 716b |
 | IV. Quità e fidaivladad | Art. 717 |
-| V. Represchentanza 1. En general 2. Dimensiun e restricziun 3. Contracts tranter la societad e ses represchentant 4. Suttascripziun 5. Inscripziun 6. Procurists e mandataris | Art. 718 Art. 718a Art. 718b Art. 719 Art. 720 Art. 721 |
+| V. Represchentanza 1. En general 2. Dimensiun e restricziun 3. Contracts tranter la societad e ses represchentant 4. Suttascripziun | Art. 718 Art. 718a Art. 718b Art. 719 |
+| 5. Inscripziun | Art. 720 |
+| 6. Procurists e mandataris | Art. 721 |
 | VI. Responsabladad dals organs | Art. 722 |
 | Abolì | Art. 723–724 |
 
@@ -17698,8 +17699,7 @@ I. Obligaziun da revisiun
 |---|---|
 | 2. Revisiun limitada | Art. 727a |
 | II. Pretensiuns al post da revisiun 1. En cas d’ina revisiun ordinaria 2. En cas d’ina revisiun limitada | Art. 727b Art. 727c |
-| III. Revisiun ordinaria 1. Independenza dal post da revisiun 2. Incumbensas dal post da revisiun a. Object e dimensiun da la controlla b. Rapport da revisiun | Art. 728 Art. 728a Art. 728b |
-| c. Obligaziuns d’annunzia | Art. 728c |
+| III. Revisiun ordinaria 1. Independenza dal post da revisiun 2. Incumbensas dal post da revisiun a. Object e dimensiun da la controlla b. Rapport da revisiun c. Obligaziuns d’annunzia | Art. 728 Art. 728a Art. 728b Art. 728c |
 | IV. Revisiun limitada (review) 1. Independenza dal post da revisiun 2. Incumbensas dal post da revisiun a. Object e dimensiun da la controlla b. Rapport da revisiun c. Obligaziun d’annunzia | Art. 729 Art. 729a Art. 729b Art. 729c |
 | V. Disposiziuns cuminaivlas 1. Elecziun dal post da revisiun 2. Perioda d’uffizi dal post da revisiun 3. Infurmaziuns e secretezza 4. Documentaziun e conservaziun dals documents 5. Approvaziun dal quint ed utilisaziun dal gudogn 6. Disposiziuns spezialas | Art. 730 Art. 730a Art. 730b Art. 730c Art. 731 Art. 731a |
 
@@ -17713,10 +17713,7 @@ I. Obligaziun da revisiun
 |---|---|
 | II. Annunzia al register da commerzi | Art. 737 |
 | III. Consequenzas | Art. 738 |
-| B. Dissoluziun cun liquidaziun I. Stadi da la liquidaziun, cumpetenzas II. Nominaziun e revocaziun dals liquidaturs 1. Nominaziun 2. Revocaziun III. Activitad dals liquidaturs 1. Bilantscha, clom da quints 2. Ulteriuras incumbensas 3. Protecziun dals crediturs | Art. 739 Art. 740 Art. 741 Art. 742 Art. 743 Art. 744 |
-| 4. Repartiziun da la facultad | Art. 745 |
-| IV. Extincziun en il register da commerzi | Art. 746 |
-| V. Conservaziun dal register da las aczias, dals cudeschs da fatschenta e da la glista | Art. 747 |
+| B. Dissoluziun cun liquidaziun I. Stadi da la liquidaziun, cumpetenzas II. Nominaziun e revocaziun dals liquidaturs 1. Nominaziun 2. Revocaziun III. Activitad dals liquidaturs 1. Bilantscha, clom da quints 2. Ulteriuras incumbensas 3. Protecziun dals crediturs 4. Repartiziun da la facultad IV. Extincziun en il register da commerzi V. Conservaziun dal register da las aczias, dals cudeschs da fatschenta e da la glista | Art. 739 Art. 740 Art. 741 Art. 742 Art. 743 Art. 744 Art. 745 Art. 746 Art. 747 |
 | C. Dissoluziun senza liquidaziun |  |
 | I. … | Art. 748–750 |
 | II. Surpigliada tras ina corporaziun da dretg public | Art. 751 |
@@ -17728,7 +17725,8 @@ I. Obligaziun da revisiun
 | II. Per la fundaziun | Art. 753 |
 | III. Per l’administraziun, per la gestiun e per la liquidaziun | Art. 754 |
 | IV. Per la revisiun | Art. 755 |
-| B. Donn chaschunà a la societad I. Pretensiuns ordaifer il concurs II. Pretensiuns en il concurs III. Effect dal conclus da distgargia | Art. 756 Art. 757 Art. 758 |
+| B. Donn chaschunà a la societad I. Pretensiuns ordaifer il concurs II. Pretensiuns en il concurs | Art. 756 Art. 757 |
+| III. Effect dal conclus da distgargia | Art. 758 |
 
 ### C. Solidaritad e regress Art. 759 D. Surannaziun Art. 760 
 
@@ -17744,15 +17742,12 @@ I. Obligaziun da revisiun
 
 ## Ventgasettavel titel: La societad acziunara commanditara 
 
-### A. Noziun Art. 764 B. Administraziun 
-
-| I. Designaziun e cumpetenzas | Art. 765 |
+| A. Noziun | Art. 764 |
 |---|---|
-| II. Consentiment als conclus da la radunanza generala | Art. 766 |
-| III. Retratga da la gestiun e da la represchentanza | Art. 767 |
+| B. Administraziun I. Designaziun e cumpetenzas II. Consentiment als conclus da la radunanza generala III. Retratga da la gestiun e da la represchentanza | Art. 765 Art. 766 Art. 767 |
 | C. Post da surveglianza I. Nominaziun e cumpetenzas II. Plant da responsabladad | Art. 768 Art. 769 |
-
-### D. Dissoluziun Art. 770 E. Desditga Art. 771 
+| D. Dissoluziun | Art. 770 |
+| E. Desditga | Art. 771 |
 
 ## Ventgotgavel titel: La societad cun responsabladad limitada 
 
@@ -17765,35 +17760,30 @@ I. Obligaziun da revisiun
 | D. Certificats da giudida | Art. 774a |
 | E. Associads | Art. 775 |
 | F. Statuts I. Disposiziuns prescrittas da la lescha II. Ulteriuras disposiziuns | Art. 776 Art. 776a |
-| G. Fundaziun I. Act da constituziun II. Suttascripziun da las quotas da basa III. Mussaments IV. Apports | Art. 777 Art. 777a Art. 777b Art. 777c |
+
+### G. Fundaziun
+
+| I. Act da constituziun | Art. 777 |
+|---|---|
+| II. Suttascripziun da las quotas da basa | Art. 777a |
+| III. Mussaments | Art. 777b |
+| IV. Apports | Art. 777c |
 | H. Inscripziun en il register da commerzi I. Societad II. Filialas | Art. 778 Art. 778a |
 | J. Acquist da la persunalitad I. Termin; mancanza da premissas II. Obligaziuns surpigliadas avant l’inscripziun | Art. 779 Art. 779a |
-| K. Midada dals statuts | Art. 780 |
-| L. Augment dal chapital da basa | Art. 781 |
-| M. Reducziun dal chapital da basa | Art. 782 |
-| N. Acquist da quotas da basa proprias | Art. 783 |
 
-### Segund chapitel: Dretgs ed obligaziuns dals associads A. Quotas da basa 
+### K. Midada dals statuts Art. 780 L. Augment dal chapital da basa Art. 781 M. Reducziun dal chapital da basa Art. 782 N. Acquist da quotas da basa proprias Art. 783 Segund chapitel: Dretgs ed obligaziuns dals associads A. Quotas da basa 
 
-I. Document Art. 784
-
-### II. Transferiment
-
-#### 1. Cessiun a. Furma Art. 785 
-
-| b. Necessitads da consentiment | Art. 786 |
+| I. Document | Art. 784 |
 |---|---|
-| c. Transferiment dals dretgs | Art. 787 |
-| 2. Modas spezialas d’acquisiziun | Art. 788 |
-| 3. Fixaziun da la valur reala | Art. 789 |
-| 4. Giudida | Art. 789a |
-| 5. Dretg da pegn | Art. 789b |
+| II. Transferiment 1. Cessiun a. Furma b. Necessitads da consentiment c. Transferiment dals dretgs 2. Modas spezialas d’acquisiziun 3. Fixaziun da la valur reala 4. Giudida 5. Dretg da pegn | Art. 785 Art. 786 Art. 787 Art. 788 Art. 789 Art. 789a Art. 789b |
 | III. Register da participaziun | Art. 790 |
 | III<sup>bis</sup>. Annunzia da la persuna che ha il dretg economic da las quotas da basa | Art. 790a |
 | IV. Inscripziun en il register da commerzi | Art. 791 |
 | V. Proprietad collectiva | Art. 792 |
 
-### B. Prestaziun dals apports Art. 793 C. Responsabladad dals associads Art. 794 D. Pajaments supplementars e prestaziuns accessoricas 
+### B. Prestaziun dals apports Art. 793 C. Responsabladad dals associads Art. 794 
+
+### D. Pajaments supplementars e prestaziuns accessoricas
 
 I. Pajaments supplementars
 
@@ -17806,21 +17796,30 @@ I. Pajaments supplementars
 | II. Prestaziuns accessoricas | Art. 796 |
 | III. Introducziun posteriura | Art. 797 |
 | E. Dividendas, tschains, tantiemas I. Dividendas II. Tschains III. Tantiemas | Art. 798 Art. 798a Art. 798b |
+| F. Quotas da basa privilegiadas | Art. 799 |
+| G. Restituziuns da prestaziuns | Art. 800 |
+| H. Reservas | Art. 801 |
+| J. Consegna dal rapport da gestiun | Art. 801a |
+| K. Dretg da survegnir infurmaziuns e da prender invista | Art. 802 |
+| L. Obligaziun da fidaivladad e scumond da concurrenza | Art. 803 |
 
-### F. Quotas da basa privilegiadas Art. 799 G. Restituziuns da prestaziuns Art. 800 H. Reservas Art. 801 J. Consegna dal rapport da gestiun Art. 801a K. Dretg da survegnir infurmaziuns e da prender invista Art. 802 L. Obligaziun da fidaivladad e scumond da concurrenza Art. 803 Terz chapitel: Organisaziun da la societad A. Radunanza dals associads 
+### Terz chapitel: Organisaziun da la societad A. Radunanza dals associads 
 
-I. Incumbensas Art. 804
-
-II. Convocaziun e realisaziun Art. 805 III. Dretg da votar
-
-| 1. Fixaziun | Art. 806 |
+| I. Incumbensas | Art. 804 |
 |---|---|
-| 2. Exclusiun dal dretg da votar | Art. 806a |
-| 3. Giudida | Art. 806b |
+| II. Convocaziun e realisaziun | Art. 805 |
+| III. Dretg da votar 1. Fixaziun 2. Exclusiun dal dretg da votar 3. Giudida | Art. 806 Art. 806a Art. 806b |
 | IV. Dretg da veto | Art. 807 |
 | V. Deliberaziun 1. En general 2. Decisiun da tagl 3. Conclus impurtants | Art. 808 Art. 808a Art. 808b |
 | VI. Contestaziun dals conclus da la radunanza dals associads | Art. 808c |
-| B. Gestiun e represchentanza I. Designaziun dals mainagestiun ed organisaziun II. Incumbensas dals mainagestiun III. Approvaziun tras la radunanza dals associads IV. Quità e fidaivladad; scumond da concurrenza V. Tractament egual VI. Represchentanza VII. Revocaziun dals mainagestiun; retratga da l’autorisaziun da represchentanza VIII. Nunvalaivladad da conclus IX. Responsabladad | Art. 809 Art. 810 Art. 811 Art. 812 Art. 813 Art. 814 Art. 815 Art. 816 Art. 817 |
+| B. Gestiun e represchentanza I. Designaziun dals mainagestiun ed organisaziun II. Incumbensas dals mainagestiun | Art. 809 Art. 810 |
+| III. Approvaziun tras la radunanza dals associads | Art. 811 |
+| IV. Quità e fidaivladad; scumond da concurrenza | Art. 812 |
+| V. Tractament egual | Art. 813 |
+| VI. Represchentanza | Art. 814 |
+| VII. Revocaziun dals mainagestiun; retratga da l’autorisaziun da represchentanza | Art. 815 |
+| VIII. Nunvalaivladad da conclus | Art. 816 |
+| IX. Responsabladad | Art. 817 |
 
 ### C. Post da revisiun Art. 818 D. Mancanzas en l’organisaziun da la societad Art. 819 E. Perdita da chapital e surdebitaziun Art. 820 Quart chapitel: Dissoluziun ed extrada A. Dissoluziun 
 
@@ -17829,51 +17828,58 @@ II. Convocaziun e realisaziun Art. 805 III. Dretg da votar
 | II. Consequenzas | Art. 821a |
 | B. Extrada dals associads I. Sortida II. Sortida adesiva III. Exclusiun IV. Mesira preventiva V. Indemnisaziun 1. Dretg ed autezza 2. Pajament | Art. 822 Art. 822a Art. 823 Art. 824 Art. 825 Art. 825a |
 
-### C. Liquidaziun Art. 826
-
-### Tschintgavel chapitel: Responsabladad
+### C. Liquidaziun Art. 826 Tschintgavel chapitel: Responsabladad 
 
 #### Art. 827 <a id="art-827-2"></a>
 
 ## Ventganovavel titel: L’associaziun
 
-### Emprim chapitel: Noziun e constituziun A. Associaziun dal Dretg d’obligaziuns Art. 828 B. Associaziuns da dretg public Art. 829 C. Constituziun 
+### Emprim chapitel: Noziun e constituziun
 
-I. Premissas
-
-| 1. En general | Art. 830 |
+| A. Associaziun dal Dretg d’obligaziuns | Art. 828 |
 |---|---|
-| 2. Dumber da commembers | Art. 831 |
-| II. Statuts 1. Cuntegn che vegn prescrit da la lescha 2. Ulteriuras disposiziuns | Art. 832 Art. 833 |
+| B. Associaziuns da dretg public | Art. 829 |
+| C. Constituziun I. Premissas 1. En general 2. Dumber da commembers II. Statuts 1. Cuntegn che vegn prescrit da la lescha | Art. 830 Art. 831 Art. 832 |
+| 2. Ulteriuras disposiziuns | Art. 833 |
 | III. Radunanza constitutiva | Art. 834 |
 | IV. Inscripziun en il register da commerzi 1. Associaziun 2. Filialas 3. Glista dals associads | Art. 835 Art. 836 Art. 837 |
 | V. Acquist da la persunalitad giuridica | Art. 838 |
 
 ### Segund chapitel: Acquist da la commembranza A. Princip Art. 839 B. Decleraziun da participaziun Art. 840 C. Colliaziun cun in contract d’assicuranza Art. 841 Terz chapitel: Perdita da la commembranza A. Extrada 
 
-| I. Libertad d’extrada | Art. 842 |
+I. Libertad d’extrada Art. 842
+
+II. Limitaziun da l’extrada Art. 843
+
+III. Termin da desditga e mument da l’extrada Art. 844
+
+IV. Dretg d’extrada en cas da concurs e d’impegnaziun Art. 845
+
+### B. Exclusiun Art. 846 C. Mort da l’associà Art. 847 D. Perdita d’ina funcziun u d’in engaschament ubain d’in contract Art. 848 E. Transferiment da la commembranza 
+
+| I. En general | Art. 849 |
 |---|---|
-| II. Limitaziun da l’extrada | Art. 843 |
-| III. Termin da desditga e mument da l’extrada | Art. 844 |
-| IV. Dretg d’extrada en cas da concurs e d’impegnaziun | Art. 845 |
-| B. Exclusiun | Art. 846 |
-| C. Mort da l’associà | Art. 847 |
-| D. Perdita d’ina funcziun u d’in engaschament ubain d’in contract | Art. 848 |
-| E. Transferiment da la commembranza I. En general | Art. 849 |
+| II. Tras il transferiment da bains immobigliars u da manaschis economics | Art. 850 |
 
-II. Tras il transferiment da bains immobigliars u da manaschis economics Art. 850
+### F. Extrada dal successur legal Art. 851 Quart chapitel: Dretgs ed obligaziuns dals associads 
 
-### F. Extrada dal successur legal Art. 851 Quart chapitel: Dretgs ed obligaziuns dals associads A. Cumprova da la commembranza Art. 852 B. Certificats da participaziun Art. 853 C. Egualitad giuridica Art. 854 D. Dretgs 
-
-| I. Dretg da votar | Art. 855 |
+| A. Cumprova da la commembranza | Art. 852 |
 |---|---|
-| II. Dretg da controlla dals associads 1. Communicaziun da la bilantscha 2. Dar infurmaziuns | Art. 856 Art. 857 |
-| III. Eventuals dretgs dal retgav net 1. … 2. Princips da la repartiziun 3. Obligaziun da furmar e d’augmentar in fond da reservas 4. Retgav net tar associaziuns per credits 5. Fond per intents da prevenziun 6. Autras reservas | Art. 858 Art. 859 Art. 860 Art. 861 Art. 862 Art. 863 |
+| B. Certificats da participaziun | Art. 853 |
+| C. Egualitad giuridica | Art. 854 |
+| D. Dretgs I. Dretg da votar II. Dretg da controlla dals associads 1. Communicaziun da la bilantscha 2. Dar infurmaziuns | Art. 855 Art. 856 Art. 857 |
+
+III. Eventuals dretgs dal retgav net
+
+| 1. … | Art. 858 |
+|---|---|
+| 2. Princips da la repartiziun | Art. 859 |
+| 3. Obligaziun da furmar e d’augmentar in fond da reservas | Art. 860 |
+| 4. Retgav net tar associaziuns per credits | Art. 861 |
+| 5. Fond per intents da prevenziun | Art. 862 |
+| 6. Autras reservas | Art. 863 |
 | IV. Dretg vi da la facultad da l’associaziun 1. A norma dals statuts 2. Tenor lescha | Art. 864 Art. 865 |
-| E. Obligaziuns I. Buna fai II. Contribuziuns e prestaziuns III. Responsabladad 1. Da l’associaziun 2. Dals associads a. Responsabladad illimitada b. Responsabladad limitada c. Obligaziun da far in pajament supplementar d. Restricziuns inadmissiblas e. Procedura en cas da concurs f. Midada da las disposiziuns da responsabladad g. Responsabladad da novs associads h. Responsabladad suenter l’extrada u suenter la dissoluziun | Art. 866 Art. 867 Art. 868 Art. 869 Art. 870 Art. 871 Art. 872 Art. 873 Art. 874 Art. 875 Art. 876 |
-
-- i. Annunzia d’entradas e d’extradas a l’uffizi dal register da commerzi Art. 877
-- k. Surannaziun da la responsabladad Art. 878
+| E. Obligaziuns I. Buna fai II. Contribuziuns e prestaziuns III. Responsabladad 1. Da l’associaziun 2. Dals associads a. Responsabladad illimitada b. Responsabladad limitada c. Obligaziun da far in pajament supplementar d. Restricziuns inadmissiblas e. Procedura en cas da concurs f. Midada da las disposiziuns da responsabladad g. Responsabladad da novs associads h. Responsabladad suenter l’extrada u suenter la dissoluziun i. Annunzia d’entradas e d’extradas a l’uffizi dal register da commerzi k. Surannaziun da la responsabladad | Art. 866 Art. 867 Art. 868 Art. 869 Art. 870 Art. 871 Art. 872 Art. 873 Art. 874 Art. 875 Art. 876 Art. 877 Art. 878 |
 
 ### Tschintgavel chapitel: Organisaziun da l’associaziun A. Radunanza generala 
 
@@ -17907,7 +17913,9 @@ I. Elegibladad
 | D. Mancanzas en l’organisaziun | Art. 908 |
 | Abolì | Art. 909 e 910 |
 
-### Sisavel chapitel: Dissoluziun da l’associaziun A. Motivs da dissoluziun Art. 911 B. Annunzia a l’uffizi dal register da commerzi Art. 912 C. Liquidaziun, repartiziun da la facultad Art. 913 D. … Art. 914 E. Surpigliada tras ina corporaziun dal dretg public Art. 915 Settavel chapitel: Responsabladad 
+### Sisavel chapitel: Dissoluziun da l’associaziun A. Motivs da dissoluziun Art. 911 B. Annunzia a l’uffizi dal register da commerzi Art. 912 C. Liquidaziun, repartiziun da la facultad Art. 913 D. … Art. 914 E. Surpigliada tras ina corporaziun dal dretg public Art. 915 
+
+### Settavel chapitel: Responsabladad
 
 | A. Responsabladad vers l’associaziun | Art. 916 |
 |---|---|
@@ -17916,11 +17924,15 @@ I. Elegibladad
 | D. Surannaziun | Art. 919 |
 | E. En cas d’associaziuns da credit e d’assicuranza | Art. 920 |
 
-### Otgavel chapitel: Federaziuns d’associaziuns
+### Otgavel chapitel: Federaziuns d’associaziuns A. Premissas Art. 921 B. Organisaziun 
 
-| A. Premissas | Art. 921 |
-|---|---|
-| B. Organisaziun I. Radunanza da delegads II. Administraziun III. Surveglianza. Contestaziun IV. Exclusiun da novas obligaziuns | Art. 922 Art. 923 Art. 924 Art. 925 |
+I. Radunanza da delegads Art. 922
+
+II. Administraziun Art. 923
+
+III. Surveglianza. Contestaziun Art. 924
+
+IV. Exclusiun da novas obligaziuns Art. 925
 
 ### Novavel chapitel: Participaziun da corporaziuns da dretg public 
 
@@ -17936,27 +17948,35 @@ I. Elegibladad
 | III. Ordinaziun 1. En general 2. En cas da la gestiun dal register da commerzi cun agid da l’informatica | Art. 929 Art. 929a |
 | IV. Publicitad | Art. 930 |
 | V. Fegl uffizial da commerzi | Art. 931 |
-| B. Inscripziuns I. Annunzia II. Cumenzament da l’effect III. Effects IV. Inscripziun en il register da commerzi 1. Dretg ed obligaziun 2. Filialas 3. Disposiziuns executivas 4. Numer d’identificaziun V. Midadas VI. Extincziun 1. Obligaziun da far l’extincziun 2. Extincziun d’uffizi 3. Organs ed autorisaziuns da represchentanza VII. Concurs da societads commerzialas e d’associaziuns VIII. Obligaziuns da l’administratur dal register da commerzi 1. Obligaziun d’examinar 2. Admoniziun. Inscripziun d’uffizi 3. Assegnaziun al derschader u a l’autoritad da surveglianza IX. Negligientscha da las prescripziuns 1. Responsabladad per donns 2. Multas disciplinaras | Art. 931a Art. 932 Art. 933 Art. 934 Art. 935 Art. 936 Art. 936a Art. 937 Art. 938 Art. 938a Art. 938b Art. 939 Art. 940 Art. 941 Art. 941a Art. 942 Art. 943 |
+| B. Inscripziuns I. Annunzia II. Cumenzament da l’effect III. Effects IV. Inscripziun en il register da commerzi 1. Dretg ed obligaziun | Art. 931a Art. 932 Art. 933 Art. 934 |
+| 2. Filialas | Art. 935 |
+| 3. Disposiziuns executivas | Art. 936 |
+| 4. Numer d’identificaziun | Art. 936a |
+| V. Midadas | Art. 937 |
+| VI. Extincziun 1. Obligaziun da far l’extincziun 2. Extincziun d’uffizi 3. Organs ed autorisaziuns da represchentanza | Art. 938 Art. 938a Art. 938b |
+| VII. Concurs da societads commerzialas e d’associaziuns | Art. 939 |
+| VIII. Obligaziuns da l’administratur dal register da commerzi 1. Obligaziun d’examinar 2. Admoniziun. Inscripziun d’uffizi 3. Assegnaziun al derschader u a l’autoritad da surveglianza | Art. 940 Art. 941 Art. 941a |
+| IX. Negligientscha da las prescripziuns 1. Responsabladad per donns 2. Multas disciplinaras | Art. 942 Art. 943 |
 
 ## Trentinavel titel: Las firmas commerzialas
 
 ### A. Princips per furmar firmas
 
-I. Disposiziuns generalas Art. 944 II. Interpresas singulas
-
-| 1. Cuntegn principal | Art. 945 |
+| I. Disposiziuns generalas | Art. 944 |
 |---|---|
-| 2. Exclusivitad da la firma inscritta | Art. 946 |
-| III. Firmas da societads 1. Societad collectiva, societad commanditara e societad acziunara commanditara a. Furmaziun da la firma b. Midada da la firma Abolì 2. Societad anonima, societad cun responsabladad limitada ed associaziun 3. Exclusivitad da la firma inscritta | Art. 947 Art. 948 Art. 949 Art. 950 Art. 951 |
+| II. Interpresas singulas 1. Cuntegn principal 2. Exclusivitad da la firma inscritta Abolì Art. 947–949 | Art. 945 Art. 946 |
+| III. Firmas societaras 1. Furmaziun da la firma 2. Exclusivitad da la firma inscritta | Art. 950 Art. 951 |
 | IV. Filialas | Art. 952 |
-| V. Surpigliada d’ina fatschenta | Art. 953 |
+| V. … | Art. 953 |
 | VI. Midada dal num | Art. 954 |
 
 ### B. Obligaziun da duvrar la firma ed il num Art. 954a C. Surveglianza Art. 955 D. Protecziun da la firma Art. 956 
 
 ## Trentadusavel titel: Contabilitad commerziala e rendaquint 
 
-### Emprim chapitel: Disposiziuns generalas A. Obligaziun da far ina contabilitad e da render quint Art. 957 B. Contabilitad Art. 957a C. Rendaquint 
+### Emprim chapitel: Disposiziuns generalas A. Obligaziun da far ina contabilitad e da render quint Art. 957 
+
+### B. Contabilitad Art. 957a C. Rendaquint 
 
 | I. Intent e cuntegn | Art. 958 |
 |---|---|
@@ -17968,11 +17988,14 @@ I. Disposiziuns generalas Art. 944 II. Interpresas singulas
 
 I. Intent da la bilantscha, obligaziun ed abilitad da far ina bilantscha Art. 959
 
-| II. Structura minimala | Art. 959a |
+II. Structura minimala Art. 959a
+
+### B. Quint economic; structura minimala Art. 959b C. Agiunta Art. 959c D. Valitaziun 
+
+| I. Princips | Art. 960 |
 |---|---|
-| B. Quint economic; structura minimala | Art. 959b |
-| C. Agiunta | Art. 959c |
-| D. Valitaziun I. Princips II. Activas 1. En general 2. Activas cun pretschs da martgà observabels 3. Provisiuns e servetschs betg facturads 4. Facultad d’investiziun III. Debits | Art. 960 Art. 960a Art. 960b Art. 960c Art. 960d Art. 960e |
+| II. Activas 1. En general 2. Activas cun pretschs da martgà observabels 3. Provisiuns e servetschs betg facturads 4. Facultad d’investiziun | Art. 960a Art. 960b Art. 960c Art. 960d |
+| III. Debits | Art. 960e |
 
 ### Terz chapitel: Rendaquint en interpresas grondas A. Pretensiuns supplementaras envers il rapport da 
 
@@ -17983,111 +18006,90 @@ I. Intent da la bilantscha, obligaziun ed abilitad da far ina bilantscha Art. 95
 | D. Rapport da situaziun | Art. 961c |
 | E. Facilitaziun en consequenza dal quint dal concern | Art. 961d |
 
-### Quart chapitel: Clusiun tenor in standard da rendaquint renconuschì A. En general Art. 962 B. Standards da rendaquint renconuschids Art. 962a Tschintgavel chapitel: Quint dal concern 
-
-| A. Obligaziun da far il quint | Art. 963 |
-|---|---|
-| B. Liberaziun da l’obligaziun da far il quint | Art. 963a |
-| C. Standards da rendaquint renconuschids Abolì | Art. 963b Art. 964 |
+### Quart chapitel: Clusiun tenor in standard da rendaquint renconuschì A. En general Art. 962 B. Standards da rendaquint renconuschids Art. 962a Tschintgavel chapitel: Quint dal concern A. Obligaziun da far il quint Art. 963 B. Liberaziun da l’obligaziun da far il quint Art. 963a C. Standards da rendaquint renconuschids Art. 963b Abolì Art. 964 
 
 ### Tschintgavla partiziun: Las vaglias Trentatraisavel titel: Ils titels nominals, ils titels al possessur ed ils titels a l’ordra 
 
-### Emprim chapitel: Disposiziuns generalas A. Noziun da la vaglia Art. 965 B. Obligaziun sin basa d’ina vaglia Art. 966 
+### Emprim chapitel: Disposiziuns generalas
 
-### C. Transferiment da la vaglia
-
-| I. Furma generala | Art. 967 |
+| A. Noziun da la vaglia | Art. 965 |
 |---|---|
-| II. Indossament 1. Furma 2. Effect | Art. 968 Art. 969 |
+| B. Obligaziun sin basa d’ina vaglia | Art. 966 |
+| C. Transferiment da la vaglia I. Furma generala II. Indossament 1. Furma 2. Effect | Art. 967 Art. 968 Art. 969 |
+| D. Conversiun | Art. 970 |
+| E. Annullaziun I. Cundiziuns II. Procedura, effect | Art. 971 Art. 972 |
+| F. Prescripziuns spezialas | Art. 973 |
+| G. Deposit collectiv, certificat global e dretgs da vaglias I. Deposit collectiv da vaglias II. Certificat global III. Dretgs da vaglias | Art. 973a Art. 973b Art. 973c |
+| Segund chapitel: Ils titels nominals A. Noziun B. Mussament dal dretg dal creditur I. Regla generala II. Mussament sulettamain pervia dal possess | Art. 974 Art. 975 Art. 976 |
 
-### D. Conversiun Art. 970 E. Annullaziun 
+### C. Annullaziun Art. 977 Terz chapitel: Ils titels al possessur 
 
-I. Cundiziuns Art. 971
+| A. Noziun | Art. 978 |
+|---|---|
+| B. Objecziuns dal debitur I. En general II. En cas da cupons da tschains al possessur | Art. 979 Art. 980 |
+| C. Annullaziun I. En general 1. Dumonda 2. Scumond da pajar 3. Clom public, termin d’annunzia 4. Moda da la publicaziun 5. Effects a. En cas da la preschentaziun dal document b. Sch’il document na vegn betg preschentà II. En cas da cupons en spezial III. En cas da bancnotas e da titels sumegliants | Art. 981 Art. 982 Art. 983 Art. 984 Art. 985 Art. 986 Art. 987 Art. 988 |
+| D. Brev ipotecara e brev da rendita | Art. 989 |
 
-II. Procedura, effect Art. 972
-
-### F. Prescripziuns spezialas Art. 973 G. Deposit collectiv, certificat global e dretgs da vaglias I. Deposit collectiv da vaglias Art. 973a II. Certificat global Art. 973b III. Dretgs da vaglias Art. 973c Segund chapitel: Ils titels nominals A. Noziun Art. 974 B. Mussament dal dretg dal creditur 
-
-I. Regla generala Art. 975
-
-II. Mussament sulettamain pervia dal possess Art. 976
-
-### C. Annullaziun Art. 977 Terz chapitel: Ils titels al possessur A. Noziun Art. 978 B. Objecziuns dal debitur 
-
-I. En general Art. 979
-
-II. En cas da cupons da tschains al possessur Art. 980
-
-### C. Annullaziun
-
-I. En general
-
-- 1. Dumonda Art. 981
-- 2. Scumond da pajar Art. 982
-- 3. Clom public, termin d’annunzia Art. 983
-- 4. Moda da la publicaziun Art. 984
-- 5. Effects
-- a. En cas da la preschentaziun dal document Art. 985
-- b. Sch’il document na vegn betg preschentà Art. 986
-
-II. En cas da cupons en spezial Art. 987 III. En cas da bancnotas e da titels sumegliants Art. 988
-
-### D. Brev ipotecara e brev da rendita Art. 989 Quart chapitel: La cambiala A. Abilitad da s’obligar cun ina cambiala 
+### Quart chapitel: La cambiala A. Abilitad da s’obligar cun ina cambiala 
 
 #### Art. 990 <a id="art-990-2"></a>
 
 ### B. Cambiala tratga I. Emissiun e furma da la cambiala tratga 
 
-| 1. Cuntegn da la cambiala | Art. 991 |
-|---|---|
-| 2. Mancanza da parts dal cuntegn | Art. 992 |
-| 3. Spezias da cambialas | Art. 993 |
-| 4. Lieus da pajament. Midada dal domicil | Art. 994 |
-| 5. Empermischun da tschains | Art. 995 |
-| 6. Indicaziuns differentas da la summa | Art. 996 |
-| 7. Suttascripziuns da persunas incapablas da s’obligar | Art. 997 |
-| 8. Suttascripziun senza autorisaziun | Art. 998 |
-| 9. Responsabladad da l’emittent | Art. 999 |
-| 10. Cambiala en blanco | Art. 1000 |
-| II. Indossament 1. Transferibilitad 2. Pretensiuns 3. Furma 4. Effects a. Funcziun da transferiment b. Funcziun da garanzia c. Legitimaziun dal possessur 5. Objecziuns 6. Indossament per procura 7. Indossament d’impegnaziun 8. Indossament suenter la scadenza u suenter la protesta | Art. 1001 Art. 1002 Art. 1003 Art. 1004 Art. 1005 Art. 1006 Art. 1007 Art. 1008 Art. 1009 Art. 1010 |
-| III. Acceptaziun 1. Dretg da preschentaziun 2. Cumond e scumond da preschentaziun | Art. 1011 Art. 1012 |
+#### 1. Cuntegn da la cambiala Art. 991
 
-#### 3. Obligaziun da preschentar las cambialas emessas a
+#### 2. Mancanza da parts dal cuntegn Art. 992
 
-| vista per in tschert temp | Art. 1013 |
+#### 3. Spezias da cambialas Art. 993
+
+#### 4. Lieus da pajament. Midada dal domicil Art. 994
+
+#### 5. Empermischun da tschains Art. 995
+
+#### 6. Indicaziuns differentas da la summa Art. 996
+
+#### 7. Suttascripziuns da persunas incapablas da s’obligar Art. 997
+
+#### 8. Suttascripziun senza autorisaziun Art. 998
+
+#### 9. Responsabladad da l’emittent Art. 999
+
+#### 10. Cambiala en blanco Art. 1000
+
+### II. Indossament
+
+| 1. Transferibilitad | Art. 1001 |
 |---|---|
-| 4. Segunda preschentaziun | Art. 1014 |
-| 5. Furma da l’acceptaziun | Art. 1015 |
-| 6. Restricziuns da l’acceptaziun | Art. 1016 |
-| 7. Domicil e lieu da pajament | Art. 1017 |
-| 8. Effect da l’acceptaziun a. En general b. En cas da stritgada | Art. 1018 Art. 1019 |
+| 2. Pretensiuns | Art. 1002 |
+| 3. Furma | Art. 1003 |
+| 4. Effects a. Funcziun da transferiment b. Funcziun da garanzia c. Legitimaziun dal possessur | Art. 1004 Art. 1005 Art. 1006 |
+| 5. Objecziuns | Art. 1007 |
+| 6. Indossament per procura | Art. 1008 |
+| 7. Indossament d’impegnaziun | Art. 1009 |
+| 8. Indossament suenter la scadenza u suenter la protesta | Art. 1010 |
+| III. Acceptaziun 1. Dretg da preschentaziun 2. Cumond e scumond da preschentaziun 3. Obligaziun da preschentar las cambialas emessas a vista per in tschert temp 4. Segunda preschentaziun 5. Furma da l’acceptaziun 6. Restricziuns da l’acceptaziun 7. Domicil e lieu da pajament 8. Effect da l’acceptaziun a. En general b. En cas da stritgada | Art. 1011 Art. 1012 Art. 1013 Art. 1014 Art. 1015 Art. 1016 Art. 1017 Art. 1018 Art. 1019 |
 | IV. Garanzia d’aval 1. Avallants 2. Furma 3. Effects | Art. 1020 Art. 1021 Art. 1022 |
 | V. Scadenza 1. En general 2. Cambialas a vista 3. Cambialas emessas a vista per in tschert temp 4. Calculaziun dals termins 5. Calculaziun dal temp tenor il stil vegl | Art. 1023 Art. 1024 Art. 1025 Art. 1026 Art. 1027 |
-| VI. Pajament 1. Preschentaziun per il pajament 2. Dretg da survegnir ina quittanza. Pajament parzial 3. Pajament anticipà e pajament a la scadenza 4. Pajament en valuta estra 5. Deposit | Art. 1028 Art. 1029 Art. 1030 Art. 1031 Art. 1032 |
 
-### VII. Regress per mancanza d’acceptaziun e per mancanza da pajament 
+### VI. Pajament
+
+#### 1. Preschentaziun per il pajament Art. 1028
+
+#### 2. Dretg da survegnir ina quittanza. Pajament parzial Art. 1029
+
+#### 3. Pajament anticipà e pajament a la scadenza Art. 1030
+
+#### 4. Pajament en valuta estra Art. 1031
+
+#### 5. Deposit Art. 1032 VII. Regress per mancanza d’acceptaziun e per mancanza da pajament 
 
 | 1. Regress dal possessur | Art. 1033 |
 |---|---|
-| 2. Protesta a. Termins e pretensiuns b. Cumpetenza c. Cuntegn d. Furma e. En cas d’ina acceptaziun parziala | Art. 1034 Art. 1035 Art. 1036 Art. 1037 Art. 1038 |
-| f. Cunter pliras persunas | Art. 1039 |
-| g. Copia dal document da protesta | Art. 1040 |
-| h. Protesta manglusa | Art. 1041 |
-
-#### 3. Infurmaziun Art. 1042
-
-#### 4. Dispensa da la protesta Art. 1043
-
-#### 5. Responsabladad solidarica dals obligads a la cambiala Art. 1044
-
-#### 6. Cuntegn dal regress
-
-| a. Dal possessur | Art. 1045 |
-|---|---|
-| b. Dal pajader | Art. 1046 |
-| c. Dretg da consegnar la cambiala, la protesta e la quittanza | Art. 1047 |
-| d. En cas d’ina acceptaziun parziala | Art. 1048 |
-| e. Cambiala retratga | Art. 1049 |
+| 2. Protesta a. Termins e pretensiuns b. Cumpetenza c. Cuntegn d. Furma e. En cas d’ina acceptaziun parziala f. Cunter pliras persunas g. Copia dal document da protesta h. Protesta manglusa | Art. 1034 Art. 1035 Art. 1036 Art. 1037 Art. 1038 Art. 1039 Art. 1040 Art. 1041 |
+| 3. Infurmaziun | Art. 1042 |
+| 4. Dispensa da la protesta | Art. 1043 |
+| 5. Responsabladad solidarica dals obligads a la cambiala | Art. 1044 |
+| 6. Cuntegn dal regress a. Dal possessur b. Dal pajader c. Dretg da consegnar la cambiala, la protesta e la quittanza d. En cas d’ina acceptaziun parziala e. Cambiala retratga | Art. 1045 Art. 1046 Art. 1047 Art. 1048 Art. 1049 |
 | 7. Pregiudicaziun a. En general b. Forza superiura c. Enritgiment nungiustifitgà | Art. 1050 Art. 1051 Art. 1052 |
 
 ### VIII. Transferiment da la garanzia
@@ -18110,11 +18112,10 @@ II. En cas da cupons en spezial Art. 987 III. En cas da bancnotas e da titels su
 
 #### 1. Duplicats
 
-- a. Dretg da plirs duplicats Art. 1063
-- b. Relaziuns dals duplicats tranter els Art. 1064
-
-| c. Remartga d’acceptaziun | Art. 1065 |
+| a. Dretg da plirs duplicats | Art. 1063 |
 |---|---|
+| b. Relaziuns dals duplicats tranter els | Art. 1064 |
+| c. Remartga d’acceptaziun | Art. 1065 |
 | 2. Copias a. Furma ed effects b. Consegna da l’original | Art. 1066 Art. 1067 |
 
 ### XI. Midadas da la cambiala
@@ -18123,12 +18124,32 @@ II. En cas da cupons en spezial Art. 987 III. En cas da bancnotas e da titels su
 
 ### XII. Surannaziun
 
-| 1. Termins | Art. 1069 |
-|---|---|
-| 2. Interrupziun a. Motivs b. Effects | Art. 1070 Art. 1071 |
-| XIII. Annullaziun 1. Mesiras preventivas 2. Possessur enconuschent 3. Possessur nunenconuschent a. Obligaziuns dal petent b. Introducziun da l’invitaziun c. Termins d. Publicaziun 4. Effect a. En cas che la cambiala vegn preschentada b. En cas che la cambiala na vegn betg preschentada 5. Disposiziuns giudizialas | Art. 1072 Art. 1073 Art. 1074 Art. 1075 Art. 1076 Art. 1077 Art. 1078 Art. 1079 Art. 1080 |
+#### 1. Termins Art. 1069
 
-### XIV. Prescripziuns generalas
+#### 2. Interrupziun
+
+- a. Motivs Art. 1070
+- b. Effects Art. 1071
+
+### XIII. Annullaziun
+
+#### 1. Mesiras preventivas Art. 1072
+
+#### 2. Possessur enconuschent Art. 1073
+
+#### 3. Possessur nunenconuschent
+
+- a. Obligaziuns dal petent Art. 1074
+- b. Introducziun da l’invitaziun Art. 1075
+- c. Termins Art. 1076
+- d. Publicaziun Art. 1077
+
+#### 4. Effect
+
+- a. En cas che la cambiala vegn preschentada Art. 1078
+- b. En cas che la cambiala na vegn betg preschentada Art. 1079
+
+#### 5. Disposiziuns giudizialas Art. 1080 XIV. Prescripziuns generalas 
 
 #### 1. Disposiziuns concernent ils termins
 
@@ -18138,18 +18159,15 @@ II. En cas da cupons en spezial Art. 987 III. En cas da bancnotas e da titels su
 | c. Exclusiun da dis da respect | Art. 1083 |
 | 2. Lieu, nua che acts che concernan la cambiala vegnan exequids | Art. 1084 |
 | 3. Suttascripziun cun agen maun, suttascripziun da tschorvs | Art. 1085 |
-| XV. Champ d’applicaziun da las leschas 1. L’abilitad da s’obligar cun ina cambiala 2. Furma e termins per decleraziuns da cambiala | Art. 1086 |
-| a. En general | Art. 1087 |
-| b. Acts per exequir e per mantegnair ils dretgs concernent la cambiala | Art. 1088 |
-| c. Execuziun dal regress | Art. 1089 |
-| 3. Effects da las decleraziuns da cambiala a. En general b. Acceptaziun parziala e pajament parzial c. Pajament d. Plant pervia d’enritgiment nungiustifitgà e. Transferiment da la garanzia f. Annullaziun | Art. 1090 Art. 1091 Art. 1092 Art. 1093 Art. 1094 Art. 1095 |
+| XV. Champ d’applicaziun da las leschas 1. L’abilitad da s’obligar cun ina cambiala 2. Furma e termins per decleraziuns da cambiala a. En general b. Acts per exequir e per mantegnair ils dretgs concernent la cambiala c. Execuziun dal regress 3. Effects da las decleraziuns da cambiala a. En general b. Acceptaziun parziala e pajament parzial c. Pajament d. Plant pervia d’enritgiment nungiustifitgà e. Transferiment da la garanzia f. Annullaziun | Art. 1086 Art. 1087 Art. 1088 Art. 1089 Art. 1090 Art. 1091 Art. 1092 Art. 1093 Art. 1094 Art. 1095 |
 | C. Atgna cambiala 1. Cuntegn da l’atgna cambiala 2. Mancanza da parts dal cuntegn 3. Renviament a la cambiala tratga 4. Responsabladad da l’emittent, preschentaziun a vista | Art. 1096 Art. 1097 Art. 1098 Art. 1099 |
 
 ### Tschintgavel chapitel: Il schec I. Emissiun e furma dal schec 
 
-| 1. Cuntegn dal schec | Art. 1100 |
-|---|---|
+#### 1. Cuntegn dal schec Art. 1100
+
 | 2. Mancanza da parts dal cuntegn | Art. 1101 |
+|---|---|
 | 3. Obligaziun da pajar passiva | Art. 1102 |
 | 4. Necessitad da garanzia | Art. 1103 |
 | 5. Exclusiun da l’acceptaziun | Art. 1104 |
@@ -18180,7 +18198,13 @@ II. En cas da cupons en spezial Art. 987 III. En cas da bancnotas e da titels su
 | a. Noziun | Art. 1123 |
 |---|---|
 | b. Effects | Art. 1124 |
-| 2. Schec da scuntrada a. En general b. Dretgs dal possessur en cas da concurs, da sistida dals pajaments, d’execuziun sfurzada c. Dretgs dal possessur en cas da refusa da la bunificaziun u da la gulivaziun | Art. 1125 Art. 1126 Art. 1127 |
+| 2. Schec da scuntrada a. En general | Art. 1125 |
+
+- b. Dretgs dal possessur en cas da concurs, da sistida dals
+
+| pajaments, d’execuziun sfurzada | Art. 1126 |
+|---|---|
+| c. Dretgs dal possessur en cas da refusa da la bunificaziun u da la gulivaziun | Art. 1127 |
 | VI. Regress pervia da mancanza da pajament 1. Dretgs da regress dal possessur 2. Far protesta, termins 3. Cuntegn da la pretensiun da regress 4. Resalva da la forza superiura | Art. 1128 Art. 1129 Art. 1130 Art. 1131 |
 
 ### VII. Il schec falsifitgà
@@ -18212,13 +18236,20 @@ II. En cas da cupons en spezial Art. 987 III. En cas da bancnotas e da titels su
 
 ### Sisavel chapitel: Titels che sumeglian cambialas ed auters titels a l’ordra A. En general 
 
-| I. Premissas | Art. 1145 |
-|---|---|
-| II. Objecziuns dal debitur | Art. 1146 |
-| B. Titels che sumeglian cambialas I. Assegnaziuns a l’ordra 1. En general 2. Nagina preschentaziun obligatorica 3. Effects da l’acceptaziun 4. Nagina scussiun da cambialas II. Empermischun da pajar a l’ordra | Art. 1147 Art. 1148 Art. 1149 Art. 1150 Art. 1151 |
-| C. Auters titels indossabels | Art. 1152 |
+I. Premissas Art. 1145 II. Objecziuns dal debitur Art. 1146
 
-### Settavel chapitel: Ils titels da martganzia A. Cuntegna dal titel Art. 1153 B. Il certificat da pegn Art. 1154 C. Impurtanza da las prescripziuns formalas Art. 1155 
+### B. Titels che sumeglian cambialas
+
+I. Assegnaziuns a l’ordra
+
+- 1. En general Art. 1147
+- 2. Nagina preschentaziun obligatorica Art. 1148
+- 3. Effects da l’acceptaziun Art. 1149
+- 4. Nagina scussiun da cambialas Art. 1150
+
+II. Empermischun da pajar a l’ordra Art. 1151
+
+### C. Auters titels indossabels Art. 1152 Settavel chapitel: Ils titels da martganzia A. Cuntegna dal titel Art. 1153 B. Il certificat da pegn Art. 1154 C. Impurtanza da las prescripziuns formalas Art. 1155 
 
 ## Trentaquatteravel titel: Las obligaziuns d’emprest
 
@@ -18240,20 +18271,20 @@ II. En cas da cupons en spezial Art. 987 III. En cas da bancnotas e da titels su
 I. Intervenziuns en ils dretgs dals crediturs
 
 - 1. Admissibladad e maioritad necessaria
-- a. En cas d’ina suletta cuminanza Art. 1170
-- b. En cas da pliras cuminanzas Art. 1171
-- c. Constataziun da la maioritad Art. 1172
-- 2. Restricziuns
-- a. En general Art. 1173
-- b. Tractament egual Art. 1174
-- c. Status e bilantscha Art. 1175
-- 3. Approvaziun
-- a. En general Art. 1176
-- b. Premissas Art. 1177
-- c. Recurs Art. 1178
 
-| d. Revocaziun | Art. 1179 |
+| a. En cas d’ina suletta cuminanza | Art. 1170 |
 |---|---|
+| b. En cas da pliras cuminanzas | Art. 1171 |
+| c. Constataziun da la maioritad | Art. 1172 |
+| 2. Restricziuns |  |
+| a. En general | Art. 1173 |
+| b. Tractament egual | Art. 1174 |
+| c. Status e bilantscha | Art. 1175 |
+| 3. Approvaziun |  |
+| a. En general | Art. 1176 |
+| b. Premissas | Art. 1177 |
+| c. Recurs | Art. 1178 |
+| d. Revocaziun | Art. 1179 |
 | II. Auters conclus 1. Plainpudair dal represchentant da la cuminanza 2. Auters cas 3. Contestaziun | Art. 1180 Art. 1181 Art. 1182 |
 | E. Cas spezials I. Concurs dal debitur II. Concordat III. Emprests d’interpresas da viafier u da navigaziun | Art. 1183 Art. 1184 Art. 1185 |
 
@@ -18267,10 +18298,10 @@ I. Intervenziuns en ils dretgs dals crediturs
 
 ### Disposiziuns transitoricas da la midada dals 16 da december 2005 
 
-| A. Regla generala | Art. 1 |
-|---|---|
-| B. Termin d’adattaziun | Art. 2 |
+### A. Regla generala Art. 1 B. Termin d’adattaziun Art. 2 
+
 | C. Prestaziun dals apports | Art. 3 |
+|---|---|
 | D. Certificats da participaziun e certificats da giudida | Art. 4 |
 | E. Atgnas quotas da basa | Art. 5 |
 | F. Obligaziun da far pajaments supplementars | Art. 6 |
@@ -18288,11 +18319,15 @@ I. Intervenziuns en ils dretgs dals crediturs
 
 ### A. Regla generala Art. 1 B. Adattaziun dals statuts e dals reglaments Art. 2 C. Obligaziuns d’annunzia Art. 3 
 
+### Disposiziuns transitoricas da la midada dals 25 da settember 2015 
+
+### A. Regla generala Art. 1 B. Adattaziun da firmas inscrittas Art. 2 C. Exclusivitad da la firma inscritta Art. 3 
+
 ### Disposiziuns finalas da l’otgavel titel e da l’otgavel titel<sup>bis</sup>
 
-#### Art. 1 <a id="art-1-11"></a>
+#### Art. 1 <a id="art-1-12"></a>
 
-#### Art. 2–4 <a id="art-2-11"></a> <a id="art-3-10"></a> <a id="art-4-8"></a>
+#### Art. 2–4 <a id="art-2-12"></a> <a id="art-3-11"></a> <a id="art-4-8"></a>
 
 #### Art. 5 <a id="art-5-7"></a>
 
@@ -18316,13 +18351,19 @@ I. Intervenziuns en ils dretgs dals crediturs
 
 ### Disposiziuns transitoricas dal ventgavel titel Disposiziuns finalas e transitoricas dal ventgaquatteravel fin al trentatraisavel titel 
 
-| A. Applitgabladad dal titel final | Art. 1 |
+### A. Applitgabladad dal titel final Art. 1 B. Adattaziun da veglias societads al dretg nov 
+
+| I. En general | Art. 2 |
 |---|---|
-| B. Adattaziun da veglias societads al dretg nov I. En general II. Fonds da prevenziun Abolì | Art. 2 Art. 3 Art. 4 |
+| II. Fonds da prevenziun Abolì | Art. 3 Art. 4 |
 | C. Prescripziuns concernent la bilantscha I. Resalva da relaziuns extraordinarias II. … | Art. 5 Art. 6 |
-| D. Relaziuns da responsabladad dals associads | Art. 7 |
-| E. Firmas commerzialas | Art. 8 |
-| F. Vaglias ch’èn vegnidas emessas pli baud I. Titels nominals II. Aczias 1. Valur nominala 2. Aczias al possessur betg pajadas entiramain III. Cambialas e schecs | Art. 9 Art. 10 Art. 11 Art. 12 |
+
+### D. Relaziuns da responsabladad dals associads Art. 7 E. Firmas commerzialas Art. 8 F. Vaglias ch’èn vegnidas emessas pli baud 
+
+| I. Titels nominals | Art. 9 |
+|---|---|
+| II. Aczias 1. Valur nominala 2. Aczias al possessur betg pajadas entiramain | Art. 10 Art. 11 |
+| III. Cambialas e schecs | Art. 12 |
 | G. Cuminanza dals crediturs | Art. 13 |
 | H. … | Art. 14 |
 | J. Midada da la Lescha federala davart scussiun e concurs | Art. 15 |
@@ -18336,9 +18377,7 @@ I. Intervenziuns en ils dretgs dals crediturs
 
 | I. En general | Art. 2 |
 |---|---|
-| II. Singulas disposiziuns 1. Certificats da participaziun e certificats da giudida 2. Refusa da possessurs d’aczias al num | Art. 3 Art. 4 |
-| 3. Aczias cun dretg da votar | Art. 5 |
-| 4. Maioritads qualifitgadas | Art. 6 |
+| II. Singulas disposiziuns 1. Certificats da participaziun e certificats da giudida 2. Refusa da possessurs d’aczias al num 3. Aczias cun dretg da votar 4. Maioritads qualifitgadas | Art. 3 Art. 4 Art. 5 Art. 6 |
 
 ### C. Midada da leschas federalas Art. 7 D. Referendum Art. 8 E. Entrada en vigur Art. 9 
 
@@ -18352,12 +18391,6 @@ I. Intervenziuns en ils dretgs dals crediturs
 
 <sup>2002</sup> 4164 5806).
 
-<sup>1999</sup> 3155).
-
-<sup>1999</sup> 3155).
-
-<sup>1999</sup> 3155).
-
 <sup>1976</sup> III 141).
 
 <sup>1976</sup> III 141).
@@ -18366,29 +18399,21 @@ I. Intervenziuns en ils dretgs dals crediturs
 
 <sup>2004</sup> 6641).
 
-<sup>1992</sup> III 533).
-
-<sup>1992</sup> III 533).
-
 <sup>2000</sup> 2637).
 
-<sup>1992</sup> III 533).
-
 <sup>1994</sup> III 1609).
 
 <sup>1994</sup> III 1609).
-
-<sup>1992</sup> III 533).
 
 <sup>1988</sup> II 413).
 
-<sup>1992</sup> III 533).
-
 <sup>2014</sup> 921 2993).
 
-<sup>2014</sup> 921 2993).
+<sup>1983</sup> I 263).
 
-<sup>340</sup> Integrà tras la cifra I da la LF dals 7 d’october 2005 (Transparenza concernent las indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la direcziun), en vigur dapi il 1. da schaner 2007 (CULF 2006 2629; Fegl uffizial federal 
+<sup>2004</sup> 4955 4965).
+
+<sup>341</sup> Integrà tras la cifra I da la LF dals 7 d’october 2005 (Transparenza concernent las indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la direcziun), en vigur dapi il 1. da schaner 2007 (CULF 2006 2629; Fegl uffizial federal 
 
 <sup>2002</sup> 6097).
 
@@ -18396,10 +18421,12 @@ I. Intervenziuns en ils dretgs dals crediturs
 
 <sup>1978</sup> 1836 agiunta cifra 4, 1982 196 1676 agiunta cifra 1 2184 art. 114, 1990 1091,
 
+<sup>1979</sup> 2058, 1982 1676 agiunta cifra 6, 1988 640, 1989 504 art. 33 lit. c, 1991 362 cifra II 51 857 agiunta cifra 25 2611, 1992 1860 art. 75 cifra 5 1986 art. 36 al. 1, 1993 1410 art. 92 cifra 4 1571 2080 agiunta cifra 11, 1994 28, 1995 1469 art. 59 cifra 3 1837 3517 cifra I 2, 1996 2588 agiunta cifra 2 2783, 1997 1187 1190, 1998 1822. CULF 1998 3033 agiunta lit. c] 
+
 <sup>1991</sup> 362 cifra II 412, 1992 288 agiunta cifra 37 2350, 1995 511. CULF 1995 1328 agiunta cifra 1] 
 
 <sup>1971</sup> 751, 1978 50 570, 1985 1649, 1990 1882 agiunta cifra 7, 1992 288 agiunta cifra 22,
 
-<sup>1979</sup> 2058, 1982 1676 agiunta cifra 6, 1988 640, 1989 504 art. 33 lit. c, 1991 362 cifra II 51 857 agiunta cifra 25 2611, 1992 1860 art. 75 cifra 5 1986 art. 36 al. 1, 1993 1410 art. 92 cifra 4 1571 2080 agiunta cifra 11, 1994 28, 1995 1469 art. 59 cifra 3 1837 3517 cifra I 2, 1996 2588 agiunta cifra 2 2783, 1997 1187 1190, 1998 1822. CULF 1998 3033 agiunta lit. c] 
-
 <sup>1993</sup> 2043 agiunta cifra 3, 1994 2626 art. 71]
+
+<sup>1983</sup> I 263).
