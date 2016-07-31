@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [741.01](741.01%20Lescha%20davart%20il%20traffic%20sin%20via%20%28LTV%29.md) | Lescha davart il traffic sin via dals 19 da december 1958 (LTV) | LTV | 1959-10-01 | 2016-07-01 ([AS 2015 2581](https://fedlex.data.admin.ch/eli/oc/2015/488)) |
+| [741.01](741.01%20Lescha%20davart%20il%20traffic%20sin%20via%20%28LTV%29.md) | Lescha davart il traffic sin via dals 19 da december 1958 (LTV) | LTV | 1959-10-01 | 2016-08-01 ([AS 2016 2429](https://fedlex.data.admin.ch/eli/oc/2016/391)) |
