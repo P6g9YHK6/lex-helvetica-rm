@@ -2,14 +2,14 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
+![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [350.100](350.100%20Lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28LItCPP%29.md) | Lescha introductiva tar il cudesch da procedura penala svizzer | LItCPP | 2008-05-01 | 2016-01-01 ([GR 2015-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2992/pdf_file)) |
-| [350.110](350.110%20Ordinaziun%20tar%20la%20lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28ORtLItCPP%29.md) | Ordinaziun tar la lescha introductiva tar il cudesch da procedura penala svizzer | ORtLItCPP | 2011-01-01 | 2016-01-01 ([GR 2015-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3034/pdf_file)) |
+| [350.110](350.110%20Ordinaziun%20tar%20la%20lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28ORtLItCPP%29.md) | Ordinaziun tar la lescha introductiva tar il cudesch da procedura penala svizzer | ORtLItCPP | 2011-01-01 | 2016-10-01 ([GR 2016-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3214/pdf_file)) |
 | [350.140](350.140%20Ordinaziun%20davart%20ils%20attestats%20da%20buna%20conduita.md) | Ordinaziun davart ils attestats da buna conduita |  | 1992-09-01 | 2011-01-01 |
 | [350.150](350.150%20Ordinaziun%20tar%20la%20legislaziun%20federala%20davart%20ils%20profils%20dal%20DNA.md) | Ordinaziun tar la legislaziun federala davart ils profils dal DNA |  | 2008-01-01 | 2008-01-01 |
 | [350.320](350.320%20Ordinaziun%20executiva%20tar%20la%20lescha%E2%80%A6%20%28OECG%20tar%20la%20lescha%20federala%20davart%20las%20materias%20explosivas%29.md) | Ordinaziun executiva tar la lescha federala davart las materias explosivas dals 25 da mars 1977 | OECG tar la lescha federala davart las materias explosivas | 1995-02-28 | 2011-01-01 |
@@ -18,3 +18,4 @@
 | [350.395](350.395%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%E2%80%A6.md) | Participaziun dal chantun Grischun al concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 2007-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.400](350.400%20Concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%20davart%20l%27execuziun%20da%20chastis%20e%20da%20mesiras.md) | Concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 1989-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.500](350.500%20Lescha%20davart%20l%27execuziun%20giudiziala%20en%20il%20chantun%E2%80%A6%20%28lescha%20davart%20l%27execuziun%20giudiziala%2C%20LExeG%29.md) | Lescha davart l'execuziun giudiziala en il chantun Grischun | lescha davart l'execuziun giudiziala, LExeG | 2010-01-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
+| [350.510](350.510%20Ordinaziun%20davart%20l%27execuziun%20giudiziala%E2%80%A6%20%28Ordinaziun%20davart%20l%27execuziun%20giudiziala%2C%20OExeG%29.md) | Ordinaziun davart l'execuziun giudiziala en il chantun Grischun | Ordinaziun davart l'execuziun giudiziala, OExeG | 2010-01-01 | 2016-10-01 ([GR 2016-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3214/pdf_file)) |
