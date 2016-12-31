@@ -3,21 +3,21 @@ sr: "451"
 title: "Lescha federala dal 1. da fanadur 1966 davart la protecziun da la natira e da la patria (LPNP)"
 short: "LPNP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20141012/rm"
-version_date: "2014-10-12"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20170101/rm"
+version_date: "2017-01-01"
 type: "Lescha federala"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
 source_format: "pdf-a"
 ---
 
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 # Lescha federala davart la protecziun da la natira e da la patria 
 
 ## (LPNP)[^lpnp_1-1]
 
-dal 1. da fanadur 1966 (versiun dals 12 d’october 2014) Attenziun: Las midadas per ils 1.1.2017 n’èn betg anc integradas.
+dal 1. da fanadur 1966 (versiun dal 1. da schaner 2017)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -25,15 +25,15 @@ sa basond sin l’artitgel 78 alinea 4 da la Constituziun federala[^lpnp_1-2], e
 
 concluda:
 
-[^lpnp_1-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
-[^lpnp_1-2]: CS 101 
-[^lpnp_1-3]: CS 0.451.432; Fegl uffizial federal 2013 3063 
-[^lpnp_1-4]: Fegl uffizial federal 1965 III 89 
-[^lpnp_1-5]: Versiun tenor l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’october 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
+[^lpnp_1-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^lpnp_1-2]: SR 101 
+[^lpnp_1-3]: SR 0.451.432 
+[^lpnp_1-4]: BBl 1965 III 89 
+[^lpnp_1-5]: Versiun tenor l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’oct. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 ### Art. 1[^art_1-1] <a id="art-1"></a>
 
-En il rom da la cumpetenza da la Confederaziun tenor l’artitgel 78 Intent alineas 2–5 da la Constituziun federala[^art_1-2] ha questa lescha l’intent:
+En il rom da la cumpetenza da la Confederaziun tenor l’artitgel 78 Intent alineas 2–5 da la Constituziun federala ha questa lescha l’intent:[^art_1-2]
 
 - a. da schanegiar e da proteger il maletg genuin da la cuntrada e dals lieus, ils lieus istorics sco er ils monuments natirals e culturals da la Svizra sco er da promover il mantegniment e la tgira da tals;
 - b. da sustegnair ils chantuns en l’adempliment da lur incumbensas en il sectur da la protecziun da la natira, da la protecziun da la patria sco er da la tgira da monuments e da garantir la collavuraziun cun tals;
@@ -42,16 +42,17 @@ En il rom da la cumpetenza da la Confederaziun tenor l’artitgel 78 Intent alin
 
 d<sup>bis</sup>.[^art_1-4] da promover il mantegniment da la diversitad biologica e l’utilisaziun persistenta da sias parts integralas tras la repartiziun equilibrada e gista dals avantatgs che resultan da l’utilisaziun da las resursas geneticas;
 
-- e. da promover l’instrucziun e la perscrutaziun sco er la scolaziun e la furmaziun supplementara da spezialists en il sectur da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments.
+- e.[^art_1-5] da promover l’instrucziun e la perscrutaziun sco er la scolaziun e la furmaziun supplementara da spezialists en il sectur da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments.
 
-[^art_1-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
-[^art_1-2]: Versiun tenor l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’october 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
-[^art_1-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schaner 2004 (CULF 2003 4803; Fegl uffizial federal 2000 2391) 
-[^art_1-4]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’october 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
+[^art_1-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^art_1-2]: Versiun tenor l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’oct. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^art_1-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391). 
+[^art_1-4]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’oct. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^art_1-5]: Questa midada tenor la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017, concerna mo il text franzos e talian (AS 2016 689; BBl 2013 3729). 
 
-### 1. secziun: Protecziun da la natira, protecziun da la patria e tgira da monuments tar l’adempliment d’incumbensas federalas[^1_secziun_protecziun_da_la_natira_protec-1] 
+### 1. secziun Protecziun da la natira, protecziun da la patria e tgira da monuments tar l’adempliment d’incumbensas federalas[^1_secziun-1] 
 
-[^1_secziun_protecziun_da_la_natira_protec-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^1_secziun-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Adempliment d’incumbensas federalas
 
@@ -64,14 +65,14 @@ d<sup>bis</sup>.[^art_1-4] da promover il mantegniment da la diversitad biologic
 
 <sup>2</sup> Decisiuns d’autoritads chantunalas concernent projects che vegnan realisads probablamain mo cun contribuziuns tenor l’alinea 1 litera c han il medem status d’adempliment sco las incumbensas federalas.[^art_2-4]
 
-[^art_2-1]: [CULF 1962 749]. Ussa: art. 78 al. 2 da la Cst. dals 18 d’avrigl 1999 (CS 101) 
-[^art_2-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schaner 2004 (CULF 2003 4803; Fegl uffizial federal  
-[^art_2-3]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 30 d’avrigl 1997 davart l’organisaziun da la telecommunicaziun, en vigur dapi il 1. da schaner 1998 (CULF 1997 2480; Fegl uffizial federal 1996 III 1306) 
-[^art_2-4]: Integrà tras la cifra I 3 da la LF dals 18 da zercladur 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schaner 2000 (CULF 1999 3071; Fegl uffizial federal 1998 2591) 
+[^art_2-1]: [AS 1962 749]. Ussa: art. 78 al. 2 da la Cst. dals 18 d’avr. 1999 (SR 101). 
+[^art_2-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391). 
+[^art_2-3]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 30 d’avr. 1997 davart l’organisaziun da la telecommunicaziun, en vigur dapi il 1. da schan. 1998 (AS 1997 2480; BBl 1996 III 1306). 
+[^art_2-4]: Integrà tras la cifra I 3 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591). 
 
 #### Obligaziuns da la Confederaziun e dals chantuns[^obligaziuns_da_la_confederaziun_e_dals_c-1]
 
-[^obligaziuns_da_la_confederaziun_e_dals_c-1]: Versiun tenor la cifra I 3 da la LF dals 18 da zercladur 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schaner 2000 (CULF 1999 3071; Fegl uffizial federal 1998 2591) 
+[^obligaziuns_da_la_confederaziun_e_dals_c-1]: Versiun tenor la cifra I 3 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591). 
 
 ##### Art. 3 <a id="art-3"></a>
 
@@ -85,7 +86,7 @@ d<sup>bis</sup>.[^art_1-4] da promover il mantegniment da la diversitad biologic
 
 <sup>3</sup> Questa obligaziun vala independentamain da l’impurtanza da l’object en il senn da l’artitgel 4. Ina mesira na dastga betg ir pli lunsch che quai che la protecziun da l’object e da ses conturns pretenda.
 
-[^art_3-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_3-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Classificaziun dals objects
 
@@ -96,7 +97,7 @@ Concernent il maletg genuin da la cuntrada e dals lieus, dals lieus istorics sco
 - a. objects d’impurtanza naziunala;
 - b. objects d’impurtanza regiunala e locala.
 
-[^art_4-1]: [CULF 1962 749]. Ussa: art. 78 al. 2 da la Cst. dals 18 d’avrigl 1999 (CS 101) 
+[^art_4-1]: [AS 1962 749]. Ussa: art. 78 al. 2 da la Cst. dals 18 d’avr. 1999 (SR 101). 
 
 #### Inventaris da la Confederaziun cun objects d’impurtanza naziunala
 
@@ -113,7 +114,7 @@ Concernent il maletg genuin da la cuntrada e dals lieus, dals lieus istorics sco
 
 <sup>2</sup> Ils inventaris n’èn betg definitivs. Els ston vegnir examinads e rectifitgads regularmain; il Cussegl federal decida suenter avair consultà ils chantuns, sch’ils objects vegnan incrits, midads u stritgads da l’inventari. Ils chantuns pon pretender da sai anor in’examinaziun.
 
-[^art_5-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_5-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Impurtanza da l’inventari
 
@@ -123,7 +124,7 @@ Concernent il maletg genuin da la cuntrada e dals lieus, dals lieus istorics sco
 
 <sup>2</sup> En cas ch’ina incumbensa federala vegn ademplida, dastga vegnir tratga en consideraziun ina deviaziun dal mantegniment senza restricziuns en il senn dals inventaris mo, sche tscherts interess equivalents u superiurs ch’èn er d’impurtanza naziunala s’opponan a quest mantegniment.
 
-[^art_6-1]: Versiun tenor la cifra I 3 da la LF dals 18 da zercladur 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schaner 2000 (CULF 1999 3071; Fegl uffizial federal 1998 2591) 
+[^art_6-1]: Versiun tenor la cifra I 3 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591). 
 
 #### Expertisa da la cumissiun
 
@@ -133,8 +134,8 @@ Concernent il maletg genuin da la cuntrada e dals lieus, dals lieus istorics sco
 
 <sup>2</sup> Sch’in object ch’è inscrit en in inventari federal tenor l’artitgel 5 po vegnir donnegià considerablamain cun ademplir l’incumbensa federala u sch’i sa tschentan en quest connex dumondas fundamentalas, fa la cumissiun in’expertisa per mauns da l’autoritad da decisiun. En quella expertisa inditgescha la cumissiun, sche l’object duai vegnir mantegnì senza restricziuns u co ch’el è da schanegiar.
 
-[^art_7-1]: Versiun tenor la cifra I 3 da la LF dals 18 da zercladur 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schaner 2000 (CULF 1999 3071; Fegl uffizial federal 1998 2591) 
-[^art_7-2]: Versiun tenor l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi il 1. da settember 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
+[^art_7-1]: Versiun tenor la cifra I 3 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591). 
+[^art_7-2]: Versiun tenor l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi il 1. da sett. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 #### Expertisa facultativa
 
@@ -142,7 +143,7 @@ Concernent il maletg genuin da la cuntrada e dals lieus, dals lieus istorics sco
 
 En cas impurtants po ina cumissiun far da sai anor en mintga stadi da la procedura sia expertisa, sche objects duain vegnir schanegiads u mantegnids senza restricziuns. Ella fa quai però uschè baud sco pussaivel. Sin dumonda ston tut ils documents necessaris vegnir mess a disposiziun ad ella.
 
-[^art_8-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_8-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Autras expertisas
 
@@ -150,7 +151,7 @@ En cas impurtants po ina cumissiun far da sai anor en mintga stadi da la procedu
 
 Il servetsch federal cumpetent po er dumandar il post chantunal spezialisà (art. 25 al. 2), la cumissiun chantunala ch’è cumpetenta per la protecziun da la natira, per la protecziun da la patria u per la tgira da monuments u in auter organ designà dal chantun da far in’expertisa; ultra da quai po el envidar organisaziuns ch’èn activas en il sectur da la protecziun da la natira, da la protecziun da la patria u da la tgira da monuments ad ina consultaziun.
 
-[^art_9-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_9-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Posiziun dals chantuns
 
@@ -158,7 +159,7 @@ Il servetsch federal cumpetent po er dumandar il post chantunal spezialisà (art
 
 En ils cas previs en ils artitgels 7, 8 e 9 sto adina er vegnir dumandada la posiziun da las regenzas chantunalas. Quellas envidan las vischnancas pertutgadas da prender posiziun.
 
-[^art_10-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_10-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Resalva concernent ils stabiliments militars
 
@@ -166,8 +167,8 @@ En ils cas previs en ils artitgels 7, 8 e 9 sto adina er vegnir dumandada la pos
 
 En cas d’edifizis e da stabiliments militars ch’èn exceptads tenor l’artitgel 126 alinea 4 da la Lescha militara dals 3 da favrer 1995[^art_11-1] da l’obligaziun da dumandar ina permissiun è l’autoritad federala cumpetenta liberada da l’expertisa obligatorica.[^art_11-2] Ella n’è er betg obligada da furnir documents per l’expertisa facultativa.
 
-[^art_11-1]: CS 510.10 
-[^art_11-2]: Versiun tenor la cifra 6 da l’agiunta da la Lescha militara dals 3 da favrer 1995, en vigur dapi il 1. da schaner 1996 (CULF 1995 4093; Fegl uffizial federal 1993 IV 1) 
+[^art_11-1]: SR 510.10 
+[^art_11-2]: Versiun tenor la cifra 6 da l’agiunta da la Lescha militara dals 3 da favr. 1995, en vigur dapi il 1. da schan. 1996 (AS 1995 4093; BBl 1993 IV 1). 
 
 #### Dretg da far recurs da las vischnancas e da las organisaziuns
 
@@ -190,7 +191,7 @@ En cas d’edifizis e da stabiliments militars ch’èn exceptads tenor l’arti
 
 <sup>5</sup> Per lur territori d’activitad local pon las organisaziuns autorisar lur sutorganisaziuns chantunalas ed interchantunalas, ch’èn giuridicamain autonomas, da far protesta en general e da far recurs en il cas singul.
 
-[^art_12-1]: Versiun tenor la cifra II 1 da la LF dals 20 da december 2006, en vigur dapi il 1. da fanadur 2007 (CULF 2007 2701; Fegl uffizial federal 2005 5351 5391). La disposiziun davart l’activitad economica en l’al. 1 lit. b cifra 2 entra en vigur il 1. da fanadur 2010 (vesair cifra III al. 3 da la midada menziunada) 
+[^art_12-1]: Versiun tenor la cifra II 1 da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391). La disposiziun davart l’activitad economica en l’al. 1 lit. b cifra 2 entra en vigur il 1. da fan. 2010. 
 
 #### 2. Recurs inadmissibels cunter la decisiun davart la concessiun d’ina contribuziun federala
 
@@ -198,7 +199,7 @@ En cas d’edifizis e da stabiliments militars ch’èn exceptads tenor l’arti
 
 Il recurs cunter la decisiun da conceder ina contribuziun federala è inadmissibel, sch’igl è gia vegnì decidì en in auter lieu – ademplind ina incumbensa federala – cun ina disposiziun tenor l’artitgel 12 alinea 1 davart la planisaziun, davart l’ovra u davart il stabiliment.
 
-[^art_12a-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995 (CULF 1996 214; Fegl uffizial federal 
+[^art_12a-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995 (AS 1996 214; BBl 1991 III 1121). Versiun tenor la cifra II 1 da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391). 
 
 #### 3. Communicaziun da la disposiziun
 
@@ -208,7 +209,7 @@ Il recurs cunter la decisiun da conceder ina contribuziun federala è inadmissib
 
 <sup>2</sup> Sch’il dretg federal u il dretg chantunal prevesa ina procedura da protesta, ston er vegnir publitgadas las dumondas tenor l’alinea 1.
 
-[^art_12b-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995 (CULF 1996 214; Fegl uffizial federal 
+[^art_12b-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995 (AS 1996 214; BBl 1991 III 1121). Versiun tenor la cifra II 1 da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391). 
 
 #### 4. Perdita da la legitimaziun da far recurs
 
@@ -222,8 +223,8 @@ Il recurs cunter la decisiun da conceder ina contribuziun federala è inadmissib
 
 <sup>4</sup> Ils alineas 2 e 3 valan er per protestas e per recurs tenor il dretg chantunal cunter plans d’utilisaziun.
 
-[^art_12c-1]: Integrà tras la cifra II 1 da la LF dals 20 da december 2006, en vigur dapi il 1. da fanadur 2007 (CULF 2007 2701; Fegl uffizial federal 2005 5351 5391) 
-[^art_12c-2]: CS 711 
+[^art_12c-1]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391). 
+[^art_12c-2]: SR 711 
 
 #### 5. Cunvegnas tranter ils petents e las organisaziuns
 
@@ -239,8 +240,8 @@ Il recurs cunter la decisiun da conceder ina contribuziun federala è inadmissib
 
 <sup>3</sup> L’autoritad da recurs n’entra betg en in recurs, sche quel è abusiv u sche l’organisaziun ha pretendì prestaziuns inadmissiblas en il senn da l’alinea 2.
 
-[^art_12d-1]: Integrà tras la cifra II 1 da la LF dals 20 da december 2006, en vigur dapi il 1. da fanadur 2007 (CULF 2007 2701; Fegl uffizial federal 2005 5351 5391) 
-[^art_12d-2]: CS 172.021 
+[^art_12d-1]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391). 
+[^art_12d-2]: SR 172.021 
 
 #### 6. Cumenzament anticipà da las lavurs da construcziun
 
@@ -248,7 +249,7 @@ Il recurs cunter la decisiun da conceder ina contribuziun federala è inadmissib
 
 Cun las lavurs da construcziun poi vegnir cumenzà avant che la procedura è terminada, uschenavant ch’il resultat da la procedura na po betg influenzar las lavurs.
 
-[^art_12e-1]: Integrà tras la cifra II 1 da la LF dals 20 da december 2006, en vigur dapi il 1. da fanadur 2007 (CULF 2007 2701; Fegl uffizial federal 2005 5351 5391) 
+[^art_12e-1]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391). 
 
 #### 7. Custs da procedura
 
@@ -256,9 +257,9 @@ Cun las lavurs da construcziun poi vegnir cumenzà avant che la procedura è ter
 
 Sche l’organisaziun perda la procedura, la vegnan adossads ils custs da la procedura da recurs davant las autoritads federalas.
 
-[^art_12f-1]: Integrà tras la cifra II 1 da la LF dals 20 da december 2006, en vigur dapi il 1. da fanadur 2007 (CULF 2007 2701; Fegl uffizial federal 2005 5351 5391) 
+[^art_12f-1]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391). 
 
-##### Dretg da far recurs dals
+##### Dretg da far recurs dals chantuns e da l’uffizi federal cumpetent
 
 ###### Art. 12g[^art_12g-1] <a id="art-12g"></a>
 
@@ -266,11 +267,11 @@ Sche l’organisaziun perda la procedura, la vegnan adossads ils custs da la pro
 
 <sup>2</sup> L’uffizi federal cumpetent ha il dretg da far recurs cunter disposiziuns chantunalas tenor l’artitgel 12 alinea 1; el po applitgar ils meds legals dal dretg federal e dal dretg chantunal.
 
-[^art_12g-1]: Integrà tras la cifra II 1 da la LF dals 20 da december 2006, en vigur dapi il 1. da fanadur 2007 (CULF 2007 2701; Fegl uffizial federal 2005 5351 5391) 
+[^art_12g-1]: Integrà tras la cifra II 1 da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391). 
 
-### 2. secziun: Sustegn da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments tras la Confederaziun ed atgnas mesiras da la Confederaziun[^2_secziun_sustegn_da_la_protecziun_da_la-1] 
+### 2. secziun Sustegn da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments tras la Confederaziun ed atgnas mesiras da la Confederaziun[^2_secziun-1] 
 
-[^2_secziun_sustegn_da_la_protecziun_da_la-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^2_secziun-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Agids finanzials per mantegnair objects degns da vegnir protegids
 
@@ -284,10 +285,10 @@ Sche l’organisaziun perda la procedura, la vegnan adossads ils custs da la pro
 
 <sup>4</sup> Agids finanzials vegnan concedids mo, sche las mesiras èn economicas e sch’ellas vegnan exequidas en moda professiunala.
 
-<sup>5</sup> Las mesiras da protecziun e da mantegniment ordinadas constitueschan restricziuns da la proprietad da dretg public (art. 702 CCS[^art_13-2]). Ellas obligheschan il proprietari dal bain immobigliar respectiv e ston – sin annunzia dal chantun – vegnir inscrittas en il register funsil. Il Cussegl federal regla ils cas ch’èn exceptads da l’obligaziun d’inscripziun.
+<sup>5</sup> Las mesiras da protecziun e da mantegniment ordinadas constitueschan restricziuns da la proprietad da dretg public (art. 702 dal Cudesch civil svizzer; CCS[^art_13-2]). Ellas obligheschan il proprietari dal bain immobigliar respectiv e ston – sin annunzia dal chantun – vegnir inscrittas en il register funsil. Il Cussegl federal regla ils cas ch’èn exceptads da l’obligaziun d’inscripziun.
 
-[^art_13-1]: Versiun tenor la cifra II 7 da la LF dals 6 d’october 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schaner 2008 (CULF 2007 5779; Fegl uffizial federal 2005 6029) 
-[^art_13-2]: CS 210 
+[^art_13-1]: Versiun tenor la cifra II 7 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). 
+[^art_13-2]: SR 210 
 
 #### Contribuziuns ad organisaziuns
 
@@ -295,7 +296,7 @@ Sche l’organisaziun perda la procedura, la vegnan adossads ils custs da la pro
 
 La Confederaziun po pajar contribuziuns als custs d’organisaziuns da la protecziun da la natira, da la protecziun da la patria e da la tgira da monuments d’impurtanza naziunala per lur activitads ch’èn d’interess public.
 
-[^art_14-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_14-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Perscrutaziun, scolaziun, lavur da publicitad
 
@@ -309,7 +310,7 @@ La Confederaziun po pajar contribuziuns als custs d’organisaziuns da la protec
 
 <sup>2</sup> Sche quai è en l’interess naziunal, po ella realisar sezza talas activitads u las laschar realisar sin agens custs.
 
-[^art_14a-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_14a-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Acquist e preservaziun d’objects degns da vegnir protegids
 
@@ -317,10 +318,10 @@ La Confederaziun po pajar contribuziuns als custs d’organisaziuns da la protec
 
 <sup>1</sup> Tras in contract u, sche quai n’è betg pussaivel, tras in’expropriaziun po la Confederaziun acquistar u segirar cuntradas natiralas, lieus istorics u monuments natirals e culturals d’impurtanza naziunala. El po surdar l’administraziun a chantuns, a vischnancas u ad organisaziuns.[^art_15-1]
 
-<sup>2</sup> La Lescha federala dals 20 da zercladur 1930 davart l’expropriaziun[^art_15-2] è applitgabla.
+<sup>2</sup> La Lescha federala dals 20 da zercladur 1930[^art_15-2] davart l’expropriaziun è applitgabla.
 
-[^art_15-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
-[^art_15-2]: CS 711 
+[^art_15-1]: Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^art_15-2]: SR 711 
 
 #### Mesiras preventivas
 
@@ -328,10 +329,10 @@ La Confederaziun po pajar contribuziuns als custs d’organisaziuns da la protec
 
 Sch’in privel direct smanatscha ina cuntrada natirala en il senn da l’artitgel 15, in lieu istoric u in monument cultural d’impurtanza naziunala, po il Departament federal per ambient, traffic, energia e communicaziun u il Departament federal da l’intern[^art_16-1] metter in tal object – cun agid da mesiras a temp limità – sut la protecziun da la Confederaziun ed ordinar las mesiras da segirezza necessarias per ses mantegniment.[^art_16-2]
 
-[^art_16-1]: Versiun tenor la cifra I da la LF dals 19 da zercladur 1987, en vigur dapi il 1. da favrer 1988 (CULF 1988 254; Fegl uffizial federal 1985 II 1445) 
-[^art_16-2]: Il circul da las unitads administrativas pertutgadas è vegnì adattà, applitgond l’art. 16 al. 3 da la O dals 17 da november 2004 davart las publicaziuns uffizialas (CS 170.512.1) 
+[^art_16-1]: Versiun tenor la cifra I da la LF dals 19 da zer. 1987, en vigur dapi il 1. da favr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_16-2]: Il circul da las unitads administrativas pertutgadas è vegnì adattà, applitgond l’art. 16 al. 3 da la O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937). 
 
-#### Metter a disposiziun las
+#### Metter a disposiziun las contribuziuns
 
 ##### Art. 16a[^art_16a-1] <a id="art-16a"></a>
 
@@ -339,9 +340,9 @@ Sch’in privel direct smanatscha ina cuntrada natirala en il senn da l’artitg
 
 <sup>2</sup> La finanziaziun dals secturs da la protecziun da la patria e da la tgira da monuments sa drizza tenor l’artitgel 27 da la Lescha federala dals 11 da december 2009[^art_16a-2] davart la promoziun da la cultura.[^art_16a-3]
 
-[^art_16a-1]: Integrà tras la cifra 9 da l’agiunta da la Lescha da subvenziuns dals 5 d’october 1990 (CULF 1991 857; Fegl uffizial federal 1987 I 369). Versiun tenor la cifra II 7 da la LF dals 6 d’october 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schaner 2008 (CULF 2007 5779; Fegl uffizial federal 2005 6029) 
-[^art_16a-2]: CS 442.1 
-[^art_16a-3]: Integrà tras la cifra II 5 da l’agiunta da la LF dals 11 da december 2009 davart la promoziun da la cultura, en vigur dapi il 1. da schaner 2012 (CULF 2011 6127; Fegl uffizial federal 2007 4819 4857) 
+[^art_16a-1]: Integrà tras la cifra 9 da l’agiunta da la Lescha da subvenziuns dals 5 d’oct. 1990 (AS 1991 857; BBl 1987 I 369). Versiun tenor la cifra II 7 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). 
+[^art_16a-2]: SR 442.1 
+[^art_16a-3]: Integrà tras la cifra II 5 da l’agiunta da la LF dals 11 da dec. 2009 davart la promoziun da la cultura, en vigur dapi il 1. da schan. 2012 (AS 2011 6127; BBl 2007 4819 4857). 
 
 #### Restituziun da contribuziuns
 
@@ -349,7 +350,7 @@ Sch’in privel direct smanatscha ina cuntrada natirala en il senn da l’artitg
 
 Sch’in object n’è pli degn da vegnir protegì, po la contribuziun pajada vegnir pretendida enavos dal tuttafatg u per part.
 
-[^art_17-1]: Versiun tenor la cifra 9 da l’agiunta da la Lescha da subvenziuns dals 5 d’october 1990, en vigur dapi il 1. d’avrigl 1991 (CULF 1991 857; Fegl uffizial federal 1987 I 369) 
+[^art_17-1]: Versiun tenor la cifra 9 da l’agiunta da la Lescha da subvenziuns dals 5 d’oct. 1990, en vigur dapi il 1. d’avr. 1991 (AS 1991 857; BBl 1987 I 369). 
 
 #### Expertisas spezialas
 
@@ -357,9 +358,9 @@ Sch’in object n’è pli degn da vegnir protegì, po la contribuziun pajada ve
 
 Il Cussegl federal definescha ils cas, en ils quals ina cumissiun po far – cun il consentiment dal chantun – expertisas, saja quai da sai anor u sin dumonda da terzas persunas.
 
-[^art_17a-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_17a-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
-### 3. secziun: Protecziun da la fauna e da la flora indigena
+### 3. secziun Protecziun da la fauna e da la flora indigena
 
 #### Protecziun da spezias d’animals e da plantas
 
@@ -377,8 +378,8 @@ Il Cussegl federal definescha ils cas, en ils quals ina cumissiun po far – cun
 
 <sup>4</sup> La legislaziun federala davart la chatscha e davart la protecziun dals utschels sco er davart la pestga resta resalvada.
 
-[^art_18-1]: Integrà tras l’art. 66 cifra 1 da la LF dals 7 d’october 1983 davart la protecziun da l’ambient, en vigur dapi il 1. da schaner 1985 (CULF 1984 1122; Fegl uffizial federal  
-[^art_18-2]: Integrà tras l’art. 66 cifra 1 da la LF dals 7 d’october 1983 davart la protecziun da l’ambient, en vigur dapi il 1. da schaner 1985 (CULF 1984 1122; Fegl uffizial federal  
+[^art_18-1]: Integrà tras l’art. 66 cifra 1 da la LF dals 7 d’oct. 1983 davart la protecziun da l’ambient, en vigur dapi il 1. da schan. 1985 (AS 1984 1122; BBl 1979 III 749). 
+[^art_18-2]: Integrà tras l’art. 66 cifra 1 da la LF dals 7 d’oct. 1983 davart la protecziun da l’ambient, en vigur dapi il 1. da schan. 1985 (AS 1984 1122; BBl 1979 III 749). 
 
 #### Biotops d’impurtanza naziunala
 
@@ -398,9 +399,9 @@ Art. 18b[^art_18a-3]
 
 <sup>2</sup> En territoris che vegnan duvrads intensivamain entaifer ed ordaifer ils abitadis procuran ils chantuns per ina cumpensaziun ecologica cun chagliom, cun saivs vivas, cun surplantaziuns da las rivas u cun in’autra vegetaziun natirala che correspunda al lieu. En quest reguard ston vegnir observads ils interess da l’utilisaziun agricula.
 
-[^art_18a-1]: Integrà tras la cifra I da la LF dals 19 da zercladur 1987, en vigur dapi il 1. da favrer 1988 (CULF 1988 254; Fegl uffizial federal 1985 II 1445) 
-[^art_18a-2]: La designaziun da l’unitad administrativa è vegnida adattada, applitgond l’art. 16 al. 3 da da la O dals 17 da november 2004 davart las publicaziuns uffizialas (CS 170.512.1) 
-[^art_18a-3]: Integrà tras la cifra I da la LF dals 19 da zercladur 1987, en vigur dapi il 1. da favrer 1988 (CULF 1988 254; Fegl uffizial federal 1985 II 1445) 
+[^art_18a-1]: Integrà tras la cifra I da la LF dals 19 da zer. 1987, en vigur dapi il 1. da favr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_18a-2]: La designaziun da l’unitad administrativa è vegnida adattada, applitgond l’art. 16 al. 3 da la O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937). 
+[^art_18a-3]: Integrà tras la cifra I da la LF dals 19 da zer. 1987, en vigur dapi il 1. da favr. 1988 (AS 1988 254; BBl 1985 II 1445). 
 
 #### Posiziun dals proprietaris dals bains immobigliars e dals cultivaturs
 
@@ -414,8 +415,8 @@ Art. 18b[^art_18a-3]
 
 <sup>4</sup> Uschenavant che l’acquist da terren è necessari per cuntanscher la finamira da protecziun, han ils chantuns il dretg d’expropriaziun. En lur prescripziuns executivas pon els declerar la Lescha federala dals 20 da zercladur 1930[^art_18c-2] davart l’expropriaziun sco applitgabla. En quest cas decida la regenza chantunala davart protestas ch’èn restadas dispitaivlas. Sch’il territori da l’object da protecziun s’extenda sin plirs chantuns, è applitgabla la Lescha federala davart l’expropriaziun.
 
-[^art_18c-1]: Integrà tras la cifra I da la LF dals 19 da zercladur 1987, en vigur dapi il 1. da favrer 1988 (CULF 1988 254; Fegl uffizial federal 1985 II 1445) 
-[^art_18c-2]: CS 711 
+[^art_18c-1]: Integrà tras la cifra I da la LF dals 19 da zer. 1987, en vigur dapi il 1. da favr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_18c-2]: SR 711 
 
 #### Finanziaziun
 
@@ -431,7 +432,7 @@ Art. 18b[^art_18a-3]
 
 <sup>5</sup> La Confederaziun surpiglia ils custs per designar ils biotops d’impurtanza naziunala.
 
-[^art_18d-1]: Integrà tras la cifra I da la LF dals 19 da zercladur 1987 (CULF 1988 254; Fegl uffizial federal 1985 II 1445). Versiun tenor la cifra II 7 da la LF dals 6 d’october 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schaner 2008 (CULF 2007 5779; Fegl uffizial federal 2005 6029) 
+[^art_18d-1]: Integrà tras la cifra I da la LF dals 19 da zer. 1987 (AS 1988 254; BBl 1985 II 1445). Versiun tenor la cifra II 7 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). 
 
 #### Rimnar plantas selvadias e tschiffar animals; obligaziun da dumandar ina permissiun
 
@@ -445,12 +446,12 @@ Per rimnar plantas selvadias e per tschiffar animals selvadis per intents commer
 
 <sup>1</sup> Il Cussegl federal po scumandar dal tuttafatg u per part da cleger, da chavar ora, da strair ora, da manar davent, d’offrir, da vender, da cumprar u da destruir plantas raras. Medemamain po el prender mesiras correspundentas per proteger spezias d’animals periclitadas u autramain degnas da vegnir protegidas.[^art_20-1]
 
-<sup>2</sup> Ils chantuns pon relaschar tals scumonds per ulteriuras spezias.
+<sup>2</sup> Ils chantuns pon decretar tals scumonds per ulteriuras spezias.
 
 <sup>3</sup> Il Cussegl federal po ultra da quai colliar cun cundiziuns, limitar u scumandar per motivs da la protecziun da las spezias da metter en circulaziun, sco er d’importar, d’exportar u da laschar transportar tras la Svizra plantas u products da plantas.[^art_20-2]
 
-[^art_20-1]: Versiun da la segunda frasa tenor la cifra 2 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schaner 2004 (CULF 2003 4803; Fegl uffizial federal 2000 2391) 
-[^art_20-2]: Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. da fanadur 1997 (CULF 1997 1152; Fegl uffizial federal 1995 IV 629) 
+[^art_20-1]: Versiun da la segunda frasa tenor la cifra 2 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391). 
+[^art_20-2]: Integrà tras la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. da fan. 1997 (AS 1997 1152; BBl 1995 IV 629). 
 
 #### Vegetaziun da las rivas
 
@@ -460,8 +461,8 @@ Per rimnar plantas selvadias e per tschiffar animals selvadis per intents commer
 
 <sup>2</sup> Sche las relaziuns permettan quai, procuran ils chantuns che la vegetaziun da la riva vegnia emplantada là, nua ch’ella manca, ubain che almain las premissas vegnian stgaffidas per ch’ella possia prosperar.[^art_21-2]
 
-[^art_21-1]: Versiun tenor l’art. 66 cifra 1 da la LF dals 7 d’october 1983 davart la protecziun da l’ambient, en vigur dapi il 1. da schaner 1985 (CULF 1984 1122; Fegl uffizial federal  
-[^art_21-2]: Integrà tras l’art. 75 cifra 2 da la LF dals 24 da schaner 1991 davart la protecziun da las auas(CULF 1992 1860; Fegl uffizial federal 1987 II 1061). Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_21-1]: Versiun tenor l’art. 66 cifra 1 da la LF dals 7 d’oct. 1983 davart la protecziun da l’ambient, en vigur dapi il 1. da schan. 1985 (AS 1984 1122; BBl 1979 III 749). 
+[^art_21-2]: Integrà tras l’art. 75 cifra 2 da la LF dals 24 da schan. 1991 davart la protecziun da las auas(AS 1992 1860; BBl 1987 II 1061). Versiun tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Permissiuns excepziunalas
 
@@ -471,11 +472,11 @@ Per rimnar plantas selvadias e per tschiffar animals selvadis per intents commer
 
 <sup>2</sup> Ella po permetter d’allontanar la vegetaziun da las rivas per projects liads al lieu en ils cas permess da la legislaziun davart la polizia da construcziuns idraulicas u davart la protecziun da las auas.[^art_22-1]
 
-<sup>3</sup> Sch’in auter relasch dat ad in’autoritad federala la cumpetenza da decider davart in project, conceda questa autoritad la permissiun excepziunala. ...[^art_22-2].[^art_22-3]
+<sup>3</sup> Sch’in auter decret dat ad in’autoritad federala la cumpetenza da decider davart in project, conceda questa autoritad la permissiun excepziunala. ...[^art_22-2].[^art_22-3]
 
-[^art_22-1]: Versiun tenor l’art. 75 cifra 2 da la LF dals 24 da schaner 1991 davart la protecziun da las auas, en vigur dapi il 1. da november 1992 (CULF 1992 1860; Fegl uffizial federal 1987 II 1061) 
-[^art_22-2]: Abolì la segunda frasa tras la cifra I 3 da la LF dals 18 da zercladur 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun (CULF 1999 3071; Fegl uffizial federal 1998 2591) 
-[^art_22-3]: Versiun tenor la cifra 6 da l’agiunta da la Lescha militara dals 3 da favrer 1995, en vigur dapi il 1. da schaner 1996 (CULF 1995 4093; Fegl uffizial federal 1993 IV 1) 
+[^art_22-1]: Versiun tenor l’art. 75 cifra 2 da la LF dals 24 da schan. 1991 davart la protecziun da las auas, en vigur dapi il 1. da nov. 1992 (AS 1992 1860; BBl 1987 II 1061). 
+[^art_22-2]: Abolì la segunda frasa tras la cifra I 3 da la LF dals 18 da zer. 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, cun effect dapi il 1. da schan. 2000 (AS 1999 3071; BBl 1998 2591). 
+[^art_22-3]: Versiun tenor la cifra 6 da l’agiunta da la Lescha militara dals 3 da favr. 1995, en vigur dapi il 1. da schan. 1996 (AS 1995 4093; BBl 1993 IV 1). 
 
 #### Spezias estras d’animals e da plantas: obligaziun da dumandar ina permissiun
 
@@ -483,13 +484,13 @@ Per rimnar plantas selvadias e per tschiffar animals selvadis per intents commer
 
 La colonisaziun da spezias, da sutspezias e da razzas d’animals e da plantas d’auters pajais u d’auters lieus dovra la permissiun dal Cussegl federal. Exceptads da quai èn clasiras, ierts e parcs sco er manaschis agriculs e forestals.
 
-[^art_23-1]: Versiun tenor l’art. 27 cifra 2 da la Lescha da chatscha dals 20 da zercladur 1986, en vigur dapi il 1. d’avrigl 1988 (CULF 1988 506; Fegl uffizial federal 1983 II 1197) 
+[^art_23-1]: Versiun tenor l’art. 27 cifra 2 da la Lescha da chatscha dals 20 da zer. 1986, en vigur dapi il 1. d’avr. 1988 (AS 1988 506; BBl 1983 II 1197). 
 
-## Secziun 3a:[^secziun_3a_68_palids_e_cuntradas_da_palì-1] Palids e cuntradas da palì da bellezza
+## Secziun 3a[^secziun_3a69-1]
 
-[^secziun_3a_68_palids_e_cuntradas_da_palì-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^secziun_3a69-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
-## particulara e d’impurtanza naziunala
+## Palids e cuntradas da palì da bellezza particulara e d’impurtanza naziunala 
 
 ### Protecziun da las palids
 
@@ -528,10 +529,10 @@ Per proteger palids da bellezza particulara e d’impurtanza naziunala valan ils
 
 <sup>6</sup> Indemnisaziuns vegnan concedidas mo, sche las mesiras èn economicas e sch’ellas vegnan exequidas en moda professiunala.[^art_23c-4]
 
-[^art_23c-1]: Versiun tenor la cifra II 7 da la LF dals 6 d’october 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schaner 2008 (CULF 2007 5779; Fegl uffizial federal 2005 6029) 
-[^art_23c-2]: Integrà tras la cifra II 7 da la LF dals 6 d’october 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schaner 2008 (CULF 2007 5779; Fegl uffizial federal 2005 6029) 
-[^art_23c-3]: Integrà tras la cifra II 7 da la LF dals 6 d’october 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schaner 2008 (CULF 2007 5779; Fegl uffizial federal 2005 6029) 
-[^art_23c-4]: Integrà tras la cifra II 7 da la LF dals 6 d’october 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schaner 2008 (CULF 2007 5779; Fegl uffizial federal 2005 6029) 
+[^art_23c-1]: Versiun tenor la cifra II 7 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). 
+[^art_23c-2]: Integrà tras la cifra II 7 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). 
+[^art_23c-3]: Integrà tras la cifra II 7 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). 
+[^art_23c-4]: Integrà tras la cifra II 7 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). 
 
 ### Furmaziun ed utilisaziun da las cuntradas da palì
 
@@ -546,9 +547,9 @@ Per proteger palids da bellezza particulara e d’impurtanza naziunala valan ils
 - c. mesiras per proteger ils umans cunter eveniments da la natira;
 - d. ils indrizs d’infrastructura ch’èn necessaris per applitgar ils bustabs a–c.
 
-## Secziun 3b:[^secziun_3b_73_parcs_d_impurtanza_naziuna-1] Parcs d’impurtanza naziunala
+## Secziun 3b[^secziun_3b74_parcs_d_impurtanza_naziunal-1] Parcs d’impurtanza naziunala
 
-[^secziun_3b_73_parcs_d_impurtanza_naziuna-1]: Integrà tras la cifra I da la LF dals 6 d’october 2006, en vigur dapi il 1. da december 2007 (CULF 2007 5237; Fegl uffizial federal 2005 2151) 
+[^secziun_3b74_parcs_d_impurtanza_naziunal-1]: Integrà tras la cifra I da la LF dals 6 d’oct. 2006, en vigur dapi il 1. da dec. 2007 (AS 2007 5237; BBl 2005 2151). 
 
 ### Noziun e categorias
 
@@ -594,7 +595,7 @@ Per proteger palids da bellezza particulara e d’impurtanza naziunala valan ils
 
 #### Art. 23h <a id="art-23h"></a>
 
-In parc natiral d’aventura è in territori che sa chatta en la vischinanza d’in territori fermamain populà, che porscha spazis da viver intacts a la fauna ed a la flora indigena e che pussibilitescha a la publicitad da far experientschas en la natira.
+<sup>1</sup> In parc natiral d’aventura è in territori che sa chatta en la vischinanza d’in territori fermamain populà, che porscha spazis da viver intacts a la fauna ed a la flora indigena e che pussibilitescha a la publicitad da far experientschas en la natira.
 
 <sup>2</sup> En quest rom serva el er a l’educaziun ambientala.
 
@@ -615,9 +616,8 @@ In parc natiral d’aventura è in territori che sa chatta en la vischinanza d�
 
 #### Art. 23j <a id="art-23j"></a>
 
-<sup>1</sup> La Confederaziun conceda a l’instituziun purtadra d’in parc sin dumonda dals chantuns in label da parc, sch’il parc:
+<sup>1</sup> La Confederaziun conceda a l’instituziun purtadra d’in parc sin dumonda dals chantuns in label da parc, sch’il parc: a. vegn segirà a lunga vista cun mesiras cunvegnentas;
 
-- a. vegn segirà a lunga vista cun mesiras cunvegnentas;
 - b. ademplescha las pretensiuns tenor l’artitgel 23f, 23g u 23h u tenor ils artitgels 23e, 23i alinea 2 e 23l literas a e b.
 
 <sup>2</sup> L’instituziun purtadra d’in parc cun label da parc conceda a las persunas ed als manaschis, che produceschan en il parc products en moda persistenta u che furneschan servetschs, sin dumonda in label da products per caracterisar quests products e quests servetschs.
@@ -657,11 +657,11 @@ Il Cussegl federal decretescha prescripziuns davart:
 
 <sup>3</sup> Ses eventual engrondiment cun ina zona periferica vegn promovì tenor l’artitgel 23k.
 
-[^art_23m-1]: CS 454 
+[^art_23m-1]: SR 454 
 
-## Secziun 3c:[^secziun_3c_75_resursas_geneticas-1] Resursas geneticas
+## Secziun 3c[^secziun_3c76_resursas_geneticas-1] Resursas geneticas
 
-[^secziun_3c_75_resursas_geneticas-1]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’october 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
+[^secziun_3c76_resursas_geneticas-1]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’oct. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 ### Duair da diligenza
 
@@ -717,7 +717,7 @@ Ils artitgels 23n e 23o valan er per enconuschientschas tradiziunalas da cuminan
 
 <sup>2</sup> La Confederaziun po sustegnair il mantegniment e l’utilisaziun persistenta da las resursas geneticas.
 
-### 4. secziun: Disposiziuns penalas
+### 4. secziun Disposiziuns penalas
 
 #### Delicts
 
@@ -729,18 +729,18 @@ Ils artitgels 23n e 23o valan er per enconuschientschas tradiziunalas da cuminan
 - b. runca, cuvra u maina en in’autra moda a la piriziun la vegetaziun da las rivas;
 - c.[^art_24-4] destruescha u donnegia grevamain objects natirals u antiquitads da valur scientifica che sa chattan en il terren[^art_24-5] (art. 724
 - al. 1 CCS[^art_24-6]);
-- d. …[^art_24-7]
+- d.[^art_24-7] …
 
 <sup>2</sup> Sch’il delinquent agescha per negligientscha, importa la multa fin a 40 000 francs.[^art_24-8]
 
-[^art_24-1]: Versiun tenor la cifra I da la LF dals 19 da zercladur 1987, en vigur dapi il 1. da favrer 1988 (CULF 1988 254; Fegl uffizial federal 1985 II 1445) 
-[^art_24-2]: Versiun tenor l’art. 333 dal Cudesch penal (CS 311.0) en la versiun da la LF dals 13 da december 2002, en vigur dapi il 1. da schaner 2007 (CULF 2006 3459; Fegl uffizial federal 1999 1979) 
-[^art_24-3]: Versiun tenor la cifra I da la LF dals 24 mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
-[^art_24-4]: Integrà tras la cifra I da la LF dals 24 da mars 1995 (CULF 1996 214; Fegl uffizial federal 
-[^art_24-5]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl – CS 171.10) 
-[^art_24-6]: CS 210 
-[^art_24-7]: Integrà tras la cifra I da la LF dals 21 da zercladur 1996 (CULF 1997 1152; Fegl uffizial federal 1995 IV 629). Abolì tras la cifra 1 da l’agiunta 1 da la LF dals 16 da mars 2012 davart il traffic cun spezias d’animals e da plantas protegidas, en vigur dapi il 1. d’october 2013 (CULF 2013 3095; Fegl uffizial federal 2011 6985) 
-[^art_24-8]: Versiun tenor l’art. 333 dal Cudesch penal (CS 311.0) en la versiun da la LF dals 13 da december 2002, en vigur dapi il 1. da schaner 2007 (CULF 2006 3459; Fegl uffizial federal 1999 1979) 
+[^art_24-1]: Versiun tenor la cifra I da la LF dals 19 da zer. 1987, en vigur dapi il 1. da favr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_24-2]: Versiun tenor l’art. 333 dal Cudesch penal (SR 311.0) en la versiun da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979). 
+[^art_24-3]: Versiun tenor la cifra I da la LF dals 24 mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^art_24-4]: Integrà tras la cifra I da la LF dals 24 da mars 1995 (AS 1996 214; BBl 1991 III 1121). Versiun tenor l’art. 32 cifra 4 da la LF dals 20 da zer. 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zer. 2005 (AS 2005 1869; BBl 2002 535). 
+[^art_24-5]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl; SR 171.10). 
+[^art_24-6]: SR 210 
+[^art_24-7]: Integrà tras la cifra I da la LF dals 21 da zer. 1996 (AS 1997 1152; BBl 1995 IV 629). Abolì tras la cifra 1 da l’agiunta 1 da la LF dals 16 da mars 2012 davart il traffic cun spezias d’animals e da plantas protegidas, cum effect dapi il 1. d’oct. 2013 (AS 2013 3095; BBl 2011 6985). 
+[^art_24-8]: Versiun tenor l’art. 333 dal Cudesch penal (SR 311.0) en la versiun da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979). 
 
 #### Surpassaments
 
@@ -760,11 +760,11 @@ Art. 24b[^art_24a-4]
 
 Ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^art_24a-5] davart il dretg penal administrativ èn applitgablas.
 
-[^art_24a-1]: Integrà tras la cifra I da la LF dals 19 da zercladur 1987, en vigur dapi il 1. da favrer 1988 (CULF 1988 254; Fegl uffizial federal 1985 II 1445) 
-[^art_24a-2]: Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. da fanadur 1997 (CULF 1997 1152; Fegl uffizial federal 1995 IV 629) 
-[^art_24a-3]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’october 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
-[^art_24a-4]: Integrà tras la cifra I da la LF dals 19 da zercladur 1987, en vigur dapi il 1. da favrer 1988 (CULF 1988 254; Fegl uffizial federal 1985 II 1445) 
-[^art_24a-5]: CS 313.0 
+[^art_24a-1]: Integrà tras la cifra I da la LF dals 19 da zer. 1987, en vigur dapi il 1. da favr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_24a-2]: Versiun tenor la cifra I da la LF dals 21 da zer. 1996, en vigur dapi il 1. da fan. 1997 (AS 1997 1152; BBl 1995 IV 629). 
+[^art_24a-3]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’oct. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^art_24a-4]: Integrà tras la cifra I da la LF dals 19 da zer. 1987, en vigur dapi il 1. da favr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_24a-5]: SR 313.0 
 
 #### Confiscaziun
 
@@ -772,8 +772,10 @@ Ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^art_24a-5] davar
 
 L’artitgel 69 dal Cudesch penal[^art_24c-2] davart la confiscaziun d’objects u d’avantatgs da facultad ch’èn vegnids acquistads tras in malfatg è applitgabel.
 
-[^art_24c-1]: Integrà tras la cifra I da la LF dals 19 da zercladur 1987 (CULF 1988 254; Fegl uffizial federal 1985 II 1445). Versiun tenor l’art. 334 dal Cudesch penal (CS 311.0) en la versiun da la LF dals 13 da december 2002, en vigur dapi il 1. da schaner 2007 (CULF 2006 3459; Fegl uffizial federal 1999 1979) 
-[^art_24c-2]: CS 311.0 
+[^art_24c-1]: Integrà tras la cifra I da la LF dals 19 da zer. 1987 (AS 1988 254; BBl 1985 II 1445). Versiun tenor l’art. 334 dal Cudesch penal (SR 311.0) en la versiun da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979). 
+[^art_24c-2]: SR 311.0 
+
+#### Persecuziun penala
 
 ##### Art. 24d[^art_24d-1] <a id="art-24d"></a>
 
@@ -781,8 +783,8 @@ L’artitgel 69 dal Cudesch penal[^art_24c-2] davart la confiscaziun d’objects
 
 <sup>2</sup> …[^art_24d-2]
 
-[^art_24d-1]: Integrà tras la cifra I da la LF dals 19 da zercladur 1987, en vigur dapi il 1. da favrer 1988 (CULF 1988 254; Fegl uffizial federal 1985 II 1445) 
-[^art_24d-2]: Integrà tras la cifra I da la LF dals 21 da zercladur 1996 (CULF 1997 1152; Fegl uffizial federal 1995 IV 629). Abolì tras la cifra 1 da l’agiunta 1 da la LF dals 16 da mars 2012 davart il traffic cun spezias d’animals e da plantas protegidas, en vigur dapi il 1. d’october 2013 (CULF 2013 3095; Fegl uffizial federal 2011 6985) 
+[^art_24d-1]: Integrà tras la cifra I da la LF dals 19 da zer. 1987, en vigur dapi il 1. da favr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_24d-2]: Integrà tras la cifra I da la LF dals 21 da zer. 1996 (AS 1997 1152; BBl 1995 IV 629). Abolì tras la cifra 1 da l’agiunta 1 da la LF dals 16 da mars 2012 davart il traffic cun spezias d’animals e da plantas protegidas, cun effect dapi il 1. d’oct. 2013 (AS 2013 3095; BBl 2011 6985). 
 
 #### Restabiliment dal stadi legal
 
@@ -794,11 +796,11 @@ Tge che donnegia in monument natiral u cultural protegì da questa lescha, in li
 - b. da surpigliar ils custs che resultan tras l’eliminaziun dal donn;
 - c. da prestar ina cumpensaziun adequata, sch’il restabiliment n’è betg pussaivel.
 
-[^art_24e-1]: Integrà tras la cifra I da la LF dals 19 da zercladur 1987 (CULF 1988 254; Fegl uffizial federal 1985 II 1445). Versiun tenor la cifra I da la LF dals 24 mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_24e-1]: Integrà tras la cifra I da la LF dals 19 da zer. 1987 (AS 1988 254; BBl 1985 II 1445). Versiun tenor la cifra I da la LF dals 24 mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
-### 5. secziun: Execuziun, organisaziun ed infurmaziun[^5_secziun_execuziun_organisaziun_ed_infu-1]
+### 5. secziun Execuziun, organisaziun ed infurmaziun[^5_secziun_execuziun_organisaziun_ed_infu-1]
 
-[^5_secziun_execuziun_organisaziun_ed_infu-1]: Versiun tenor l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi il 1. da settember 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
+[^5_secziun_execuziun_organisaziun_ed_infu-1]: Versiun tenor l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi il 1. da sett. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 #### Cumpetenzas executivas dals chantuns
 
@@ -806,7 +808,7 @@ Tge che donnegia in monument natiral u cultural protegì da questa lescha, in li
 
 Ils chantuns exequeschan questa lescha, nun che l’execuziun saja attribuida a la Confederaziun. Els decreteschan las prescripziuns necessarias.
 
-[^art_24f-1]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi il 1. da settember 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
+[^art_24f-1]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi il 1. da sett. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 #### Surveglianza e coordinaziun tras la Confederaziun
 
@@ -816,7 +818,7 @@ Ils chantuns exequeschan questa lescha, nun che l’execuziun saja attribuida a 
 
 <sup>2</sup> Ella coordinescha las mesiras executivas dals chantuns e dals servetschs federals pertutgads.
 
-[^art_24g-1]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi il 1. da settember 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
+[^art_24g-1]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi il 1. da sett. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 #### Cumpetenzas executivas da la Confederaziun
 
@@ -830,12 +832,12 @@ Ils chantuns exequeschan questa lescha, nun che l’execuziun saja attribuida a 
 
 <sup>4</sup> Las autoritads executivas da la Confederaziun resguardan las mesiras ch’ils chantuns han prendì a favur da la protecziun da la natira e da la patria.
 
-[^art_24h-1]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi il 1. da settember 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
-[^art_24h-2]: CS 172.010
+[^art_24h-1]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi il 1. da sett. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^art_24h-2]: SR 172.010
 
 #### Organisaziun[^organisaziun-1]
 
-[^organisaziun-1]: Integrà tras la cifra I da l’agiunta da la LF dals 21 da december 1995, en vigur dapi il 1. da fanadur 1997 (CULF 1997 1155; Fegl uffizial federal 1993 II 1445) 
+[^organisaziun-1]: Integrà tras la cifra I da l’agiunta da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445). 
 
 ##### Art. 25[^art_25-1] <a id="art-25"></a>
 
@@ -843,7 +845,7 @@ Ils chantuns exequeschan questa lescha, nun che l’execuziun saja attribuida a 
 
 <sup>2</sup> Ils chantuns designeschan posts spezialisads per la protecziun da la natira, per la protecziun da la patria e per la tgira da monuments.
 
-[^art_25-1]: Versiun tenor la cifra I da la LF dals 24 mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^art_25-1]: Versiun tenor la cifra I da la LF dals 24 mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Infurmaziun e cussegliaziun
 
@@ -853,30 +855,29 @@ Ils chantuns exequeschan questa lescha, nun che l’execuziun saja attribuida a 
 
 <sup>2</sup> Ella ed els recumondan mesiras da protecziun e da mantegniment adattadas.
 
-[^art_25a-1]: Integrà tras la cifra I da l’agiunta da la LF dals 21 da december 1995, en vigur dapi il 1. da fanadur 1997 (CULF 1997 1155; Fegl uffizial federal 1993 II 1445) 
+[^art_25a-1]: Integrà tras la cifra I da l’agiunta da la LF dals 21 da dec. 1995, en vigur dapi il 1. da fan. 1997 (AS 1997 1155; BBl 1993 II 1445). 
 
-### 6. secziun: Disposiziuns finalas[^6_secziun_disposiziuns_finalas104-1]
+### 6. secziun Disposiziuns finalas[^6_secziun_disposiziuns_finalas105-1]
 
-[^6_secziun_disposiziuns_finalas104-1]: Versiun tenor la cifra I da la LF dals 24 mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^6_secziun_disposiziuns_finalas105-1]: Versiun tenor la cifra I da la LF dals 24 mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 #### Restituziun da palids e da cuntradas da palì
 
-##### Art. 25b[^art_25b-1],[^art_25b-2] <a id="art-25b"></a>
+##### Art. 25b[^art_25b-1] <a id="art-25b"></a>
 
-<sup>1</sup> Ils chantuns designeschan ils stabiliments, ils edifizis e las midadas dal terren ch’èn vegnids fatgs suenter il 1. da zercladur 1983 en palids ed en cuntradas da palì da bellezza particulara e d’impurtanza naziunala, che cuntrafan a las finamiras da protecziun e che n’èn betg vegnids permess cun vigur legala sin basa da zonas d’utilisaziun che correspundan a la Lescha davart la planisaziun dal territori[^art_25b-3].
+<sup>1</sup> Ils chantuns designeschan ils stabiliments, ils edifizis e las midadas dal terren ch’èn vegnids fatgs suenter il 1. da zercladur 1983 en palids ed en cuntradas da palì da bellezza particulara e d’impurtanza naziunala, che cuntrafan a las finamiras da protecziun e che n’èn betg vegnids permess cun vigur legala sin basa da zonas d’utilisaziun che correspundan a la Lescha davart la planisaziun dal territori[^art_25b-2].
 
-<sup>2</sup> En la cuntrada da palì da Rothenthurm designeschan ils chantuns Sviz e Zug ils stabiliments, ils edifizis e las midadas dal terren ch’èn vegnids fatgs suenter il 1. da zercladur 1983 e che crodan sut la disposiziun transitorica da l’artitgel 24<sup>sexies</sup> alinea 5 da la Constituziun federala[^art_25b-4].
+<sup>2</sup> En la cuntrada da palì da Rothenthurm designeschan ils chantuns Sviz e Zug ils stabiliments, ils edifizis e las midadas dal terren ch’èn vegnids fatgs suenter il 1. da zercladur 1983 e che crodan sut la disposiziun transitorica da l’artitgel 24<sup>sexies</sup> alinea 5 da la Constituziun federala[^art_25b-3].
 
 <sup>3</sup> La restituziun dal stadi oriund vegn ordinà da quella autoritad chantunala u federala che fiss responsabla per decider davart la permissiun u davart l’execuziun da projects correspundents. En connex cun la restituziun dal stadi oriund sto vegnir resguardà il princip da proporziunalitad.
 
-[^art_25b-1]: Oriundamain art. 25a 
-[^art_25b-2]: Integrà tras la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
-[^art_25b-3]: CS 700 
-[^art_25b-4]: [CULF 1988 352]. A la disposiziun numnada correspunda oz l’art. 78 al. 5 da la Cst. dals 18 d’avrigl 1999 (CS 101) 
+[^art_25b-1]: Oriundamain art. 25a. Integrà tras la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^art_25b-2]: SR 700 
+[^art_25b-3]: [AS 1988 352]. A la disposiziun numnada correspunda oz l’art. 78 al. 5 da la Cst. dals 18 d’avr. 1999 (SR 101). 
 
 ##### Art. 25c[^art_25c-1] <a id="art-25c"></a>
 
-[^art_25c-1]: Integrà tras la cifra I da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica (CULF 2003 4803; Fegl uffizial federal 2000 2391). Abolì tras la cifra 43 da l’agiunta da la Lescha federala dals 17 da zercladur 2005 davart il Tribunal administrativ federal, cun effect a partir dal 1. da schaner 2007 (CULF 2006 2197 1069; Fegl uffizial federal  
+[^art_25c-1]: Integrà tras la cifra I da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica genetica (AS 2003 4803; BBl 2000 2391). Abolì tras la cifra 43 da l’agiunta da la Lescha federala dals 17 da zer. 2005 davart il Tribunal administrativ federal, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
 #### Disposiziun transitorica tar la midada dals 21 da mars 2014
 
@@ -884,12 +885,14 @@ Ils chantuns exequeschan questa lescha, nun che l’execuziun saja attribuida a 
 
 Ils artitgels 23n e 23o èn applitgabels per causals che sa refereschan a l’access a resursas geneticas che ha gì lieu suenter l’entrada en vigur da questas disposiziuns.
 
-[^art_25d-1]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’october 2014 (CULF 2014 2629; Fegl uffizial federal 2013 3009) 
+[^art_25d-1]: Integrà tras l’agiunta dal COF dals 21 da mars 2014 (Protocol da Nagoya), en vigur dapi ils 12 d’oct. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 #### Entrada en vigur[^entrada_en_vigur-1]
 
-[^entrada_en_vigur-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favrer 1996 (CULF 1996 214; Fegl uffizial federal 1991 III 1121) 
+[^entrada_en_vigur-1]: Integrà tras la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da favr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 ##### Art. 26 <a id="art-26"></a>
 
-Il Cussegl federal fixescha il termin che questa lescha entra en vigur. El relascha las prescripziuns executivas necessarias.
+Il Cussegl federal fixescha il termin che questa lescha entra en vigur. El decretescha las prescripziuns executivas necessarias. Data da l’entrada en vigur: 1. da schaner 1967<sup>112</sup>
+
+<sup>112</sup> Conclus dal Cussegl federal dals 27 da dec. 1966.
