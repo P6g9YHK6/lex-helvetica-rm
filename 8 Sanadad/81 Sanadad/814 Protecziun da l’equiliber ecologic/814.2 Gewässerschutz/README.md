@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [814.20](814.20%20Lescha%20federala%20davart%20la%20protecziun%20da%20las%20auas%20%28Lescha%20davart%20la%20protecziun%20da%20las%20auas%2C%20LPAuas%29.md) | Lescha federala dals 24 da schaner 1991 davart la protecziun da las auas (Lescha davart la protecziun da las auas, LPAuas) | LPAuas | 1992-11-01 | 2016-01-01 ([AS 2014 3327](https://fedlex.data.admin.ch/eli/oc/2014/574)) |
+| [814.20](814.20%20Lescha%20federala%20davart%20la%20protecziun%20da%20las%20auas%20%28Lescha%20davart%20la%20protecziun%20da%20las%20auas%2C%20LPAuas%29.md) | Lescha federala dals 24 da schaner 1991 davart la protecziun da las auas (Lescha davart la protecziun da las auas, LPAuas) | LPAuas | 1992-11-01 | 2017-01-01 ([AS 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
