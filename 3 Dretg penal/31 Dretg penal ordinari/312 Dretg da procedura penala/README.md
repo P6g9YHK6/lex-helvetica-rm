@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [312.0](312.0%20Cudesch%20da%20procedura%20penala%20svizzer%20%28Cudesch%20da%20procedura%20penala%2C%20CPP%29.md) | Cudesch da procedura penala svizzer dals 5 d'october 2007 (Cudesch da procedura penala, CPP) | CPP | 2011-01-01 | 2016-10-01 ([AS 2016 2329](https://fedlex.data.admin.ch/eli/oc/2016/380)) |
+| [312.0](312.0%20Cudesch%20da%20procedura%20penala%20svizzer%20%28Cudesch%20da%20procedura%20penala%2C%20CPP%29.md) | Cudesch da procedura penala svizzer dals 5 d'october 2007 (Cudesch da procedura penala, CPP) | CPP | 2011-01-01 | 2017-01-01 ([AS 2016 4277](https://fedlex.data.admin.ch/eli/oc/2016/714)) |
