@@ -8,5 +8,5 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [923.0](923.0%20Lescha%20federala%20davart%20la%20pestga%20%28LFP%29.md) | Lescha federala dals 21 da zercladur 1991 davart la pestga (LFP) | LFP | 1994-01-01 | 2013-10-01 ([AS 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
+| [923.0](923.0%20Lescha%20federala%20davart%20la%20pestga%20%28LFP%29.md) | Lescha federala dals 21 da zercladur 1991 davart la pestga (LFP) | LFP | 1994-01-01 | 2017-01-01 ([AS 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
 | [923.01](923.01%20Ordinaziun%20tar%20la%20lescha%20federala%20davart%20la%20pestga%20%28OLFP%29.md) | Ordinaziun dals 24 da november 1993 tar la lescha federala davart la pestga (OLFP) | OLFP | 1994-01-01 | 2014-03-01 ([AS 2014 473](https://fedlex.data.admin.ch/eli/oc/2014/83)) |
