@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [172.010](172.010%20Lescha%20davart%20l%27organisaziun%20da%20la%20regenza%20e%20da%20l%27administraziun%20%28LORA%29.md) | Lescha dals 21 da mars 1997 davart l'organisaziun da la regenza e da l'administraziun (LORA) | LORA | 1997-10-01 | 2016-01-01 ([AS 2015 1583](https://fedlex.data.admin.ch/eli/oc/2015/312)) |
+| [172.010](172.010%20Lescha%20davart%20l%27organisaziun%20da%20la%20regenza%20e%20da%20l%27administraziun%20%28LORA%29.md) | Lescha dals 21 da mars 1997 davart l'organisaziun da la regenza e da l'administraziun (LORA) | LORA | 1997-10-01 | 2017-05-30 ([AS 2017 3259](https://fedlex.data.admin.ch/eli/oc/2017/333)) |
