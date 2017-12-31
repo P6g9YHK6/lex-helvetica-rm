@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Secturs
 
 | SR | Sectur | Decrets |
 |---|---|---|
+| [831.1](831.1%20Alters-%20und%20Hinterlassenenversicherung/) | Alters- und Hinterlassenenversicherung | <details><summary>1 decrets, mussar il cuntegn</summary>📄 <a href="831.1%20Alters-%20und%20Hinterlassenenversicherung/831.10%20Lescha%20federala%20davart%20l%27assicuranza%20per%20vegls%20e%20survivents%20%28LAVS%29.md">831.10</a> Lescha federala dals 20 da december 1946 davart l&#x27;assicuranza per vegls e survivents (LAVS)</details> |
 | [831.4](831.4%20Berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/) | Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge | <details><summary>1 decrets, mussar il cuntegn</summary>📄 <a href="831.4%20Berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/831.40%20Lescha%20federala%20davart%20il%20provediment%20professiunal%20per%20vegls%2C%20survivents%20ed%20invaliditad%20%28LPP%29.md">831.40</a> Lescha federala dals 25 da zercladur 1982 davart il provediment professiunal per vegls, survivents ed invaliditad (LPP)</details> |
