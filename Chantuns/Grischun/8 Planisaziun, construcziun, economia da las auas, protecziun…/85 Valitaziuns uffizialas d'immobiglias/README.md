@@ -8,5 +8,5 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [850.100](850.100%20Lescha%20davart%20las%20stimaziuns%20uffizialas%20%28LSU%29.md) | Lescha davart las stimaziuns uffizialas | LSU | 2004-01-01 | 2011-01-01 ([GR 2010-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2227/pdf_file)) |
+| [850.100](850.100%20Lescha%20davart%20las%20valitaziuns%20uffizialas%20d%27immobiglias%20%28LVI%29.md) | Lescha davart las valitaziuns uffizialas d'immobiglias | LVI | 2004-01-01 | 2018-01-01 ([GR 2017-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3358/pdf_file)) |
 | [850.110](850.110%20Ordinaziun%20davart%20las%20stimaziuns%20uffizialas%20%28OSU%29.md) | Ordinaziun davart las stimaziuns uffizialas | OSU | 2004-07-01 | 2016-01-01 ([GR 2015-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3034/pdf_file)) |
