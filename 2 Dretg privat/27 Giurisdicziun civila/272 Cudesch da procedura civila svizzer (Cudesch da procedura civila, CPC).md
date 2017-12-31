@@ -3,8 +3,8 @@ sr: "272"
 title: "Cudesch da procedura civila svizzer dals 19 da december 2008 (Cudesch da procedura civila, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20170101/rm"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20180101/rm"
+version_date: "2018-01-01"
 type: "Lescha federala"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -17,7 +17,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 ## (Cudesch da procedura civila, CPC)
 
-dals 19 da december 2008 (versiun dal 1. da schaner 2017)
+dals 19 da december 2008 (versiun dal 1. da schaner 2018)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1703,7 +1703,7 @@ Dretg limità da refusar la cooperaziun
 
 [^art_166-1]: SR 311.0 
 [^art_166-2]: Rectifitgà da la cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl; SR 171.10). 
-[^art_166-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_166-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ##### Art. 167 <a id="art-167"></a>
 
@@ -1728,12 +1728,12 @@ Refusa nungiustifitgada
 
 ##### Art. 168 <a id="art-168"></a>
 
-<sup>1</sup> Sco cumprovas admissiblas valan:
+<sup>1</sup> Sco cumprovas admissiblas valan: a. la perditga;
 
-- a. la perditga;
 - b. documents;
 - c. l’inspecziun;
-- d. expertisas; e. infurmaziuns en scrit;
+- d. expertisas;
+- e. infurmaziuns en scrit;
 - f. l’interrogaziun da las partidas e la deposiziun da cumprova.
 
 <sup>2</sup> Resalvadas restan las disposiziuns davart ils interess dals uffants en chaussas dal dretg da famiglia.
@@ -1808,8 +1808,8 @@ Protocol
 
 <sup>3</sup> Sche las deposiziuns vegnan registradas durant ina tractativa cun meds auxiliars tecnics tenor l’alinea 2, po la dretgira u il commember interrogant da la dretgira desister da preleger il protocol a la persuna interrogada u da laschar leger la persuna interrogada il protocol e da laschar suttascriver quel. Las registraziuns vegnan agiuntadas a las actas e conservadas ensemen cun il protocol.[^art_176-2]
 
-[^art_176-1]: Versiun tenor la cifra I 1 da la LF dals 28 da sett. 2012 (Prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
-[^art_176-2]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (Prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^art_176-1]: Versiun tenor la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^art_176-2]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
 
 #### 3. secziun Documents
 
@@ -2016,8 +2016,8 @@ La procedura da mediaziun scroda:
 - a. en la procedura summarica;
 - b. en cas da plants davart il stadi civil d’ina persuna; b<sup>bis</sup>.[^art_198-1] en cas da plants davart il mantegniment da l’uffant e davart ulteriuras dumondas concernent ils uffants, sch’in genitur ha appellà a l’autoritad per la protecziun d’uffants avant il plant (art. 298b e 298d CCS[^art_198-2]);
 - c. en la procedura da divorzi;
-- d. en la procedura per schliar il partenadi registrà;
-- e. en cas da plants concernent la LSC[^art_198-3]: 1. plant sin abgiudicaziun dal debit (art. 83 al. 2 LSC),
+- d.[^art_198-3] en la procedura concernent la schliaziun e concernent la decleranza da nunvalaivladad dal partenadi registrà;
+- e. en cas da plants concernent la LSC[^art_198-4]: 1. plant sin abgiudicaziun dal debit (art. 83 al. 2 LSC),
 - 2. plant da constataziun (art. 85a LSC),
 - 3. plant d’opposiziun (art. 106 fin 109 LSC),
 - 4. plant da participaziun (art. 111 LSC),
@@ -2029,9 +2029,10 @@ La procedura da mediaziun scroda:
 - g. en cas da l’intervenziun principala, dal cuntraplant e dal plant sin denunzia da la dispita;
 - h. sche la dretgira ha fixà in termin per in plant.
 
-[^art_198-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_198-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 [^art_198-2]: SR 210 
-[^art_198-3]: SR 281.1 
+[^art_198-3]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_198-4]: SR 281.1 
 
 ##### Art. 199 <a id="art-199"></a>
 
@@ -2175,9 +2176,8 @@ Permissiun da purtar plant
 
 Proposta da sentenzia
 
-<sup>1</sup> L’autoritad da mediaziun po proponer ina sentenzia a las partidas en:
+<sup>1</sup> L’autoritad da mediaziun po proponer ina sentenzia a las partidas en: a. dispitas tenor la Lescha d’egualitad dals 24 da mars 1995[^art_210-1].
 
-- a. dispitas tenor la Lescha d’egualitad dals 24 da mars 1995[^art_210-1].
 - b. dispitas che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula, uschenavant ch’i èn pertutgads il deposit da tschains da locaziun e da fittanza, la protecziun cunter tschains da locaziun e da fittanza abusivs, la protecziun cunter la desditga u la prolungaziun da la relaziun da locaziun e da fittanza;
 - c. las ulteriuras dispitas dal dretg patrimonial fin ad ina valur en dispita da 5000 francs.
 
@@ -2263,7 +2263,7 @@ Custs da la mediaziun extragiudiziala
 
 <sup>3</sup> Il dretg chantunal po prevair ulteriuras reducziuns dals custs.
 
-[^art_218-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_218-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ### 3. titel Procedura ordinaria
 
@@ -2378,12 +2378,14 @@ Novs fatgs e novas cumprovas
 
 <sup>1</sup> En la tractativa principala vegnan resguardads novs fatgs e novas cumprovas mo pli, sch’els vegnan preschentads senza retard e:
 
-- a. sch’els èn resultads u vegnids chattads pir suenter che la correspundenza è stada terminada u suenter l’ultima audienza d’instrucziun (novums autentics); u
+- a.[^art_229-1] sch’els èn resultads pir suenter che la correspundenza è stada terminada u suenter l’ultima audienza d’instrucziun (novums autentics); u
 - b. sch’els èn stads avant maun gia avant che la correspundenza è stada terminada u avant l’ultima audienza d’instrucziun, ma n’han betg pudì vegnir preschentads pli baud malgrà la premura che po vegnir pretendida (novums nunautentics).
 
 <sup>2</sup> Sch’i n’ha gì lieu ni ina segunda correspundenza ni in’audienza d’instrucziun, pon vegnir preschentads illimitadamain novs fatgs e novs meds da cumprova al cumenzament da la tractativa principala.
 
 <sup>3</sup> Sche la dretgira sto sclerir d’uffizi ils fatgs, resguarda ella novs fatgs e novs meds da cumprova fin a la tractativa da la sentenzia.
+
+[^art_229-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
 
 ##### Art. 230 <a id="art-230"></a>
 
@@ -2392,9 +2394,11 @@ Midada dal plant
 <sup>1</sup> En la tractativa principala èsi admess da midar il plant mo, sche:
 
 - a. las premissas tenor l’artitgel 227 alinea 1 èn dadas;
-- b. la midada dal plant sa basa ultra da quai sin novs fatgs e sin novas cumprovas.
+- b.[^art_230-1] la midada dal plant sa basa sin novs fatgs u sin novas cumprovas.
 
 <sup>2</sup> L’artitgel 227 alineas 2 e 3 è applitgabel.
+
+[^art_230-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
 
 ##### Art. 231 <a id="art-231"></a>
 
@@ -2527,8 +2531,7 @@ Champ d’applicaziun
 
 - a. tenor la Lescha d’egualitad dals 24 da mars 1995[^art_243-1];
 - b. pervia da violenza, pervia da smanatschas u pervia da persecuziuns tenor l’artitgel 28b CCS[^art_243-2];
-- c. che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula, uschenavant ch’i èn pertutgads il deposit da tschains da locaziun e da fittanza, la protecziun cunter tschains da locaziun e da fittanza abusivs, la protecziun cunter la desditga u la prolungaziun da la relaziun da locaziun u da fittanza;
-- d. per far valair il dretg d’infurmaziun tenor la Lescha federala dals 19 da zercladur 1992[^art_243-3] davart la protecziun da datas;
+- c. che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula, uschenavant ch’i èn pertutgads il deposit da tschains da locaziun e da fittanza, la protecziun cunter tschains da locaziun e da fittanza abusivs, la protecziun cunter la desditga u la prolungaziun da la relaziun da locaziun u da fittanza; d. per far valair il dretg d’infurmaziun tenor la Lescha federala dals 19 da zercladur 1992[^art_243-3] davart la protecziun da datas;
 - e. tenor la Lescha da participaziun dals 17 da december 1993[^art_243-4];
 - f. che resultan tras assicuranzas supplementaras a l’assicuranza da malsaunas sociala tenor la Lescha federala dals 18 da mars 1994[^art_243-5] davart l’assicuranza da malsauns.
 
@@ -2546,7 +2549,8 @@ Plant simplifitgà
 
 <sup>1</sup> Il plant po vegnir inoltrà en las furmas tenor l’artitgel 130 u dà a protocol a bucca a la dretgira. El cuntegna:
 
-- a. la denominaziun da las partidas; b. la pretensiun giuridica;
+- a. la denominaziun da las partidas;
+- b. la pretensiun giuridica;
 - c. la denominaziun da l’object da dispita;
 - d. sche necessari l’indicaziun da la valur en dispita;
 - e. la data e la suttascripziun.
@@ -2613,13 +2617,13 @@ La procedura summarica vala en spezial per las suandantas fatschentas:
 - 2. il dretg da far ina replica (art. 28l CCS),
 - 3. la decleranza da spariziun (art. 35 fin 38 CCS),
 - 4. la correctura d’ina inscripziun en il register da stadi civil (art. 42 CCS);
-- b.[^art_249-3] …
-- c. dretg d’ierta: 1. prender en consegna in testament a bucca (art. 507 CCS),
+- b.[^art_249-3] … c. dretg d’ierta: 1. prender en consegna in testament a bucca (art. 507 CCS),
 - 2. la garanzia en cas da l’ertar d’ina persuna sparida (art. 546 CCS),
 - 3. il spustament da la partiziun d’ierta e la segirezza dals dretgs dals cunertavels envers ertavels insolvents (art. 604 al. 2 e 3 CCS);
 - d. dretgs reals: 1. las mesiras per mantegnair la valur e l’utilitad da la chaussa en cas da cumproprietad (art. 647 al. 2 cifra 1 CCS),
 - 2. l’inscripziun da dretgs reals vi da bains immobigliars en cas d’in acquist tras giudida extraordinari (art. 662 CCS),
-- 3. l’aboliziun dal dretg da far protesta cunter las disposiziuns davart in plaun (art. 712c al. 3 CCS), 4. la nominaziun e la revocaziun da l’administratur en cas d’ina proprietad en condomini (art. 712q e 712r CCS),
+- 3. l’aboliziun dal dretg da far protesta cunter las disposiziuns davart in plaun (art. 712c al. 3 CCS),
+- 4. la nominaziun e la revocaziun da l’administratur en cas d’ina proprietad en condomini (art. 712q e 712r CCS),
 - 5. l’inscripziun provisorica da dretgs da pegn legals (art. 712i, 779d, 779k ed 837 fin 839 CCS),
 - 6. la fixaziun d’in termin per la garanzia en cas da la giudida ed en cas da la retratga dal possess (art. 760 e 762 CCS),
 - 7. l’ordinaziun da la liquidaziun dals debits da la facultad da giudida (art. 766 CCS),
@@ -2646,7 +2650,9 @@ La procedura summarica vala en spezial per las suandantas fatschentas:
 - 4. l’autorisaziun da far la prestaziun (art. 98 DO),
 - 5. la fixaziun d’in termin per ademplir il contract (art. 107 al. 1[^art_250-2] DO),
 - 6. il deposit d’ina summa dispitaivla (art. 168 al. 1 DO);
-- b. singulas relaziuns contractualas: 1. la designaziun d’in expert per la controlla posteriura dal resultat da la fatschenta u dal rendaquint da provisiun (art. 322a al. 2 e 322c al. 2 DO),
+
+b. singulas relaziuns contractualas: 1. la designaziun d’in expert per la controlla posteriura dal resultat da la fatschenta u dal rendaquint da provisiun (art. 322a al. 2 e 322c al. 2 DO),
+
 - 2. la fixaziun d’in termin per prestar ina garanzia, sch’il salari è periclità (art. 337a DO),
 - 3. la fixaziun d’in termin en cas d’ina execuziun da la lavur cuntraria al contract (art. 366 al. 2 DO),
 - 4. la designaziun d’in expert per examinar l’ovra (art. 367 DO),
@@ -2662,14 +2668,13 @@ c. dretg da societads: 1. la retratga provisorica da l’autorisaziun da represc
 - 3. la nominaziun, la revocaziun ed il remplazzament da liquidaturs (art. 583 al. 2, 619, 740, 741, 770, 826 al. 2 e 913 DO),
 - 4. la vendita per in pretsch da cumpra global ed il gener da l’alienaziun da bains immobigliars (art. 585 al. 3 e 619 DO),
 - 5. la designaziun da l’expert per controllar il quint da gudogn e da perdita sco er la bilantscha da la societad commanditara (art. 600 al. 3 DO),
-- 6. la fixaziun d’in termin en cas d’in dumber nunsuffizient da commembers u en cas ch’ils organs necessaris mancan (art. 731b, 819 e 908 DO),
-- 7. l’ordinaziun da dar infurmaziuns als acziunaris ed als crediturs d’ina societad anonima, als commembers d’ina societad cun responsabladad limitada ed als associads (art. 697 al. 4, 697h al. 2[^art_250-3], 802 al. 4 ed 857
-- al. 3 DO),
+- 6.[^art_250-3] la fixaziun d’in termin en cas d’in dumber nunsuffizient da commembers u en cas ch’ils organs necessaris mancan (art. 731b, 819, 908 e 941a DO), 7.[^art_250-4] l’ordinaziun da dar infurmaziuns als acziunaris ed als crediturs d’ina societad anonima, als commembers d’ina societad cun responsabladad limitada ed als associads (art. 697 al. 4, 802 al. 4, 857 al. 3 e 958e DO),
 - 8. la controlla speziala tar la societad anonima (art. 697a fin 697g DO),
 - 9. la convocaziun da la radunanza generala d’ina societad anonima u d’ina associaziun, la tractandaziun d’in object da la tractativa e la convocaziun da la radunanza dals associads d’ina societad cun responsabladad limitada (art. 699 al. 4, 805 al. 5 cifra 2 ed 881 al. 3 DO),
 - 10. la designaziun d’ina represchentanza da la societad u da l’associaziun, sche conclus da la radunanza generala vegnan contestads da l’administraziun (art. 706a al. 2, 808c ed 891 al. 1 DO),
-- 11. la nominaziun e la revocaziun dal post da revisiun (art. 731b DO), 12. il deposit d’imports pretendids en cas d’ina liquidaziun (art. 744, 770, 826 al. 2 e 913 DO),
-- 13. la revocaziun da l’administraziun e dal post da controlla da l’associaziun (art. 890 al. 2 DO);
+- 11. la nominaziun e la revocaziun dal post da revisiun (art. 731b DO),
+- 12. il deposit d’imports pretendids en cas d’ina liquidaziun (art. 744, 770, 826 al. 2 e 913 DO),
+- 13.[^art_250-5] la revocaziun da l’administraziun e dal post da revisiun da l’associaziun (art. 890 al. 2 DO);
 - d. dretg da vaglias: 1. l’annullaziun da vaglias (art. 981 DO),
 - 2. il scumond da pajar ina cambiala ed il deposit da la summa da la cambiala (art. 1072 DO),
 - 3. l’extincziun dal plainpudair che la radunanza dals crediturs ha dà ad in represchentant en cas d’obligaziuns d’emprest (art. 1162 al. 4 DO),
@@ -2677,7 +2682,9 @@ c. dretg da societads: 1. la retratga provisorica da l’autorisaziun da represc
 
 [^art_250-1]: SR 220 
 [^art_250-2]: Rectifitgà da la cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl; SR 171.10). 
-[^art_250-3]: Quest art. è abolì. Vesair ussa: art. 958e al. 2 DO. 
+[^art_250-3]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_250-4]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_250-5]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
 
 ##### Art. 251 <a id="art-251"></a>
 
@@ -2834,8 +2841,7 @@ Mesiras cunter las medias
 
 Cunter las medias che cumparan periodicamain dastga la dretgira ordinar ina mesira preventiva mo:
 
-- a. sche la violaziun da dretg che smanatscha la partida petenta po chaschunar in dischavantatg spezialmain grev per ella;
-- b. sch’i n’è evidentamain betg avant maun in motiv che giustifitgass la violaziun; e
+- a. sche la violaziun da dretg che smanatscha la partida petenta po chaschunar in dischavantatg spezialmain grev per ella; b. sch’i n’è evidentamain betg avant maun in motiv che giustifitgass la violaziun; e
 - c. sche la mesira na para betg dad esser sproporziunada.
 
 ##### Art. 267 <a id="art-267"></a>
@@ -2994,15 +3000,16 @@ Mancanza d’ina cunvegna davart la cumpensaziun da la prevenziun professiunala[
 
 <sup>2</sup> L’artitgel 280 alinea 2 vala tenor il senn.
 
-<sup>3</sup> En ils ulteriurs cas nua ch’i na reussescha betg da far ina cunvegna, assegna la dretgira, apaina che la decisiun davart la proporziun da la partiziun è entrada en vigur, d’uffizi la chaussa en dispita a la dretgira ch’è cumpetenta per quai tenor la LFLP e la communitgescha en spezial:[^art_281-5] a. la decisiun davart la proporziun da la partiziun;
+<sup>3</sup> En ils ulteriurs cas nua ch’i na reussescha betg da far ina cunvegna, assegna la dretgira, apaina che la decisiun davart la proporziun da la partiziun è entrada en vigur, d’uffizi la chaussa en dispita a la dretgira ch’è cumpetenta per quai tenor la LFLP e la communitgescha en spezial:[^art_281-5]
 
+- a. la decisiun davart la proporziun da la partiziun;
 - b. la data da la maridaglia e la data dal divorzi;
 - c.[^art_281-6] las instituziuns da la prevenziun professiunala, nua ch’ils conjugals han previsiblamain dabuns, e l’autezza da quests dabuns;
 - d.[^art_281-7] las instituziuns da la prevenziun professiunala che pajan rentas als conjugals, l’autezza da questas rentas e las parts da rentas concedidas.
 
 [^art_281-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
 [^art_281-2]: SR 210 
-[^art_281-3]: SR 831.42 
+[^art_281-3]: SR 831.42
 [^art_281-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
 [^art_281-5]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
 [^art_281-6]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
@@ -3209,10 +3216,10 @@ Ordinaziun d’ina represchentanza da l’uffant
 
 <sup>3</sup> Sche l’uffant ch’è abel da giuditgar fa la dumonda d’ina represchentanza, sto quella vegnir ordinada. L’uffant po contestar cun recurs, sche la represchentanza na vegn betg ordinada.
 
-[^art_299-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_299-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 [^art_299-2]: Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
-[^art_299-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
-[^art_299-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_299-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_299-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ##### Art. 300[^art_300-1] <a id="art-300"></a>
 
@@ -3227,7 +3234,7 @@ La represchentanza da l’uffant po far dumondas e far diever da meds legals, us
 - e. la contribuziun da mantegniment;
 - f. las mesiras da protecziun da l’uffant.
 
-[^art_300-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_300-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ##### Art. 301 <a id="art-301"></a>
 
@@ -3240,12 +3247,11 @@ Ina decisiun vegn communitgada:
 - c.[^art_301-1] eventualmain al procuratur, uschenavant ch’i sa tracta d’ina da las suandantas dumondas:
 - 1. l’attribuziun da la tgira genituriala.
 - 2. l’attribuziun da la surveglianza,
-- 3. dumondas impurtantas da la relaziun persunala cun l’uffant,
-- 4. la repartiziun da l’assistenza,
+- 3. dumondas impurtantas da la relaziun persunala cun l’uffant, 4. la repartiziun da l’assistenza,
 - 5. la contribuziun da mantegniment,
 - 6. las mesiras da protecziun da l’uffant.
 
-[^art_301-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_301-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ##### Art. 301a[^art_301a-1] <a id="art-301a"></a>
 
@@ -3258,11 +3264,11 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 - c. tge import che manca per cuvrir il mantegniment duì da mintga uffant;
 - d. sche ed en tge dimensiun che las contribuziuns da mantegniment vegnan adattadas a las midadas dals custs da viver.
 
-[^art_301a-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_301a-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 #### 2. chapitel Procedura summarica: Champ d’applicaziun[^2_chapitel_procedura_summarica_champ_d_a-1]
 
-[^2_chapitel_procedura_summarica_champ_d_a-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^2_chapitel_procedura_summarica_champ_d_a-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ##### Art. 302 <a id="art-302"></a>
 
@@ -3276,7 +3282,7 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 
 <sup>2</sup> Resalvadas èn las disposiziuns da la Lescha federala dals 21 da december 2007[^art_302-5] davart il rapiment internaziunal d’uffants e davart las Convenziuns da Den Haag concernent la protecziun d’uffants e da persunas creschidas.
 
-[^art_302-1]: Abolì tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), cun effect dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_302-1]: Abolì tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), cun effect dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 [^art_302-2]: SR 0.211.230.02
 [^art_302-3]: SR 0.211.230.01
 [^art_302-4]: SR 210
@@ -3284,7 +3290,7 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 
 #### 3. chapitel Plant sin mantegniment e plant da paternitad[^3_chapitel_plant_sin_mantegniment_e_plan-1]
 
-[^3_chapitel_plant_sin_mantegniment_e_plan-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^3_chapitel_plant_sin_mantegniment_e_plan-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ##### Art. 303 <a id="art-303"></a>
 
@@ -3305,7 +3311,7 @@ Cumpetenza
 
 <sup>2</sup> En cas d’in plant sin mantegniment decida la dretgira er davart la tgira genituriala e davart las ulteriuras dumondas concernent ils uffants.[^art_304-1]
 
-[^art_304-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_304-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 ### 8. titel Proceduras en cas d’in partenadi registrà
 
@@ -3315,17 +3321,18 @@ Cumpetenza
 
 Champ d’applicaziun
 
-La procedura summarica è applitgabla per:
+La procedura summarica è en spezial applitgabla per:[^art_305-1]
 
-- a. la fixaziun da contribuziuns en daners per il mantegniment ed ordinaziun a la debitura u al debitur (art. 13 al. 2 e 3 da la Lescha da partenadi dals 18 da zercladur 2004[^art_305-1], LPart);
-- b. l’autorisaziun d’ina partenaria u d’in partenari da disponer da l’abitaziun cuminaivla (art. 14 al. 2 LPart);
-- c. l’extensiun e la retratga da l’autorisaziun da represchentanza d’ina partenaria u d’in partenari per la cuminanza (art. 15 al. 2 lit. a e 4 LPart);
-- d. l’obligaziun da la partenaria u dal partenari da dar infurmaziuns davart las entradas, davart la facultad e davart ils debits (art. 16 al. 2 LPart); e. la fixaziun, l’adattaziun u l’aboliziun da las contribuziuns en daners e la regulaziun da l’utilisaziun da l’abitaziun e da la rauba da chasa (art. 17 al. 2 e 4 LPart);
+- a. la fixaziun da contribuziuns en daners per il mantegniment ed ordinaziun a la debitura u al debitur (art. 13 al. 2 e 3 da la Lescha da partenadi dals 18 da zercladur 2004[^art_305-2], LPart);
+- b. l’autorisaziun d’ina partenaria u d’in partenari da disponer da l’abitaziun cuminaivla (art. 14 al. 2 LPart); c. l’extensiun e la retratga da l’autorisaziun da represchentanza d’ina partenaria u d’in partenari per la cuminanza (art. 15 al. 2 lit. a e 4 LPart);
+- d. l’obligaziun da la partenaria u dal partenari da dar infurmaziuns davart las entradas, davart la facultad e davart ils debits (art. 16 al. 2 LPart);
+- e. la fixaziun, l’adattaziun u l’aboliziun da las contribuziuns en daners e la regulaziun da l’utilisaziun da l’abitaziun e da la rauba da chasa (art. 17 al. 2 e 4 LPart);
 - f. l’obligaziun d’ina partenaria u d’in partenari da cooperar tar l’inventarisaziun (art. 20 al. 1 LPart);
 - g. la restricziun da l’autorisaziun d’ina partenaria u d’in partenari da disponer da tschertas valurs da facultad (art. 22 al. 1 LPart);
 - h. la concessiun da termins per pajar ils debits tranter las partenarias ed ils partenaris (art. 23 al. 1 LPart).
 
-[^art_305-1]: SR 211.231
+[^art_305-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_305-2]: SR 211.231
 
 ##### Art. 306 <a id="art-306"></a>
 
@@ -3338,6 +3345,16 @@ Per la procedura valan ils artitgels 272 e 273 tenor il senn.
 ##### Art. 307 <a id="art-307"></a>
 
 Per la procedura per schliar e per declerar sco nunvalaivel il partenadi registrà valan las disposiziuns davart la procedura da divorzi tenor il senn.
+
+#### 3. chapitel[^3_chapitel130-1]
+
+[^3_chapitel130-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877). 
+
+#### Dumondas d’uffants en proceduras concernent il partenadi registrà
+
+##### Art. 307a <a id="art-307a"></a>
+
+Sch’ina persuna ha adoptà l’uffant minoren da ses partenari registrà, valan ils artitgels 295–302 tenor il senn.
 
 ### 9. titel Meds legals
 
@@ -3411,7 +3428,8 @@ Appellaziun adesiva
 <sup>2</sup> L’appellaziun adesiva scroda, sche:
 
 - a. l’instanza da recurs n’entra betg en l’appellaziun;
-- b. l’appellaziun vegn refusada sco evidentamain nunmotivada; c. l’appellaziun vegn retratga avant ch’il tractament da la sentenzia ha cumenzà.
+- b. l’appellaziun vegn refusada sco evidentamain nunmotivada;
+- c. l’appellaziun vegn retratga avant ch’il tractament da la sentenzia ha cumenzà.
 
 ##### Art. 314 <a id="art-314"></a>
 
@@ -3462,7 +3480,9 @@ Novs fatgs, novs meds da cumprova e midada dal plant
 <sup>2</sup> Igl è mo pli admess da midar il plant, sche:
 
 - a. las premissas tenor l’artitgel 227 alinea 1 èn dadas;
-- b. la midada dal plant sa basa ultra da quai sin novs fatgs e sin novas cumprovas.
+- b.[^art_317-1] la midada dal plant sa basa sin novs fatgs u sin novas cumprovas.
+
+[^art_317-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
 
 ##### Art. 318 <a id="art-318"></a>
 
@@ -3700,7 +3720,8 @@ Cumpetenza e procedura
 
 <sup>1</sup> Stringentamain cumpetenta per ordinar mesiras d’execuziun e per sistir l’execuziun è la dretgira:
 
-- a. al domicil u a la sedia da la partida che ha pers; b. al lieu, nua che las mesiras ston vegnir prendidas; u
+- a. al domicil u a la sedia da la partida che ha pers;
+- b. al lieu, nua che las mesiras ston vegnir prendidas; u
 - c. al lieu, nua che la decisiun, che sto vegnir exequida, è vegnida prendida.
 
 <sup>2</sup> La dretgira decida en la procedura summarica.
@@ -3790,8 +3811,9 @@ Documents publics davart prestaziuns da tut gener pon vegnir exequids sco decisi
 
 Excepziuns
 
-Betg directamain exequibels èn documents davart prestaziuns: a. tenor la Lescha d’egualitad dals 24 da mars 1995[^art_348-1];
+Betg directamain exequibels èn documents davart prestaziuns:
 
+- a. tenor la Lescha d’egualitad dals 24 da mars 1995[^art_348-1];
 - b. che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula;
 - c. tenor la Lescha da participaziun dals 17 da december 1993[^art_348-2];
 - d. che resultan tras la relaziun da lavur e tenor la Lescha davart l’intermediaziun da lavur dals 6 d’october 1989[^art_348-3];
@@ -3874,7 +3896,8 @@ Dretgiras statalas cumpetentas
 
 <sup>2</sup> In’autra dretgira u ina dretgira d’ina autra cumposiziun ch’è vegnida designada dal chantun da la sedia da la dretgira da cumpromiss è sco suletta instanza cumpetenta per:
 
-- a. nominar, refusar, relaschar e remplazzar ils derschaders da cumpromiss; b. prolungar la perioda d’uffizi da la dretgira da cumpromiss;
+- a. nominar, refusar, relaschar e remplazzar ils derschaders da cumpromiss;
+- b. prolungar la perioda d’uffizi da la dretgira da cumpromiss;
 - c. sustegnair la dretgira da cumpromiss en connex cun ils acts processuals.
 
 ### 2. titel Cunvegna da cumpromiss
@@ -3930,8 +3953,7 @@ Nominaziun tras la dretgira statala
 <sup>1</sup> Sche la cunvegna da cumpromiss na prevesa betg in auter organ per la nominaziun u sche quest organ na nominescha betg ils commembers entaifer in termin adequat, fa la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2 la nominaziun sin proposta d’ina partida, sche:
 
 - a. las partidas na pon betg s’accordar davart la nominaziun dal derschader singul da cumpromiss u dal president;
-- b. ina partida na nominescha betg ils commembers ch’ella sto designar entaifer 30 dis dapi ch’ella è vegnida intimada da far quai;
-- c. ils derschaders da cumpromiss na s’accordan betg – entaifer 30 dis suenter lur nominaziun – davart l’elecziun d’in president.
+- b. ina partida na nominescha betg ils commembers ch’ella sto designar entaifer 30 dis dapi ch’ella è vegnida intimada da far quai; c. ils derschaders da cumpromiss na s’accordan betg – entaifer 30 dis suenter lur nominaziun – davart l’elecziun d’in president.
 
 <sup>2</sup> En cas d’ina chaussa da cumpromiss che cumpiglia pliras partidas po la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2 nominar tut ils commembers.
 
@@ -3967,8 +3989,9 @@ Perioda d’uffizi
 
 <sup>1</sup> En la cunvegna da cumpromiss u en ina cunvegna posteriura pon las partidas limitar la perioda d’uffizi da la dretgira da cumpromiss.
 
-<sup>2</sup> La perioda d’uffizi, entaifer la quala la dretgira da cumpromiss sto pronunziar la sentenzia da cumpromiss, po vegnir prolungada en ils suandants cas: a. tras ina cunvegna tranter las partidas;
+<sup>2</sup> La perioda d’uffizi, entaifer la quala la dretgira da cumpromiss sto pronunziar la sentenzia da cumpromiss, po vegnir prolungada en ils suandants cas:
 
+- a. tras ina cunvegna tranter las partidas;
 - b. sin proposta d’ina partida u da la dretgira da cumpromiss tras ina decisiun da la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2.
 
 ### 4. titel Refusa, revocaziun e remplazzament dals commembers da la dretgira da cumpromiss 
@@ -4362,7 +4385,7 @@ La coordinaziun da las disposiziuns d’auters decrets cun las disposiziuns da q
 
 #### 1. chapitel Disposiziuns transitoricas dals 19 da december 2008[^1_chapitel_disposiziuns_transitoricas_da-1]
 
-[^1_chapitel_disposiziuns_transitoricas_da-1]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (Prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^1_chapitel_disposiziuns_transitoricas_da-1]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
 
 ##### Art. 404 <a id="art-404"></a>
 
@@ -4398,9 +4421,9 @@ Giurisdicziun da cumpromiss
 
 <sup>4</sup> Per proceduras ch’èn pendentas il mument da l’entrada en vigur da questa lescha davant las dretgiras statalas ch’èn cumpetentas tenor l’artitgel 356 vala il dretg vertent.
 
-#### 2. chapitel[^2_chapitel143-1]
+#### 2. chapitel[^2_chapitel151-1]
 
-[^2_chapitel143-1]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (Prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^2_chapitel151-1]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
 
 #### Disposiziun transitorica da la midada dals 28 da settember 2012
 
@@ -4408,9 +4431,9 @@ Giurisdicziun da cumpromiss
 
 En proceduras ch’èn pendentas il mument che la midada dals 28 da settember 2012 da questa lescha entra en vigur, vegnan ils acts processuals reglads tenor il dretg nov a partir dal mument da l’entrada en vigur.
 
-##### 3. chapitel[^3_chapitel144-1]
+##### 3. chapitel[^3_chapitel152-1]
 
-[^3_chapitel144-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (Mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^3_chapitel152-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
 
 #### Disposiziun transitorica da la midada dals 20 da mars 2015
 
@@ -4420,9 +4443,9 @@ En proceduras ch’èn pendentas il mument che la midada dals 28 da settember 20
 
 <sup>2</sup> Novas pretensiuns giuridicas che vegnan iniziadas tras la midada dal dretg applitgabel èn admissiblas; las parts d’ina decisiun che na vegnan betg contestadas restan liantas, uschenavant ch’ellas n’èn betg colliadas materialmain en moda uschè stretga cun pretensiuns giuridicas che ston anc vegnir giuditgadas, ch’i sto vegnir fatg raschunaivlamain in giudicament cumplessiv.
 
-##### 4. chapitel[^4_chapitel145-1]
+##### 4. chapitel[^4_chapitel153-1]
 
-[^4_chapitel145-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^4_chapitel153-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
 
 #### Disposiziun transitorica da la midada dals 19 da zercladur 2015
 
@@ -4495,21 +4518,21 @@ Independentamain dal fatg, sche la midada dals 19 da december 2008[^3_coordinazi
 
 ### 1. titel Object e champ d’applicaziun
 
-Object ............................................................................................. Art. 1
+Object ........................................................................................... Art. 1
 
-Relaziuns internaziunalas .............................................................. Art. 2
+Relaziuns internaziunalas ............................................................. Art. 2
 
-Organisaziun da las dretgiras e da las autoritads da mediaziun ....................................................................................... Art. 3
+Organisaziun da las dretgiras e da las autoritads da mediaziun ..................................................................................... Art. 3
 
 ### 2. titel Cumpetenza da las dretgiras e recusaziun
 
 #### 1. chapitel Cumpetenza materiala e funcziunala
 
-Princips .......................................................................................... Art. 4
+Princips ......................................................................................... Art. 4
 
-Suletta instanza chantunala ............................................................ Art. 5
+Suletta instanza chantunala ........................................................... Art. 5
 
-Dretgira commerziala .................................................................... Art. 6
+Dretgira commerziala ................................................................... Art. 6
 
 Dretgira per dispitas che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala ..................... Art. 7
 
@@ -4519,25 +4542,25 @@ Plant direct davant la dretgira superiura ......................................
 
 #### 1. secziun Disposiziuns generalas
 
-Cumpetenza stringenta ................................................................... Art. 9
+Cumpetenza stringenta .................................................................. Art. 9
 
-Domicil e sedia ............................................................................ Art. 10
+Domicil e sedia ........................................................................... Art. 10
 
-Lieu da dimora ............................................................................. Art. 11
+Lieu da dimora ............................................................................ Art. 11
 
-Fatschenta e filiala ....................................................................... Art. 12
+Fatschenta e filiala ...................................................................... Art. 12
 
-Mesiras preventivas ..................................................................... Art. 13
+Mesiras preventivas .................................................................... Art. 13
 
-Cuntraplant .................................................................................. Art. 14
+Cuntraplant ................................................................................. Art. 14
 
 Litisconsorzi ed accumulaziun da plants ..................................... Art. 15
 
-Plant sin denunzia da la dispita .................................................... Art. 16
+Plant sin denunzia da la dispita ................................................... Art. 16
 
 Cunvegna davart la dretgira cumpetenta ..................................... Art. 17
 
-Acceptaziun taciturna .................................................................. Art. 18
+Acceptaziun taciturna ................................................................. Art. 18
 
 Giurisdicziun voluntara ............................................................... Art. 19
 
@@ -4545,9 +4568,9 @@ Giurisdicziun voluntara ........................................................
 
 Protecziun da la persunalitad e protecziun da datas .................... Art. 20
 
-Decleranza da mort e da spariziun ............................................... Art. 21
+Decleranza da mort e da spariziun .............................................. Art. 21
 
-Rectificaziun dal register da stadi civil ........................................ Art. 22
+Rectificaziun dal register da stadi civil ....................................... Art. 22
 
 #### 3. secziun Dretg da famiglia
 
@@ -4561,121 +4584,121 @@ Pretensiuns da mammas betg maridadas ...................................... Art.
 
 #### 4. secziun Dretg d’ierta
 
-...................................................................................................... Art. 28
+..................................................................................................... Art. 28
 
 #### 5. secziun Dretgs reals
 
-Bains immobigliars ....................................................................... Art. 29
+Bains immobigliars ...................................................................... Art. 29
 
-Chaussas moviblas ........................................................................ Art. 30
+Chaussas moviblas ....................................................................... Art. 30
 
 #### 6. secziun Plants che resultan tras contracts
 
-Princip ........................................................................................... Art. 31
+Princip ......................................................................................... Art. 31
 
-Contracts cun consuments ............................................................ Art. 32
+Contracts cun consuments ........................................................... Art. 32
 
-Locaziun e fittanza da chaussas immoviblas ................................ Art. 33
+Locaziun e fittanza da chaussas immoviblas ............................... Art. 33
 
-Dretg da lavur ............................................................................... Art. 34
+Dretg da lavur .............................................................................. Art. 34
 
-Renunzia a las dretgiras cumpetentas tenor la lescha ................... Art. 35
+Renunzia a las dretgiras cumpetentas tenor la lescha................... Art. 35
 
 #### 7. secziun Plants che resultan d’acziuns scumandadas
 
-Princip ........................................................................................... Art. 36
+Princip ......................................................................................... Art. 36
 
-Indemnisaziun dal donn en cas da mesiras preventivas nungiustifitgadas ........................................................................... Art. 37
+Indemnisaziun dal donn en cas da mesiras preventivas nungiustifitgadas .......................................................................... Art. 37
 
-Accidents da vehichels a motor e da velos ................................... Art. 38
+Accidents da vehichels a motor e da velos................................... Art. 38
 
-Plant d’adesiun ............................................................................. Art. 39
+Plant d’adesiun ............................................................................ Art. 39
 
 #### 8. secziun Dretg da commerzi
 
-Dretg da societads ......................................................................... Art. 40
+Dretg da societads ........................................................................ Art. 40
 
-Abolì ............................................................................................. Art. 41
+Abolì ............................................................................................ Art. 41
 
-Fusiuns, partiziuns, transfurmaziuns e transferiments da facultad ......................................................................................... Art. 42
+Fusiuns, partiziuns, transfurmaziuns e transferiments da facultad ........................................................................................ Art. 42
 
-Annullaziun da vaglias e da polissas d’assicuranza; scumond da pajament ................................................................... Art. 43
+Annullaziun da vaglias e da polissas d’assicuranza; scumond da pajament .................................................................. Art. 43
 
-Obligaziuns d’emprest .................................................................. Art. 44
+Obligaziuns d’emprest ................................................................. Art. 44
 
-Investiziuns collectivas ................................................................. Art. 45
+Investiziuns collectivas ................................................................ Art. 45
 
 #### 9. secziun Dretg da scussiun e da concurs
 
-...................................................................................................... Art. 46
+..................................................................................................... Art. 46
 
 #### 3. chapitel Recusaziun
 
-Motivs da recusaziun .................................................................... Art. 47
+Motivs da recusaziun ................................................................... Art. 47
 
-Obligaziun d’annunzia .................................................................. Art. 48
+Obligaziun d’annunzia ................................................................. Art. 48
 
 Dumonda da recusaziun ............................................................... Art. 49
 
-Decisiun ........................................................................................ Art. 50
+Decisiun ....................................................................................... Art. 50
 
-Consequenzas da la violaziun da las prescripziuns da recusaziun ..................................................................................... Art. 51
+Consequenzas da la violaziun da las prescripziuns da recusaziun .................................................................................... Art. 51
 
 ### 3. titel Princips da procedura e premissas per in process 
 
 #### 1. chapitel Princips da procedura
 
-Agir en buna fai ........................................................................... Art. 52
+Agir en buna fai .......................................................................... Art. 52
 
-Attenziun giuridica ...................................................................... Art. 53
+Attenziun giuridica ..................................................................... Art. 53
 
 Publicitad da la procedura ........................................................... Art. 54
 
 Princip da tractativa e d’inquisiziun ............................................ Art. 55
 
-Interrogaziun tras la dretgira ........................................................ Art. 56
+Interrogaziun tras la dretgira ....................................................... Art. 56
 
-Dretg applitgà d’uffizi ................................................................. Art. 57
+Dretg applitgà d’uffizi ................................................................ Art. 57
 
-Princip da disposiziun e maxima uffiziala ................................... Art. 58
+Princip da disposiziun e maxima uffiziala .................................. Art. 58
 
 #### 2. chapitel Premissas per in process
 
-Princip .......................................................................................... Art. 59
+Princip ......................................................................................... Art. 59
 
 Examinaziun da las premissas per in process .............................. Art. 60
 
-Cunvegna da cumpromiss ............................................................ Art. 61
+Cunvegna da cumpromiss ........................................................... Art. 61
 
 ### 4. titel Litispendenza e consequenzas da la retratga dal plant 
 
 Cumenzament da la litispendenza ............................................... Art. 62
 
-Litispendenza en cas che la cumpetenza manca ed en cas ch’il tip da procedura è fauss ....................................................... Art. 63
+Litispendenza en cas che la cumpetenza manca ed en cas ch’il tip da procedura è fauss ...................................................... Art. 63
 
-Effects da la litispendenza ........................................................... Art. 64
+Effects da la litispendenza .......................................................... Art. 64
 
-Consequenzas da la retratga dal plant .......................................... Art. 65
+Consequenzas da la retratga dal plant ......................................... Art. 65
 
 ### 5. titel Partidas e participaziun da terzas persunas
 
 #### 1. chapitel Capacitad d’esser partida e da processar
 
-Capacitad d’esser partida ............................................................. Art. 66
+Capacitad d’esser partida ............................................................ Art. 66
 
 Capacitad da processar ................................................................ Art. 67
 
 #### 2. chapitel Represchentanza da las partidas
 
-Represchentanza contractuala ...................................................... Art. 68
+Represchentanza contractuala ..................................................... Art. 68
 
-Incapacitad d’ina partida .............................................................. Art. 69
+Incapacitad d’ina partida ............................................................. Art. 69
 
 #### 3. chapitel Litisconsorzi
 
-Litisconsorzi necessari ................................................................. Art. 70
+Litisconsorzi necessari ................................................................ Art. 70
 
-Litisconsorzi simpel ..................................................................... Art. 71
+Litisconsorzi simpel .................................................................... Art. 71
 
 Represchentanza cuminaivla ....................................................... Art. 72
 
@@ -4683,139 +4706,139 @@ Represchentanza cuminaivla .....................................................
 
 #### 1. secziun Intervenziun principala
 
-..................................................................................................... Art. 73
+.................................................................................................... Art. 73
 
 #### 2. secziun Intervenziun accessorica
 
-Princip ........................................................................................... Art. 74
+Princip ......................................................................................... Art. 74
 
-Dumonda ...................................................................................... Art. 75
+Dumonda ..................................................................................... Art. 75
 
-Dretgs da l’intervenient ................................................................ Art. 76
+Dretgs da l’intervenient ............................................................... Art. 76
 
-Effects da l’intervenziun ............................................................... Art. 77
+Effects da l’intervenziun .............................................................. Art. 77
 
 #### 5. chapitel Convocaziun en ina dispita e delegaziun d’ina dispita 
 
 #### 1. secziun Convocaziun simpla en ina dispita
 
-Princips ......................................................................................... Art. 78
+Princips ........................................................................................ Art. 78
 
-Posiziun dal convocà .................................................................... Art. 79
+Posiziun dal convocà ................................................................... Art. 79
 
-Effects da la delegaziun da la dispita............................................ Art. 80
+Effects da la delegaziun da la dispita ........................................... Art. 80
 
 #### 2. secziun Delegaziun d’ina dispita
 
-Princips ......................................................................................... Art. 81
+Princips ........................................................................................ Art. 81
 
-Procedura ...................................................................................... Art. 82
+Procedura ..................................................................................... Art. 82
 
 #### 6. chapitel Midada da partida
 
-...................................................................................................... Art. 83
+..................................................................................................... Art. 83
 
 ### 6. titel Plants
 
-Plant sin condemnaziun ad ina prestaziun .................................... Art. 84
+Plant sin condemnaziun ad ina prestaziun ................................... Art. 84
 
-Plant sin ina pretensiun betg quantifitgada ................................... Art. 85
+Plant sin ina pretensiun betg quantifitgada .................................. Art. 85
 
-Plant parzial .................................................................................. Art. 86
+Plant parzial ................................................................................. Art. 86
 
-Plant constitutiv ............................................................................ Art. 87
+Plant constitutiv ........................................................................... Art. 87
 
-Plant da constataziun .................................................................... Art. 88
+Plant da constataziun ................................................................... Art. 88
 
-Plant collectiv ............................................................................... Art. 89
+Plant collectiv .............................................................................. Art. 89
 
 Accumulaziun da plants ............................................................... Art. 90
 
 ### 7. titel Valur en dispita
 
-Princip ........................................................................................... Art. 91
+Princip ......................................................................................... Art. 91
 
-Utilisaziuns e prestaziuns periodicas ............................................ Art. 92
+Utilisaziuns e prestaziuns periodicas ........................................... Art. 92
 
 Litisconsorzi simpel ed accumulaziun da plants .......................... Art. 93
 
-Cuntraplant ................................................................................... Art. 94
+Cuntraplant .................................................................................. Art. 94
 
 ### 8. titel Custs da process e giurisdicziun gratuita
 
 #### 1. chapitel Custs da process
 
-Noziuns ......................................................................................... Art. 95
+Noziuns ........................................................................................ Art. 95
 
-Tariffas ......................................................................................... Art. 96
+Tariffas ........................................................................................ Art. 96
 
-Infurmaziun davart ils custs da process ........................................ Art. 97
+Infurmaziun davart ils custs da process ....................................... Art. 97
 
-Pajament anticipà dals custs ......................................................... Art. 98 Garanzia per l’indemnisaziun da la partida ................................. Art. 99
+Pajament anticipà dals custs ........................................................ Art. 98 Garanzia per l’indemnisaziun da la partida ................................. Art. 99
 
-Gener ed autezza da la garanzia ................................................. Art. 100
+Gener ed autezza da la garanzia ................................................ Art. 100
 
 Prestaziun dal pajament anticipà e da la garanzia ..................... Art. 101
 
 Pajament anticipà per la registraziun da las cumprovas ............ Art. 102
 
-Meds legals ................................................................................ Art. 103
+Meds legals ............................................................................... Art. 103
 
 #### 2. chapitel Repartiziun e liquidaziun dals custs da process 
 
-Decisiun davart ils custs da process ........................................... Art. 104
+Decisiun davart ils custs da process .......................................... Art. 104
 
 Fixaziun e repartiziun dals custs da process .............................. Art. 105
 
-Princips da repartiziun ............................................................... Art. 106
+Princips da repartiziun .............................................................. Art. 106
 
-Repartiziun tenor agen giudicat ................................................. Art. 107
+Repartiziun tenor agen giudicat ................................................ Art. 107
 
 Custs da process nunnecessaris ................................................. Art. 108
 
-Repartiziun en cas d’accord ....................................................... Art. 109
+Repartiziun en cas d’accord ...................................................... Art. 109
 
-Meds legals ................................................................................ Art. 110
+Meds legals ............................................................................... Art. 110
 
-Liquidaziun dals custs da process .............................................. Art. 111
+Liquidaziun dals custs da process ............................................. Art. 111
 
-Prorogaziun, relasch, scadenza e tschains dals custs da dretgira ....................................................................................... Art. 112
+Prorogaziun, relasch, scadenza e tschains dals custs da dretgira ...................................................................................... Art. 112
 
 #### 3. chapitel Regulaziuns spezialas areguard ils custs
 
-Procedura da mediaziun ............................................................. Art. 113
+Procedura da mediaziun ............................................................ Art. 113
 
-Procedura da decisiun ................................................................ Art. 114
+Procedura da decisiun ............................................................... Art. 114
 
-Obligaziun da surpigliar ils custs ............................................... Art. 115
+Obligaziun da surpigliar ils custs .............................................. Art. 115
 
 Liberaziun dals custs tenor il dretg chantunal ........................... Art. 116
 
 #### 4. chapitel Giurisdicziun gratuita
 
-Dretg .......................................................................................... Art. 117
+Dretg ......................................................................................... Art. 117
 
-Dimensiun .................................................................................. Art. 118
+Dimensiun ................................................................................. Art. 118
 
-Dumonda e procedura ................................................................ Art. 119
+Dumonda e procedura ............................................................... Art. 119
 
-Retratga da la giurisdicziun gratuita .......................................... Art. 120
+Retratga da la giurisdicziun gratuita ......................................... Art. 120
 
-Meds legals ................................................................................ Art. 121
+Meds legals ............................................................................... Art. 121
 
-Liquidaziun dals custs da process .............................................. Art. 122
+Liquidaziun dals custs da process ............................................. Art. 122
 
-Restituziun ................................................................................. Art. 123
+Restituziun ................................................................................ Art. 123
 
 ### 9. titel Direcziun dal process, agir processual e termins 
 
 #### 1. chapitel Direcziun dal process
 
-Princips ...................................................................................... Art. 124
+Princips ..................................................................................... Art. 124
 
-Simplificaziun dal process ......................................................... Art. 125
+Simplificaziun dal process ........................................................ Art. 125
 
-Sistida da la procedura ............................................................... Art. 126
+Sistida da la procedura .............................................................. Art. 126
 
 Surdada en cas da proceduras connexas .................................... Art. 127 Disciplina en la procedura e process da levsenn ........................ Art. 128
 
@@ -4823,71 +4846,71 @@ Surdada en cas da proceduras connexas .................................... Art. 
 
 #### 1. secziun Lingua da procedura
 
-.................................................................................................... Art. 129
+................................................................................................... Art. 129
 
 #### 2. secziun Inoltraziuns da las partidas
 
-Furma .......................................................................................... Art. 130
+Furma......................................................................................... Art. 130
 
-Dumber ....................................................................................... Art. 131
+Dumber ...................................................................................... Art. 131
 
-Inoltraziuns manglusas, querulantas e giuridicamain abusivas ...................................................................................... Art. 132
+Inoltraziuns manglusas, querulantas e giuridicamain abusivas ..................................................................................... Art. 132
 
 #### 3. secziun Citaziun giudiziala
 
-Cuntegn ....................................................................................... Art. 133
+Cuntegn ..................................................................................... Art. 133
 
-Termin ........................................................................................ Art. 134
+Termin ....................................................................................... Art. 134
 
-Spustament dal termin d’audiziun .............................................. Art. 135
+Spustament dal termin d’audiziun ............................................. Art. 135
 
 #### 4. secziun Consegna giudiziala
 
-Documents da consegnar ............................................................ Art. 136
+Documents da consegnar ........................................................... Art. 136
 
-En cas da represchentanza .......................................................... Art. 137
+En cas da represchentanza ......................................................... Art. 137
 
-Furma .......................................................................................... Art. 138
+Furma......................................................................................... Art. 138
 
-Consegna electronica .................................................................. Art. 139
+Consegna electronica ................................................................. Art. 139
 
-Domicil da consegna .................................................................. Art. 140
+Domicil da consegna.................................................................. Art. 140
 
-Publicaziun uffiziala ................................................................... Art. 141
+Publicaziun uffiziala .................................................................. Art. 141
 
 #### 3. chapitel Periodas da scadenza, negligientscha e restituziun 
 
 #### 1. secziun Periodas da scadenza
 
-Cumenzament e calculaziun ....................................................... Art. 142
+Cumenzament e calculaziun ...................................................... Art. 142
 
-Observaziun ................................................................................ Art. 143
+Observaziun ............................................................................... Art. 143
 
-Prolungaziun ............................................................................... Art. 144
+Prolungaziun .............................................................................. Art. 144
 
 Interrupziun da las periodas da scadenza ................................... Art. 145
 
-Effects da l’interrupziun ............................................................. Art. 146
+Effects da l’interrupziun ............................................................ Art. 146
 
 #### 2. secziun Negligientscha e restituziun
 
 Negligientscha e consequenzas .................................................. Art. 147
 
-Restituziun .................................................................................. Art. 148
+Restituziun ................................................................................. Art. 148
 
-Procedura da restituziun ............................................................. Art. 149
+Procedura da restituziun ............................................................ Art. 149
 
 ### 10. titel Cumprova
 
 #### 1. chapitel Disposiziuns generalas
 
-Object da la cumprova ................................................................ Art. 150
+Object da la cumprova ............................................................... Art. 150
 
-Fatgs enconuschents ................................................................... Art. 151 Dretg d’inoltrar cumprovas ........................................................ Art. 152
+Fatgs enconuschents .................................................................. Art. 151 Dretg d’inoltrar cumprovas ....................................................... Art. 152
 
-Cumprovas registradas d’uffizi .................................................. Art. 153
+Cumprovas registradas d’uffizi ................................................. Art. 153
 
-Decrets areguard las cumprovas ................................................ Art. 154
+Decrets areguard las cumprovas ............................................... Art. 154
 
 Examinaziun da las cumprovas ................................................. Art. 155
 
@@ -4897,107 +4920,107 @@ Liber giudicat a basa da las cumprovas ..................................... Art
 
 Cumprovas preventivas ............................................................. Art. 158
 
-Organs d’ina persuna giuridica .................................................. Art. 159
+Organs d’ina persuna giuridica ................................................. Art. 159
 
 #### 2. chapitel Obligaziun da cooperar e dretg da refusar la cooperaziun 
 
 #### 1. secziun Disposiziuns generalas
 
-Obligaziun da cooperar .............................................................. Art. 160
+Obligaziun da cooperar ............................................................. Art. 160
 
-Infurmaziun ................................................................................ Art. 161
+Infurmaziun .............................................................................. Art. 161
 
 Cooperaziun refusada giustifitgadamain ................................... Art. 162
 
 #### 2. secziun Dretg da las partidas da refusar la cooperaziun 
 
-Dretg da refusa ........................................................................... Art. 163
+Dretg da refusa .......................................................................... Art. 163
 
-Refusa nungiustifitgada ............................................................. Art. 164
+Refusa nungiustifitgada ............................................................ Art. 164
 
 #### 3. secziun Dretg da terzas persunas da refusar la cooperaziun 
 
-Dretg cumplessiv da refusar la cooperaziun .............................. Art. 165
+Dretg cumplessiv da refusar la cooperaziun ............................. Art. 165
 
-Dretg limità da refusar la cooperaziun ....................................... Art. 166
+Dretg limità da refusar la cooperaziun ...................................... Art. 166
 
-Refusa nungiustifitgada ............................................................. Art. 167
+Refusa nungiustifitgada ............................................................ Art. 167
 
 #### 3. chapitel Cumprovas
 
 #### 1. secziun Cumprovas admissiblas
 
-................................................................................................... Art. 168
+.................................................................................................. Art. 168
 
 #### 2. secziun Dar perditga
 
-Object ......................................................................................... Art. 169
+Object ....................................................................................... Art. 169
 
-Citaziun ...................................................................................... Art. 170
+Citaziun ..................................................................................... Art. 170
 
-Furma da l’interrogaziun ........................................................... Art. 171
+Furma da l’interrogaziun .......................................................... Art. 171
 
-Cuntegn da l’interrogaziun ........................................................ Art. 172
+Cuntegn da l’interrogaziun ....................................................... Art. 172
 
-Dumondas cumplementaras ....................................................... Art. 173
+Dumondas cumplementaras ...................................................... Art. 173
 
-Confruntaziun ............................................................................ Art. 174
+Confruntaziun ........................................................................... Art. 174
 
-Perditga tras in expert ................................................................ Art. 175
+Perditga tras in expert ............................................................... Art. 175
 
-Protocol ...................................................................................... Art. 176
+Protocol ..................................................................................... Art. 176
 
 #### 3. secziun Documents
 
-Noziun ........................................................................................ Art. 177
+Noziun ....................................................................................... Art. 177
 
-Autenticitad ................................................................................ Art. 178
+Autenticitad ............................................................................... Art. 178
 
-Forza da cumprova da registers e da documents publics............ Art. 179
+Forza da cumprova da registers e da documents publics ........... Art. 179
 
-Inoltraziun ................................................................................... Art. 180
+Inoltraziun.................................................................................. Art. 180
 
 #### 4. secziun Inspecziun
 
-Realisaziun ................................................................................. Art. 181
+Realisaziun ................................................................................ Art. 181
 
-Protocol ....................................................................................... Art. 182
+Protocol ..................................................................................... Art. 182
 
 #### 5. secziun Expertisa
 
-Princips ....................................................................................... Art. 183
+Princips ...................................................................................... Art. 183
 
-Dretgs ed obligaziuns da l’expert ............................................... Art. 184
+Dretgs ed obligaziuns da l’expert .............................................. Art. 184
 
-Incumbensa ................................................................................. Art. 185
+Incumbensa ................................................................................ Art. 185
 
-Scleriments da l’expert ............................................................... Art. 186
+Scleriments da l’expert .............................................................. Art. 186
 
-Furniziun da l’expertisa .............................................................. Art. 187
+Furniziun da l’expertisa ............................................................. Art. 187
 
-Negligientscha e mancanzas ....................................................... Art. 188
+Negligientscha e mancanzas ...................................................... Art. 188
 
-Expertisa da cumpromiss ............................................................ Art. 189
+Expertisa da cumpromiss ........................................................... Art. 189
 
 #### 6. secziun Infurmaziun en scrit
 
-.................................................................................................... Art. 190
+................................................................................................... Art. 190
 
 #### 7. secziun Interrogaziun da las partidas e deposiziun da cumprova 
 
-Interrogaziun da las partidas ....................................................... Art. 191
+Interrogaziun da las partidas ...................................................... Art. 191
 
-Deposiziun da cumprova ............................................................ Art. 192
+Deposiziun da cumprova ........................................................... Art. 192
 
-Protocol ....................................................................................... Art. 193
+Protocol ..................................................................................... Art. 193
 
 ### 11. titel Assistenza giudiziala tranter dretgiras svizras 
 
-Princip ......................................................................................... Art. 194
+Princip ....................................................................................... Art. 194
 
 Acts processuals exequids directamain en in auter chantun ....... Art. 195
 
-Assistenza giudiziala .................................................................. Art. 196
+Assistenza giudiziala ................................................................. Art. 196
 
 ## 2. part Disposiziuns spezialas
 
@@ -5005,53 +5028,53 @@ Assistenza giudiziala ..........................................................
 
 #### 1. chapitel Champ d’applicaziun ed autoritad da mediaziun 
 
-Princip ......................................................................................... Art. 197
+Princip ....................................................................................... Art. 197
 
-Excepziuns .................................................................................. Art. 198
+Excepziuns ................................................................................. Art. 198
 
-Renunzia a la procedura da mediaziun ....................................... Art. 199 Autoritads da mediaziun pariteticas ........................................... Art. 200
+Renunzia a la procedura da mediaziun ...................................... Art. 199 Autoritads da mediaziun pariteticas .......................................... Art. 200
 
-Incumbensas da l’autoritad da mediaziun .................................. Art. 201
+Incumbensas da l’autoritad da mediaziun ................................. Art. 201
 
 #### 2. chapitel Procedura da mediaziun
 
-Iniziaziun ................................................................................... Art. 202
+Iniziaziun .................................................................................. Art. 202
 
-Tractativa ................................................................................... Art. 203
+Tractativa .................................................................................. Art. 203
 
-Preschientscha persunala ........................................................... Art. 204
+Preschientscha persunala .......................................................... Art. 204
 
-Confidenzialitad da la procedura ............................................... Art. 205
+Confidenzialitad da la procedura .............................................. Art. 205
 
-Negligientscha ........................................................................... Art. 206
+Negligientscha .......................................................................... Art. 206
 
 Custs da la procedura da mediaziun .......................................... Art. 207
 
 #### 3. chapitel Cunvegna e permissiun da purtar plant
 
-Consens da las partidas .............................................................. Art. 208
+Consens da las partidas ............................................................. Art. 208
 
-Permissiun da purtar plant ......................................................... Art. 209
+Permissiun da purtar plant ........................................................ Art. 209
 
 #### 4. chapitel Proposta da sentenzia e decisiun
 
-Proposta da sentenzia ................................................................. Art. 210
+Proposta da sentenzia ................................................................ Art. 210
 
-Effects ........................................................................................ Art. 211
+Effects ....................................................................................... Art. 211
 
-Decisiun ..................................................................................... Art. 212
+Decisiun .................................................................................... Art. 212
 
 ### 2. titel Mediaziun extragiudiziala
 
-Mediaziun extragiudiziala empè d’ina procedura da mediaziun ................................................................................... Art. 213
+Mediaziun extragiudiziala empè d’ina procedura da mediaziun ................................................................................. Art. 213
 
-Mediaziun extragiudiziala en la procedura da decisiun ............. Art. 214
+Mediaziun extragiudiziala en la procedura da decisiun ............ Art. 214
 
 Organisaziun e realisaziun da la mediaziun extragiudiziala ...... Art. 215
 
-Relaziun envers la procedura giudiziala .................................... Art. 216
+Relaziun envers la procedura giudiziala ................................... Art. 216
 
-Approvaziun d’in accord ........................................................... Art. 217
+Approvaziun d’in accord .......................................................... Art. 217
 
 Custs da la mediaziun extragiudiziala ....................................... Art. 218
 
@@ -5059,55 +5082,55 @@ Custs da la mediaziun extragiudiziala ....................................... Ar
 
 #### 1. chapitel Champ d’applicaziun
 
-................................................................................................... Art. 219
+.................................................................................................. Art. 219
 
 #### 2. chapitel Correspundenza e preparaziun da la tractativa principala 
 
-Cumenzament ............................................................................ Art. 220
+Cumenzament ........................................................................... Art. 220
 
-Plant ........................................................................................... Art. 221
+Plant .......................................................................................... Art. 221
 
-Resposta al plant ........................................................................ Art. 222
+Resposta al plant ....................................................................... Art. 222
 
-Resposta al plant negligida ........................................................ Art. 223
+Resposta al plant negligida ....................................................... Art. 223
 
-Cuntraplant ................................................................................ Art. 224
+Cuntraplant ............................................................................... Art. 224
 
 Segunda correspundenza ........................................................... Art. 225
 
-Audienzas d’instrucziun ............................................................ Art. 226 Midada dal plant ......................................................................... Art. 227
+Audienzas d’instrucziun ........................................................... Art. 226 Midada dal plant ........................................................................ Art. 227
 
 #### 3. chapitel Tractativa principala
 
-Emprims pleds da las partidas .................................................... Art. 228
+Emprims pleds da las partidas ................................................... Art. 228
 
 Novs fatgs e novas cumprovas ................................................... Art. 229
 
-Midada dal plant ......................................................................... Art. 230
+Midada dal plant ........................................................................ Art. 230
 
 Examinaziun da las cumprovas .................................................. Art. 231
 
-Pleds finals .................................................................................. Art. 232
+Pleds finals................................................................................. Art. 232
 
 Renunzia a la tractativa principala ............................................. Art. 233
 
-Negligientscha a la tractativa principala ..................................... Art. 234
+Negligientscha a la tractativa principala .................................... Art. 234
 
 #### 4. chapitel Protocol
 
-.................................................................................................... Art. 235
+................................................................................................... Art. 235
 
 #### 5. chapitel Decisiun
 
-Decisiun finala ............................................................................ Art. 236
+Decisiun finala ........................................................................... Art. 236
 
-Decisiun intermediara ................................................................. Art. 237
+Decisiun intermediara ................................................................ Art. 237
 
-Cuntegn ....................................................................................... Art. 238
+Cuntegn ..................................................................................... Art. 238
 
-Communicaziun e motivaziun .................................................... Art. 239
+Communicaziun e motivaziun ................................................... Art. 239
 
-Communicaziun e publicaziun da la sentenzia ........................... Art. 240
+Communicaziun e publicaziun da la sentenzia .......................... Art. 240
 
 #### 6. chapitel Terminaziun da la procedura senza decisiun
 
@@ -5117,145 +5140,145 @@ Ina procedura che ha pers ses object per auters motivs .............. Art. 242
 
 ### 4. titel Procedura simplifitgada
 
-Champ d’applicaziun .................................................................. Art. 243
+Champ d’applicaziun ................................................................. Art. 243
 
-Plant simplifitgà .......................................................................... Art. 244
+Plant simplifitgà ......................................................................... Art. 244
 
-Citaziun a la tractativa e prender posiziun.................................. Art. 245
+Citaziun a la tractativa e prender posiziun ................................. Art. 245
 
-Disposiziuns processualas .......................................................... Art. 246
+Disposiziuns processualas.......................................................... Art. 246
 
-Constataziun dals fatgs ............................................................... Art. 247
+Constataziun dals fatgs .............................................................. Art. 247
 
 ### 5. titel Procedura summarica
 
 #### 1. chapitel Champ d’applicaziun
 
-Princip ......................................................................................... Art. 248
+Princip ....................................................................................... Art. 248
 
-Cudesch civil svizzer .................................................................. Art. 249
+Cudesch civil svizzer ................................................................. Art. 249
 
-Dretg d’obligaziuns .................................................................... Art. 250
+Dretg d’obligaziuns ................................................................... Art. 250
 
-Lescha federala dals 11 d’avrigl 1889 davart la scussiun ed il concurs ................................................................................ Art. 251
+Lescha federala dals 11 d’avrigl 1889 davart la scussiun ed il concurs ............................................................................... Art. 251
 
 #### 2. chapitel Procedura e decisiun
 
-Dumonda .................................................................................... Art. 252
+Dumonda ................................................................................... Art. 252
 
-Posiziun ...................................................................................... Art. 253 Cumprovas ................................................................................. Art. 254
+Posiziun ..................................................................................... Art. 253 Cumprovas ................................................................................ Art. 254
 
-Princip d’inquisiziun .................................................................. Art. 255
+Princip d’inquisiziun ................................................................. Art. 255
 
-Decisiun ..................................................................................... Art. 256
+Decisiun .................................................................................... Art. 256
 
 #### 3. chapitel Protecziun giuridica en cas clers
 
-................................................................................................... Art. 257
+.................................................................................................. Art. 257
 
 #### 4. chapitel Scumond giudizial
 
-Princip ........................................................................................ Art. 258
+Princip ....................................................................................... Art. 258
 
-Publicaziun ................................................................................ Art. 259
+Publicaziun ............................................................................... Art. 259
 
-Protesta ...................................................................................... Art. 260
+Protesta ..................................................................................... Art. 260
 
 #### 5. chapitel Mesiras preventivas e document da protecziun 
 
 #### 1. secziun Mesiras preventivas
 
-Princip ........................................................................................ Art. 261
+Princip ....................................................................................... Art. 261
 
-Cuntegn ...................................................................................... Art. 262
+Cuntegn ..................................................................................... Art. 262
 
-Mesiras avant la litispendenza ................................................... Art. 263
+Mesiras avant la litispendenza .................................................. Art. 263
 
-Garanzia ed indemnisaziun dal donn ......................................... Art. 264
+Garanzia ed indemnisaziun dal donn ........................................ Art. 264
 
 Mesiras superprovisoricas ......................................................... Art. 265
 
-Mesiras cunter las medias .......................................................... Art. 266
+Mesiras cunter las medias ......................................................... Art. 266
 
-Execuziun .................................................................................. Art. 267
+Execuziun ................................................................................. Art. 267
 
-Midada ed aboliziun .................................................................. Art. 268
+Midada ed aboliziun ................................................................. Art. 268
 
-Resalva ....................................................................................... Art. 269
+Resalva ..................................................................................... Art. 269
 
 #### 2. secziun Document da protecziun
 
-................................................................................................... Art. 270
+.................................................................................................. Art. 270
 
 ### 6. titel Proceduras spezialas dal dretg matrimonial
 
 #### 1. chapitel Fatschentas da la procedura summarica
 
-Champ d’applicaziun ................................................................. Art. 271
+Champ d’applicaziun ................................................................ Art. 271
 
-Princip d’inquisiziun .................................................................. Art. 272
+Princip d’inquisiziun ................................................................. Art. 272
 
-Procedura ................................................................................... Art. 273
+Procedura .................................................................................. Art. 273
 
 #### 2. chapitel Procedura da divorzi
 
 #### 1. secziun Disposiziuns generalas
 
-Iniziaziun ................................................................................... Art. 274
+Iniziaziun .................................................................................. Art. 274
 
 Aboliziun da la chasada cuminaivla .......................................... Art. 275
 
-Mesiras preventivas ................................................................... Art. 276
+Mesiras preventivas .................................................................. Art. 276
 
-Constataziun dals fatgs .............................................................. Art. 277
+Constataziun dals fatgs ............................................................. Art. 277
 
-Preschientscha persunala ........................................................... Art. 278
+Preschientscha persunala .......................................................... Art. 278
 
 Approvaziun da la cunvegna ..................................................... Art. 279 Cunvegna davart la prevenziun professiunala ............................ Art. 280
 
-Mancanza d’ina cunvegna davart la cumpensaziun da la prevenziun professiunala ............................................................ Art. 281
+Mancanza d’ina cunvegna davart la cumpensaziun da la prevenziun professiunala ........................................................... Art. 281
 
-Contribuziuns da mantegniment ................................................. Art. 282
+Contribuziuns da mantegniment ................................................ Art. 282
 
-Unitad da la decisiun .................................................................. Art. 283
+Unitad da la decisiun ................................................................. Art. 283
 
-Midada da consequenzas dal divorzi decididas cun vigur legala ........................................................................................... Art. 284
+Midada da consequenzas dal divorzi decididas cun vigur legala ......................................................................................... Art. 284
 
 #### 2. secziun Divorzi sin dumonda cuminaivla
 
 Inoltraziun en cas d’ina cunvegna cumpletta ............................. Art. 285
 
-Inoltraziun en cas d’ina cunvegna parziala ................................. Art. 286
+Inoltraziun en cas d’ina cunvegna parziala ................................ Art. 286
 
 Audiziun da las partidas ............................................................. Art. 287
 
-Cuntinuaziun da la procedura e decisiun .................................... Art. 288
+Cuntinuaziun da la procedura e decisiun ................................... Art. 288
 
-Meds legals ................................................................................. Art. 289
+Meds legals ................................................................................ Art. 289
 
 #### 3. secziun Plant da divorzi
 
-Inoltraziun dal plant .................................................................... Art. 290
+Inoltraziun dal plant ................................................................... Art. 290
 
-Tractativa da cunvegna ............................................................... Art. 291
+Tractativa da cunvegna .............................................................. Art. 291
 
 Midada al divorzi sin dumonda cuminaivla ............................... Art. 292
 
-Midada dal plant ......................................................................... Art. 293
+Midada dal plant ........................................................................ Art. 293
 
 #### 4. secziun Plant sin nunvalaivladad da la lètg e plant da separaziun 
 
-.................................................................................................... Art. 294
+................................................................................................... Art. 294
 
 ### 7. titel Interess dals uffants en fatschentas dal dretg da famiglia 
 
 #### 1. chapitel Disposiziuns generalas
 
-Princip ......................................................................................... Art. 295
+Princip ....................................................................................... Art. 295
 
-Princip d’inquisiziun e maxima uffiziala.................................... Art. 296
+Princip d’inquisiziun e maxima uffiziala ................................... Art. 296
 
-Audiziun dals geniturs e mediaziun extragiudiziala ................... Art. 297
+Audiziun dals geniturs e mediaziun extragiudiziala .................. Art. 297
 
 Audiziun da l’uffant ................................................................... Art. 298
 
@@ -5263,29 +5286,33 @@ Ordinaziun d’ina represchentanza da l’uffant ............................ Ar
 
 Cumpetenzas da la represchentanza ........................................... Art. 300
 
-Communicaziun da la decisiun ................................................... Art. 301
+Communicaziun da la decisiun .................................................. Art. 301
 
-Contribuziuns da mantegniment ............................................... Art. 301a
+Contribuziuns da mantegniment .............................................. Art. 301a
 
 #### 2. chapitel Procedura summarica: Champ d’applicaziun
 
-.................................................................................................... Art. 302
+................................................................................................... Art. 302
 
 #### 3. chapitel Plant sin mantegniment e plant da paternitad
 
-Mesiras preventivas .................................................................... Art. 303 Cumpetenza ............................................................................... Art. 304
+Mesiras preventivas ................................................................... Art. 303 Cumpetenza .............................................................................. Art. 304
 
 ### 8. titel Proceduras en cas d’in partenadi registrà
 
 #### 1. chapitel Fatschentas da la procedura summarica
 
-Champ d’applicaziun ................................................................. Art. 305
+Champ d’applicaziun ................................................................ Art. 305
 
-Procedura ................................................................................... Art. 306
+Procedura .................................................................................. Art. 306
 
 #### 2. chapitel Schliaziun e nunvalaivladad dal partenadi registrà 
 
-................................................................................................... Art. 307
+.................................................................................................. Art. 307
+
+#### 3. chapitel Dumondas d’uffants en proceduras concernent il partenadi registrà 
+
+................................................................................................ Art. 307a
 
 ### 9. titel Meds legals
 
@@ -5293,43 +5320,41 @@ Procedura ......................................................................
 
 #### 1. secziun Decisiuns contestablas e motivs d’appellaziun
 
-Decisiuns contestablas ............................................................... Art. 308
+Decisiuns contestablas .............................................................. Art. 308
 
-Excepziuns ................................................................................. Art. 309
+Excepziuns ................................................................................ Art. 309
 
-Motivs d’appellaziun ................................................................. Art. 310
+Motivs d’appellaziun ................................................................ Art. 310
 
 #### 2. secziun Appellaziun, resposta a l’appellaziun ed appellaziun adesiva 
 
-Inoltraziun da l’appellaziun ....................................................... Art. 311
+Inoltraziun da l’appellaziun ...................................................... Art. 311
 
-Resposta a l’appellaziun ............................................................ Art. 312
+Resposta a l’appellaziun ........................................................... Art. 312
 
-Appellaziun adesiva ................................................................... Art. 313
+Appellaziun adesiva .................................................................. Art. 313
 
-Procedura summarica ................................................................. Art. 314
+Procedura summarica ................................................................ Art. 314
 
 #### 3. secziun Effects e proceduras da l’appellaziun
 
-Effect suspensiv ......................................................................... Art. 315
+Effect suspensiv ........................................................................ Art. 315
 
-Proceduras davant l’instanza da recurs ...................................... Art. 316
+Proceduras davant l’instanza da recurs ..................................... Art. 316
 
 Novs fatgs, novs meds da cumprova e midada dal plant ........... Art. 317
 
-Decisiun ..................................................................................... Art. 318
+Decisiun .................................................................................... Art. 318
 
 #### 2. chapitel Recurs
 
-Object contestà ........................................................................... Art. 319
+Object contestà ......................................................................... Art. 319
 
-Motivs da recurs ........................................................................ Art. 320
+Motivs da recurs ....................................................................... Art. 320
 
-Inoltraziun dal recurs ................................................................. Art. 321
+Inoltraziun dal recurs ................................................................ Art. 321
 
-Resposta al recurs ...................................................................... Art. 322
-
-Recurs successiv ........................................................................ Art. 323
+Resposta al recurs ..................................................................... Art. 322 Recurs successiv ........................................................................ Art. 323
 
 Posiziun da l’instanza precedenta .............................................. Art. 324
 
@@ -5337,193 +5362,193 @@ Effect suspensiv ...............................................................
 
 Novas dumondas, novs fatgs e novs meds da cumprova ........... Art. 326
 
-Procedura e decisiun .................................................................. Art. 327 Decleranza d’executabilitad tenor la Cunvegna da Lugano ..... Art. 327a
+Procedura e decisiun .................................................................. Art. 327
+
+Decleranza d’executabilitad tenor la Cunvegna da Lugano ..... Art. 327a
 
 #### 3. chapitel Revisiun
 
-Motivs da revisiun ...................................................................... Art. 328
+Motivs da revisiun ..................................................................... Art. 328
 
 Dumonda da revisiun e termins da revisiun ............................... Art. 329
 
-Posiziun da la cuntrapartida ........................................................ Art. 330
+Posiziun da la cuntrapartida ....................................................... Art. 330
 
-Effect suspensiv .......................................................................... Art. 331
+Effect suspensiv ......................................................................... Art. 331
 
 Decisiun davart la dumonda da revisiun .................................... Art. 332
 
-Nova decisiun en chaussa ........................................................... Art. 333
+Nova decisiun en chaussa .......................................................... Art. 333
 
 #### 4. chapitel Explicaziun e rectificaziun
 
-.................................................................................................... Art. 334
+................................................................................................... Art. 334
 
 ### 10. titel Execuziun
 
 #### 1. chapitel Execuziun da decisiuns
 
-Champ d’applicaziun .................................................................. Art. 335
+Champ d’applicaziun ................................................................. Art. 335
 
-Executabilitad ............................................................................. Art. 336
+Executabilitad ............................................................................ Art. 336
 
-Execuziun directa ....................................................................... Art. 337
+Execuziun directa ...................................................................... Art. 337
 
-Dumonda d’execuziun ................................................................ Art. 338
+Dumonda d’execuziun ............................................................... Art. 338
 
 Cumpetenza e procedura ............................................................ Art. 339
 
-Mesiras da segirezza ................................................................... Art. 340
+Mesiras da segirezza .................................................................. Art. 340
 
-Examinaziun da l’executabilitad e posiziun da la partida che ha pers .................................................................................. Art. 341
+Examinaziun da l’executabilitad e posiziun da la partida che ha pers ................................................................................. Art. 341
 
 Execuziun d’ina prestaziun cundiziunada u d’ina prestaziun che dependa d’ina cuntraprestaziun .......................... Art. 342
 
 Obligaziun da far, da tralaschar u da tolerar insatge .................. Art. 343
 
-Deposiziun d’ina decleranza da voluntad ................................... Art. 344
+Deposiziun d’ina decleranza da voluntad .................................. Art. 344
 
-Indemnisaziun dal donn e transfurmaziun en daners.................. Art. 345
+Indemnisaziun dal donn e transfurmaziun en daners ................. Art. 345
 
-Meds legals da terzas persunas ................................................... Art. 346
+Meds legals da terzas persunas .................................................. Art. 346
 
 #### 2. chapitel Execuziun da documents publics
 
-Executabilitad ............................................................................. Art. 347
+Executabilitad ............................................................................ Art. 347
 
-Excepziuns .................................................................................. Art. 348
+Excepziuns ................................................................................. Art. 348
 
 Document davart ina prestaziun en daners ................................. Art. 349
 
-Document davart in’autra prestaziun .......................................... Art. 350
+Document davart in’autra prestaziun ......................................... Art. 350
 
-Procedura davant la dretgira d’execuziun .................................. Art. 351
-
-Giudicament giudizial ................................................................ Art. 352
+Procedura davant la dretgira d’execuziun .................................. Art. 351 Giudicament giudizial ............................................................... Art. 352
 
 ## 3. part Giurisdicziun da cumpromiss
 
 ### 1. titel Disposiziuns generalas
 
-Champ d’applicaziun .................................................................. Art. 353 Object d’ina procedura da cumpromiss ..................................... Art. 354
+Champ d’applicaziun ................................................................ Art. 353
 
-Sedia da la dretgira da cumpromiss ........................................... Art. 355
+Object d’ina procedura da cumpromiss ..................................... Art. 354
 
-Dretgiras statalas cumpetentas ................................................... Art. 356
+Sedia da la dretgira da cumpromiss .......................................... Art. 355
+
+Dretgiras statalas cumpetentas .................................................. Art. 356
 
 ### 2. titel Cunvegna da cumpromiss
 
-Cunvegna da cumpromiss .......................................................... Art. 357
+Cunvegna da cumpromiss ......................................................... Art. 357
 
-Furma ......................................................................................... Art. 358
+Furma ........................................................................................ Art. 358
 
-Contestaziun da la cumpetenza da la dretgira da cumpromiss ................................................................................ Art. 359
+Contestaziun da la cumpetenza da la dretgira da cumpromiss ............................................................................... Art. 359
 
 ### 3. titel Constituziun da la dretgira da cumpromiss
 
-Dumber da commembers ........................................................... Art. 360
+Dumber da commembers .......................................................... Art. 360
 
-Nominaziun tras las partidas ...................................................... Art. 361
+Nominaziun tras las partidas ..................................................... Art. 361
 
 Nominaziun tras la dretgira statala ............................................ Art. 362
 
-Obligaziun da transparenza ........................................................ Art. 363
+Obligaziun da transparenza ....................................................... Art. 363
 
 Acceptaziun da l’uffizi .............................................................. Art. 364
 
-Secretariat .................................................................................. Art. 365
+Secretariat ................................................................................. Art. 365
 
-Perioda d’uffizi .......................................................................... Art. 366
+Perioda d’uffizi ......................................................................... Art. 366
 
 ### 4. titel Refusa, revocaziun e remplazzament dals commembers da la dretgira da cumpromiss 
 
-Refusa d’in commember ............................................................ Art. 367
+Refusa d’in commember ........................................................... Art. 367
 
-Refusa da la dretgira da cumpromiss ......................................... Art. 368
+Refusa da la dretgira da cumpromiss ........................................ Art. 368
 
-Procedura da refusa .................................................................... Art. 369
+Procedura da refusa ................................................................... Art. 369
 
-Revocaziun ................................................................................ Art. 370
+Revocaziun ............................................................................... Art. 370
 
-Remplazzament d’in commember da la dretgira da cumpromiss ................................................................................ Art. 371
+Remplazzament d’in commember da la dretgira da cumpromiss ............................................................................... Art. 371
 
 ### 5. titel Procedura da cumpromiss
 
-Litispendenza ............................................................................. Art. 372
+Litispendenza ............................................................................ Art. 372
 
-Reglas generalas da procedura ................................................... Art. 373
+Reglas generalas da procedura .................................................. Art. 373
 
 Mesiras preventivas, segirezza ed indemnisaziun dal donn ...... Art. 374
 
-Examinaziun da las cumprovas e cooperaziun da la dretgira statala ............................................................................ Art. 375
-
-Litisconsorzi, accumulaziun da plants e participaziun da terzas persunas ........................................................................... Art. 376
+Examinaziun da las cumprovas e cooperaziun da la dretgira statala ........................................................................... Art. 375 Litisconsorzi, accumulaziun da plants e participaziun da terzas persunas ........................................................................... Art. 376
 
 Cumpensaziun e cuntraplant ...................................................... Art. 377
 
 Pajament anticipà dals custs ...................................................... Art. 378
 
-Garanzia d’indemnisaziun da la partida .................................... Art. 379
+Garanzia d’indemnisaziun da la partida ..................................... Art. 379
 
 Giurisdicziun gratuita ................................................................ Art. 380
 
 ### 6. titel Sentenzia da cumpromiss
 
-Dretg applitgabel ........................................................................ Art. 381
+Dretg applitgabel ....................................................................... Art. 381
 
-Tractativa e votaziun .................................................................. Art. 382
+Tractativa e votaziun.................................................................. Art. 382
 
 Sentenzias da cumpromiss intermediaras e parzialas ................. Art. 383
 
-Cuntegn da la sentenzia da cumpromiss ..................................... Art. 384
+Cuntegn da la sentenzia da cumpromiss .................................... Art. 384
 
-Cunvegna da las partidas ............................................................ Art. 385
+Cunvegna da las partidas ........................................................... Art. 385
 
 Consegna e deposit da la sentenzia da cumpromiss ................... Art. 386
 
-Effects da la sentenzia da cumpromiss ....................................... Art. 387
+Effects da la sentenzia da cumpromiss ...................................... Art. 387
 
-Rectificaziun, explicaziun e cumplettaziun da la sentenzia da cumpromiss ............................................................................ Art. 388
+Rectificaziun, explicaziun e cumplettaziun da la sentenzia da cumpromiss ........................................................................... Art. 388
 
 ### 7. titel Meds legals
 
 #### 1. chapitel Recurs
 
-Recurs tar il Tribunal federal ...................................................... Art. 389
+Recurs tar il Tribunal federal ..................................................... Art. 389
 
 Recurs tar la dretgira chantunala ................................................ Art. 390
 
-Subsidiaritad ............................................................................... Art. 391
+Subsidiaritad .............................................................................. Art. 391
 
 Sentenzias da cumpromiss contestablas ..................................... Art. 392
 
-Motivs da recurs ......................................................................... Art. 393
+Motivs da recurs ........................................................................ Art. 393
 
-Refusaziun per rectifitgar u per cumplettar la sentenzia da cumpromiss ............................................................................ Art. 394
+Refusaziun per rectifitgar u per cumplettar la sentenzia da cumpromiss ........................................................................... Art. 394
 
-Decisiun ...................................................................................... Art. 395
+Decisiun ..................................................................................... Art. 395
 
 #### 2. chapitel Revisiun
 
-Motivs da revisiun ...................................................................... Art. 396
+Motivs da revisiun ..................................................................... Art. 396
 
-Termins ....................................................................................... Art. 397
+Termins ...................................................................................... Art. 397
 
-Procedura .................................................................................... Art. 398
+Procedura ................................................................................... Art. 398
 
-Refusaziun a la dretgira da cumpromiss ..................................... Art. 399
+Refusaziun a la dretgira da cumpromiss .................................... Art. 399
 
 ## 4. part Disposiziuns finalas
 
 ### 1. titel Execuziun
 
-Princips ....................................................................................... Art. 400
+Princips ...................................................................................... Art. 400
 
-Projects da pilot .......................................................................... Art. 401
+Projects da pilot ......................................................................... Art. 401
 
 ### 2. titel Adattaziun da leschas
 
-Aboliziun e midada dal dretg vertent ......................................... Art. 402
+Aboliziun e midada dal dretg vertent ........................................ Art. 402
 
-Disposiziuns da coordinaziun ..................................................... Art. 403
+Disposiziuns da coordinaziun ................................................... Art. 403
 
 ### 3. titel Disposiziuns transitoricas
 
@@ -5531,28 +5556,28 @@ Disposiziuns da coordinaziun ...................................................
 
 Applitgabladad dal dretg vertent ............................................... Art. 404
 
-Meds legals ................................................................................ Art. 405
+Meds legals ............................................................................... Art. 405
 
 Cunvegna davart la dretgira cumpetenta ................................... Art. 406
 
-Giurisdicziun da cumpromiss .................................................... Art. 407
+Giurisdicziun da cumpromiss ................................................... Art. 407
 
 #### 2. chapitel Disposiziun transitorica da la midada dals 28 da settember 2012 
 
-................................................................................................. Art. 407a
+................................................................................................ Art. 407a
 
 #### 3. chapitel Disposiziun transitorica da la midada dals 
 
 #### 20 da mars 2015
 
-................................................................................................. Art. 407b
+................................................................................................ Art. 407b
 
 #### 4. chapitel Disposiziun transitorica da la midada dals 
 
 #### 19 da zercladur 2015
 
-.................................................................................................. Art. 407c
+................................................................................................. Art. 407c
 
 ### 4. titel Referendum ed entrada en vigur
 
-................................................................................................... Art. 408
+.................................................................................................. Art. 408
