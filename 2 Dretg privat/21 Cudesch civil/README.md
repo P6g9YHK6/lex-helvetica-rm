@@ -2,7 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
+
+## Secturs
+
+| SR | Sectur | Decrets |
+|---|---|---|
+| [211](211%20Decrets%20cumplementars%20ed%20executivs%20tar%20il%20Cudesch%20civil/) | Decrets cumplementars ed executivs tar il Cudesch civil | <details><summary>1 decrets, mussar il cuntegn</summary>📂 <a href="211%20Decrets%20cumplementars%20ed%20executivs%20tar%20il%20Cudesch%20civil/211.1%20Personenrecht/">211.1</a> Personenrecht (1)</details> |
 
 ## Decrets
 
