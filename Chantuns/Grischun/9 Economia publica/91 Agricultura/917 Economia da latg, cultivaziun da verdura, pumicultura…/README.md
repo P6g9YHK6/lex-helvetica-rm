@@ -8,5 +8,5 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [917.200](917.200%20Reglament%20davart%20la%20premiaziun%20chantunala%20dal%20chaschiel%20d%27alp.md) | Reglament davart la premiaziun chantunala dal chaschiel d'alp |  | 2003-08-01 | 2003-08-01 |
-| [917.400](917.400%20Disposiziuns%20executivas%20tar%20l%27ordinaziun%20davart%20la%20viticultura%20e%20l%27import%E2%80%A6%20%28ordinaziun%20davart%20il%20vin%29.md) | Disposiziuns executivas tar l'ordinaziun davart la viticultura e l'import da vin | ordinaziun davart il vin | 2004-10-01 | 2011-08-01 ([GR 2011-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2449/pdf_file)) |
+| [917.200](917.200%20Reglament%20davart%20la%20premiaziun%20chantunala%20dal%20chaschiel%20d%27alp.md) | Reglament davart la premiaziun chantunala dal chaschiel d'alp |  | 2003-08-01 | 2018-03-01 ([GR 2018-004](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3421/pdf_file)) |
+| [917.400](917.400%20Disposiziuns%20executivas%20tar%20l%27ordinaziun%20davart%20la%20viticultura%E2%80%A6%20%28ordinaziun%20chantunala%20davart%20il%20vin%29.md) | Disposiziuns executivas tar l'ordinaziun davart la viticultura e l'import da vin | ordinaziun chantunala davart il vin | 2004-10-01 | 2018-03-01 ([GR 2018-004](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3421/pdf_file)) |
