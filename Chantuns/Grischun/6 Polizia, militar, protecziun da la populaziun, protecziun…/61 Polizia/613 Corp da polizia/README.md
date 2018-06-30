@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [613.000](613.000%20Lescha%20da%20polizia%20dal%20chantun%20Grischun%20%28LPol%29.md) | Lescha da polizia dal chantun Grischun | LPol | 2005-07-01 | 2018-01-01 ([GR 2017-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3325/pdf_file)) |
+| [613.000](613.000%20Lescha%20da%20polizia%20dal%20chantun%20Grischun%20%28LPol%29.md) | Lescha da polizia dal chantun Grischun | LPol | 2005-07-01 | 2018-07-01 ([GR 2018-002](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3415/pdf_file)) |
 | [613.100](613.100%20Ordinaziun%20da%20polizia%20%28OPol%29.md) | Ordinaziun da polizia | OPol | 2005-07-01 | 2015-05-21 ([GR 2015-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3031/pdf_file)) |
 | [613.140](613.140%20Tariffas%20per%20calcular%20ils%20custs%20da%20las%20prestaziuns%20da%20la%20polizia%20chantunala.md) | Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala | ordinaziun davart ils custs da polizia, OCustsPol | 2004-01-01 | 2012-01-01 ([GR 2011-048](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2491/pdf_file)) |
 | [613.150](613.150%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20interchantunala%20davart%20la%20collavuraziun%E2%80%A6.md) | Participaziun dal chantun Grischun a la cunvegna interchantunala davart la collavuraziun da la polizia |  | 2005-11-01 | 2005-11-01 ([GR 2005-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1114/pdf_file)) |
