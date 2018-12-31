@@ -3,32 +3,33 @@ sr: "700"
 title: "Lescha federala dals 22 da zercladur 1979 davart la planisaziun dal territori (Lescha davart la planisaziun dal territori, LPT)"
 short: "LPT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20180101/rm"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20190101/rm"
+version_date: "2019-01-01"
 type: "Lescha federala"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
+
+# Lescha federala davart la planisaziun dal territori
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-# Lescha federala davart la planisaziun dal territori 
+(Lescha davart la planisaziun dal territori, LPT)[^preface-1]
 
-## (Lescha davart la planisaziun dal territori, LPT)[^lescha_davart_la_planisaziun_dal_territo-1]
+dals 22 da zercladur 1979 (versiun dal 1. da schaner 2019)
 
-dals 22 da zercladur 1979 (versiun dal 1. da schaner 2018)
+[^preface-1]: Versiun tenor la cifra I da la LF dals 6 d’oct. 1995, en vigur dapi il 1. da schan. 1997 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
 L’Assamblea federala da la Confederaziun svizra,
 
-sa basond sin ils art. 22<sup>quater</sup> e 34<sup>sexies</sup> da la Constituziun federala[^lescha_davart_la_planisaziun_dal_territo-2],[^lescha_davart_la_planisaziun_dal_territo-3] suenter avair gì invista da la missiva dal Cussegl federal dals 27 da favrer 1978[^lescha_davart_la_planisaziun_dal_territo-4],
+sa basond sin ils art. 22<sup>quater</sup> e 34<sup>sexies</sup> da la Constituziun federala[^preamble-1],[^preamble-2] suenter avair gì invista da la missiva dal Cussegl federal dals 27 da favrer 1978[^preamble-3],
 
 concluda:
 
-[^lescha_davart_la_planisaziun_dal_territo-1]: Versiun tenor la cifra I da la LF dals 6 d’oct. 1995, en vigur dapi il 1. da schan. 1997 (AS 1996 965; BBl 1994 III 1075). 
-[^lescha_davart_la_planisaziun_dal_territo-2]: [AS 1969 1249, 1972 1481]. A las disp. numnadas correspundan oz ils art. 41, 75, 108 e 147 da la Cst. dals 18 d’avrigl 1999 (SR 101). 
-[^lescha_davart_la_planisaziun_dal_territo-3]: Versiun tenor la cifra I da la LF dals 6 d’oct. 1995, en vigur dapi il 1. da schan. 1997 (AS 1996 965; BBl 1994 III 1075). 
-[^lescha_davart_la_planisaziun_dal_territo-4]: BBl 1978 I 1006 
+[^preamble-1]: [[AS **1969** 1249](https://fedlex.data.admin.ch/eli/oc/1969/1249_1265_1267), [**1972** 1481](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)]. A las disp. numnadas correspundan oz ils art. 41, 75, 108 e 147 da la Cst. dals 18 d’avrigl 1999 ([SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
+[^preamble-2]: Versiun tenor la cifra I da la LF dals 6 d’oct. 1995, en vigur dapi il 1. da schan. 1997 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
+[^preamble-3]: [BBl **1978** I 1006](https://fedlex.data.admin.ch/eli/fga/1978/1_1006_1007_959)
 
 ## 1. titel Introducziun
 
@@ -39,21 +40,19 @@ concluda:
 <sup>2</sup> Cun mesiras da la planisaziun dal territori sustegnan els en spezial las stentas:
 
 - a. da proteger las basas da viver natiralas sco il terren, l’aria, l’aua, il guaud e la cuntrada;
-
-a<sup>bis</sup>.[^art_1-2] da diriger il svilup da l’abitadi vers l’intern, resguardond ina qualitad d’abitar adequata;
-
+- a<sup>bis</sup>.[^art_1-2] da diriger il svilup da l’abitadi vers l’intern, resguardond ina qualitad d’abitar adequata;
 - b.[^art_1-3] da stgaffir abitadis cumpacts;
-
-b<sup>bis</sup>.[^art_1-4] da stgaffir e da mantegnair las premissas territorialas per l’economia;
-
+- b<sup>bis</sup>.[^art_1-4] da stgaffir e da mantegnair las premissas territorialas per l’economia;
 - c. da promover la vita sociala, economica e culturala en las singulas regiuns e da s’engaschar per ina decentralisaziun adequata da la colonisaziun e da l’economia;
 - d. da garantir che la Svizra haja ina basa da provediment suffizienta;
-- e. da garantir la defensiun generala.
+- e. da garantir la defensiun generala;
+- f.[^art_1-5] da promover l’integraziun da persunas estras sco er la coesiun sociala.
 
-[^art_1-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_1-2]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_1-3]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_1-4]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_1-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_1-2]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_1-3]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_1-4]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_1-5]: Integrà tras la cifra 3 da l’agiunta da la LF dals 16 da dec. 2016 (integraziun), en vigur dapi il 1. da schan. 2019 ([AS **2017** 6521](https://fedlex.data.admin.ch/eli/oc/2017/718), [**2018** 3171](https://fedlex.data.admin.ch/eli/oc/2018/509); [BBl **2013** 2397](https://fedlex.data.admin.ch/eli/fga/2013/416), [**2016** 2821](https://fedlex.data.admin.ch/eli/fga/2016/524)).
 
 ### Art. 2 Obligaziun da planisaziun <a id="art-2"></a>
 
@@ -77,7 +76,8 @@ b<sup>bis</sup>.[^art_1-4] da stgaffir e da mantegnair las premissas territorial
 
 <sup>3</sup> Ils abitadis ston vegnir concepids tenor ils basegns da la populaziun, e lur extensiun sto vegnir limitada. En spezial duain:
 
-- a.[^art_3-2] ils lieus d’abitar e da lavur vegnir repartids en moda cunvegnenta e vegnir planisads prioritarmain en territoris ch’èn accessibels adequatamain er cun meds da transport publics; a<sup>bis</sup>.[^art_3-3] vegnir prendidas mesiras per utilisar meglier las surfatschas nunduvradas u sutduvradas en zonas da construcziun sco er las pussaivladads da densifitgar la surfatscha d’abitadi;
+- a.[^art_3-2] ils lieus d’abitar e da lavur vegnir repartids en moda cunvegnenta e vegnir planisads prioritarmain en territoris ch’èn accessibels adequatamain er cun meds da transport publics;
+- a<sup>bis</sup>.[^art_3-3] vegnir prendidas mesiras per utilisar meglier las surfatschas nunduvradas u sutduvradas en zonas da construcziun sco er las pussaivladads da densifitgar la surfatscha d’abitadi;
 - b. zonas d’abitar vegnir schanegiadas uschè bain sco pussaivel d’influenzas nuschaivlas u mulestusas sco impestaziun da l’aria, canera e vibraziuns;
 - c. vegnir mantegnidas u stgaffidas vias da velos e sendas da peduns;
 - d. esser garantidas premissas favuraivlas per il provediment cun rauba e cun servetschs;
@@ -89,9 +89,9 @@ b<sup>bis</sup>.[^art_1-4] da stgaffir e da mantegnair las premissas territorial
 - b. implants sco scolas, indrizs da temp liber u servetschs publics esser bain cuntanschibels per la populaziun;
 - c. consequenzas negativas per la basa da viver natirala, per la populaziun e per l’economia vegnir evitadas u minimisadas tut en tut.
 
-[^art_3-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_3-2]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_3-3]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_3-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_3-2]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_3-3]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
 ### Art. 4 Infurmaziun e cooperaziun <a id="art-4"></a>
 
@@ -122,11 +122,11 @@ b<sup>bis</sup>.[^art_1-4] da stgaffir e da mantegnair las premissas territorial
 
 <sup>3</sup> Ils chantuns pon prescriver ch’il pajament d’indemnisaziuns en cas da restricziuns da la proprietad stoppian vegnir menziunadas en il register funsil.
 
-[^art_5-1]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_5-2]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_5-3]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_5-4]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_5-5]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_5-1]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_5-2]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_5-3]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_5-4]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_5-5]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
 ## 2. titel Mesiras da la planisaziun dal territori
 
@@ -140,33 +140,28 @@ b<sup>bis</sup>.[^art_1-4] da stgaffir e da mantegnair las premissas territorial
 
 - a. adattads per l’agricultura;
 - b. spezialmain bels, prezius u d’impurtanza per la recreaziun u sco basa da viver natirala;
-
-b<sup>bis</sup>.[^art_6-3] adattads per la producziun d’electricitad or d’energias regenerablas;
-
+- b<sup>bis</sup>.[^art_6-3] adattads per la producziun d’electricitad or d’energias regenerablas;
 - c. periclitads considerablamain da privels da la natira u d’influenzas nuschaivlas.
 
 <sup>3</sup> En las basas descrivan ils chantuns er il stadi ed il svilup vertent:[^art_6-4]
 
 - a.[^art_6-5] da lur territori d’abitadi;
 - b.[^art_6-6] dal traffic;
-
-b<sup>bis</sup>.[^art_6-7] dal provediment, en spezial cun electricitad or d’energias regenerablas;
-
-b<sup>ter</sup>.[^art_6-8] dals edifizis e stabiliments publics;
-
+- b<sup>bis</sup>.[^art_6-7] dal provediment, en spezial cun electricitad or d’energias regenerablas;
+- b<sup>ter</sup>.[^art_6-8] dals edifizis e stabiliments publics;
 - c.[^art_6-9] da lur surfatschas cultivablas.
 
 <sup>4</sup> Els resguardan ils concepts ed ils plans secturials da la Confederaziun, ils plans directivs dals chantuns vischins sco er concepts regiunals da svilup e plans regiunals.
 
-[^art_6-1]: Abolì tras la cifra I da la LF dals 15 da zer. 2012, cun effect dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_6-2]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_6-3]: Integrà tras la cifra II 5 da l’agiunta da la Lescha d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 6839; BBl 2013 7561). 
-[^art_6-4]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_6-5]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_6-6]: Versiun tenor la cifra II 5 da l’agiunta da la Lescha d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 6839; BBl 2013 7561). 
-[^art_6-7]: Integrà tras la cifra II 5 da l’agiunta da la Lescha d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 6839; BBl 2013 7561). 
-[^art_6-8]: Integrà tras la cifra II 5 da l’agiunta da la Lescha d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 6839; BBl 2013 7561). 
-[^art_6-9]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_6-1]: Abolì tras la cifra I da la LF dals 15 da zer. 2012, cun effect dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_6-2]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_6-3]: Integrà tras la cifra II 5 da l’agiunta da la Lescha d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 ([AS **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [BBl **2013** 7561](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
+[^art_6-4]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_6-5]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_6-6]: Versiun tenor la cifra II 5 da l’agiunta da la Lescha d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 ([AS **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [BBl **2013** 7561](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
+[^art_6-7]: Integrà tenor la cifra II 5 da l’agiunta da la Lescha d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 ([AS **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [BBl **2013** 7561](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
+[^art_6-8]: Integrà tenor la cifra II 5 da l’agiunta da la Lescha d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 ([AS **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [BBl **2013** 7561](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
+[^art_6-9]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
 #### Art. 7 Collavuraziun tranter las autoritads <a id="art-7"></a>
 
@@ -176,9 +171,7 @@ b<sup>ter</sup>.[^art_6-8] dals edifizis e stabiliments publics;
 
 <sup>3</sup> Ils chantuns da cunfin tschertgan la collavuraziun cun las autoritads regiunalas da l’exteriur vischin, uschenavant che lur mesiras pon avair in effect che surpassa il cunfin.
 
-#### Art. 8[^art_8-1] <a id="art-8"></a>
-
-Cuntegn minimal dals plans directivs
+#### Art. 8[^art_8-1] Cuntegn minimal dals plans directivs <a id="art-8"></a>
 
 <sup>1</sup> Mintga chantun fa in plan directiv che fixescha almain:
 
@@ -188,11 +181,9 @@ Cuntegn minimal dals plans directivs
 
 <sup>2</sup> Projects cun effects considerabels sin il territori e sin l’ambient ston avair ina basa en il plan directiv.
 
-[^art_8-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_8-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-#### Art. 8a[^art_8a-1] <a id="art-8a"></a>
-
-Cuntegn dal plan directiv en il sectur da l’abitadi
+#### Art. 8*a*[^art_8a-1] Cuntegn dal plan directiv en il sectur da l’abitadi <a id="art-8a"></a>
 
 <sup>1</sup> En il sectur da l’abitadi fixescha il plan directiv en spezial il suandant:
 
@@ -202,18 +193,16 @@ Cuntegn dal plan directiv en il sectur da l’abitadi
 - d. la moda e maniera da garantir che las zonas da construcziun correspundian a las pretensiuns da l’artitgel 15; e
 - e. la moda e maniera da rinforzar la renovaziun da l’abitadi.
 
-<sup>2</sup> e <sup>3</sup>…[^art_8a-2]
+<sup>2 e <sup>3</sup></sup> …[^art_8a-2]
 
-[^art_8a-1]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_8a-2]: Oriundamain art. 8 al. 2 e 3. Integrà tras la cifra I da la LF dals 17 da dec. 2010 (AS 2011 2913; BBl 2007 5765). Abolì tras l’art. 24 cifra 2 da la L dals 20 da mars 2015 davart las abitaziuns secundaras, cun effect dapi il 1. da schan. 2016 (AS 2015 5657; BBl 2014 2287). 
+[^art_8a-1]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_8a-2]: Oriundamain art. 8 al. 2 e 3. Integrà tras la cifra I da la LF dals 17 da dec. 2010 ([AS **2011** 2913](https://fedlex.data.admin.ch/eli/oc/2011/377); [BBl **2007** 5765](https://fedlex.data.admin.ch/eli/fga/2007/793)). Abolì tras l’art. 24 cifra 2 da la L dals 20 da mars 2015 davart las abitaziuns secundaras, cun effect dapi il 1. da schan. 2016 ([AS **2015** 5657](https://fedlex.data.admin.ch/eli/oc/2015/886); [BBl **2014** 2287](https://fedlex.data.admin.ch/eli/fga/2014/409)).
 
-#### Art. 8b[^art_8b-1] <a id="art-8b"></a>
-
-Plan directiv en il sectur da l’energia
+#### Art. 8*b*[^art_8b-1] Plan directiv en il sectur da l’energia <a id="art-8b"></a>
 
 Il plan directiv designescha ils territoris ed ils trajects d’auas ch’èn adattads per l’utilisaziun d’energias regenerablas.
 
-[^art_8b-1]: Integrà tras la cifra II 5 da l’agiunta da la Lescha d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 (AS 2017 6839; BBl 2013 7561). 
+[^art_8b-1]: Integrà tenor la cifra II 5 da l’agiunta da la Lescha d’energia dals 30 da sett. 2016, en vigur dapi il 1. da schan. 2018 ([AS **2017** 6839](https://fedlex.data.admin.ch/eli/oc/2017/762); [BBl **2013** 7561](https://fedlex.data.admin.ch/eli/fga/2013/1476)).
 
 #### Art. 9 Vigur lianta ed adattaziun <a id="art-9"></a>
 
@@ -229,9 +218,9 @@ Il plan directiv designescha ils territoris ed ils trajects d’auas ch’èn ad
 
 <sup>2</sup> Els reglan, co che las vischnancas, co che auters purtaders d’incumbensas che han in effect sin il territori sco er co che organisaziuns da la protecziun da l’ambient, da la natira e da la patria che han il dretg da far recurs tenor l’artitgel 55 da la Lescha federala dals 7 d’october 1983[^art_10-1] davart la protecziun da l’ambient e tenor l’artitgel 12 da la Lescha federala dal 1. da fanadur 1966[^art_10-2] davart la protecziun da la natira e la patria coopereschan tar l’elavuraziun dals plans directivs.[^art_10-3]
 
-[^art_10-1]: SR 814.01 
-[^art_10-2]: SR 451 
-[^art_10-3]: Versiun tenor la cifra II 2 da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 (AS 2007 2701; BBl 2005 5351 5391). 
+[^art_10-1]: [SR **814.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9437)
+[^art_10-2]: [SR **451**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7166)
+[^art_10-3]: Versiun tenor la cifra II 2 da la LF dals 20 da dec. 2006, en vigur dapi il 1. da fan. 2007 ([AS **2007** 2701](https://fedlex.data.admin.ch/eli/oc/2007/357); [BBl **2005** 5351](https://fedlex.data.admin.ch/eli/fga/2005/841)[5391](https://fedlex.data.admin.ch/eli/fga/2005/843)).
 
 #### Art. 11 Approvaziun dal Cussegl federal <a id="art-11"></a>
 
@@ -257,17 +246,15 @@ Il plan directiv designescha ils territoris ed ils trajects d’auas ch’èn ad
 
 ### 3. chapitel Plans d’utilisaziun
 
-### 1. secziun Cuntegn ed intent
+#### 1. secziun Cuntegn ed intent
 
-#### Art. 14 Noziun <a id="art-14"></a>
+##### Art. 14 Noziun <a id="art-14"></a>
 
 <sup>1</sup> Ils plans d’utilisaziun reglan l’utilisaziun admessa dal terren.
 
 <sup>2</sup> Els differenzieschan en spezial tranter zonas da construcziun, d’agricultura e da protecziun.
 
-#### Art. 15[^art_15-1] <a id="art-15"></a>
-
-Zonas da construcziun
+##### Art. 15[^art_15-1] Zonas da construcziun <a id="art-15"></a>
 
 <sup>1</sup> Las zonas da construcziun ston vegnir determinadas uschia, ch’ellas correspundan al basegn probabel per 15 onns.
 
@@ -285,35 +272,30 @@ Zonas da construcziun
 
 <sup>5</sup> La Confederaziun ed ils chantuns elavuran ensemen directivas tecnicas per l’attribuziun da terren a las zonas da construcziun, cunzunt per la calculaziun dal basegn da zonas da construcziun.
 
-[^art_15-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_15-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-#### Art. 15a[^art_15a-1] <a id="art-15a"></a>
-
-Promoziun da la disponibladad da terren da construcziun
+##### Art. 15*a*[^art_15a-1] Promoziun da la disponibladad da terren da construcziun <a id="art-15a"></a>
 
 <sup>1</sup> En collavuraziun cun las vischnancas prendan ils chantuns las mesiras ch’èn necessarias per che las zonas da construcziun vegnian utilisadas tenor lur destinaziun, en spezial mesiras dal dretg funsil sco regruppaments dal terren (art. 20).
 
 <sup>2</sup> Il dretg chantunal prevesa che l’autoritad cumpetenta po fixar in termin per surbajegiar in bain immobigliar, sche l’interess public giustifitgescha quai, e ch’ella po ordinar tschertas mesiras, sch’il termin scada senza ch’il bain immobigliar saja vegnì surbajegià.
 
-[^art_15a-1]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_15a-1]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-#### Art. 16[^art_16-1] <a id="art-16"></a>
+##### Art. 16[^art_16-1] Zonas d’agricultura <a id="art-16"></a>
 
-Zonas d’agricultura
+<sup>1</sup> Zonas d’agricultura servan a garantir a lunga vista la basa da provediment alimentar dal pajais, a mantegnair la cuntrada ed il territori da recreaziun u a la cumpensaziun ecologica e duain vegnir tegnidas libras per gronda part da surbajegiadas en correspundenza cun lur differentas funcziuns. Ellas cumpiglian terren:
 
-<sup>1</sup> Zonas d’agricultura servan a garantir a lunga vista la basa da provediment alimentar dal pajais, a mantegnair la cuntrada ed il territori da recreaziun u a la cumpensaziun ecologica e duain vegnir tegnidas libras per gronda part da surbajegiadas en correspundenza cun lur differentas funcziuns. Ellas cumpiglian terren: a. ch’è adattà per la cultivaziun agricula u per l’orticultura productiva e che vegn duvrà per ademplir las differentas incumbensas da l’agricultura; u
-
+- a. ch’è adattà per la cultivaziun agricula u per l’orticultura productiva e che vegn duvrà per ademplir las differentas incumbensas da l’agricultura; u
 - b. che duai vegnir cultivà da l’agricultura en l’interess general.
 
 <sup>2</sup> Uschenavant sco pussaivel vegnan determinadas surfatschas colliadas pli grondas.
 
 <sup>3</sup> En lur planisaziuns tegnan ils chantuns adequatamain quint da las differentas funcziuns da las zonas d’agricultura.
 
-[^art_16-1]: Versiun tenor la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
+[^art_16-1]: Versiun tenor la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
-#### Art. 16a[^art_16a-1] <a id="art-16a"></a>
-
-Edifizis e stabiliments confurms a la zona d’agricultura
+##### Art. 16*a*[^art_16a-1] Edifizis e stabiliments confurms a la zona d’agricultura <a id="art-16a"></a>
 
 <sup>1</sup> Confurms a la zona èn edifizis e stabiliments che vegnan duvrads per la cultivaziun agricula u per l’orticultura productiva. Resalvada resta ina circumscripziun pli stretga da la confurmitad da la zona en il rom da l’artitgel 16 alinea 3.
 
@@ -323,13 +305,13 @@ Edifizis e stabiliments confurms a la zona d’agricultura
 
 <sup>3</sup> Edifizis e stabiliments che surpassan in augment intern pon vegnir permess sco confurms a la zona, sch’els duain vegnir construids en in territori da la zona d’agricultura ch’è vegnì deliberà per quest intent dal chantun en ina procedura da planisaziun.
 
-[^art_16a-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
-[^art_16a-2]: Integrà tras la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
-[^art_16a-3]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
+[^art_16a-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_16a-2]: Integrà tras la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_16a-3]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 
-#### Art. 16a<sup>bis 39</sup> Edifizis e stabiliments per tegnair ed utilisar chavals <a id="art-16abis"></a>
+##### Art. 16*a*<sup>bis </sup>[^art_16abis-1] Edifizis e stabiliments per tegnair ed utilisar chavals <a id="art-16abis"></a>
 
-<sup>1</sup> Edifizis e stabiliments ch’èn necessaris per tegnair chavals vegnan permess sco confurms a la zona sin in manaschi agricul existent en il senn da la Lescha federala dals 4 d’october 1991[^art_16a-4] davart il dretg funsil puril, sche quest manaschi dispona d’ina basa da pavel che deriva principalmain dal manaschi sez e sch’el ha pastgiras per tegnair ils chavals.
+<sup>1</sup> Edifizis e stabiliments ch’èn necessaris per tegnair chavals vegnan permess sco confurms a la zona sin in manaschi agricul existent en il senn da la Lescha federala dals 4 d’october 1991[^art_16abis-2] davart il dretg funsil puril, sche quest manaschi dispona d’ina basa da pavel che deriva principalmain dal manaschi sez e sch’el ha pastgiras per tegnair ils chavals.
 
 <sup>2</sup> Per utilisar ils chavals tegnids sin il manaschi pon vegnir permessas plazzas cun cuvrida dira.
 
@@ -337,22 +319,21 @@ Edifizis e stabiliments confurms a la zona d’agricultura
 
 <sup>4</sup> Il Cussegl federal regla ils detagls.
 
-[^art_16a-4]: SR 211.412.11 
+[^art_16abis-1]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da matg 2014 ([AS **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [BBl **2012** 6589](https://fedlex.data.admin.ch/eli/fga/2012/960)[6607](https://fedlex.data.admin.ch/eli/fga/2012/962)).
+[^art_16abis-2]: [SR **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
 
-#### Art. 16b[^art_16b-1] <a id="art-16b"></a>
+##### Art. 16*b*[^art_16b-1] Scumond d’utilisaziun ed allontanament[^art_16b-2] <a id="art-16b"></a>
 
-Scumond d’utilisaziun ed allontanament[^art_16b-2]
-
-<sup>1</sup> Edifizis e stabiliments che na vegnan betg pli utilisads confurm a la zona e per ils quals in’utilisaziun en il senn dals artitgels 24–24e n’è betg admissibla, na dastgan betg pli vegnir duvrads.[^art_16b-3] Il scumond croda, uschè svelt ch’els pon puspè vegnir duvrads confurm a la zona.
+<sup>1</sup> Edifizis e stabiliments che na vegnan betg pli utilisads confurm a la zona e per ils quals in’utilisaziun en il senn dals artitgels 24–24*e* n’è betg admissibla, na dastgan betg pli vegnir duvrads.[^art_16b-3] Il scumond croda, uschè svelt ch’els pon puspè vegnir duvrads confurm a la zona.
 
 <sup>2</sup> Sche la permissiun cuntegna in termin u sch’ella è vegnida concedida cun ina cundiziun schlianta, ston ils edifizis e stabiliments vegnir allontanads, cur che la permissiun scada, ed il stadi da pli baud sto puspè vegnir restabilì.[^art_16b-4]
 
-[^art_16b-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
-[^art_16b-2]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
-[^art_16b-3]: Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da matg 2014 (AS 2014 905; BBl 2012 6589 6607). 
-[^art_16b-4]: Integrà tras la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
+[^art_16b-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_16b-2]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_16b-3]: Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da matg 2014 ([AS **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [BBl **2012** 6589](https://fedlex.data.admin.ch/eli/fga/2012/960)[6607](https://fedlex.data.admin.ch/eli/fga/2012/962)).
+[^art_16b-4]: Integrà tras la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 
-#### Art. 17 Zonas da protecziun <a id="art-17"></a>
+##### Art. 17 Zonas da protecziun <a id="art-17"></a>
 
 <sup>1</sup> Las zonas da protecziun cumpiglian:
 
@@ -363,7 +344,7 @@ Scumond d’utilisaziun ed allontanament[^art_16b-2]
 
 <sup>2</sup> Empè da determinar zonas da protecziun po il dretg chantunal prevair autras mesiras adattadas.
 
-#### Art. 18 Ulteriuras zonas ed ulteriurs territoris <a id="art-18"></a>
+##### Art. 18 Ulteriuras zonas ed ulteriurs territoris <a id="art-18"></a>
 
 <sup>1</sup> Il dretg chantunal po prevair ulteriuras zonas d’utilisaziun.
 
@@ -371,9 +352,7 @@ Scumond d’utilisaziun ed allontanament[^art_16b-2]
 
 <sup>3</sup> L’areal da guaud è circumscrit e protegì da la legislaziun forestala.
 
-#### Art. 18a[^art_18a-1] <a id="art-18a"></a>
-
-Implants solars
+##### Art. 18*a*[^art_18a-1] Implants solars <a id="art-18a"></a>
 
 <sup>1</sup> En zonas da construcziun ed en zonas d’agricultura na dovran implants solars, che s’adattan suffizientamain als tetgs, betg ina permissiun da construcziun tenor l’artitgel 22 alinea 1. Tals projects ston mo vegnir annunziads a l’autoritad cumpetenta.
 
@@ -386,9 +365,9 @@ Implants solars
 
 <sup>4</sup> En tut ils ulteriurs cas han ils interess d’utilisar l’energia solara sin edifizis existents u novs da princip la precedenza envers ils interess estetics.
 
-[^art_18a-1]: Integrà tras la cifra II da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337). Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_18a-1]: Integrà tras la cifra II da la LF dals 22 da zer. 2007 ([AS **2007** 6095](https://fedlex.data.admin.ch/eli/oc/2007/814); [BBl **2006** 6337](https://fedlex.data.admin.ch/eli/fga/2006/775)). Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-#### Art. 19 Avertura <a id="art-19"></a>
+##### Art. 19 Avertura <a id="art-19"></a>
 
 <sup>1</sup> Il terren è avert, sche l’access suffizient per l’utilisaziun correspundenta è avant maun e sch’ils conducts per l’aua, per l’energia sco er per l’aua persa èn uschè datiers ch’in attatg po vegnir realisà senza custs e lavur considerabels.
 
@@ -396,22 +375,22 @@ Implants solars
 
 <sup>3</sup> Sche la communitad n’avra betg zonas da construcziun entaifer il termin fixà, èsi da permetter als proprietaris dals bains immobigliars d’avrir sezs lur terren tenor ils plans approvads da la communitad u da pajar anticipadamain l’avertura tras la communitad tenor las disposiziuns dal dretg chantunal.[^art_19-2]
 
-[^art_19-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_19-2]: Versiun tenor la cifra I da la LF dals 6 d’oct. 1995, en vigur dapi il 1. d’avrigl 1996 (AS 1996 965; BBl 1994 III 1075). 
+[^art_19-1]: Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
+[^art_19-2]: Versiun tenor la cifra I da la LF dals 6 d’oct. 1995, en vigur dapi il 1. d’avrigl 1996 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
-#### Art. 20 Regruppament dal terren <a id="art-20"></a>
+##### Art. 20 Regruppament dal terren <a id="art-20"></a>
 
 Il regruppament dal terren po vegnir ordinà ed er realisà d’uffizi, sch’ils plans d’utilisaziun pretendan quai.
 
-### 2. secziun Effects
+#### 2. secziun Effects
 
-#### Art. 21 Vigur lianta ed adattaziun <a id="art-21"></a>
+##### Art. 21 Vigur lianta ed adattaziun <a id="art-21"></a>
 
 <sup>1</sup> Plans d’utilisaziun èn liants per mintgin.
 
 <sup>2</sup> Sche las relaziuns èn sa midadas considerablamain, vegnan ils plans d’utilisaziun revedids ed adattads, sche quai è necessari.
 
-#### Art. 22 Permissiun da construcziun <a id="art-22"></a>
+##### Art. 22 Permissiun da construcziun <a id="art-22"></a>
 
 <sup>1</sup> Edifizis e stabiliments dastgan vegnir construids u midads mo cun la permissiun da l’autoritad.
 
@@ -422,24 +401,20 @@ Il regruppament dal terren po vegnir ordinà ed er realisà d’uffizi, sch’il
 
 <sup>3</sup> Las ulteriuras premissas dal dretg federal e dal dretg chantunal restan resalvadas.
 
-#### Art. 23 Excepziuns entaifer las zonas da construcziun <a id="art-23"></a>
+##### Art. 23 Excepziuns entaifer las zonas da construcziun <a id="art-23"></a>
 
 Excepziuns entaifer las zonas da construcziun regla il dretg chantunal.
 
-#### Art. 24[^art_24-1] <a id="art-24"></a>
-
-Excepziuns per edifizis e stabiliments ordaifer las zonas da construcziun
+##### Art. 24[^art_24-1] Excepziuns per edifizis e stabiliments ordaifer las zonas da construcziun <a id="art-24"></a>
 
 En divergenza da l’artitgel 22 alinea 2 litera a pon permissiuns vegnir concedidas per construir edifizis e stabiliments e per midar lur intent, sche:
 
 - a. l’intent dals edifizis e stabiliments pretenda in lieu ordaifer las zonas da construcziun; e
 - b. nagins interess predominants na s’opponan a quai.
 
-[^art_24-1]: Versiun tenor la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
+[^art_24-1]: Versiun tenor la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
-#### Art. 24a[^art_24a-1] <a id="art-24a"></a>
-
-Midadas da l’intent senza mesiras architectonicas ordaifer las zonas da construcziun
+##### Art. 24*a*[^art_24a-1] Midadas da l’intent senza mesiras architectonicas ordaifer las zonas da construcziun <a id="art-24a"></a>
 
 <sup>1</sup> Sche la midada da l’intent d’in edifizi u d’in stabiliment ordaifer las zonas da construcziun na pretenda naginas mesiras architectonicas en il senn da l’artitgel 22 alinea 1, sto la permissiun vegnir concedida:
 
@@ -448,11 +423,9 @@ Midadas da l’intent senza mesiras architectonicas ordaifer las zonas da constr
 
 <sup>2</sup> La permissiun excepziunala sto vegnir concedida cun la resalva ch’i vegnia disponì da nov d’uffizi, sche las relaziuns èn sa midadas.
 
-[^art_24a-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
+[^art_24a-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
-#### Art. 24b[^art_24b-1] <a id="art-24b"></a>
-
-Manaschis accessorics betg agriculs ordaifer las zonas da construcziun
+##### Art. 24*b*[^art_24b-1] Manaschis accessorics betg agriculs ordaifer las zonas da construcziun <a id="art-24b"></a>
 
 <sup>1</sup> Sche manaschis agriculs en il senn da la Lescha federala dals 4 d’october 1991[^art_24b-2] davart il dretg funsil puril na pon betg exister vinavant senza in’entrada supplementara, pon vegnir permessas mesiras architectonicas per endrizzar in manaschi accessoric betg agricul sumegliant en edifizis e stabiliments existents.[^art_24b-3] La pretensiun tenor l’artitgel 24 litera a na sto betg esser ademplida.
 
@@ -470,17 +443,15 @@ Manaschis accessorics betg agriculs ordaifer las zonas da construcziun
 
 <sup>5</sup> Las disposiziuns da la Lescha federala dals 4 d’october 1991 davart il dretg funsil puril concernent ils mastergns accessorics betg agriculs na vegnan betg applitgadas per ils manaschis accessorics.
 
-[^art_24b-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
-[^art_24b-2]: SR 211.412.11 
-[^art_24b-3]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
-[^art_24b-4]: Integrà tras la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
-[^art_24b-5]: Integrà tras la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
-[^art_24b-6]: Integrà tras la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
-[^art_24b-7]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
+[^art_24b-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_24b-2]: [SR **211.412.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5757)
+[^art_24b-3]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24b-4]: Integrà tras la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24b-5]: Integrà tras la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24b-6]: Integrà tras la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24b-7]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 
-#### Art. 24c[^art_24c-1] <a id="art-24c"></a>
-
-Edifizis e stabiliments existents ordaifer las zonas da construcziun che cuntrafan a la zona
+##### Art. 24*c*[^art_24c-1] Edifizis e stabiliments existents ordaifer las zonas da construcziun che cuntrafan a la zona <a id="art-24c"></a>
 
 <sup>1</sup> Edifizis e stabiliments ordaifer las zonas da construcziun che pon vegnir duvrads confurm a l’intent, ma che n’èn betg pli confurms a la zona vegnan da princip protegids en lur situaziun sco tala.
 
@@ -492,22 +463,21 @@ Edifizis e stabiliments existents ordaifer las zonas da construcziun che cuntraf
 
 <sup>5</sup> En mintga cas resalvada resta la cumpatibilitad cun ils giavischs relevants da la planisaziun dal territori.[^art_24c-5]
 
-[^art_24c-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
-[^art_24c-2]: Versiun tenor la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da nov. 2012 (AS 2012 5535; BBl 2011 7083 7097). 
-[^art_24c-3]: Integrà tras la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da nov. 2012 (AS 2012 5535; BBl 2011 7083 7097). 
-[^art_24c-4]: Integrà tras la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da nov. 2012 (AS 2012 5535; BBl 2011 7083 7097). 
-[^art_24c-5]: Integrà tras la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da nov. 2012 (AS 2012 5535; BBl 2011 7083 7097). 
+[^art_24c-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_24c-2]: Versiun tenor la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da nov. 2012 ([AS **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [BBl **2011** 7083](https://fedlex.data.admin.ch/eli/fga/2011/1125)[7097](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
+[^art_24c-3]: Integrà tras la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da nov. 2012 ([AS **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [BBl **2011** 7083](https://fedlex.data.admin.ch/eli/fga/2011/1125)[7097](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
+[^art_24c-4]: Integrà tras la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da nov. 2012 ([AS **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [BBl **2011** 7083](https://fedlex.data.admin.ch/eli/fga/2011/1125)[7097](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
+[^art_24c-5]: Integrà tras la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da nov. 2012 ([AS **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [BBl **2011** 7083](https://fedlex.data.admin.ch/eli/fga/2011/1125)[7097](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
 
-#### Art. 24d[^art_24d-1] <a id="art-24d"></a>
-
-Utilisaziun per intents d’abitar betg agriculs, edifizis e stabiliments degns da vegnir protegids[^art_24d-2]
+##### Art. 24*d*[^art_24d-1] Utilisaziun per intents d’abitar betg agriculs, edifizis e stabiliments degns da vegnir protegids[^art_24d-2] <a id="art-24d"></a>
 
 <sup>1</sup> En edifizis d’abitar agriculs ch’èn mantegnids en lur substanza, dastgan vegnir permessas utilisaziuns per intents d’abitar betg agriculs.[^art_24d-3]
 
 <sup>1bis</sup> …[^art_24d-4]
 
-<sup>2</sup> La midada cumpletta da l’intent d’edifizis e da stabiliments renconuschids sco degns da vegnir protegids po vegnir admessa, sche:[^art_24d-5] a. quels èn vegnids mess sut protecziun da l’autoritad cumpetenta; e
+<sup>2</sup> La midada cumpletta da l’intent d’edifizis e da stabiliments renconuschids sco degns da vegnir protegids po vegnir admessa, sche:[^art_24d-5]
 
+- a. quels èn vegnids mess sut protecziun da l’autoritad cumpetenta; e
 - b. lur mantegniment permanent na po betg vegnir garantì autramain.
 
 <sup>3</sup> Permissiuns tenor quest artitgel dastgan vegnir concedidas mo, sche:[^art_24d-6]
@@ -518,16 +488,14 @@ Utilisaziun per intents d’abitar betg agriculs, edifizis e stabiliments degns 
 - d. la cultivaziun agricula dal bain immobigliar vischin n’è betg periclitada;
 - e. nagins interess predominants na s’opponan a quai.
 
-[^art_24d-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
-[^art_24d-2]: Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da matg 2014 (AS 2014 905; BBl 2012 6589 6607). 
-[^art_24d-3]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
-[^art_24d-4]: Integrà tras la cifra I da la LF dals 23 da mars 2007 (AS 2007 3637; BBl 2005 7097). Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da matg 2014 (AS 2014 905; BBl 2012 6589 6607). 
-[^art_24d-5]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
-[^art_24d-6]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
+[^art_24d-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_24d-2]: Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da matg 2014 ([AS **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [BBl **2012** 6589](https://fedlex.data.admin.ch/eli/fga/2012/960)[6607](https://fedlex.data.admin.ch/eli/fga/2012/962)).
+[^art_24d-3]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24d-4]: Integrà tras la cifra I da la LF dals 23 da mars 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)). Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da matg 2014 ([AS **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [BBl **2012** 6589](https://fedlex.data.admin.ch/eli/fga/2012/960)[6607](https://fedlex.data.admin.ch/eli/fga/2012/962)).
+[^art_24d-5]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_24d-6]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 
-#### Art. 24e[^art_24e-1] <a id="art-24e"></a>
-
-Tegnair animals sco hobi
+##### Art. 24*e*[^art_24e-1] Tegnair animals sco hobi <a id="art-24e"></a>
 
 <sup>1</sup> En edifizis betg abitads u en parts d’edifizis betg abitadas, ch’èn mantegnids en lur substanza, vegnan permessas mesiras architectonicas, sch’ellas servan als abitants d’in edifizi d’abitar vischin a tegnair animals sco hobi e sch’ellas garanteschan ch’ils animals pon vegnir tegnids confurm a lur natira.
 
@@ -537,15 +505,15 @@ Tegnair animals sco hobi
 
 <sup>4</sup> Clasiras che servan a la pasculaziun e che na chaschunan nagins dischavantatgs per la cuntrada vegnan permess er, sch’ils animals vegnan tegnids en la zona da construcziun.
 
-<sup>5</sup> Las permissiuns tenor quest artitgel dastgan vegnir concedidas mo, sche las premissas da l’artitgel 24d alinea 3 èn ademplidas.
+<sup>5</sup> Las permissiuns tenor quest artitgel dastgan vegnir concedidas mo, sche las premissas da l’artitgel 24*d* alinea 3 èn ademplidas.
 
-<sup>6</sup> Il Cussegl federal regla ils detagls. El fixescha en spezial, en tge relaziun che las pussaivladads da far midadas tenor quest artitgel stattan envers quellas tenor l’artitgel 24c e tenor l’artitgel 24d alinea 1.
+<sup>6</sup> Il Cussegl federal regla ils detagls. El fixescha en spezial, en tge relaziun che las pussaivladads da far midadas tenor quest artitgel stattan envers quellas tenor l’artitgel 24*c* e tenor l’artitgel 24*d* alinea 1.
 
-[^art_24e-1]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da matg 2014 (AS 2014 905; BBl 2012 6589 6607). 
+[^art_24e-1]: Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da matg 2014 ([AS **2014** 905](https://fedlex.data.admin.ch/eli/oc/2014/198); [BBl **2012** 6589](https://fedlex.data.admin.ch/eli/fga/2012/960)[6607](https://fedlex.data.admin.ch/eli/fga/2012/962)).
 
-### 3. secziun Cumpetenza e procedura
+#### 3. secziun Cumpetenza e procedura
 
-#### Art. 25 Cumpetenzas chantunalas <a id="art-25"></a>
+##### Art. 25 Cumpetenzas chantunalas <a id="art-25"></a>
 
 <sup>1</sup> Ils chantuns reglan las cumpetenzas e las proceduras.
 
@@ -553,12 +521,10 @@ Tegnair animals sco hobi
 
 <sup>2</sup> L’autoritad chantunala cumpetenta decida tar tut ils projects da construcziun ordaifer las zonas da construcziun, sch’els èn confurms a la zona u sch’i po vegnir concedida ina permissiun excepziunala per els.[^art_25-2]
 
-[^art_25-1]: Integrà tras la cifra I da la LF dals 6 d’oct. 1995 (AS 1996 965; BBl 1994 III 1075). Versiun tenor la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
-[^art_25-2]: Versiun tenor la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
+[^art_25-1]: Integrà tras la cifra I da la LF dals 6 d’oct. 1995 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)). Versiun tenor la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
+[^art_25-2]: Versiun tenor la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
-#### Art. 25a[^art_25a-1] <a id="art-25a"></a>
-
-Princips da la coordinaziun
+##### Art. 25*a*[^art_25a-1] Princips da la coordinaziun <a id="art-25a"></a>
 
 <sup>1</sup> Sche la construcziun u la midada d’in edifizi u stabiliment dovra disposiziuns da pliras autoritads, sto vegnir designada in’autoritad che procura per ina coordinaziun suffizienta.
 
@@ -573,9 +539,9 @@ Princips da la coordinaziun
 
 <sup>4</sup> Quests princips èn applitgabels confurm al senn per la procedura dal plan d’utilisaziun.
 
-[^art_25a-1]: Integrà tras la cifra I da la LF dals 6 d’oct. 1995, en vigur dapi il 1. da schan. 1997 (AS 1996 965; BBl 1994 III 1075). 
+[^art_25a-1]: Integrà tras la cifra I da la LF dals 6 d’oct. 1995, en vigur dapi il 1. da schan. 1997 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
-#### Art. 26 Approvaziun dals plans d’utilisaziun tras in’autoritad chantunala <a id="art-26"></a>
+##### Art. 26 Approvaziun dals plans d’utilisaziun tras in’autoritad chantunala <a id="art-26"></a>
 
 <sup>1</sup> In’autoritad chantunala approvescha ils plans d’utilisaziun e lur adattaziuns.
 
@@ -583,29 +549,35 @@ Princips da la coordinaziun
 
 <sup>3</sup> Sch’ils plans d’utilisaziun èn vegnids approvads da l’autoritad chantunala, daventan els liants.
 
-#### Art. 27 Zonas da planisaziun <a id="art-27"></a>
+##### Art. 27 Zonas da planisaziun <a id="art-27"></a>
 
 <sup>1</sup> Sche plans d’utilisaziun ston vegnir adattads u sch’els n’èn betg anc avant maun, po l’autoritad cumpetenta determinar zonas da planisaziun per territoris circumscrits detagliadamain. Entaifer las zonas da planisaziun na dastga vegnir fatg nagut che pudess engrevgiar la planisaziun d’utilisaziun.
 
 <sup>2</sup> Zonas da planisaziun dastgan vegnir determinadas per maximalmain 5 onns; il dretg chantunal po prevair ina prolungaziun.
 
-#### Art. 27a[^art_27a-1] <a id="art-27a"></a>
+##### Art. 27*a*[^art_27a-1] Disposiziuns restrictivas dals chantuns per construir ordaifer las zonas da construcziun <a id="art-27a"></a>
 
-Disposiziuns restrictivas dals chantuns per construir ordaifer las zonas da construcziun
+Sin via da la legislaziun chantunala pon vegnir decretadas disposiziuns restrictivas tar ils artitgels 16*a* alinea 2, 24*b*, 24*c* e 24*d*.
 
-Sin via da la legislaziun chantunala pon vegnir decretadas disposiziuns restrictivas tar ils artitgels 16a alinea 2, 24b, 24c e 24d.
-
-[^art_27a-1]: Integrà tras la cifra I da la LF dals 23 da mars 2007 (AS 2007 3637; BBl 2005 7097). Versiun tenor la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da nov. 2012 (AS 2012 5535; BBl 2011 7083 7097). 
+[^art_27a-1]: Integrà tras la cifra I da la LF dals 23 da mars 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)). Versiun tenor la cifra I da la LF dals 23 da dec. 2011, en vigur dapi il 1. da nov. 2012 ([AS **2012** 5535](https://fedlex.data.admin.ch/eli/oc/2012/640); [BBl **2011** 7083](https://fedlex.data.admin.ch/eli/fga/2011/1125)[7097](https://fedlex.data.admin.ch/eli/fga/2011/1127)).
 
 ## 3. titel Contribuziuns federalas
 
 ### Art. 28[^art_28-1] <a id="art-28"></a>
 
-[^art_28-1]: Abolì tras la cifra I da la LF dals 13 da dec. 2002, cun effect dapi il 1. da fan. 2003 (AS 2003 1021; BBl 2002 6965). 
+[^art_28-1]: Abolì tras la cifra I da la LF dals 13 da dec. 2002, cun effect dapi il 1. da fan. 2003 ([AS **2003** 1021](https://fedlex.data.admin.ch/eli/oc/2003/181); [BBl **2002** 6965](https://fedlex.data.admin.ch/eli/fga/2002/1110)).
 
 ### Art. 29 Contribuziuns ad indemnisaziuns per mesiras da protecziun <a id="art-29"></a>
 
 La Confederaziun po pajar contribuziuns ad indemnisaziuns per mesiras da protecziun spezialmain impurtantas tenor l’artitgel 17.
+
+### Art. 29*a*[^art_29a-1] Contribuziuns a projects <a id="art-29a"></a>
+
+<sup>1</sup> En collavuraziun cun ils chantuns, cun las citads e cun las vischnancas po la Confederaziun promover projects che servan duraivlamain a meglierar la qualitad d’abitar e la coesiun sociala en zonas d’abitar.
+
+<sup>2</sup> L’Uffizi federal da svilup dal territori coordinescha questa promoziun cun ils servetschs federals pertutgads e garantescha in’evaluaziun sistematica da las experientschas fatgas.
+
+[^art_29a-1]: Integrà tras la cifra 3 da l’agiunta da la LF dals 16 da dec. 2016 (integraziun), en vigur dapi il 1. da schan. 2019 ([AS **2017** 6521](https://fedlex.data.admin.ch/eli/oc/2017/718), [**2018** 3171](https://fedlex.data.admin.ch/eli/oc/2018/509); [BBl **2013** 2397](https://fedlex.data.admin.ch/eli/fga/2013/416), [**2016** 2821](https://fedlex.data.admin.ch/eli/fga/2016/524)).
 
 ### Art. 30 Premissa per autras contribuziuns <a id="art-30"></a>
 
@@ -621,7 +593,7 @@ Ils chantuns designeschan in post spezialisà per la planisaziun dal territori.
 
 Il post spezialisà da la Confederaziun è l’Uffizi federal da svilup dal territori[^art_32-1].
 
-[^art_32-1]: Designaziun tenor il conclus dal Cussegl federal betg publitgà dals 17 da matg 2000. 
+[^art_32-1]: Designaziun tenor il conclus dal Cussegl federal betg publitgà dals 17 da matg 2000.
 
 ## 5. titel Protecziun giuridica
 
@@ -636,14 +608,12 @@ Il post spezialisà da la Confederaziun è l’Uffizi federal da svilup dal terr
 - a.[^art_33-1] la legitimaziun almain en la medema dimensiun sco per recurs en chaussas da dretg public al Tribunal federal;
 - b. l’examinaziun cumpletta tras almain in’autoritad da recurs.
 
-<sup>4</sup> Per contestar disposiziuns d’autoritads chantunalas, per las qualas vegn applitgà l’artitgel 25a alinea 1, ston vegnir previsas instanzas da meds legals unitaras.[^art_33-2]
+<sup>4</sup> Per contestar disposiziuns d’autoritads chantunalas, per las qualas vegn applitgà l’artitgel 25*a* alinea 1, ston vegnir previsas instanzas da meds legals unitaras.[^art_33-2]
 
-[^art_33-1]: Versiun tenor la cifra 64 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
-[^art_33-2]: Integrà tras la cifra I da la LF dals 6 d’oct. 1995, en vigur dapi il 1. da schan. 1997 (AS 1996 965; BBl 1994 III 1075). 
+[^art_33-1]: Versiun tenor la cifra 64 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_33-2]: Integrà tras la cifra I da la LF dals 6 d’oct. 1995, en vigur dapi il 1. da schan. 1997 ([AS **1996** 965](https://fedlex.data.admin.ch/eli/oc/1996/965_965_965); [BBl **1994** III 1075](https://fedlex.data.admin.ch/eli/fga/1994/3_1075_1059_971)).
 
-### Art. 34[^art_34-1] <a id="art-34"></a>
-
-Dretg federal
+### Art. 34[^art_34-1] Dretg federal <a id="art-34"></a>
 
 <sup>1</sup> Per ils meds legals ad autoritads federalas valan las disposiziuns generalas da la giurisdicziun federala.
 
@@ -651,13 +621,13 @@ Dretg federal
 
 - a. indemnisaziuns sco consequenza da restricziuns da la proprietad (art. 5);
 - b. la confurmitad a la zona d’edifizis e da stabiliments ordaifer las zonas da construcziun;
-- c. permissiuns en il senn dals artitgels 24–24d e 37a.[^art_34-2]
+- c. permissiuns en il senn dals artitgels 24–24*d* e 37*a*.[^art_34-2]
 
-<sup>3</sup> L’Uffizi federal d’agricultura ha il dretg da far recurs cunter decisiuns davart pro-jects che dovran surfatschas cun culturas alternantas.[^art_34-3]
+<sup>3</sup> L’Uffizi federal d’agricultura ha il dretg da far recurs cunter decisiuns davart projects che dovran surfatschas cun culturas alternantas.[^art_34-3]
 
-[^art_34-1]: Versiun tenor la cifra 64 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
-[^art_34-2]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
-[^art_34-3]: Integrà tras la cifra 5 da l’agiunta da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863; BBl 2012 2075). 
+[^art_34-1]: Versiun tenor la cifra 64 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_34-2]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
+[^art_34-3]: Integrà tras la cifra 5 da l’agiunta da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 ([AS **2013** 3463](https://fedlex.data.admin.ch/eli/oc/2013/646)[3863](https://fedlex.data.admin.ch/eli/oc/2013/710); [BBl **2012** 2075](https://fedlex.data.admin.ch/eli/fga/2012/356)).
 
 ## 6. titel Disposiziuns finalas
 
@@ -672,20 +642,20 @@ Dretg federal
 
 <sup>3</sup> Ils plans d’utilisaziun ch’èn valaivels il mument che questa lescha entra en vigur restan en vigur tenor il dretg chantunal fin a l’approvaziun tras l’autoritad cumpetenta.[^art_35-4]
 
-[^art_35-1]: Versiun tenor la cifra II 27 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121). 
-[^art_35-2]: Abolì tras la cifra II 27 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121). 
-[^art_35-3]: Abolì tras la cifra II 27 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121). 
-[^art_35-4]: Versiun tenor la cifra II 27 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121). 
+[^art_35-1]: Versiun tenor la cifra II 27 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 ([AS **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [BBl **2007** 6121](https://fedlex.data.admin.ch/eli/fga/2007/885)).
+[^art_35-2]: Abolì tras la cifra II 27 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 ([AS **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [BBl **2007** 6121](https://fedlex.data.admin.ch/eli/fga/2007/885)).
+[^art_35-3]: Abolì tras la cifra II 27 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 ([AS **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [BBl **2007** 6121](https://fedlex.data.admin.ch/eli/fga/2007/885)).
+[^art_35-4]: Versiun tenor la cifra II 27 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 ([AS **2008** 3437](https://fedlex.data.admin.ch/eli/oc/2008/447); [BBl **2007** 6121](https://fedlex.data.admin.ch/eli/fga/2007/885)).
 
 ### Art. 36 Mesiras introductivas dals chantuns <a id="art-36"></a>
 
 <sup>1</sup> Ils chantuns decreteschan las prescripziuns ch’èn necessarias per applitgar questa lescha.
 
-<sup>2</sup> Uschè ditg ch’il dretg chantunal na designescha naginas autras autoritads, han las regenzas chantunalas il dretg da prender regulaziuns provisoricas, en spezial da determinar zonas da planisaziun (art. 27) e da decretar disposiziuns restrictivas per construir ordaifer las zonas da construcziun (art. 27a).[^art_36-1]
+<sup>2</sup> Uschè ditg ch’il dretg chantunal na designescha naginas autras autoritads, han las regenzas chantunalas il dretg da prender regulaziuns provisoricas, en spezial da determinar zonas da planisaziun (art. 27) e da decretar disposiziuns restrictivas per construir ordaifer las zonas da construcziun (art. 27*a*).[^art_36-1]
 
 <sup>3</sup> Uschè ditg ch’i na dat naginas zonas da construcziun e ch’il dretg chantunal na prevesa nagut auter, vala il territori per gronda part surbajegià sco zona da construcziun provisorica.
 
-[^art_36-1]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 (AS 2007 3637; BBl 2005 7097). 
+[^art_36-1]: Versiun tenor la cifra I da la LF dals 23 da mars 2007, en vigur dapi il 1. da sett. 2007 ([AS **2007** 3637](https://fedlex.data.admin.ch/eli/oc/2007/452); [BBl **2005** 7097](https://fedlex.data.admin.ch/eli/fga/2005/1151)).
 
 ### Art. 37 Zonas d’utilisaziun temporaras <a id="art-37"></a>
 
@@ -693,29 +663,23 @@ Dretg federal
 
 <sup>2</sup> Uschespert ch’ils plans d’utilisaziun èn avant maun, abolescha il Cussegl federal las zonas d’utilisaziun temporaras.
 
-### Art. 37a[^art_37a-1] <a id="art-37a"></a>
-
-Edifizis e stabiliments commerzials esters a la zona ordaifer zonas da construcziun
+### Art. 37*a*[^art_37a-1] Edifizis e stabiliments commerzials esters a la zona ordaifer zonas da construcziun <a id="art-37a"></a>
 
 Il Cussegl federal regla las premissas, sut las qualas èn admissiblas midadas d’intent d’edifizis e da stabiliments che vegnan duvrads commerzialmain, ch’èn vegnids construids avant il 1. da schaner 1980 e ch’èn daventads dapi lura inconfurms a la zona sco consequenza da las midadas dals plans d’utilisaziun.
 
-[^art_37a-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 (AS 2000 2042; BBl 1996 III 513). 
+[^art_37a-1]: Integrà tras la cifra I da la LF dals 20 da mars 1998, en vigur dapi il 1. da sett. 2000 ([AS **2000** 2042](https://fedlex.data.admin.ch/eli/oc/2000/309); [BBl **1996** III 513](https://fedlex.data.admin.ch/eli/fga/1996/3_513_485_457)).
 
-### Art. 38[^art_38-1] <a id="art-38"></a>
-
-Disposiziun transitorica da la midada dals 17 da december 2010
+### Art. 38[^art_38-1] Disposiziun transitorica da la midada dals 17 da december 2010 <a id="art-38"></a>
 
 <sup>1</sup> Ils chantuns pertutgads adattan lur plans directivs entaifer in termin da 3 onns suenter l’entrada en vigur da questa midada a sias exigenzas e procuran che las vischnancas pertutgadas prendian mesiras adattadas entaifer la medema perioda, en spezial ch’ellas fixeschian contingents annuals, ch’ellas fixeschian quotas d’emprimas abitaziuns, ch’ellas determineschian zonas d’utilisaziun spezialas u ch’ellas incasseschian taxas directivas.
 
 <sup>2</sup> Suenter la scadenza da quest termin na dastgan vegnir permessas naginas abitaziuns secundaras uschè ditg, fin ch’ils chantuns e las vischnancas han prendì las mesiras necessarias.
 
-[^art_38-1]: AS 2011 2913; BBl 2007 5765. Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_38-1]: [AS **2011** 2913](https://fedlex.data.admin.ch/eli/oc/2011/377); [BBl **2007** 5765](https://fedlex.data.admin.ch/eli/fga/2007/793). Versiun tenor la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
-### Art. 38a[^art_38a-1] <a id="art-38a"></a>
+### Art. 38*a*[^art_38a-1] Disposiziuns transitoricas da la midada dals 15 da zercladur 2012 <a id="art-38a"></a>
 
-Disposiziuns transitoricas da la midada dals 15 da zercladur 2012
-
-<sup>1</sup> Entaifer 5 onns dapi l’entrada en vigur da la midada dals 15 da zercladur 2012 adattan ils chantuns lur plans directivs a las pretensiuns dals artitgels 8 ed 8a alinea 1.
+<sup>1</sup> Entaifer 5 onns dapi l’entrada en vigur da la midada dals 15 da zercladur 2012 adattan ils chantuns lur plans directivs a las pretensiuns dals artitgels 8 ed 8*a* alinea 1.
 
 <sup>2</sup> Fin ch’il Cussegl federal n’ha betg approvà questas adattaziuns dal plan directiv, na dastga il chantun respectiv betg engrondir la surfatscha totala da las zonas da construcziun ch’èn vegnidas determinadas cun vigur legala.
 
@@ -725,7 +689,7 @@ Disposiziuns transitoricas da la midada dals 15 da zercladur 2012
 
 <sup>5</sup> Suenter la scadenza dal termin tenor l’alinea 4 na dastga il chantun respectiv determinar naginas novas zonas da construcziun, uschè ditg ch’el na dispona betg d’ina cumpensaziun adequata tenor las pretensiuns da l’artitgel 5. Il Cussegl federal designescha quests chantuns, suenter ch’els han pudì vegnir a pled.
 
-[^art_38a-1]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_38a-1]: Integrà tras la cifra I da la LF dals 15 da zer. 2012, en vigur dapi il 1. da matg 2014 ([AS **2014** 899](https://fedlex.data.admin.ch/eli/oc/2014/197); [BBl **2010** 1049](https://fedlex.data.admin.ch/eli/fga/2010/186)).
 
 ### Art. 39 Referendum ed entrada en vigur <a id="art-39"></a>
 
@@ -733,6 +697,6 @@ Disposiziuns transitoricas da la midada dals 15 da zercladur 2012
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 198088
+Data da l’entrada en vigur: 1. da schaner 1980[^art_39-1]
 
-<sup>88</sup> COCF dals 14 da nov. 1979. 
+[^art_39-1]: COCF dals 14 da nov. 1979.
