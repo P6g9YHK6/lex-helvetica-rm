@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [142.31](142.31%20Lescha%20d%27asil%20%28LAsil%29.md) | Lescha d'asil dals 26 da zercladur 1998 (LAsil) | LAsil | 1999-10-01 | 2019-03-01 ([AS 2018 2855](https://fedlex.data.admin.ch/eli/oc/2018/438)) |
+| [142.31](142.31%20Lescha%20d%27asil%20%28LAsil%29.md) | Lescha d'asil dals 26 da zercladur 1998 (LAsil) | LAsil | 1999-10-01 | 2019-06-01 ([AS 2019 1413](https://fedlex.data.admin.ch/eli/oc/2019/278)) |
