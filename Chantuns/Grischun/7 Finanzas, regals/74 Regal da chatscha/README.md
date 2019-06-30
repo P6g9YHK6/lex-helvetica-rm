@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [740.000](740.000%20Lescha%20chantunala%20da%20chatscha%20%28LCC%29.md) | Lescha chantunala da chatscha | LCC | 2006-06-01 | 2017-05-01 ([GR 2017-002](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3262/pdf_file)) |
+| [740.000](740.000%20Lescha%20chantunala%20da%20chatscha%20%28LCC%29.md) | Lescha chantunala da chatscha | LCC | 2006-06-01 | 2019-07-01 ([GR 2019-006](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3526/pdf_file)) |
 | [740.010](740.010%20Ordinaziun%20chantunala%20da%20chatscha%20%28OCC%29.md) | Ordinaziun chantunala da chatscha | OCC | 2003-12-01 | 2016-12-01 ([GR 2016-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3229/pdf_file)) |
 | [740.020](740.020%20Ordinaziun%20da%20la%20regenza%20davart%20la%20chatscha%20%28ORCh%29.md) | Ordinaziun da la regenza davart la chatscha | ORCh | 2005-01-01 | 2017-09-01 ([GR 2017-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3349/pdf_file)) |
 | [740.025](740.025%20Ordinaziun%20davart%20l%27exercizi%20da%20la%20chatscha%20%28prescripziuns%20da%20chatscha%3B%20OECh%29.md) | Ordinaziun davart l'exercizi da la chatscha | prescripziuns da chatscha; OECh | 2018-08-01 | 2018-08-01 ([GR 2018-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3442/pdf_file)) |
