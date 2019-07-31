@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 15](https://img.shields.io/badge/Decrets-15-A3261F)
+![Decrets: 16](https://img.shields.io/badge/Decrets-16-A3261F)
 
 ## Decrets
 
@@ -18,6 +18,7 @@
 | [425.130](425.130%20Ordinaziun%20davart%20la%20scola%20media%20commerziala%20%28OSMC%29.md) | Ordinaziun davart la scola media commerziala | OSMC | 2004-08-15 | 2019-08-01 ([GR 2019-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3535/pdf_file)) |
 | [425.135](425.135%20Manar%20ina%20scola%20media%20da%20diplom%20a%20la%20scola%20chantunala%20grischuna.md) | Manar ina scola media da diplom a la scola chantunala grischuna |  | 1997-08-01 | 1997-08-01 |
 | [425.140](425.140%20Ordinaziun%20davart%20la%20scola%20media%20spezialisada%20%28OSMS%29.md) | Ordinaziun davart la scola media spezialisada | OSMS | 2005-08-01 | 2019-08-01 ([GR 2019-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3535/pdf_file)) |
+| [425.170](425.170%20Ordinaziun%20davart%20las%20chasas%20da%20dimora%20en%20ils%20fatgs%20da%20scola%20media%20%28ODM%29.md) | Ordinaziun davart las chasas da dimora en ils fatgs da scola media | ODM | 2019-08-01 | 2019-08-01 ([GR 2019-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3550/pdf_file)) |
 | [425.185](425.185%20Renconuschientscha%20da%20l%27examen%20da%20qualificaziun%20per%20magisters%20secundars%20e%20magisters%20spezialisads%E2%80%A6.md) | Renconuschientscha da l'examen da qualificaziun per magisters secundars e magisters spezialisads dal stgalim da la scola secundara a l'universitad da Turitg |  | 1983-02-07 | 1983-02-07 |
 | [425.400](425.400%20Curs%20da%20rumantsch%20per%20na%20Rumantschs%20a%20la%20scola%20chantunala%20grischuna.md) | Curs da rumantsch per na Rumantschs a la scola chantunala grischuna |  | 1947-09-01 | 1947-09-01 |
 | [425.450](425.450%20Reglament%20per%20la%20musica%20da%20cadettas%20e%20da%20cadets%20da%20la%20scola%20chantunala.md) | Reglament per la musica da cadettas e da cadets da la scola chantunala |  | 2005-09-01 | 2005-09-01 |
