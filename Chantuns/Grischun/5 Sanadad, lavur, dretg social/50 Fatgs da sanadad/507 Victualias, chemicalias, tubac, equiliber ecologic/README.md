@@ -2,14 +2,13 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 5](https://img.shields.io/badge/Decrets-5-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [507.100](507.100%20Ordinaziun%20executiva%20tar%20la%20lescha%20federala%20davart%20victualias%20ed%20objects%E2%80%A6%20%28ordinaziun%20da%20victualias%29.md) | Ordinaziun executiva tar la lescha federala davart victualias ed objects da diever | ordinaziun da victualias | 1996-07-01 | 2011-01-01 ([GR 2010-053](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2296/pdf_file)) |
-| [507.210](507.210%20Ordinaziun%20davart%20ils%20bogns%20e%20whirlpools%20publics.md) | Ordinaziun davart ils bogns e whirlpools publics |  | 1998-12-01 | 1998-12-01 |
 | [507.310](507.310%20Ordinaziun%20davart%20las%20taxas%20en%20il%20sectur%20da%20las%20victualias%2C%20da%20las%20chemicalias%20e%20da%20l%27equiliber%E2%80%A6%20%28OTVC%29.md) | Ordinaziun davart las taxas en il sectur da las victualias, da las chemicalias e da l'equiliber ecologic | OTVC | 2009-01-01 | 2019-10-01 ([GR 2019-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3574/pdf_file)) |
 | [507.400](507.400%20Ordinaziun%20chantunala%20davart%20l%27igiena%20da%20charn.md) | Ordinaziun chantunala davart l'igiena da charn |  | 2000-01-01 | 2011-01-01 ([GR 2010-053](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2296/pdf_file)) |
 | [507.410](507.410%20Tariffa%20d%27indemnisaziun%20per%20las%20controlladras%20e%20per%20ils%20controlladers%20da%20charn.md) | Tariffa d'indemnisaziun per las controlladras e per ils controlladers da charn |  | 2000-01-01 | 2007-01-01 ([GR 2006-051](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1336/pdf_file)) |
