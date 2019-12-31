@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [920.100](920.100%20Lescha%20chantunala%20davart%20il%20guaud%20%28LCG%29.md) | Lescha chantunala davart il guaud | LCG | 2000-11-26 | 2013-01-01 ([GR 2012-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2647/pdf_file)) |
+| [920.100](920.100%20Lescha%20chantunala%20davart%20il%20guaud%20%28LCG%29.md) | Lescha chantunala davart il guaud | LCG | 2000-11-26 | 2020-01-01 ([GR 2019-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3625/pdf_file)) |
 | [920.110](920.110%20Ordinaziun%20chantunala%20davart%20il%20guaud%20%28OCG%29.md) | Ordinaziun chantunala davart il guaud | OCG | 2005-11-01 | 2017-07-01 ([GR 2017-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3310/pdf_file)) |
 | [920.600](920.600%20Ordinaziun%20davart%20la%20planisaziun%20forestala%20%28OPF%29.md) | Ordinaziun davart la planisaziun forestala | OPF | 1998-10-27 | 2014-09-01 ([GR 2014-015](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2890/pdf_file)) |
 | [920.750](920.750%20Cunvegna%20davart%20l%27engrondiment%20ed%20il%20manaschi%20da%20la%20scola%20interchantunala%20da%20selviculturs%E2%80%A6%20%28SISM%29.md) | Cunvegna davart l'engrondiment ed il manaschi da la scola interchantunala da selviculturs Maiavilla (SISM) |  | 1993-01-01 | 1993-01-01 |
