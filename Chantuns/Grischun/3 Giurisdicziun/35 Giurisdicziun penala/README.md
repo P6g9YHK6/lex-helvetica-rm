@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [350.100](350.100%20Lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28LItCPP%29.md) | Lescha introductiva tar il cudesch da procedura penala svizzer | LItCPP | 2008-05-01 | 2019-01-01 ([GR 2018-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3496/pdf_file)) |
+| [350.100](350.100%20Lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28LItCPP%29.md) | Lescha introductiva tar il cudesch da procedura penala svizzer | LItCPP | 2008-05-01 | 2020-01-01 ([GR 2019-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3625/pdf_file)) |
 | [350.110](350.110%20Ordinaziun%20tar%20la%20lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28ORtLItCPP%29.md) | Ordinaziun tar la lescha introductiva tar il cudesch da procedura penala svizzer | ORtLItCPP | 2011-01-01 | 2020-01-01 ([GR 2019-025](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3613/pdf_file)) |
 | [350.140](350.140%20Ordinaziun%20davart%20ils%20attestats%20da%20buna%20conduita.md) | Ordinaziun davart ils attestats da buna conduita |  | 1992-09-01 | 2011-01-01 |
 | [350.150](350.150%20Ordinaziun%20tar%20la%20legislaziun%20federala%20davart%20ils%20profils%20dal%20DNA.md) | Ordinaziun tar la legislaziun federala davart ils profils dal DNA |  | 2008-01-01 | 2010-01-01 |
