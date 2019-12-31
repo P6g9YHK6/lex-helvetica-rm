@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [272](272%20Cudesch%20da%20procedura%20civila%20svizzer%20%28Cudesch%20da%20procedura%20civila%2C%20CPC%29.md) | Cudesch da procedura civila svizzer dals 19 da december 2008 (Cudesch da procedura civila, CPC) | CPC | 2011-01-01 | 2018-01-01 ([AS 2016 3643](https://fedlex.data.admin.ch/eli/oc/2016/612)) |
+| [272](272%20Cudesch%20da%20procedura%20civila%20svizzer%20%28Cudesch%20da%20procedura%20civila%2C%20CPC%29.md) | Cudesch da procedura civila svizzer dals 19 da december 2008 (Cudesch da procedura civila, CPC) | CPC | 2011-01-01 | 2020-01-01 ([AS 2019 4631](https://fedlex.data.admin.ch/eli/oc/2019/762)) |
