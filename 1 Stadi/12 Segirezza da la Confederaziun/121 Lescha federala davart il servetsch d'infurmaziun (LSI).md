@@ -3,34 +3,34 @@ sr: "121"
 title: "Lescha federala dals 25 da settember 2015 davart il servetsch d'infurmaziun (LSI)"
 short: "LSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20180301/rm"
-version_date: "2018-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20200324/rm"
+version_date: "2020-03-24"
 type: "Lescha federala"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
+
+# Lescha federala davart il servetsch d’infurmaziun
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun,numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-# Lescha federala davart il servetsch d’infurmaziun 
+(LSI)
 
-## (LSI)
-
-dals 25 da settember 2015 (versiun dal 1. da mars 2018)
+dals 25 da settember 2015 (versiun dal 24 da mars 2020)
 
 L’Assamblea federala da la Confederaziun svizra,
 
-sa basond sin ils artitgels 54 alinea 1 e 173 alinea 2 da la Constituziun federala[^lsi-1], suenter avair gì invista da la missiva dal Cussegl federal dals 19 da favrer 2014[^lsi-2],
+sa basond sin ils artitgels 54 alinea 1 e 173 alinea 2 da la Constituziun federala[^preamble-1], suenter avair gì invista da la missiva dal Cussegl federal dals 19 da favrer 2014[^preamble-2],
 
 concluda:
 
-[^lsi-1]: SR 101 
-[^lsi-2]: BBl 2014 2105 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)
 
-### 1. chapitel Disposiziuns generalas e princips da la procuraziun d’infurmaziuns 
+## 1. chapitel Disposiziuns generalas e princips da la procuraziun d’infurmaziuns
 
-#### Art. 1 Object <a id="art-1"></a>
+### Art. 1 Object <a id="art-1"></a>
 
 Questa lescha regla:
 
@@ -38,7 +38,7 @@ Questa lescha regla:
 - b. la collavuraziun dal SIC cun autras autoritads da la Confederaziun, cun ils chantuns, cun l’exteriur e cun persunas privatas;
 - c. la direcziun politica dal SIC sco er la controlla e la surveglianza da las activitads d’infurmaziun.
 
-#### Art. 2 Intent <a id="art-2"></a>
+### Art. 2 Intent <a id="art-2"></a>
 
 La finamira da questa lescha è la protecziun d’interess impurtants da la Svizra; ella ha l’intent:
 
@@ -47,7 +47,7 @@ La finamira da questa lescha è la protecziun d’interess impurtants da la Sviz
 - c. da sustegnair l’abilitad d’agir da la Svizra;
 - d. da contribuir a la protecziun d’interess da segirezza internaziunals.
 
-#### Art. 3 Protecziun d’ulteriurs interess impurtants da la Svizra <a id="art-3"></a>
+### Art. 3 Protecziun d’ulteriurs interess impurtants da la Svizra <a id="art-3"></a>
 
 En cas d’ina smanatscha greva e directa po il Cussegl federal laschar entrar en acziun il SIC per mantegnair auters interess da la Svizra ultra da quels menziunads en l’artitgel 2 cun l’intent da:
 
@@ -55,7 +55,7 @@ En cas d’ina smanatscha greva e directa po il Cussegl federal laschar entrar e
 - b. sustegnair la politica exteriura da la Svizra;
 - c. proteger la Svizra sco plazza industriala, economica e finanziala.
 
-#### Art. 4 Autoritads e persunas pertutgadas <a id="art-4"></a>
+### Art. 4 Autoritads e persunas pertutgadas <a id="art-4"></a>
 
 Questa lescha vala per las suandantas autoritads e persunas:
 
@@ -63,11 +63,11 @@ Questa lescha vala per las suandantas autoritads e persunas:
 - b. autoritads da la Confederaziun e dals chantuns sco er organisaziuns e persunas dal dretg public u privat che disponan d’infurmaziuns relevantas per las activitads d’infurmaziun;
 - c. persunas privatas ch’èn obligadas tenor questa lescha da transmetter infurmaziuns ch’èn relevantas per las activitads d’infurmaziun.
 
-#### Art. 5 Princips da la procuraziun d’infurmaziuns <a id="art-5"></a>
+### Art. 5 Princips da la procuraziun d’infurmaziuns <a id="art-5"></a>
 
 <sup>1</sup> Per ademplir sias incumbensas sa procura il SIC infurmaziuns tant da funtaunas d’infurmaziun accessiblas al public sco er da funtaunas d’infurmaziun betg accessiblas al public.
 
-<sup>2</sup> En quest connex sa serva el da mesiras da procuraziun betg suttamessas ad in’auto-risaziun e da mesiras da procuraziun suttamessas ad in’autorisaziun.
+<sup>2</sup> En quest connex sa serva el da mesiras da procuraziun betg suttamessas ad in’autorisaziun e da mesiras da procuraziun suttamessas ad in’autorisaziun.
 
 <sup>3</sup> El tscherna mintgamai la mesira da procuraziun che:
 
@@ -82,22 +82,23 @@ Questa lescha vala per las suandantas autoritads e persunas:
 
 <sup>7</sup> El stizza las datas ch’èn vegnidas utilisadas en ina moda che sa referescha a la persuna, uschespert che activitads tenor l’alinea 6 pon vegnir exclusas, il pli tard però 1 onn suenter la registraziun, sche las activitads n’èn betg cumprovadas fin a quest termin.
 
-<sup>8</sup> El po er sa procurar e tractar infurmaziuns tenor l’alinea 5 davart organisaziuns e gruppaziuns inscrittas sin la glista d’observaziun tenor l’artitgel 72 u davart lur ex-ponents, sche las smanatschas che vegnan represchentadas da questas organisaziuns e gruppaziuns pon vegnir giuditgadas uschia.
+<sup>8</sup> El po er sa procurar e tractar infurmaziuns tenor l’alinea 5 davart organisaziuns e gruppaziuns inscrittas sin la glista d’observaziun tenor l’artitgel 72 u davart lur exponents, sche las smanatschas che vegnan represchentadas da questas organisaziuns e gruppaziuns pon vegnir giuditgadas uschia.
 
-### 2. chapitel Incumbensas e collavuraziun dal SIC
+## 2. chapitel Incumbensas e collavuraziun dal SIC
 
-### 1. secziun Incumbensas, mesiras da protecziun e da segirezza sco er armaziun 
+### 1. secziun Incumbensas, mesiras da protecziun e da segirezza sco er armaziun
 
 #### Art. 6 Incumbensas dal SIC <a id="art-6"></a>
 
 <sup>1</sup> La procuraziun e l’elavuraziun d’infurmaziuns dal SIC serva:
 
-- a. a percepir ad ura ed ad impedir smanatschas da la segirezza interna u externa che vegnan chaschunadas da:
-- 1. terrorissem,
-- 2. spiunascha,
-- 3. la derasaziun d’armas nuclearas, biologicas u chemicas, inclusiv lur sistems purtaders, sco er tut la rauba e tut las tecnologias da gener civil e militar che pon vegnir duvradas per construir questas armas (proliferaziun NBC) u dal commerzi illegal cun substanzas radioactivas, cun material da guerra u cun auter material d’armament,
-- 4. attatgas sin infrastructuras d’infurmaziun, da communicaziun, d’energia, da transport u d’auter gener ch’èn indispensablas per il funcziunament da la societad, da l’economia e dal stadi (infrastructuras criticas),
-- 5. extremissem violent;
+  a percepir ad ura ed ad impedir smanatschas da la segirezza interna u externa che vegnan chaschunadas da:
+  - 1. terrorissem,
+  - 2. spiunascha,
+  - 3. la derasaziun d’armas nuclearas, biologicas u chemicas, inclusiv lur sistems purtaders, sco er tut la rauba e tut las tecnologias da gener civil e militar che pon vegnir duvradas per construir questas armas (proliferaziun NBC) u dal commerzi illegal cun substanzas radioactivas, cun material da guerra u cun auter material d’armament,
+  - 4. attatgas sin infrastructuras d’infurmaziun, da communicaziun, d’energia, da transport u d’auter gener ch’èn indispensablas per il funcziunament da la societad, da l’economia e dal stadi (infrastructuras criticas),
+  - 5. extremissem violent;
+- a.
 - b. a constatar, observar e giuditgar andaments a l’exteriur ch’èn relevants per la politica da segirezza;
 - c. a proteger l’abilitad d’agir da la Svizra;
 - d. a proteger ulteriurs interess impurtants da la Svizra tenor l’artitgel 3, sch’igl è avant maun ina incumbensa concreta dal Cussegl federal per quai.
@@ -118,16 +119,18 @@ Questa lescha vala per las suandantas autoritads e persunas:
 
 <sup>1</sup> Il SIC prenda mesiras per garantir la protecziun e la segirezza da ses collavuraturs, da sias installaziuns e da las datas ch’el tracta. Per quest intent po el:
 
-- a. far en sias localitads controllas da las tastgas e da persunas tar: 1. collavuraturs dal SIC,
-- 2. persunas che lavuran per in temp limità per il SIC,
-- 3. collavuraturs d’interpresas che furneschan servetschs a favur dal SIC en sias localitads;
+  far en sias localitads controllas da las tastgas e da persunas tar:
+  - 1. collavuraturs dal SIC,
+  - 2. persunas che lavuran per in temp limità per il SIC,
+  - 3. collavuraturs d’interpresas che furneschan servetschs a favur dal SIC en sias localitads;
+- a.
 - b. far controllas en las localitads dal SIC per verifitgar, sche las prescripziuns per proteger infurmaziuns classifitgadas vegnan observadas;
 - c. survegliar cun video locals d’archiv, da tresor e da deposit sco er las zonas d’access a las localitads dal SIC;
 - d. metter en funcziun en las localitads che vegnan duvradas dad el indrizs da telecommunicaziun disturbants tenor l’artitgel 34 alinea 1<sup>ter</sup> da la Lescha da telecommunicaziun dals 30 d’avrigl 1997[^art_7-1].
 
 <sup>2</sup> Il SIC maina ina rait da computer protegida per impedir che persunas nunautorisadas hajan access a ses sistems d’infurmaziun che ston vegnir protegids spezialmain.
 
-[^art_7-1]: SR 784.10 
+[^art_7-1]: [SR **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
 
 #### Art. 8 Armaziun <a id="art-8"></a>
 
@@ -178,7 +181,7 @@ Questa lescha vala per las suandantas autoritads e persunas:
 
 <sup>4</sup> Ils chantuns pon collavurar cun las autoritads da polizia estras ch’èn cumpetentas per quai en cas da dumondas da segirezza en la regiun da cunfin.
 
-### 3. chapitel Procuraziun d’infurmaziuns
+## 3. chapitel Procuraziun d’infurmaziuns
 
 ### 1. secziun Mesiras da procuraziun betg suttamessas a l’autorisaziun
 
@@ -201,7 +204,8 @@ Funtaunas d’infurmaziun publicas èn en spezial:
 
 <sup>1</sup> Funtaunas umanas èn persunas che:
 
-- a. communitgeschan al SIC infurmaziuns u enconuschientschas; b. prestan servetschs per il SIC che servan ad ademplir las incumbensas tenor questa lescha;
+- a. communitgeschan al SIC infurmaziuns u enconuschientschas;
+- b. prestan servetschs per il SIC che servan ad ademplir las incumbensas tenor questa lescha;
 - c. sustegnan il SIC a procurar infurmaziuns.
 
 <sup>2</sup> Il SIC po indemnisar adequatamain las funtaunas umanas per lur activitad. Sche quai è necessari per proteger la funtauna u per l’ulteriura procuraziun d’infurmaziuns, na valan questas indemnisaziuns ni sco entradas suttamessas a la taglia, ni sco entradas en il senn da la Lescha federala dals 20 da december 1946[^art_15-1] davart l’assicuranza per vegls e survivents.
@@ -212,7 +216,7 @@ Funtaunas d’infurmaziun publicas èn en spezial:
 
 <sup>5</sup> Las mesiras tenor ils alineas 3 e 4 èn limitadas a la perioda da la periclitaziun concreta. Excepziunalmain poi vegnir desistì d’ina limitaziun temporara u ina mesira limitada temporarmain po vegnir midada en ina mesira illimitada temporarmain, sche las ristgas per las persunas pertutgadas èn spezialmain grondas e sch’i sto vegnir fatg quint ch’ellas existian vinavant.
 
-[^art_15-1]: SR 831.10 
+[^art_15-1]: [SR **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
 
 #### Art. 16 Signalaments per tschertgar persunas ed objects <a id="art-16"></a>
 
@@ -227,8 +231,8 @@ Funtaunas d’infurmaziun publicas èn en spezial:
 
 <sup>3</sup> Il signalament na dastga betg vegnir publitgà per survegliar il vehichel d’ina persuna che appartegna ad ina da las gruppas professiunalas menziunadas en ils artitgels 171–173 dal Cudesch da procedura penala svizzer (CPP)[^art_16-2].
 
-[^art_16-1]: SR 361 
-[^art_16-2]: SR 312.0 
+[^art_16-1]: [SR **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
+[^art_16-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 ### 2. secziun Creaziuns da legendas ed identitads da finta
 
@@ -238,7 +242,7 @@ Funtaunas d’infurmaziun publicas èn en spezial:
 
 <sup>2</sup> Ultra da quai po el permetter en enclegientscha u sin dumonda d’in chantun ch’il SIC muneschia cun ina legenda er appartegnents da las autoritads executivas chantunalas.
 
-<sup>3</sup> Per crear e per mantegnair ina legenda po il SIC far u midar documents. Las auto-ritads cumpetentas federalas, chantunalas e communalas èn obligadas da collavurar cun il SIC.
+<sup>3</sup> Per crear e per mantegnair ina legenda po il SIC far u midar documents. Las autoritads cumpetentas federalas, chantunalas e communalas èn obligadas da collavurar cun il SIC.
 
 <sup>4</sup> Il directur dal SIC rapportescha mintga onn al schef dal DDPS, co che las creaziuns da legendas vegnan pratitgadas ed applitgadas.
 
@@ -259,13 +263,14 @@ Funtaunas d’infurmaziun publicas èn en spezial:
 
 <sup>3</sup> L’utilisaziun d’ina identitad da finta per procurar infurmaziuns è admessa mo, sche quai pertutga in champ d’incumbensas tenor l’artitgel 6 alinea 1 e sche:
 
-- a. la procuraziun d’infurmaziuns senza identitad da finta è restada senza success, fiss vana senza l’utilisaziun da l’identitad da finta u vegniss engrevgiada en moda sproporziunada; u b. in bain giuridic sco il corp e la vita u l’integritad corporala da la persuna ch’è fatschentada da procurar l’infurmaziun u d’ina persuna che stat datiers ad ella è smanatschà.
+- a. la procuraziun d’infurmaziuns senza identitad da finta è restada senza success, fiss vana senza l’utilisaziun da l’identitad da finta u vegniss engrevgiada en moda sproporziunada; u
+- b. in bain giuridic sco il corp e la vita u l’integritad corporala da la persuna ch’è fatschentada da procurar l’infurmaziun u d’ina persuna che stat datiers ad ella è smanatschà.
 
 <sup>4</sup> Per crear e per mantegnair ina identitad da finta po il SIC far u midar documents d’identitad, attestats ed ulteriurs documents sco er datas che sa refereschan a la persuna. Las autoritads cumpetentas federalas, chantunalas e communalas èn obligadas da collavurar cun il SIC.
 
 <sup>5</sup> Il SIC prenda las mesiras necessarias per che las persunas munidas cun ina identitad da finta na vegnian betg scuvridas.
 
-### 3. secziun Obligaziuns da dar infurmaziuns ed obligaziuns d’annunzia 
+### 3. secziun Obligaziuns da dar infurmaziuns ed obligaziuns d’annunzia
 
 #### Art. 19 Obligaziun da dar infurmaziuns en cas d’ina smanatscha concreta <a id="art-19"></a>
 
@@ -285,13 +290,11 @@ Funtaunas d’infurmaziun publicas èn en spezial:
 
 <sup>5</sup> Il Cussegl federal determinescha en in’ordinaziun las organisaziuns ch’èn obligadas da dar infurmaziuns; latiers tutgan en spezial organisaziuns dal dretg public e dal dretg privat che n’appartegnan betg a l’administraziun federala, uschenavant ch’ellas relaschan decrets u disposiziuns d’emprima instanza en il senn da l’artitgel 5 da la Lescha federala dals 20 december 1968[^art_19-3] davart la procedura administrativa u uschenavant ch’ellas adempleschan incumbensas d’execuziun ch’èn vegnidas delegadas ad ellas da la Confederaziun; exceptads en ils chantuns.
 
-[^art_19-1]: SR 311.0 
-[^art_19-2]: SR 321.0 
-[^art_19-3]: SR 172.021 
+[^art_19-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_19-2]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_19-3]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 
-#### Art. 20 <a id="art-20"></a>
-
-Obligaziun speziala da dar infurmaziuns ed obligaziun speziala d’annunzia
+#### Art. 20 Obligaziun speziala da dar infurmaziuns ed obligaziun speziala d’annunzia <a id="art-20"></a>
 
 <sup>1</sup> Las suandantas autoritads èn obligadas da dar infurmaziuns al SIC per che quel possia ademplir sias incumbensas:
 
@@ -306,33 +309,32 @@ Obligaziun speziala da dar infurmaziuns ed obligaziun speziala d’annunzia
 - i. autoritads ch’èn responsablas per il funcziunament da sistems d’informatica;
 - j. autoritads ch’èn responsablas per la surveglianza dal martgà da finanzas e per prender encunter annunzias en cas da suspect da la lavada da daners tar cas da finanziaziun dal terrorissem e da finanziaziun d’activitads da proliferaziun NBC a norma da la Lescha dals 10 d’october 1997[^art_20-1] davart la lavada da daners suspectus.
 
-<sup>2</sup> Las autoritads tenor l’alinea 1 èn obligadas da taschair envers terzas persunas davart la dumonda dal SIC e davart infurmaziuns ch’èn eventualmain vegnidas dadas. Ex-ceptada da quai è l’infurmaziun da posts superiurs e d’organs da surveglianza.
+<sup>2</sup> Las autoritads tenor l’alinea 1 èn obligadas da taschair envers terzas persunas davart la dumonda dal SIC e davart infurmaziuns ch’èn eventualmain vegnidas dadas. Exceptada da quai è l’infurmaziun da posts superiurs e d’organs da surveglianza.
 
-<sup>3</sup> Las autoritads tenor l’alinea 1 communitgeschan – senza ch’ellas sajan vegnidas intimadas – infurmaziuns, sch’ellas constateschan ina smanatscha concreta e greva da la segirezza interna u externa.
+<sup>3</sup> Las autoritads tenor l’alinea 1 communitgeschan – senza ch’ellas sajan vegnidas intimadas – infurmaziuns, sch’ellas constateschan ina smanatscha concreta e greva da la segirezza interna u externa.[^art_20-2]
 
 <sup>4</sup> Il Cussegl federal fixescha en ina glista betg publica, tge andaments e tge constataziuns che ston vegnir communitgads al SIC senza intimaziun da sia vart. El circumscriva la dimensiun da l’obligaziun d’annunzia e la procedura d’al dar infurmaziuns.
 
-[^art_20-1]: SR 955.0 
+[^art_20-1]: [SR **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
+[^art_20-2]: La rectificaziun da la Cumissiun da redacziun da la AF dals 12 da mars 2020, publitgada ils 24 da mars 2020, concerna mo il text franzos ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 21 Secret professiunal <a id="art-21"></a>
 
 En cas d’infurmaziuns tenor l’artitgel 19 u 20 resta observà il secret professiunal protegì tras lescha.
 
-#### Art. 22 <a id="art-22"></a>
-
-Procedura en cas da divergenzas d’opiniun tar las obligaziuns da dar infurmaziuns e d’annunzia
+#### Art. 22 Procedura en cas da divergenzas d’opiniun tar las obligaziuns da dar infurmaziuns e d’annunzia <a id="art-22"></a>
 
 <sup>1</sup> En cas da divergenzas d’opiniun tranter il SIC ed in’autra unitad da l’administraziun federala areguard l’obligaziun da dar infurmaziuns tenor l’artitgel 19 u 20 decida mintgamai l’autoritad da surveglianza cuminaivla definitivamain.
 
-<sup>2</sup> En cas da divergenzas d’opiniun tranter il SIC ed in’organisaziun, in organ u in’au-toritad, che n’appartegna betg a l’administraziun federala, areguard l’obligaziun da dar infurmaziuns tenor l’artitgel 19 u 20 decida il Tribunal administrativ federal tenor l’artitgel 36a da la Lescha dals 17 da zercladur 2005[^art_22-1] davart il Tribunal administrativ federal.
+<sup>2</sup> En cas da divergenzas d’opiniun tranter il SIC ed in’organisaziun, in organ u in’autoritad, che n’appartegna betg a l’administraziun federala, areguard l’obligaziun da dar infurmaziuns tenor l’artitgel 19 u 20 decida il Tribunal administrativ federal tenor l’artitgel 36*a* da la Lescha dals 17 da zercladur 2005[^art_22-1] davart il Tribunal administrativ federal.
 
-[^art_22-1]: SR 173.32 
+[^art_22-1]: [SR **173.32**](https://fedlex.data.admin.ch/eli/cc/2006/352)
 
 #### Art. 23 Annunzias ed infurmaziuns da terzas persunas <a id="art-23"></a>
 
 <sup>1</sup> Il SIC po prender encunter annunzias da mintga persuna.
 
-<sup>2</sup> Cun dumondas a bucca u en scrit po el sa procurar sistematicamain infurmaziuns ch’el dovra per ademplir sias incumbensas. El po envidar en scrit persunas ad inter-rogaziuns.
+<sup>2</sup> Cun dumondas a bucca u en scrit po el sa procurar sistematicamain infurmaziuns ch’el dovra per ademplir sias incumbensas. El po envidar en scrit persunas ad interrogaziuns.
 
 <sup>3</sup> El renda attent la persuna che vegn dumandada da dar infurmaziuns, ch’ella fetschia quai facultativamain; exceptà è la procuraziun d’infurmaziuns cun duvrar ina legenda.
 
@@ -353,8 +355,8 @@ Procedura en cas da divergenzas d’opiniun tar las obligaziuns da dar infurmazi
 
 <sup>2</sup> Plinavant po il SIC sa procurar infurmaziuns tenor l’artitgel 15 da la Lescha federala dals 18 da mars 2016[^art_25-1] davart la surveglianza da la posta e da la telecommunicaziun (LSPT).[^art_25-2]
 
-[^art_25-1]: SR 780.1 
-[^art_25-2]: Versiun tenor l’art. 46 cifra 2 da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683). 
+[^art_25-1]: [SR **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
+[^art_25-2]: Versiun tenor l’art. 46 cifra 2 da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 ### 4. secziun Mesiras da procuraziun suttamessas ad in’autorisaziun
 
@@ -363,19 +365,20 @@ Procedura en cas da divergenzas d’opiniun tar las obligaziuns da dar infurmazi
 <sup>1</sup> Per las suandantas mesiras da procuraziun dovri in’autorisaziun:
 
 - a.[^art_26-1] survegliar il traffic da posta e da telecommunicaziun e pretender metadatas dal traffic da posta e da telecommunicaziun tenor la LSPT[^art_26-2];
-
-a<sup>bis</sup>.[^art_26-3] applitgar apparats tecnics spezials per survegliar il traffic da telecommunicaziun cun l’intent da registrar communicaziuns, d’identifitgar u da localisar ina persuna u ina chaussa, premess che las mesiras da surveglianza tenor la litera a sajan restadas senza success, fissan invanas u vegnissan engrevgiadas sproporziunadamain e premess che las permissiuns tenor il dretg da telecommunicaziun sajan avant maun per ils apparats tecnics spezials;
-
+- a<sup>bis</sup>.[^art_26-3] applitgar apparats tecnics spezials per survegliar il traffic da telecommunicaziun cun l’intent da registrar communicaziuns, d’identifitgar u da localisar ina persuna u ina chaussa, premess che las mesiras da surveglianza tenor la litera a sajan restadas senza success, fissan invanas u vegnissan engrevgiadas sproporziunadamain e premess che las permissiuns tenor il dretg da telecommunicaziun sajan avant maun per ils apparats tecnics spezials;
 - b. applitgar instruments da localisaziun per constatar il lieu ed ils moviments da persunas u da chaussas;
-- c. applitgar instruments da surveglianza per tadlar u per registrar il pled che na vegn betg pronunzià publicamain ubain per observar u per registrar andaments a lieus betg publics u a lieus che n’èn betg generalmain accessibels; d. infiltrar sistems da computer e raits da computer per: 1. sa procurar infurmaziuns ch’èn avant maun là u che vegnan transmessas da là,
-- 2. disturbar, impedir u render pli plaun l’access ad infurmaziuns en cas ch’ils sistems da computer e las raits da computer vegnan duvrads per attatgar infrastructuras criticas;
+- c. applitgar instruments da surveglianza per tadlar u per registrar il pled che na vegn betg pronunzià publicamain ubain per observar u per registrar andaments a lieus betg publics u a lieus che n’èn betg generalmain accessibels;
+  infiltrar sistems da computer e raits da computer per:
+  - 1. sa procurar infurmaziuns ch’èn avant maun là u che vegnan transmessas da là,
+  - 2. disturbar, impedir u render pli plaun l’access ad infurmaziuns en cas ch’ils sistems da computer e las raits da computer vegnan duvrads per attatgar infrastructuras criticas;
+- d.
 - e. perquirir localitads, vehichels u recipients per sa procurar objects u infurmaziuns ch’èn avant maun là u infurmaziuns che vegnan transmessas da là.
 
 <sup>2</sup> Las mesiras vegnan fatgas en moda zuppada; la persuna pertutgada na vegn betg infurmada en chaussa.
 
-[^art_26-1]: Versiun tenor l’art. 46 cifra 2 da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683). 
-[^art_26-2]: SR 780.1 
-[^art_26-3]: Integrà tras l’art. 46 cifra 2 da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 (AS 2018 117; BBl 2013 2683). 
+[^art_26-1]: Versiun tenor l’art. 46 cifra 2 da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
+[^art_26-2]: [SR **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
+[^art_26-3]: Integrà tras l’art. 46 cifra 2 da la LF dals 18 da mars 2016 davart la surveglianza da la posta e da la telecommunicaziun, en vigur dapi il 1. da mars 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 #### Art. 27 Princip <a id="art-27"></a>
 
@@ -389,15 +392,13 @@ a<sup>bis</sup>.[^art_26-3] applitgar apparats tecnics spezials per survegliar i
 
 <sup>3</sup> Sch’igl è necessari che auters uffizis da la Confederaziun e dals chantuns coopereschan tar la realisaziun da la mesira, als trametta il SIC in’ordinaziun en scrit, apaina che l’approvaziun dal Tribunal administrativ federal sco er l’autorisaziun dal schef dal DDPS èn avant maun. La mesira da procuraziun sto vegnir tegnida secreta.
 
-#### Art. 28 <a id="art-28"></a>
-
-Ordinaziun da mesiras da procuraziun suttamessas ad in’autorisaziun envers terzas persunas
+#### Art. 28 Ordinaziun da mesiras da procuraziun suttamessas ad in’autorisaziun envers terzas persunas <a id="art-28"></a>
 
 <sup>1</sup> Il SIC po er ordinar envers ina terza persuna ina mesira da procuraziun suttamessa ad in’autorisaziun, sch’i èn avant maun indizis motivads che la persuna, sur da la quala duain vegnir procuradas infurmaziuns, dovra localitads, vehichels u recipients da la terza persuna u las adressas postalas, ils attatgs da telecommunicaziun, ils sistems da computer u las raits da computer da quella persuna per transmetter, per retschaiver u per metter a salv infurmaziuns.
 
 <sup>2</sup> La mesira na dastga betg vegnir ordinada, sche la persuna appartegna ad ina da las gruppas professiunalas menziunadas en ils artitgels 171–173 CPP[^art_28-1].
 
-[^art_28-1]: SR 312.0 
+[^art_28-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 #### Art. 29 Procedura d’approvaziun <a id="art-29"></a>
 
@@ -492,7 +493,7 @@ Ordinaziun da mesiras da procuraziun suttamessas ad in’autorisaziun envers ter
 
 <sup>4</sup> En cas da dispita decida il Tribunal penal federal. Dal rest valan las disposiziuns decisivas davart l’assistenza giudiziala.
 
-### 6. secziun Procuraziun d’infurmaziuns davart andaments a l’exteriur 
+### 6. secziun Procuraziun d’infurmaziuns davart andaments a l’exteriur
 
 #### Art. 36 Disposiziuns generalas <a id="art-36"></a>
 
@@ -510,13 +511,13 @@ Ordinaziun da mesiras da procuraziun suttamessas ad in’autorisaziun envers ter
 
 <sup>7</sup> Il SIC procura per la protecziun da ses collavuraturs ch’èn activs a l’exteriur.
 
-[^art_36-1]: SR 833.1 
+[^art_36-1]: [SR **833.1**](https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043)
 
 #### Art. 37 Infiltraziun da sistems da computer e da raits da computer <a id="art-37"></a>
 
 <sup>1</sup> Sche sistems da computer e raits da computer che sa chattan a l’exteriur vegnan duvrads per attatgar infrastructuras criticas en Svizra, po il SIC infiltrar quests sistems da computer e questas raits da computer per disturbar, per impedir u per render pli plaun l’access ad infurmaziuns. Il Cussegl federal decida davart la realisaziun d’ina tala mesira.
 
-<sup>2</sup> Il SIC po infiltrar sistems da computer e raits da computer a l’exteriur per sa pro-curar infurmaziuns davart andaments a l’exteriur ch’èn avant maun là u che vegnan transmessas da là. Il schef dal DDPS decida, suenter avair consultà ordavant il schef dal DFAE ed il schef dal DFGP, davart la realisaziun d’ina tala mesira.
+<sup>2</sup> Il SIC po infiltrar sistems da computer e raits da computer a l’exteriur per sa procurar infurmaziuns davart andaments a l’exteriur ch’èn avant maun là u che vegnan transmessas da là. Il schef dal DDPS decida, suenter avair consultà ordavant il schef dal DFAE ed il schef dal DFGP, davart la realisaziun d’ina tala mesira.
 
 #### Art. 38 Exploraziun radiofonica <a id="art-38"></a>
 
@@ -552,7 +553,7 @@ Ordinaziun da mesiras da procuraziun suttamessas ad in’autorisaziun envers ter
 
 - a. ils secturs d’exploraziun admess;
 - b. l’organisaziun ed ils detagls da la procedura da l’exploraziun via cabel;
-- c. la durada maximala da la perioda, durant la quala il servetsch che fa l’ex-ploraziun dastga conservar las registraziuns da las datas da cuntegn e da colliaziun che derivan da l’exploraziun via cabel.
+- c. la durada maximala da la perioda, durant la quala il servetsch che fa l’exploraziun dastga conservar las registraziuns da las datas da cuntegn e da colliaziun che derivan da l’exploraziun via cabel.
 
 #### Art. 40 Obligaziun d’autorisaziun <a id="art-40"></a>
 
@@ -588,9 +589,7 @@ Ordinaziun da mesiras da procuraziun suttamessas ad in’autorisaziun envers ter
 
 <sup>5</sup> Per analisar las datas tenor criteris che servan a la procuraziun d’infurmaziuns è cumpetent il SIC.
 
-#### Art. 43 <a id="art-43"></a>
-
-Obligaziuns da las gestiunarias da raits da cabel e da las purschidras da servetschs da telecommunicaziun
+#### Art. 43 Obligaziuns da las gestiunarias da raits da cabel e da las purschidras da servetschs da telecommunicaziun <a id="art-43"></a>
 
 <sup>1</sup> Las gestiunarias da raits da cabel e las purschidras da servetschs da telecommunicaziun èn obligadas da dar al servetsch che fa l’exploraziun u al SIC indicaziuns tecnicas ch’èn necessarias per far l’exploraziun via cabel.
 
@@ -600,9 +599,9 @@ Obligaziuns da las gestiunarias da raits da cabel e da las purschidras da servet
 
 <sup>4</sup> La Confederaziun indemnisescha las gestiunarias da raits da cabel e las purschidras da servetschs da telecommunicaziun. Il Cussegl federal regla l’autezza da l’indemnisaziun a norma dals custs per furnir ils signals al servetsch che fa l’exploraziun.
 
-### 4. chapitel Elavuraziun da datas ed archivaziun
+## 4. chapitel Elavuraziun da datas ed archivaziun
 
-### 1. secziun Princips, garanzia da qualitad ed elavuraziun da datas en ils chantuns 
+### 1. secziun Princips, garanzia da qualitad ed elavuraziun da datas en ils chantuns
 
 #### Art. 44 Princips <a id="art-44"></a>
 
@@ -661,7 +660,7 @@ Obligaziuns da las gestiunarias da raits da cabel e da las purschidras da servet
 - a. il catalog da las datas da persunas;
 - b. las cumpetenzas tar l’elavuraziun da datas;
 - c. ils dretgs d’access;
-- d. la frequenza da la garanzia da qualitad, resguardond la grevezza da l’inter-venziun en ils dretgs constituziunals che vegn chaschunada tras l’elavuraziun da datas;
+- d. la frequenza da la garanzia da qualitad, resguardond la grevezza da l’intervenziun en ils dretgs constituziunals che vegn chaschunada tras l’elavuraziun da datas;
 - e. la durada che las datas vegnan tegnidas en salv, resguardond ils basegns specifics dal SIC areguard ils champs d’incumbensas respectivs;
 - f. l’extincziun da las datas;
 - g. la segirezza da las datas.
@@ -724,7 +723,8 @@ Il SIC attribuescha las datas ch’entran sco suonda:
 <sup>2</sup> El cuntegna:
 
 - a. las datas da fatschentas administrativas;
-- b. tut ils products infurmativs ch’il SIC trametta a l’exteriur; c. las datas ch’èn vegnidas duvradas per furmar ils cuntegns tenor las literas a e b;
+- b. tut ils products infurmativs ch’il SIC trametta a l’exteriur;
+- c. las datas ch’èn vegnidas duvradas per furmar ils cuntegns tenor las literas a e b;
 - d. las infurmaziuns ch’èn necessarias per la controlla da las fatschentas en spezial en il sectur da las controllas da segirezza relativas a persunas.
 
 <sup>3</sup> Ils collavuraturs dal SIC han en la procedura d’invista access a GEVER SIC.
@@ -777,7 +777,7 @@ Il SIC attribuescha las datas ch’entran sco suonda:
 
 <sup>4</sup> La durada da conservaziun maximala da las datas importa 10 onns.
 
-### 3. secziun Datas che derivan da mesiras da procuraziun suttamessas ad in’autorisaziun 
+### 3. secziun Datas che derivan da mesiras da procuraziun suttamessas ad in’autorisaziun
 
 #### Art. 58 <a id="art-58"></a>
 
@@ -798,8 +798,8 @@ Il SIC attribuescha las datas ch’entran sco suonda:
 - c. la durada da la conservaziun da las datas e la procedura per stizzar las datas;
 - d. la segirezza da las datas.
 
-[^art_58-1]: SR 312.0 
-[^art_58-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl; SR 171.10). 
+[^art_58-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_58-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 
 ### 4. secziun Disposiziuns spezialas davart la protecziun da datas
 
@@ -817,8 +817,8 @@ Il SIC examinescha avant mintga communicaziun da datas da persunas u da products
 
 <sup>4</sup> Il SIC inditgescha l’origin da las datas a las autoritads da persecuziun penala. L’ulteriura procedura sa drizza tenor il CPP[^art_60-1] u tenor la Procedura penala militara dals 23 da mars 1979[^art_60-2].
 
-[^art_60-1]: SR 312.0 
-[^art_60-2]: SR 322.1 
+[^art_60-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_60-2]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
 
 #### Art. 61 Communicaziun da datas da persunas ad autoritads da l’exteriur <a id="art-61"></a>
 
@@ -840,8 +840,8 @@ Il SIC examinescha avant mintga communicaziun da datas da persunas u da products
 
 <sup>6</sup> Sche las datas da persunas vegnan duvradas en ina procedura giuridica, valan las disposiziuns decisivas davart l’assistenza giudiziala.
 
-[^art_61-1]: SR 235.1 
-[^art_61-2]: SR 0.101 
+[^art_61-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_61-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 #### Art. 62 Communicaziun da datas da persunas a terzas persunas <a id="art-62"></a>
 
@@ -857,9 +857,10 @@ La communicaziun da datas da persunas a terzas persunas è admissibla mo, sche:
 
 <sup>2</sup> Sch’ina persuna pretenda infurmaziuns davart la dumonda, sch’il SIC elavurescha datas davart ella en ils sistems d’infurmaziun IASA SIC, IASA-GEX SIC, INDEX SIC, ISCO ed en il sistem d’arcun da datas restantas sco er en las datas d’infurmaziun da GEVER SIC, suspenda il SIC questa infurmaziun:
 
-- a. sche ed uschenavant ch’i dat interess predominants concernent las datas elavuradas ch’èn motivads en las actas per tegnair secret quellas en connex cun:
-- 1. l’adempliment d’ina incumbensa tenor l’artitgel 6, u
-- 2. ina persecuziun penala u in’autra procedura d’inquisiziun;
+  sche ed uschenavant ch’i dat interess predominants concernent las datas elavuradas ch’èn motivads en las actas per tegnair secret quellas en connex cun:
+  - 1. l’adempliment d’ina incumbensa tenor l’artitgel 6, u
+  - 2. ina persecuziun penala u in’autra procedura d’inquisiziun;
+- a.
 - b. sche ed uschenavant che quai è necessari pervia d’interess predominants da terzas persunas; u
 - c. sch’i na vegnan betg elavuradas datas davart la persuna petenta.
 
@@ -869,7 +870,7 @@ La communicaziun da datas da persunas a terzas persunas è admissibla mo, sche:
 
 <sup>5</sup> Persunas, da las qualas n’èn vegnidas elavuradas naginas datas, infurmescha il SIC davart quest fatg il pli tard 3 onns suenter che lur dumonda è entrada.
 
-[^art_63-1]: SR 235.1 
+[^art_63-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 #### Art. 64 Examinaziun tras il IFPDT <a id="art-64"></a>
 
@@ -883,7 +884,7 @@ La communicaziun da datas da persunas a terzas persunas è admissibla mo, sche:
 
 <sup>5</sup> Sche la persuna petenta preschenta en moda vardaivla ch’ella haja in donn considerabel ed irreparabal pervia da la suspensiun d’ina infurmaziun, po il IFPDT recumandar al SIC da dar excepziunalmain immediatamain infurmaziuns, nun ch’i resultia da quai ina periclitaziun da la segirezza interna u externa.
 
-[^art_64-1]: SR 235.1 
+[^art_64-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 #### Art. 65 Examinaziun tras il Tribunal administrativ federal <a id="art-65"></a>
 
@@ -901,7 +902,7 @@ La communicaziun da datas da persunas a terzas persunas è admissibla mo, sche:
 
 La Lescha federala dals 17 da december 2004[^art_67-1] davart il princip da la transparenza da l’administraziun na vala betg per l’access a documents uffizials concernent la procuraziun d’infurmaziuns tenor questa lescha.
 
-[^art_67-1]: SR 152.3 
+[^art_67-1]: [SR **152.3**](https://fedlex.data.admin.ch/eli/cc/2006/355)
 
 ### 5. secziun Archivaziun
 
@@ -915,11 +916,11 @@ La Lescha federala dals 17 da december 2004[^art_67-1] davart il princip da la t
 
 <sup>4</sup> El eliminescha las datas e las actas ch’il Tribunal federal ha designà sco betg degnas da vegnir archivadas.
 
-[^art_68-1]: SR 152.1 
+[^art_68-1]: [SR **152.1**](https://fedlex.data.admin.ch/eli/cc/1999/354)
 
-### 5. chapitel Prestaziuns
+## 5. chapitel Prestaziuns
 
-#### Art. 69 <a id="art-69"></a>
+### Art. 69 <a id="art-69"></a>
 
 <sup>1</sup> Sch’igl exista in interess d’infurmaziun u in auter interess public, po il SIC furnir prestaziuns a favur d’autras autoritads da la Confederaziun e dals chantuns en spezial en ils suandants secturs:
 
@@ -930,7 +931,7 @@ La Lescha federala dals 17 da december 2004[^art_67-1] davart il princip da la t
 
 <sup>2</sup> Sch’igl exista in interess d’infurmaziun, po il SIC furnir talas prestaziuns er a favur da terzas parts en Svizra u a l’exteriur.
 
-### 6. chapitel Direcziun politica, controlla e protecziun giuridica
+## 6. chapitel Direcziun politica, controlla e protecziun giuridica
 
 ### 1. secziun Direcziun politica e scumonds
 
@@ -976,7 +977,7 @@ La Lescha federala dals 17 da december 2004[^art_67-1] davart il princip da la t
 
 <sup>1</sup> Il Cussegl federal po scumandar ad ina persuna natirala ubain ad in’organisaziun u gruppaziun da pratitgar in’activitad che periclitescha concretamain la segirezza interna u externa e che serva directamain u indirectamain a propagar, a sustegnair u a promover en autra moda activitads terroristicas u l’extremissem violent.
 
-<sup>2</sup> In scumond po vegnir pronunzià per maximalmain 5 onns. Sche las premissas èn anc adina ademplidas suenter la scadenza da quest temp, po il scumond vegnir pro-lungà per maximalmain 5 ulteriurs onns.
+<sup>2</sup> In scumond po vegnir pronunzià per maximalmain 5 onns. Sche las premissas èn anc adina ademplidas suenter la scadenza da quest temp, po il scumond vegnir prolungà per maximalmain 5 ulteriurs onns.
 
 <sup>3</sup> Il departament che ha fatg la dumonda da scumandar l’activitad examinescha regularmain, sche las premissas èn anc ademplidas. Sche quai n’è betg pli il cas, propona el al Cussegl federal d’abolir il scumond.
 
@@ -986,7 +987,7 @@ La Lescha federala dals 17 da december 2004[^art_67-1] davart il princip da la t
 
 <sup>2</sup> In scumond sa basa sin in conclus correspundent da las Naziuns Unidas u da l’Organisaziun per la segirezza e la collavuraziun en l’Europa; il Cussegl federal consultescha las cumissiuns ch’èn cumpetentas per la politica da segirezza.
 
-<sup>3</sup> In scumond po vegnir pronunzià per maximalmain 5 onns. Sche las premissas èn anc adina ademplidas suenter la scadenza da quest temp, po il scumond vegnir pro-lungà per maximalmain 5 ulteriurs onns.
+<sup>3</sup> In scumond po vegnir pronunzià per maximalmain 5 onns. Sche las premissas èn anc adina ademplidas suenter la scadenza da quest temp, po il scumond vegnir prolungà per maximalmain 5 ulteriurs onns.
 
 <sup>4</sup> Tgi che – sin territori svizzer – sa participescha ad ina gruppaziun u ad in’organisaziun ch’è scumandada tenor l’alinea 1, la sustegna persunalmain u materialmain, organisescha per ella u per sias finamiras acziuns da propaganda, recrutescha per ella u promova sias activitads en autra moda e maniera, vegn, nun ch’i vegnian applitgadas disposiziuns penalas pli severas, chastià cun in chasti d’empraschunament fin a 3 onns u cun in chasti pecuniar.
 
@@ -996,7 +997,7 @@ La Lescha federala dals 17 da december 2004[^art_67-1] davart il princip da la t
 
 <sup>7</sup> Las autoritads cumpetentas communitgeschan tut las sentenzias, tut las decisiuns penalas e tut ils conclus da sistida immediatamain, gratuitamain e cumplettamain a la procura publica federala, al SIC ed a l’Uffizi federal da polizia.
 
-[^art_74-1]: SR 311.0 
+[^art_74-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### 2. secziun Controlla e surveglianza dal SIC
 
@@ -1021,19 +1022,18 @@ Il SIC garantescha cun mesiras adattadas per segirar la qualitad e da controlla 
 
 #### Art. 77 Posiziun da l’autoritad independenta da surveglianza <a id="art-77"></a>
 
-<sup>1</sup> L’autoritad independenta da surveglianza exequescha sia funcziun en moda auto-noma; ella na sto betg observar instrucziuns. Administrativamain fa ella part dal DDPS.
+<sup>1</sup> L’autoritad independenta da surveglianza exequescha sia funcziun en moda autonoma; ella na sto betg observar instrucziuns. Administrativamain fa ella part dal DDPS.
 
 <sup>2</sup> Ella ha in agen preventiv. Ella engascha sezza ses persunal.
 
 <sup>3</sup> Ella sa constituescha sezza. Ella regla sia organisaziun e sias metodas da lavur en in urden da gestiun.
 
-<sup>4</sup> La relaziun da lavur dal manader sco er dal persunal da l’autoritad independenta da surveglianza sa drizza tenor la Lescha dals 24 da mars 2000[^art_77-1] davart il persunal da la Confederaziun. Il manader n’è betg suttamess al sistem da giudicat tenor l’artitgel 4 alinea 3 da la Lescha davart il persunal da la Confederaziun.
+<sup>4</sup> La relaziun da lavur dal manader sco er dal persunal da l’autoritad independenta da surveglianza sa drizza tenor la Lescha dals 24 da mars 2000[^art_77-1] davart il persunal da la Confederaziun. Il manader n’è betg suttamess al sistem da giudicat tenor l’artitgel 4 alinea 3 da la Lescha davart il persunal da la Confederaziun.[^art_77-2]
 
-[^art_77-1]: SR 172.220.1 
+[^art_77-1]: [SR **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
+[^art_77-2]: La rectificaziun da la Cumissiun da redacziun da la AF dals 12 da mars 2020, publitgada ils 24 da mars 2020, concerna mo il text franzos ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
-#### Art. 78 <a id="art-78"></a>
-
-Incumbensas, recumandaziuns e dretgs da survegnir infurmaziuns da l’autoritad da surveglianza
+#### Art. 78 Incumbensas, recumandaziuns e dretgs da survegnir infurmaziuns da l’autoritad da surveglianza <a id="art-78"></a>
 
 <sup>1</sup> L’autoritad independenta da surveglianza surveglia l’activitad infurmativa dal SIC, da las autoritads executivas dals chantuns sco er da las terzas persunas e d’auters uffizis incumbensads dal SIC. Ella controlla, sche las activitads èn legalas, adequatas ed efficazias.
 
@@ -1049,9 +1049,7 @@ Incumbensas, recumandaziuns e dretgs da survegnir infurmaziuns da l’autoritad 
 
 <sup>7</sup> Il DDPS procura che las recumandaziuns vegnian realisadas. Sch’il DDPS refusa ina recumandaziun, suttametta el quella al Cussegl federal per laschar decider en chaussa.
 
-#### Art. 79 <a id="art-79"></a>
-
-Instanza independenta da controlla per l’exploraziun via radio e via cabel
+#### Art. 79 Instanza independenta da controlla per l’exploraziun via radio e via cabel <a id="art-79"></a>
 
 <sup>1</sup> Ina instanza independenta da controlla entaifer l’administraziun verifitgescha, sche l’exploraziun via radio è legala e surveglia l’execuziun da las incumbensas d’exploraziun via cabel approvadas e deliberadas. Ella exequescha sias incumbensas senza stuair observar instrucziuns. Il Cussegl federal elegia ses commembers.
 
@@ -1082,7 +1080,7 @@ Instanza independenta da controlla per l’exploraziun via radio e via cabel
 
 <sup>2</sup> Ils organs da surveglianza parlamentars chantunals pon controllar l’execuziun tenor l’artitgel 85 alinea 1.
 
-[^art_81-1]: SR 171.10 
+[^art_81-1]: [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)
 
 #### Art. 82 Surveglianza chantunala <a id="art-82"></a>
 
@@ -1098,7 +1096,7 @@ Instanza independenta da controlla per l’exploraziun via radio e via cabel
 
 <sup>6</sup> Il Cussegl federal regla il sustegn da la surveglianza ierarchica chantunala tras posts da la Confederaziun.
 
-[^art_82-1]: SR 173.110 
+[^art_82-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ### 3. secziun Protecziun giuridica
 
@@ -1112,17 +1110,17 @@ Instanza independenta da controlla per l’exploraziun via radio e via cabel
 
 <sup>4</sup> Cunter decisiuns da recurs dal Tribunal administrativ federal poi vegnir fatg recurs tar il Tribunal federal. La procedura sa drizza tenor la Lescha dals 17 da zercladur 2005[^art_83-1] davart il Tribunal federal.
 
-[^art_83-1]: SR 173.110 
+[^art_83-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
-### 7. chapitel Disposiziuns finalas
+## 7. chapitel Disposiziuns finalas
 
-#### Art. 84 Disposiziuns executivas <a id="art-84"></a>
+### Art. 84 Disposiziuns executivas <a id="art-84"></a>
 
 Il Cussegl federal decretescha las disposiziuns executivas.
 
-#### Art. 85 Execuziun tras ils chantuns <a id="art-85"></a>
+### Art. 85 Execuziun tras ils chantuns <a id="art-85"></a>
 
-<sup>1</sup> Ils chantuns procuran ed elavuran infurmaziuns tenor l’artitgel 6 alinea 1 litera a senza vegnir intimads da far quai u sin basa d’ina incumbensa speziala dal SIC. En quest connex èn las autoritads executivas chantunalas autorisadas d’applitgar auto-nomamain las mesiras da procuraziun betg suttamessas a l’autorisaziun tenor ils artitgels 13–15, 19, 20, 23 e 25.
+<sup>1</sup> Ils chantuns procuran ed elavuran infurmaziuns tenor l’artitgel 6 alinea 1 litera a senza vegnir intimads da far quai u sin basa d’ina incumbensa speziala dal SIC. En quest connex èn las autoritads executivas chantunalas autorisadas d’applitgar autonomamain las mesiras da procuraziun betg suttamessas a l’autorisaziun tenor ils artitgels 13–15, 19, 20, 23 e 25.
 
 <sup>2</sup> Las autoritads executivas chantunalas communitgeschan al SIC – senza ch’ellas sajan vegnidas intimadas – infurmaziuns, sch’ellas constateschan ina smanatscha concreta da la segirezza interna u externa.
 
@@ -1136,36 +1134,42 @@ Il Cussegl federal decretescha las disposiziuns executivas.
 
 <sup>5</sup> En il rom dals credits deliberads indemnisescha la Confederaziun als chantuns las prestaziuns ch’ellas furneschan per exequir questa lescha. Il Cussegl federal fixescha pauschalmain l’indemnisaziun sin basa da la cifra da las persunas che lavuran oravant tut per incumbensas federalas.
 
-#### Art. 86 Aboliziun e midada d’auters decrets <a id="art-86"></a>
+### Art. 86 Aboliziun e midada d’auters decrets <a id="art-86"></a>
 
 L’aboliziun e la midada d’auters decrets vegnan regladas en l’agiunta.
 
-#### Art. 87 <a id="art-87"></a>
+### Art. 87 Coordinaziun cun las midadas dals 25 da settember 2015 da la Lescha federala davart il servetsch civil <a id="art-87"></a>
 
-Coordinaziun cun las midadas dals 25 da settember 2015 da la Lescha federala davart il servetsch civil
+…[^art_87-1]
 
-#### Art. 88 Referendum ed entrada en vigur <a id="art-88"></a>
+[^art_87-1]: La disposiziun da coordinaziun po vegnir consultada en la [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
+
+### Art. 88 Referendum ed entrada en vigur <a id="art-88"></a>
 
 <sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
-<sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur. Agiunta (art. 86)
+<sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-## Aboliziun e midada d’auters decrets
+Data da l’entrada en vigur: 1. da settember 2017[^art_88-1]
+
+[^art_88-1]: COCF dals 16 d’avust 2017.
+
+## Agiunta
+
+(art. 86)
+
+### Aboliziun e midada d’auters decrets
 
 I
 
 La Lescha federala dals 3 d’october 2008[^aboliziun_e_midada_d_auters_decrets-1] davart las cumpetenzas en il sectur dal servetsch d’infurmaziun civil vegn abolida.
 
+[^aboliziun_e_midada_d_auters_decrets-1]: [[AS **2009** 6565](https://fedlex.data.admin.ch/eli/oc/2009/809), [**2012** 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)agiunta cifra 1 [5525](https://fedlex.data.admin.ch/eli/oc/2012/637), [**2014** 3223](https://fedlex.data.admin.ch/eli/oc/2014/553)]
+
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-[^aboliziun_e_midada_d_auters_decrets-1]: [AS 2009 6565, 2012 3745 agiunta cifra 1 5525, 2014 3223] 
+…[^aboliziun_e_midada_d_auters_decrets-2]
 
-<sup>34</sup> La disposiziun da coordinaziun po vegnir consultada en la AS 2017 4095. 
-
-Data da l’entrada en vigur: 1. da settember 201735
-
-<sup>35</sup> COCF dals 16 d’avust 2017. 
-
-<sup>37</sup> Las midadas pon vegnir consultadas en la AS 2017 4095. 
+[^aboliziun_e_midada_d_auters_decrets-2]: Las midadas pon vegnir consultadas en la [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
