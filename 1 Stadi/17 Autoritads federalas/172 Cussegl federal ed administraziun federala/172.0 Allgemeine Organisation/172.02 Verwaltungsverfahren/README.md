@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [172.021](172.021%20Lescha%20federala%20davart%20la%20procedura%20administrativa%20%28PA%29.md) | Lescha federala dals 20 da december 1968 davart la procedura administrativa (PA) | PA | 1969-10-01 | 2019-04-01 ([AS 2019 975](https://fedlex.data.admin.ch/eli/oc/2019/177)) |
+| [172.021](172.021%20Lescha%20federala%20davart%20la%20procedura%20administrativa%20%28PA%29.md) | Lescha federala dals 20 da december 1968 davart la procedura administrativa (PA) | PA | 1969-10-01 | 2020-04-01 ([AS 2020 1003](https://fedlex.data.admin.ch/eli/oc/2020/181)) |
