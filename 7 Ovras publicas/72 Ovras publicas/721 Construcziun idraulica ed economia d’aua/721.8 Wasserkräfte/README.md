@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [721.80](721.80%20Lescha%20federala%20davart%20l%27utilisaziun%20da%20las%20forzas%20d%27aua%20%28Lescha%20davart%20il%20dretg%20da%20las%20auas%2C%20LDA%29.md) | Lescha federala dals 22 da december 1916 davart l'utilisaziun da las forzas d'aua (Lescha davart il dretg da las auas, LDA) | LDA | 1918-01-01 | 2020-01-01 ([AS 2019 3099](https://fedlex.data.admin.ch/eli/oc/2019/569)) |
+| [721.80](721.80%20Lescha%20federala%20davart%20l%27utilisaziun%20da%20las%20forzas%20d%27aua%20%28Lescha%20davart%20il%20dretg%20da%20las%20auas%2C%20LDA%29.md) | Lescha federala dals 22 da december 1916 davart l'utilisaziun da las forzas d'aua (Lescha davart il dretg da las auas, LDA) | LDA | 1918-01-01 | 2020-07-01 ([AS 2020 2049](https://fedlex.data.admin.ch/eli/oc/2020/400)) |
