@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 14](https://img.shields.io/badge/Decrets-14-A3261F)
+![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
 
 ## Decrets
 
@@ -17,8 +17,3 @@
 | [430.300](430.300%20Ordinaziun%20davart%20la%20finanziaziun%20dal%20deficit%20da%20las%20instituziuns%E2%80%A6%20%28ordinaziun%20da%20deficit%29.md) | Ordinaziun davart la finanziaziun dal deficit da las instituziuns da la furmaziun professiunala e da purschidas da furmaziun cuntinuanta | ordinaziun da deficit | 2008-01-01 | 2016-01-01 ([GR 2015-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3040/pdf_file)) |
 | [430.350](430.350%20Ordinaziun%20davart%20contribuziuns%20a%20furnituras%20ed%20a%20furniturs%E2%80%A6%20%28ordinaziun%20da%20contribuziuns%29.md) | Ordinaziun davart contribuziuns a furnituras ed a furniturs da prestaziuns senza finanziaziun da deficit en la furmaziun professiunala ed en purschidas da furmaziun cuntinuanta | ordinaziun da contribuziuns | 2008-01-01 | 2008-01-01 ([GR 2008-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1759/pdf_file)) |
 | [430.400](430.400%20Ordinaziun%20chantunala%20davart%20la%20maturitad%20professiunala%20%28OcMPr%29.md) | Ordinaziun chantunala davart la maturitad professiunala | OcMPr | 2015-03-01 | 2015-03-01 ([GR 2015-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3010/pdf_file)) |
-| [430.500](430.500%20Participaziun%20dal%20chantun%20Grischun%20al%20tecnicum%20per%20tecnica%20nova%20a%20Buchs.md) | Participaziun dal chantun Grischun al tecnicum per tecnica nova a Buchs |  | 2005-11-01 | 2005-11-01 |
-| [430.510](430.510%20Cunvegna%20davart%20la%20scol%27auta%20per%20tecnica%20a%20Buchs.md) | Cunvegna davart la scol'auta per tecnica a Buchs |  | 2001-10-20 | 2001-10-20 |
-| [430.520](430.520%20Cunvegna%20davart%20la%20participaziun%20dal%20Vorarlberg%20al%20tecnicum%20per%20tecnica%20nova%20a%20Buchs.md) | Cunvegna davart la participaziun dal Vorarlberg al tecnicum per tecnica nova a Buchs |  | 1977-01-01 | 1977-01-01 |
-| [430.530](430.530%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20davart%20la%20construcziun%20dal%20tract%20da%20basa%E2%80%A6.md) | Participaziun dal chantun Grischun a la cunvegna davart la construcziun dal tract da basa dal tecnicum per tecnica nova a Buchs |  | 1979-09-09 | 1979-09-09 |
-| [430.540](430.540%20Cunvegna%20davart%20la%20construcziun%20dal%20tract%20da%20basa%20dal%20tecnicum%20per%20tecnica%20nova%20a%20Buchs.md) | Cunvegna davart la construcziun dal tract da basa dal tecnicum per tecnica nova a Buchs |  | 1978-10-17 | 1978-10-17 |
