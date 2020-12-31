@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [720.000](720.000%20Lescha%20da%20taglia%20per%20il%20chantun%20Grischun.md) | Lescha da taglia per il chantun Grischun |  | 2006-01-01 | 2020-12-01 ([GR 2021-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36815/pdf_file)) |
+| [720.000](720.000%20Lescha%20da%20taglia%20per%20il%20chantun%20Grischun.md) | Lescha da taglia per il chantun Grischun |  | 2006-01-01 | 2021-01-01 ([GR 2019-015](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3553/pdf_file)) |
 | [720.015](720.015%20Disposiziuns%20executivas%20tar%20la%20legislaziun%20da%20taglia%20%28DERtLT%29.md) | Disposiziuns executivas tar la legislaziun da taglia | DERtLT | 2006-01-01 | 2020-01-01 ([GR 2020-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36590/pdf_file)) |
 | [720.100](720.100%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20il%20scumond%20da%20cunvegnas%20da%20taglia.md) | Participaziun dal chantun Grischun al concordat davart il scumond da cunvegnas da taglia |  | 1963-05-28 | 1963-05-28 |
 | [720.110](720.110%20Concordat%20tranter%20ils%20chantuns%20da%20la%20confederaziun%20svizra%20davart%20l%27exclusiun%20da%20cunvegnas%20da%20taglia.md) | Concordat tranter ils chantuns da la confederaziun svizra davart l'exclusiun da cunvegnas da taglia |  | 1963-05-28 | 1963-05-28 |
