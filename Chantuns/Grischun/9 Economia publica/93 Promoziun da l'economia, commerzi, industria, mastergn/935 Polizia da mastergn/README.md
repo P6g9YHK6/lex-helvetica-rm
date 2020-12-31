@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
+![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
 
 ## Decrets
 
@@ -15,3 +15,4 @@
 | [935.510](935.510%20Ordinaziun%20tar%20la%20Lescha%20davart%20gieus%20per%20daners%20dal%20chantun%E2%80%A6%20%28Ordinaziun%20davart%20gieus%20per%20daners%3B%20OCGD%29.md) | Ordinaziun tar la Lescha davart gieus per daners dal chantun Grischun | Ordinaziun davart gieus per daners; OCGD | 2021-01-01 | 2021-01-01 ([GR 2020-063](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36752/pdf_file)) |
 | [935.700](935.700%20Participaziun%20dal%20chantun%20Grischun%20al%20Concordat%20davart%20ils%20gieus%20per%20daners%20sin%20plaun%20naziunal.md) | Participaziun dal chantun Grischun al Concordat davart ils gieus per daners sin plaun naziunal dals 20 da matg 2019 |  | 2021-01-01 | 2021-01-01 |
 | [935.710](935.710%20Concordat%20davart%20ils%20gieus%20per%20daners%20sin%20plaun%20naziunal%20%28CGD%29.md) | Concordat davart ils gieus per daners sin plaun naziunal | CGD | 2021-01-01 | 2021-01-01 |
+| [935.800](935.800%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20Cunvegna%20interchantunala%20davart%20l%27execuziun%20collectiva%E2%80%A6.md) | Participaziun dal chantun Grischun a la Cunvegna interchantunala davart l'execuziun collectiva da gieus per daners |  | 2021-01-01 | 2021-01-01 |
