@@ -3,30 +3,30 @@ sr: "272"
 title: "Cudesch da procedura civila svizzer dals 19 da december 2008 (Cudesch da procedura civila, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20200701/rm"
-version_date: "2020-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20210101/rm"
+version_date: "2021-01-01"
 type: "Lescha federala"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
-
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 # Cudesch da procedura civila svizzer
 
-## (Cudesch da procedura civila, CPC)
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-dals 19 da december 2008 (versiun dal 1. da schaner 2018)
+(Cudesch da procedura civila, CPC)
+
+dals 19 da december 2008 (versiun dal 1. da schaner 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
-sa basond sin l’artitgel 122 alinea 1 da la Constituziun federala[^cudesch_da_procedura_civila_cpc-1], suenter avair gì invista da la missiva dal Cussegl federal dals 28 da zercladur 2006[^cudesch_da_procedura_civila_cpc-2],
+sa basond sin l’artitgel 122 alinea 1 da la Constituziun federala[^preamble-1], suenter avair gì invista da la missiva dal Cussegl federal dals 28 da zercladur 2006[^preamble-2],
 
 concluda:
 
-[^cudesch_da_procedura_civila_cpc-1]: SR 101 
-[^cudesch_da_procedura_civila_cpc-2]: BBl 2006 7221 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)
 
 ## 1. part Disposiziuns generalas
 
@@ -45,7 +45,7 @@ Questa lescha regla la procedura davant las instanzas chantunalas per:
 
 Las disposiziuns dal dretg da contracts internaziunals e las disposiziuns da la Lescha federala dals 18 da december 1987[^art_2-1] davart il dretg internaziunal privat (LDIP) restan resalvadas.
 
-[^art_2-1]: SR 291 
+[^art_2-1]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
 
 #### Art. 3 Organisaziun da las dretgiras e da las autoritads da mediaziun <a id="art-3"></a>
 
@@ -71,23 +71,23 @@ L’organisaziun da las dretgiras e da las autoritads da mediaziun è chaussa da
 - d. dispitas tenor la Lescha federala dals 19 da december 1986[^art_5-1] davart la concurrenza illoiala, sche la valur en dispita importa passa 30 000 francs u sche la Confederaziun fa diever da ses dretg da purtar plant;
 - e. dispitas tenor la Lescha federala dals 18 da mars 1983[^art_5-2] davart la responsabladad civila per l’energia nucleara;
 - f. plants cunter la Confederaziun;
-- g. la nominaziun d’in controllader spezial tenor l’artitgel 697b dal Dretg d’obligaziuns[^art_5-3] (DO);
-- h.[^art_5-4] dispitas tenor la Lescha dals 23 da zercladur 2006[^art_5-5] davart las investiziuns collectivas, tenor la Lescha da bursas dals 24 da mars 1995[^art_5-6] e tenor la Lescha da las infrastructuras da finanzas dals 19 da zercladur 2015[^art_5-7];
-- i.[^art_5-8] dispitas tenor la Lescha dals 21 da zercladur 2013[^art_5-9] davart la protecziun da las vopnas, tenor la Lescha federala dals 25 da mars 1954[^art_5-10] davart la pro-tecziun da l’emblem e dal num da la Crusch Cotschna e tenor la Lescha federala dals 15 da december 1961[^art_5-11] davart la protecziun dals nums e dals emblems da l’Organisaziun da las Naziuns Unidas e d’autras organisaziuns interguvernamentalas.
+- g. la nominaziun d’in controllader spezial tenor l’artitgel 697*b* dal Dretg d’obligaziuns[^art_5-3] (DO);
+- h.[^art_5-4] dispitas tenor la Lescha dals 23 da zercladur 2006[^art_5-5] davart las investiziuns collectivas, tenor la Lescha dals 19 da zercladur 2015[^art_5-6] da las infrastructuras da finanzas e tenor la Lescha federala dals 15 da zercladur 2018[^art_5-7] davart ils instituts da finanzas;
+- i.[^art_5-8] dispitas tenor la Lescha dals 21 da zercladur 2013[^art_5-9] davart la protecziun da las vopnas, tenor la Lescha federala dals 25 da mars 1954[^art_5-10] davart la protecziun da l’emblem e dal num da la Crusch Cotschna e tenor la Lescha federala dals 15 da december 1961[^art_5-11] davart la protecziun dals nums e dals emblems da l’Organisaziun da las Naziuns Unidas e d’autras organisaziuns interguvernamentalas.
 
 <sup>2</sup> Questa instanza è er cumpetenta per ordinar mesiras preventivas avant l’entrada da la litispendenza d’in plant.
 
-[^art_5-1]: SR 241 
-[^art_5-2]: SR 732.44 
-[^art_5-3]: SR 220 
-[^art_5-4]: Versiun tenor la cifra 3 da l’agiunta da la Lescha da las infrastructuras da finanzas dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5339; BBl 2014 7483). 
-[^art_5-5]: SR 951.31 
-[^art_5-6]: SR 954.1 
-[^art_5-7]: SR 958.1 
-[^art_5-8]: Integrà tras la cifra II 3 da l’agiunta 3 da la Lescha da las vopnas dals 21 da zer. 2013 davart la protecziun, en vigur dapi il 1. da schan. 2017 (AS 2015 3679; BBl 2009 8533). 
-[^art_5-9]: SR 232.21 
-[^art_5-10]: SR 232.22 
-[^art_5-11]: SR 232.23 
+[^art_5-1]: [SR **241**](https://fedlex.data.admin.ch/eli/cc/1988/223_223_223)
+[^art_5-2]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43)
+[^art_5-3]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_5-4]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 15 da zer. 2018 davart ils instituts da finanzas, en vigur dapi il 1. da schan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_5-5]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
+[^art_5-6]: [SR **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
+[^art_5-7]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
+[^art_5-8]: Integrà tras la cifra II 3 da l’agiunta 3 da la Lescha da las vopnas dals 21 da zer. 2013 davart la protecziun, en vigur dapi il 1. da schan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
+[^art_5-9]: [SR **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
+[^art_5-10]: [SR **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
+[^art_5-11]: [SR **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
 
 ##### Art. 6 Dretgira commerziala <a id="art-6"></a>
 
@@ -95,7 +95,7 @@ L’organisaziun da las dretgiras e da las autoritads da mediaziun è chaussa da
 
 <sup>2</sup> I sa tracta d’ina dispita dal dretg commerzial, sche:
 
-- a. l’activitad commerziala d’almain ina partida è pertutgada;
+- a. l’activitad commerziala d’almain ina partida è pertutgada; u
 - b. ins po far recurs en chaussas civilas tar il Tribunal federal cunter la decisiun;
 - c. las partidas èn inscrittas en il register svizzer da commerzi u en in register ester cumparegliabel.
 
@@ -108,13 +108,11 @@ L’organisaziun da las dretgiras e da las autoritads da mediaziun è chaussa da
 
 <sup>5</sup> La dretgira commerziala è er cumpetenta per ordinar mesiras preventivas avant l’entrada da la litispendenza d’in plant.
 
-##### Art. 7 <a id="art-7"></a>
-
-Dretgira per dispitas che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala
+##### Art. 7 Dretgira per dispitas che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala <a id="art-7"></a>
 
 Ils chantuns pon designar ina dretgira ch’è cumpetenta sco suletta instanza chantunala per dispitas che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala tenor la Lescha federala dals 18 da mars 1994[^art_7-1] davart l’assicuranza da malsauns.
 
-[^art_7-1]: SR 832.10 
+[^art_7-1]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 ##### Art. 8 Plant direct davant la dretgira superiura <a id="art-8"></a>
 
@@ -124,15 +122,15 @@ Ils chantuns pon designar ina dretgira ch’è cumpetenta sco suletta instanza c
 
 #### 2. chapitel Cumpetenza locala
 
-#### 1. secziun Disposiziuns generalas
+##### 1. secziun Disposiziuns generalas
 
-##### Art. 9 Cumpetenza stringenta <a id="art-9"></a>
+###### Art. 9 Cumpetenza stringenta <a id="art-9"></a>
 
 <sup>1</sup> Ina dretgira cumpetenta è mo stringenta, sche quai vegn prescrit explicitamain da la lescha.
 
 <sup>2</sup> D’ina dretgira cumpetenta stringenta na pon las partidas betg divergiar.
 
-##### Art. 10 Domicil e sedia <a id="art-10"></a>
+###### Art. 10 Domicil e sedia <a id="art-10"></a>
 
 <sup>1</sup> Uschenavant che questa lescha na dispona nagut auter, è cumpetenta:
 
@@ -143,9 +141,9 @@ Ils chantuns pon designar ina dretgira ch’è cumpetenta sco suletta instanza c
 
 <sup>2</sup> Il domicil sa determinescha tenor il Cudesch civil svizzer[^art_10-1] (CCS). L’artitgel 24 CCS n’è betg applitgabel.
 
-[^art_10-1]: SR 210 
+[^art_10-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-##### Art. 11 Lieu da dimora <a id="art-11"></a>
+###### Art. 11 Lieu da dimora <a id="art-11"></a>
 
 <sup>1</sup> Sche la partida accusada n’ha betg in domicil, è cumpetenta la dretgira en ses lieu da dimora usità.
 
@@ -153,49 +151,50 @@ Ils chantuns pon designar ina dretgira ch’è cumpetenta sco suletta instanza c
 
 <sup>3</sup> Sche la partida accusada n’ha betg in lieu da dimora usità, è cumpetenta la dretgira en ses ultim lieu da dimora enconuschent.
 
-##### Art. 12 Fatschenta e filiala <a id="art-12"></a>
+###### Art. 12 Fatschenta e filiala <a id="art-12"></a>
 
 Per plants che resultan tras la gestiun d’ina fatschenta commerziala u professiunala u d’ina filiala è cumpetenta la dretgira al domicil u a la sedia da la partida accusada u la dretgira al lieu da la filiala.
 
-##### Art. 13 Mesiras preventivas <a id="art-13"></a>
+###### Art. 13 Mesiras preventivas <a id="art-13"></a>
 
-Uschenavant che questa lescha na dispona nagut auter, è stringentamain cumpetenta per ordinar mesiras preventivas: a. la dretgira ch’è cumpetenta per la chaussa principala; u
+Uschenavant che questa lescha na dispona nagut auter, è stringentamain cumpetenta per ordinar mesiras preventivas:
 
+- a. la dretgira ch’è cumpetenta per la chaussa principala; u
 - b. la dretgira dal lieu, nua che la mesira duai vegnir exequida.
 
-##### Art. 14 Cuntraplant <a id="art-14"></a>
+###### Art. 14 Cuntraplant <a id="art-14"></a>
 
 <sup>1</sup> A la dretgira che ha la cumpetenza locala per il plant principal pon ins inoltrar in cuntraplant, sche quel stat en in connex material cun il plant principal.
 
 <sup>2</sup> Questa dretgira resta cumpetenta, er sch’il plant principal scroda per in motiv u l’auter.
 
-##### Art. 15 Litisconsorzi ed accumulaziun da plants <a id="art-15"></a>
+###### Art. 15 Litisconsorzi ed accumulaziun da plants <a id="art-15"></a>
 
 <sup>1</sup> Sch’il plant sa drizza cunter plirs litisconsorts, è la dretgira ch’è cumpetenta per ina partida accusada, cumpetenta per tut las partidas accusadas, uschenavant che questa cumpetenza na sa basa betg mo sin ina cunvegna davart la dretgira cumpetenta.
 
 <sup>2</sup> Sche pliras pretensiuns cunter ina partida accusada stattan en in connex material, è mintga dretgira ch’è cumpetenta per ina da las pretensiuns, cumpetenta per tut las autras pretensiuns.
 
-##### Art. 16 Plant sin denunzia da la dispita <a id="art-16"></a>
+###### Art. 16 Plant sin denunzia da la dispita <a id="art-16"></a>
 
 Per il plant sin denunzia da la dispita è cumpetenta la dretgira dal process principal.
 
-##### Art. 17 Cunvegna davart la dretgira cumpetenta <a id="art-17"></a>
+###### Art. 17 Cunvegna davart la dretgira cumpetenta <a id="art-17"></a>
 
 <sup>1</sup> Las partidas pon fixar ina dretgira cumpetenta per ina dispita giuridica existenta u futura davart pretensiuns che resultan tras ina tscherta relaziun giuridica, nun che questa lescha disponia insatge auter. Sche la cunvegna na dispona nagut auter, po il plant vegnir inoltrà sulettamain a la dretgira cumpetenta fixada.
 
 <sup>2</sup> La cunvegna sto vegnir fatga en scrit u en in’autra furma che permetta da la cumprovar a maun d’in text.
 
-##### Art. 18 Acceptaziun taciturna <a id="art-18"></a>
+###### Art. 18 Acceptaziun taciturna <a id="art-18"></a>
 
 Uschenavant che questa lescha na dispona nagut auter, daventa la dretgira appellada cumpetenta, cur che la partida accusada s’exprima en chaussa senza far resalvas davart la cumpetenza.
 
-##### Art. 19 Giurisdicziun voluntara <a id="art-19"></a>
+###### Art. 19 Giurisdicziun voluntara <a id="art-19"></a>
 
 En chaussas da la giurisdicziun voluntara è stringentamain cumpetenta la dretgira u l’autoritad al domicil u a la sedia da la partida petenta, nun che questa lescha disponia insatge auter.
 
-#### 2. secziun Dretg da persunas
+##### 2. secziun Dretg da persunas
 
-##### Art. 20 Protecziun da la persunalitad e protecziun da datas <a id="art-20"></a>
+###### Art. 20 Protecziun da la persunalitad e protecziun da datas <a id="art-20"></a>
 
 La dretgira al domicil u a la sedia d’ina da las partidas è cumpetenta per:
 
@@ -204,45 +203,45 @@ La dretgira al domicil u a la sedia d’ina da las partidas è cumpetenta per:
 - c. plants sin protecziun dal num e sin contestaziun d’ina midada dal num;
 - d. plants e dumondas tenor l’artitgel 15 da la Lescha federala dals 19 da zercladur 1992[^art_20-1] davart la protecziun da datas.
 
-[^art_20-1]: SR 235.1 
+[^art_20-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
-##### Art. 21 Decleranza da mort e da spariziun <a id="art-21"></a>
+###### Art. 21 Decleranza da mort e da spariziun <a id="art-21"></a>
 
-Per dumondas che concernan ina decleranza da mort u da spariziun (art. 34 fin 38 CCS[^art_21-1] è stringentamain cumpetenta la dretgira a l’ultim domicil enconuschent da la persuna sparida.
+Per dumondas che concernan ina decleranza da mort u da spariziun (art. 34 fin 38 CCS[^art_21-1]) è stringentamain cumpetenta la dretgira a l’ultim domicil enconuschent da la persuna sparida.
 
-[^art_21-1]: SR 210 
+[^art_21-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-##### Art. 22 Rectificaziun dal register da stadi civil <a id="art-22"></a>
+###### Art. 22 Rectificaziun dal register da stadi civil <a id="art-22"></a>
 
 Per plants che concernan ina rectificaziun dal register da stadi civil è stringentamain cumpetenta la dretgira da quel circul d’uffizi, en il qual la documentaziun è vegnida rectifitgada u avess stuì vegnir rectifitgada.
 
-#### 3. secziun Dretg da famiglia
+##### 3. secziun Dretg da famiglia
 
-##### Art. 23 Inoltraziuns e plants dal dretg matrimonial <a id="art-23"></a>
+###### Art. 23 Inoltraziuns e plants dal dretg matrimonial <a id="art-23"></a>
 
 <sup>1</sup> Per dumondas e per plants dal dretg matrimonial sco er per dumondas d’ordinar mesiras preventivas è stringentamain cumpetenta la dretgira al domicil d’ina partida.
 
 <sup>2</sup> Per dumondas da l’autoritad da surveglianza en fatgs da scussiun d’ordinar la separaziun dals bains è stringentamain cumpetenta la dretgira al domicil dal debitur.
 
-##### Art. 24 Inoltraziuns e plants concernent il partenadi registrà <a id="art-24"></a>
+###### Art. 24 Inoltraziuns e plants concernent il partenadi registrà <a id="art-24"></a>
 
 Per dumondas e per plants concernent il partenadi registrà sco er per dumondas d’ordinar mesiras preventivas è stringentamain cumpetenta la dretgira al domicil d’ina partida.
 
-##### Art. 25 Constataziun e contestaziun da la relaziun da figlialanza <a id="art-25"></a>
+###### Art. 25 Constataziun e contestaziun da la relaziun da figlialanza <a id="art-25"></a>
 
 Per plants sin constataziun e sin contestaziun da la relaziun da figlialanza è stringentamain cumpetenta la dretgira al domicil d’ina da las partidas.
 
-##### Art. 26 Plants sin mantegniment e sin sustegn <a id="art-26"></a>
+###### Art. 26 Plants sin mantegniment e sin sustegn <a id="art-26"></a>
 
 Per plants independents dals uffants sin mantegniment e sin sustegn cunter lur geniturs e per plants sin obligaziun da sustegn cunter parents è stringentamain cumpetenta la dretgira al domicil d’ina da las partidas.
 
-##### Art. 27 Pretensiuns da mammas betg maridadas <a id="art-27"></a>
+###### Art. 27 Pretensiuns da mammas betg maridadas <a id="art-27"></a>
 
 Per pretensiuns da mammas betg maridadas è stringentamain cumpetenta la dretgira al domicil d’ina da las partidas.
 
-#### 4. secziun Dretg d’ierta
+##### 4. secziun Dretg d’ierta
 
-##### Art. 28 <a id="art-28"></a>
+###### Art. 28 <a id="art-28"></a>
 
 <sup>1</sup> Per plants dal dretg d’ierta sco er per plants sin liquidaziun dals bains matrimonials en cas da mort d’in conjugal u d’in partenari registrà è cumpetenta la dretgira a l’ultim domicil dal testader.
 
@@ -250,9 +249,9 @@ Per pretensiuns da mammas betg maridadas è stringentamain cumpetenta la dretgir
 
 <sup>3</sup> Plants independents sin attribuziun d’in manaschi u d’in bain immobigliar agricul tenor il dretg d’ierta pon er vegnir inoltrads al lieu, nua che l’object sa chatta.
 
-#### 5. secziun Dretgs reals
+##### 5. secziun Dretgs reals
 
-##### Art. 29 Bains immobigliars <a id="art-29"></a>
+###### Art. 29 Bains immobigliars <a id="art-29"></a>
 
 <sup>1</sup> La dretgira al lieu, nua ch’il bain immobigliar è vegnì inscrit u stuess vegnir inscrit en il register funsil, è cumpetenta per:
 
@@ -266,19 +265,19 @@ Per pretensiuns da mammas betg maridadas è stringentamain cumpetenta la dretgir
 
 <sup>4</sup> En chaussas da la giurisdicziun voluntara che sa refereschan a dretgs vi da bains immobigliars è stringentamain cumpetenta la dretgira en quel lieu, nua ch’il bain immobigliar è vegnì inscrit u stuess vegnir inscrit en il register funsil.
 
-##### Art. 30 Chaussas moviblas <a id="art-30"></a>
+###### Art. 30 Chaussas moviblas <a id="art-30"></a>
 
 <sup>1</sup> Per plants che concernan dretgs reals, il possess da chaussas moviblas e pretensiuns garantidas tras in pegn movibel è cumpetenta la dretgira al domicil u a la sedia da la partida accusada u la dretgira al lieu, nua che la chaussa sa chatta.
 
 <sup>2</sup> En chaussas da la giurisdicziun voluntara è stringentamain cumpetenta la dretgira al domicil u a la sedia da la partida petenta u la dretgira al lieu, nua che la chaussa sa chatta.
 
-#### 6. secziun Plants che resultan tras contracts
+##### 6. secziun Plants che resultan tras contracts
 
-##### Art. 31 Princip <a id="art-31"></a>
+###### Art. 31 Princip <a id="art-31"></a>
 
 Per plants che resultan tras contracts è cumpetenta la dretgira al domicil u a la sedia da la partida accusada u la dretgira al lieu, nua che la prestaziun caracteristica sto vegnir furnida.
 
-##### Art. 32 Contracts cun consuments <a id="art-32"></a>
+###### Art. 32 Contracts cun consuments <a id="art-32"></a>
 
 <sup>1</sup> Per dispitas che resultan tras contracts cun consuments è cumpetenta:
 
@@ -287,19 +286,19 @@ Per plants che resultan tras contracts è cumpetenta la dretgira al domicil u a 
 
 <sup>2</sup> Sco contracts cun consuments valan contracts davart prestaziuns dal consum usità ch’èn destinadas als basegns persunals u famigliars dal consument e che vegnan purschidas da l’autra partida en il rom da sia activitad professiunala u commerziala.
 
-##### Art. 33 Locaziun e fittanza da chaussas immoviblas <a id="art-33"></a>
+###### Art. 33 Locaziun e fittanza da chaussas immoviblas <a id="art-33"></a>
 
 Per plants che resultan tras la locaziun e tras la fittanza da chaussas immoviblas è cumpetenta la dretgira al lieu, nua che la chaussa sa chatta.
 
-##### Art. 34 Dretg da lavur <a id="art-34"></a>
+###### Art. 34 Dretg da lavur <a id="art-34"></a>
 
 <sup>1</sup> Per plants dal dretg da lavur è cumpetenta la dretgira al domicil u a la sedia da la partida accusada u la dretgira al lieu, nua ch’il lavurant exequescha per ordinari sia lavur.
 
 <sup>2</sup> Per plants che vegnan inoltrads d’ina persuna che tschertga ina plazza e d’in lavurant sin basa da la Lescha federala dals 6 d’october 1989[^art_34-1] davart l’intermediaziun da lavur e l’emprest da persunal è ultra da quai cumpetenta la dretgira al lieu da la sedia da la fatschenta da l’intermediatur u da l’emprestader.
 
-[^art_34-1]: SR 823.11 
+[^art_34-1]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
 
-##### Art. 35 Renunzia a las dretgiras cumpetentas tenor la lescha <a id="art-35"></a>
+###### Art. 35 Renunzia a las dretgiras cumpetentas tenor la lescha <a id="art-35"></a>
 
 <sup>1</sup> Betg renunziar gia ordavant u tras acceptaziun taciturna a las dretgiras cumpetentas tenor ils artitgels 32 fin 34 na pon:
 
@@ -310,49 +309,50 @@ Per plants che resultan tras la locaziun e tras la fittanza da chaussas immovibl
 
 <sup>2</sup> Resalvada resta la conclusiun d’ina cunvegna davart la dretgira cumpetenta suenter l’entrada da la dispita.
 
-#### 7. secziun Plants che resultan d’acziuns scumandadas
+##### 7. secziun Plants che resultan d’acziuns scumandadas
 
-##### Art. 36 Princip <a id="art-36"></a>
+###### Art. 36 Princip <a id="art-36"></a>
 
 Per plants che resultan d’acziuns scumandadas è cumpetenta la dretgira al domicil u a la sedia da la persuna donnegiada u da la partida accusada ubain la dretgira al lieu da l’acziun u da l’eveniment.
 
-##### Art. 37 <a id="art-37"></a>
-
-Indemnisaziun dal donn en cas da mesiras preventivas nungiustifitgadas
+###### Art. 37 Indemnisaziun dal donn en cas da mesiras preventivas nungiustifitgadas <a id="art-37"></a>
 
 Per plants sin indemnisaziun dal donn che resultan tras mesiras preventivas nungiustifitgadas è cumpetenta la dretgira al domicil u a la sedia da la partida accusada u la dretgira al lieu, nua che la mesira preventiva era vegnida ordinada.
 
-##### Art. 38 Accidents da vehichels a motor e da velos <a id="art-38"></a>
+###### Art. 38 Accidents da vehichels a motor e da velos <a id="art-38"></a>
 
 <sup>1</sup> Per plants che resultan tras accidents da vehichels a motor e da velos è cumpetenta la dretgira al domicil u a la sedia da la partida accusada u la dretgira al lieu da l’accident.
 
 <sup>2</sup> Per plants cunter il biro naziunal d’assicuranza (art. 74 da la Lescha federala dals 19 da december 1958[^art_38-1] davart il traffic sin via; LTV) u cunter il fond naziunal da garanzia (art. 76 LTV) è ultra da quai cumpetenta la dretgira al lieu d’ina filiala da questas instituziuns.
 
-[^art_38-1]: SR 741.01 
+[^art_38-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
 
-##### Art. 39 Plant d’adesiun <a id="art-39"></a>
+###### Art. 39 Plant d’adesiun <a id="art-39"></a>
 
 Per giuditgar plants civils che vegnan fatgs valair sin via d’adesiun resta resalvada la cumpetenza da la dretgira penala.
 
-#### 8. secziun Dretg da commerzi
+##### 8. secziun Dretg da commerzi
 
-##### Art. 40 Dretg da societads <a id="art-40"></a>
+###### Art. 40 Dretg da societads e register da commerzi[^art_40-1] <a id="art-40"></a>
 
-Per plants da responsabladad che resultan tras il dretg da societads è cumpetenta la dretgira al domicil u a la sedia da la partida accusada u la dretgira a la sedia da la societad.
+<sup>1</sup> Per plants da responsabladad che resultan tras il dretg da societads è cumpetenta la dretgira al domicil u a la sedia da la partida accusada u la dretgira a la sedia da la societad.
 
-##### Art. 41[^art_41-1] <a id="art-41"></a>
+<sup>2</sup> Per reinscriver in’unitad giuridica stizzada en il register da commerzi è stringentamain cumpetenta la dretgira a l’ultima sedia inscritta da l’unitad giuridica stizzada.[^art_40-2]
 
-[^art_41-1]: Abolì tras la cifra II 1 da la LF dals 28 da sett. 2012, cun effect dapi il 1. da matg 2013 (AS 2013 1103; BBl 2011 6875). 
+[^art_40-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_40-2]: Integrà tras la cifra 2 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
-##### Art. 42 Fusiuns, partiziuns, transfurmaziuns e transferiments da facultad <a id="art-42"></a>
+###### Art. 41[^art_41-1] <a id="art-41"></a>
+
+[^art_41-1]: Abolì tras la cifra II 1 da la LF dals 28 da sett. 2012, cun effect dapi il 1. da matg 2013 ([AS **2013** 1103](https://fedlex.data.admin.ch/eli/oc/2013/250); [BBl **2011** 6873](https://fedlex.data.admin.ch/eli/fga/2011/1111)).
+
+###### Art. 42 Fusiuns, partiziuns, transfurmaziuns e transferiments da facultad <a id="art-42"></a>
 
 Per plants che sa basan sin la Lescha da fusiun dals 3 d’october 2003[^art_42-1] è cumpetenta la dretgira a la sedia d’in dals subjects giuridics participads.
 
-[^art_42-1]: SR 221.301 
+[^art_42-1]: [SR **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
 
-##### Art. 43 <a id="art-43"></a>
-
-Annullaziun da vaglias e da polissas d’assicuranza; scumond da pajament
+###### Art. 43 Annullaziun da vaglias e da polissas d’assicuranza; scumond da pajament <a id="art-43"></a>
 
 <sup>1</sup> Per annullar titels da participaziun è stringentamain cumpetenta la dretgira a la sedia da la societad.
 
@@ -362,23 +362,23 @@ Annullaziun da vaglias e da polissas d’assicuranza; scumond da pajament
 
 <sup>4</sup> Per pronunziar e per annullar scumonds da pajament che resultan tras cambialas e tras schecs è stringentamain cumpetenta la dretgira al lieu dal pajament.
 
-##### Art. 44 Obligaziuns d’emprest <a id="art-44"></a>
+###### Art. 44 Obligaziuns d’emprest <a id="art-44"></a>
 
 La cumpetenza locala per l’autorisaziun da convocar la radunanza dals crediturs sa drizza tenor l’artitgel 1165 DO[^art_44-1].
 
-[^art_44-1]: SR 220 
+[^art_44-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
-##### Art. 45 Investiziuns collectivas <a id="art-45"></a>
+###### Art. 45 Investiziuns collectivas <a id="art-45"></a>
 
 Per plants dals investiders sco er dal represchentant da la cuminanza dals investiders è stringentamain cumpetenta la dretgira a la sedia dal titular da la permissiun pertutgà.
 
-#### 9. secziun Dretg da scussiun e da concurs
+##### 9. secziun Dretg da scussiun e da concurs
 
-##### Art. 46 <a id="art-46"></a>
+###### Art. 46 <a id="art-46"></a>
 
 Per plants tenor la Lescha federala dals 11 d’avrigl 1889[^art_46-1] davart la scussiun ed il concurs (LSC) vegn la cumpetenza locala determinada tenor quest chapitel, nun che la LSC prevesia ina dretgira cumpetenta.
 
-[^art_46-1]: SR 281.1 
+[^art_46-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 #### 3. chapitel Recusaziun
 
@@ -401,7 +401,7 @@ Per plants tenor la Lescha federala dals 11 d’avrigl 1889[^art_46-1] davart la
 - d. a l’ordinaziun da mesiras preventivas;
 - e. a la procedura per la protecziun da la lètg.
 
-[^art_47-1]: SR 281.1 
+[^art_47-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### Art. 48 Obligaziun d’annunzia <a id="art-48"></a>
 
@@ -506,9 +506,7 @@ Sche las partidas han fatg ina cunvegna da cumpromiss davart ina chaussa dispita
 
 <sup>2</sup> A las partidas vegn confermada l’entrada d’in plant u d’ina dumonda.
 
-#### Art. 63 <a id="art-63"></a>
-
-Litispendenza en cas che la cumpetenza manca ed en cas ch’il tip da procedura è fauss
+#### Art. 63 Litispendenza en cas che la cumpetenza manca ed en cas ch’il tip da procedura è fauss <a id="art-63"></a>
 
 <sup>1</sup> Sch’in plant, ch’è vegnì retratg u refusà per mancanza da cumpetenza, vegn purtà da nov davant l’autoritad da mediaziun u davant la dretgira cumpetenta entaifer 1 mais dapi la retratga u dapi la decisiun da betg entrar en chaussa, vala la data da l’emprima inoltraziun sco mument da l’entrada da la litispendenza.
 
@@ -516,7 +514,7 @@ Litispendenza en cas che la cumpetenza manca ed en cas ch’il tip da procedura 
 
 <sup>3</sup> Resalvads restan ils termins legals spezials per purtar plant tenor la LSC[^art_63-1].
 
-[^art_63-1]: SR 281.1 
+[^art_63-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 #### Art. 64 Effects da la litispendenza <a id="art-64"></a>
 
@@ -567,8 +565,8 @@ Capabel d’esser partida è tgi ch’è capabel da giudair dretgs u tgi che das
 
 <sup>4</sup> La dretgira po ordinar ch’ina partida represchentada stoppia sa preschentar persunalmain davant dretgira.
 
-[^art_68-1]: SR 935.61 
-[^art_68-2]: SR 281.1 
+[^art_68-1]: [SR **935.61**](https://fedlex.data.admin.ch/eli/cc/2002/153)
+[^art_68-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### Art. 69 Incapacitad d’ina partida <a id="art-69"></a>
 
@@ -576,7 +574,7 @@ Capabel d’esser partida è tgi ch’è capabel da giudair dretgs u tgi che das
 
 <sup>2</sup> La dretgira infurmescha l’autoritad da protecziun da creschids e d’uffants, sch’ella è da l’avis che mesiras da protecziun sajan inditgadas.[^art_69-1]
 
-[^art_69-1]: Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_69-1]: Versiun tenor l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 #### 3. chapitel Litisconsorzi
 
@@ -600,33 +598,33 @@ Ils litisconsorts pon designar in represchentant cuminaivel, uschiglio vegnan il
 
 #### 4. chapitel Intervenziun
 
-#### 1. secziun Intervenziun principala
+##### 1. secziun Intervenziun principala
 
-##### Art. 73 <a id="art-73"></a>
+###### Art. 73 <a id="art-73"></a>
 
 <sup>1</sup> Tgi che pretenda d’avair in meglier dretg vi da l’object da dispita, ch’excluda per part u dal tuttafatg omaduas partidas, po purtar plant cunter omaduas partidas davant la dretgira tar la quala il process è pendent en emprima instanza.
 
 <sup>2</sup> La dretgira po ubain sistir il process, fin ch’il plant da l’intervenient principal è liquidà cun vigur legala, ubain unir las proceduras.
 
-#### 2. secziun Intervenziun accessorica
+##### 2. secziun Intervenziun accessorica
 
-##### Art. 74 Princip <a id="art-74"></a>
+###### Art. 74 Princip <a id="art-74"></a>
 
 Tgi che fa valair vardaivlamain in interess giuridic ch’ina dispita pendenta vegnia decidida a favur d’ina da las partidas, po intervegnir da tut temp en il process sco partida secundara e suttametter a la dretgira ina dumonda d’intervenziun per quest intent.
 
-##### Art. 75 Dumonda <a id="art-75"></a>
+###### Art. 75 Dumonda <a id="art-75"></a>
 
 <sup>1</sup> La dumonda d’intervenziun cuntegna il motiv da l’intervenziun e la designaziun da la partida, a favur da la quala i vegn intervegnì.
 
 <sup>2</sup> La dretgira decida davart la dumonda suenter avair tadlà las partidas. Cunter la decisiun pon ins far recurs.
 
-##### Art. 76 Dretgs da l’intervenient <a id="art-76"></a>
+###### Art. 76 Dretgs da l’intervenient <a id="art-76"></a>
 
 <sup>1</sup> Per sustegnair la partida principala po l’intervenient exequir tut ils acts processuals ch’èn admissibels tenor il stadi da la procedura, en spezial far valair tut ils meds d’attatga e da defensiun ed er inoltrar meds legals.
 
 <sup>2</sup> Sch’ils acts processuals da l’intervenient stattan en cuntradicziun cun ils acts processuals da la partida principala, na vegnan els betg considerads en il process.
 
-##### Art. 77 Effects da l’intervenziun <a id="art-77"></a>
+###### Art. 77 Effects da l’intervenziun <a id="art-77"></a>
 
 Sch’il resultat dal process è disfavuraivel per la partida principala, ha quai er in effect sin l’intervenient, cun excepziun dals suandants cas:
 
@@ -635,15 +633,15 @@ Sch’il resultat dal process è disfavuraivel per la partida principala, ha qua
 
 #### 5. chapitel Convocaziun en ina dispita e delegaziun d’ina dispita
 
-#### 1. secziun Convocaziun simpla en ina dispita
+##### 1. secziun Convocaziun simpla en ina dispita
 
-##### Art. 78 Princips <a id="art-78"></a>
+###### Art. 78 Princips <a id="art-78"></a>
 
 <sup>1</sup> Ina partida che vul recurrer ad ina terza persuna en cas ch’ella perda il process u che tema las pretensiuns d’ina terza persuna, po convocar questa terza persuna e delegar ad ella il process.
 
 <sup>2</sup> La terza persuna convocada po da sia vart delegar la dispita ad autras persunas.
 
-##### Art. 79 Posiziun dal convocà <a id="art-79"></a>
+###### Art. 79 Posiziun dal convocà <a id="art-79"></a>
 
 <sup>1</sup> Il convocà po:
 
@@ -652,13 +650,13 @@ Sch’il resultat dal process è disfavuraivel per la partida principala, ha qua
 
 <sup>2</sup> Sch’el refusescha l’intervenziun u na respunda betg, vegn il process cuntinuà senza prender resguard dad el.
 
-##### Art. 80 Effects da la delegaziun da la dispita <a id="art-80"></a>
+###### Art. 80 Effects da la delegaziun da la dispita <a id="art-80"></a>
 
 L’artitgel 77 vala confurm al senn.
 
-#### 2. secziun Delegaziun d’ina dispita
+##### 2. secziun Delegaziun d’ina dispita
 
-##### Art. 81 Princips <a id="art-81"></a>
+###### Art. 81 Princips <a id="art-81"></a>
 
 <sup>1</sup> La partida che deleghescha la dispita po far valair ils dretgs ch’ella crai d’avair cunter il convocà en la dispita davant la dretgira ch’è fatschentada cun il plant principal.
 
@@ -666,7 +664,7 @@ L’artitgel 77 vala confurm al senn.
 
 <sup>3</sup> En la procedura simplifitgada ed en la procedura summarica n’è il plant sin denunzia da la dispita betg admissibel.
 
-##### Art. 82 Procedura <a id="art-82"></a>
+###### Art. 82 Procedura <a id="art-82"></a>
 
 <sup>1</sup> L’admissiun dal plant sin denunzia da la dispita sto vegnir dumandada cun la resposta al plant u cun la replica en il process principal. Las pretensiuns giuridicas che la partida denunzianta ha l’intenziun da far cunter il denunzià ston vegnir numnadas e motivadas curtamain.
 
@@ -730,7 +728,7 @@ Cun in plant da constataziun pretenda la partida accusanta ch’i vegnia constat
 
 La partida accusanta po unir en in plant pliras pretensiuns cunter la medema partida, sche:
 
-- a. la medema dretgira ha la cumpetenza materiala en chaussa;
+- a. la medema dretgira ha la cumpetenza materiala en chaussa; e
 - b. il medem tip da procedura è applitgabel.
 
 ### 7. titel Valur en dispita
@@ -802,7 +800,7 @@ La dretgira po pretender da la partida accusanta in pajament anticipà fin a l�
 
 - a. ses domicil u sia sedia n’è betg en Svizra;
 - b. ella para dad esser insolventa, en spezial sch’il concurs è vegnì declerà cunter ella, sch’igl ha lieu ina procedura d’accumodament cunter ella u sch’i èn avant maun attests da perdita;
-- c. ella sto anc pajar custs da process anteriurs;
+- c. ella sto anc pajar custs da process anteriurs; u
 - d. auters motivs pericliteschan considerablamain l’indemnisaziun da la partida.
 
 <sup>2</sup> En cas d’in litisconsorzi necessari sto la segirezza vegnir prestada mo, sch’ina da las premissas è avant maun tar tut ils litisconsorts.
@@ -876,7 +874,11 @@ Cunter las decisiuns davart la prestaziun da pajaments anticipads e da garanzia 
 - e. sche la procedura è vegnida stritgada pervia da mancanza d’object e sche questa lescha na dispona nagut auter;
 - f. sch’i dat autras circumstanzas spezialas che laschan parair inadequata ina repartiziun tenor il resultat da la procedura.
 
+<sup>1bis</sup> Sch’in plant dal dretg da societads che pretenda ina prestaziun a la societad vegn refusà, po la dretgira reparter ils custs da process tenor agen giudicat sin la societad e sin la partida accusanta.[^art_107-1]
+
 <sup>2</sup> Per motivs d’adequatezza po la dretgira adossar al chantun ils custs da dretgira che ni ina partida ni terzas persunas n’han chaschunà.
+
+[^art_107-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ##### Art. 108 Custs da process nunnecessaris <a id="art-108"></a>
 
@@ -926,11 +928,11 @@ La decisiun da custs è contestabla en moda independenta mo cun in recurs.
 - e. tenor la Lescha da participaziun dals 17 da december 1993[^art_113-4];
 - f. che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala tenor la Lescha federala dals 18 da mars 1994[^art_113-5] davart l’assicuranza da malsauns.
 
-[^art_113-1]: SR 151.1 
-[^art_113-2]: SR 151.3 
-[^art_113-3]: SR 823.11 
-[^art_113-4]: SR 822.14 
-[^art_113-5]: SR 832.10 
+[^art_113-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_113-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
+[^art_113-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
+[^art_113-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_113-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 ##### Art. 114 Procedura da decisiun <a id="art-114"></a>
 
@@ -940,17 +942,25 @@ En la procedura da decisiun na vegnan concedids nagins custs da dretgira en disp
 - b. tenor la Lescha dals 13 da december 2002[^art_114-2] davart l’egualitad da persunas cun impediments;
 - c. che resultan tras la relaziun da lavur sco er tenor la Lescha dals 6 d’october 1989[^art_114-3] davart l’intermediaziun da lavur fin ad ina valur en dispita da 30 000 francs;
 - d. tenor la Lescha da participaziun dals 17 da december 1993[^art_114-4];
-- e. che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala tenor la Lescha federala dals 18 da mars 1994[^art_114-5] davart l’assicuranza da malsauns.
+- e. che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala tenor la Lescha federala dals 18 da mars 1994[^art_114-5] davart l’assicuranza da malsauns;
+- f.[^art_114-6] pervia da violenza, smanatschas u persecuziuns tenor l’artitgel 28*b* CCS[^art_114-7] u concernent la surveglianza electronica tenor l’artitgel 28*c* CCS.
 
-[^art_114-1]: SR 151.1 
-[^art_114-2]: SR 151.3 
-[^art_114-3]: SR 823.11 
-[^art_114-4]: SR 822.14 
-[^art_114-5]: SR 832.10 
+[^art_114-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_114-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
+[^art_114-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
+[^art_114-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_114-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_114-6]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
+[^art_114-7]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 ##### Art. 115 Obligaziun da surpigliar ils custs <a id="art-115"></a>
 
-En cas da process che vegnan manads da mala fai u da levsenn pon ils custs da dretgira vegnir adossads ad ina partida er en proceduras gratuitas.
+<sup>1</sup> En cas da process che vegnan manads da mala fai u da levsenn pon ils custs da dretgira vegnir adossads ad ina partida er en proceduras gratuitas.
+
+<sup>2</sup> En cas da dispitas tenor l’artitgel 114 litera f pon ils custs da dretgira vegnir adossads a la partida che ha pers, sch’i vegn ordinà in scumond cunter ella tenor l’artitgel 28*b* CCS[^art_115-1] u ina surveglianza electronica tenor l’artitgel 28*c* CCS.[^art_115-2]
+
+[^art_115-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_115-2]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 116 Liberaziun dals custs tenor il dretg chantunal <a id="art-116"></a>
 
@@ -964,7 +974,7 @@ En cas da process che vegnan manads da mala fai u da levsenn pon ils custs da dr
 
 Ina persuna ha il dretg sin la giurisdicziun gratuita, sche:
 
-- a. ella n’ha betg ils meds finanzials necessaris; e
+- a. ella n’ha betg ils meds finanzials necessaris; u
 - b. sia pretensiun giuridica na para betg dad esser invana.
 
 ##### Art. 118 Dimensiun <a id="art-118"></a>
@@ -973,7 +983,7 @@ Ina persuna ha il dretg sin la giurisdicziun gratuita, sche:
 
 - a. la liberaziun da la prestaziun da pajaments anticipads e da garanzias;
 - b. la liberaziun dals custs da dretgira;
-- c. la nominaziun giudiziala d’in assistent giuridic, sche quai è necessari per defender ils dretgs, en spezial sche la cuntrapartida è represchentada tras in advocat; l’assistent giuridic po vegnir nominà gia per la preparaziun dal pro-cess.
+- c. la nominaziun giudiziala d’in assistent giuridic, sche quai è necessari per defender ils dretgs, en spezial sche la cuntrapartida è represchentada tras in advocat; l’assistent giuridic po vegnir nominà gia per la preparaziun dal process.
 
 <sup>2</sup> La giurisdicziun gratuita po vegnir concedida per part u cumplainamain.
 
@@ -1063,17 +1073,15 @@ Per simplifitgar il process po la dretgira en spezial:
 
 #### 2. chapitel Furmas da l’agir processual
 
-#### 1. secziun Lingua da procedura
+##### 1. secziun Lingua da procedura
 
-##### Art. 129 <a id="art-129"></a>
+###### Art. 129 <a id="art-129"></a>
 
 La procedura vegn manada en la lingua uffiziala dal chantun cumpetent. En cas da pliras linguas uffizialas reglan ils chantuns il diever da las linguas.
 
-#### 2. secziun Inoltraziuns da las partidas
+##### 2. secziun Inoltraziuns da las partidas
 
-##### Art. 130[^art_130-1] <a id="art-130"></a>
-
-Furma
+###### Art. 130[^art_130-1] Furma <a id="art-130"></a>
 
 <sup>1</sup> Las inoltraziuns ston vegnir consegnadas a la dretgira sin palpiri u sin via electronica. Ellas ston vegnir suttascrittas.
 
@@ -1083,14 +1091,14 @@ Furma
 - b. la moda e maniera da la transmissiun;
 - c. las premissas, sut las qualas i po vegnir pretendì ch’ils documents vegnian anc tramess sin palpiri en cas da problems tecnics.
 
-[^art_130-1]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 (AS 2016 4651; BBl 2014 1001). 
-[^art_130-2]: SR 943.03 
+[^art_130-1]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
+[^art_130-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
 
-##### Art. 131 Dumber <a id="art-131"></a>
+###### Art. 131 Dumber <a id="art-131"></a>
 
 En cas d’ina inoltraziun sin via electronica stoi esser avant maun in exemplar da l’inoltraziun e da las agiuntas per la partida ed in exemplar da l’inoltraziun e da las agiuntas per mintga cuntrapartida; cas cuntrari po la dretgira ubain fixar in termin posteriur per furnir quai ubain far las copias necessarias sin donn e cust da la partida.
 
-##### Art. 132 Inoltraziuns manglusas, querulantas e giuridicamain abusivas <a id="art-132"></a>
+###### Art. 132 Inoltraziuns manglusas, querulantas e giuridicamain abusivas <a id="art-132"></a>
 
 <sup>1</sup> Mancanzas, sco la mancanza da la suttascripziun u dal plainpudair, ston vegnir curregidas entaifer in termin che vegn fixà da la dretgira. Cas cuntrari na vegn l’inoltraziun betg considerada.
 
@@ -1098,9 +1106,9 @@ En cas d’ina inoltraziun sin via electronica stoi esser avant maun in exemplar
 
 <sup>3</sup> Inoltraziuns querulantas e giuridicamain abusivas vegnan tramessas enavos al speditur senza commentari.
 
-#### 3. secziun Citaziun giudiziala
+##### 3. secziun Citaziun giudiziala
 
-##### Art. 133 Cuntegn <a id="art-133"></a>
+###### Art. 133 Cuntegn <a id="art-133"></a>
 
 La citaziun cuntegna:
 
@@ -1112,20 +1120,20 @@ La citaziun cuntegna:
 - f. las consequenzas da la negligientscha;
 - g. la data da la citaziun e la suttascripziun da la dretgira.
 
-##### Art. 134 Termin <a id="art-134"></a>
+###### Art. 134 Termin <a id="art-134"></a>
 
 La citaziun sto vegnir tramessa almain 10 dis avant il termin da l’audiziun, nun che questa lescha disponia insatge auter.
 
-##### Art. 135 Spustament dal termin d’audiziun <a id="art-135"></a>
+###### Art. 135 Spustament dal termin d’audiziun <a id="art-135"></a>
 
 La dretgira po spustar il termin d’audiziun per motivs suffizients:
 
 - a. d’uffizi; u
 - b. sche quai vegn dumandà avant il termin.
 
-#### 4. secziun Consegna giudiziala
+##### 4. secziun Consegna giudiziala
 
-##### Art. 136 Documents da consegnar <a id="art-136"></a>
+###### Art. 136 Documents da consegnar <a id="art-136"></a>
 
 A las persunas pertutgadas trametta la dretgira en spezial:
 
@@ -1133,11 +1141,11 @@ A las persunas pertutgadas trametta la dretgira en spezial:
 - b. disposiziuns e decisiuns;
 - c. inoltraziuns da la cuntrapartida.
 
-##### Art. 137 En cas da represchentanza <a id="art-137"></a>
+###### Art. 137 En cas da represchentanza <a id="art-137"></a>
 
 Sch’ina partida vegn represchentada, vegnan ils documents tramess al represchentant.
 
-##### Art. 138 Furma <a id="art-138"></a>
+###### Art. 138 Furma <a id="art-138"></a>
 
 <sup>1</sup> Citaziuns, disposiziuns e decisiuns vegnan consegnadas per posta recumandada u confirmond la recepziun en autra moda.
 
@@ -1150,9 +1158,7 @@ Sch’ina partida vegn represchentada, vegnan ils documents tramess al represche
 
 <sup>4</sup> Autras spediziuns po la dretgira consegnar per posta normala.
 
-##### Art. 139[^art_139-1] <a id="art-139"></a>
-
-Consegna electronica
+###### Art. 139[^art_139-1] Consegna electronica <a id="art-139"></a>
 
 <sup>1</sup> Cun il consentiment da la persuna pertutgada pon citaziuns, disposiziuns e decisiuns vegnir consegnadas sin via electronica. Ellas ston vegnir munidas cun ina signatura electronica tenor la Lescha federala dals 18 da mars 2016[^art_139-2] davart la signatura electronica.
 
@@ -1163,14 +1169,14 @@ Consegna electronica
 - c. la moda e maniera da la transmissiun;
 - d. il mument, il qual la citaziun, la disposiziun u la decisiun vala sco consegnada.
 
-[^art_139-1]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 (AS 2016 4651; BBl 2014 1001). 
-[^art_139-2]: SR 943.03 
+[^art_139-1]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
+[^art_139-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
 
-##### Art. 140 Domicil da consegna <a id="art-140"></a>
+###### Art. 140 Domicil da consegna <a id="art-140"></a>
 
 A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da designar in domicil da consegna en Svizra.
 
-##### Art. 141 Publicaziun uffiziala <a id="art-141"></a>
+###### Art. 141 Publicaziun uffiziala <a id="art-141"></a>
 
 <sup>1</sup> La consegna vegn fatga tras ina publicaziun en il Fegl uffizial chantunal u en il Fegl uffizial svizzer da commerzi, sche:
 
@@ -1182,9 +1188,9 @@ A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da desi
 
 #### 3. chapitel Periodas da scadenza, negligientscha e restituziun
 
-#### 1. secziun Periodas da scadenza
+##### 1. secziun Periodas da scadenza
 
-##### Art. 142 Cumenzament e calculaziun <a id="art-142"></a>
+###### Art. 142 Cumenzament e calculaziun <a id="art-142"></a>
 
 <sup>1</sup> Periodas da scadenza che dependan d’ina communicaziun u d’in eveniment, cumenzan il di suenter.
 
@@ -1192,7 +1198,7 @@ A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da desi
 
 <sup>3</sup> Sche l’ultim di d’ina perioda da scadenza è ina sonda, ina dumengia u in firà renconuschì en il lieu da dretgira tras il dretg federal u chantunal, finescha il termin il proxim lavurdi.
 
-##### Art. 143 Observaziun <a id="art-143"></a>
+###### Art. 143 Observaziun <a id="art-143"></a>
 
 <sup>1</sup> Las inoltraziuns ston vegnir consegnadas a la dretgira il pli tard l’ultim di da la perioda da scadenza u surdadas – per mauns da la dretgira – a la Posta svizra u ad ina represchentanza svizra diplomatica u consulara.
 
@@ -1200,15 +1206,15 @@ A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da desi
 
 <sup>3</sup> La perioda da scadenza per in pajament a la dretgira è observada, sche l’import è vegnì surdà a la Posta svizra u pajà sin in conto da posta u da banca en Svizra a favur da la dretgira, e quai il pli tard l’ultim di da la perioda da scadenza.
 
-[^art_143-1]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 (AS 2016 4651; BBl 2014 1001). 
+[^art_143-1]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 
-##### Art. 144 Prolungaziun <a id="art-144"></a>
+###### Art. 144 Prolungaziun <a id="art-144"></a>
 
 <sup>1</sup> Las periodas legalas na pon betg vegnir prolungadas.
 
 <sup>2</sup> Per motivs suffizients pon las periodas giudizialas da scadenza vegnir prolungadas, sche la dretgira vegn dumandada da far quai avant la fin da la perioda da scadenza.
 
-##### Art. 145 Interrupziun da las periodas da scadenza <a id="art-145"></a>
+###### Art. 145 Interrupziun da las periodas da scadenza <a id="art-145"></a>
 
 <sup>1</sup> Las periodas da scadenza legalas e giudizialas vegnan interruttas:
 
@@ -1225,17 +1231,17 @@ A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da desi
 
 <sup>4</sup> Resalvadas restan las disposiziuns da la LSC[^art_145-1] davart las vacanzas da scussiun e davart il moratori.
 
-[^art_145-1]: SR 281.1 
+[^art_145-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
-##### Art. 146 Effects da l’interrupziun <a id="art-146"></a>
+###### Art. 146 Effects da l’interrupziun <a id="art-146"></a>
 
 <sup>1</sup> Sche la consegna ha lieu durant ina interrupziun, cumenza la perioda da scadenza il 1. di suenter la fin da l’interrupziun.
 
 <sup>2</sup> Durant l’interrupziun da la perioda da scadenza n’han lieu naginas tractativas giudizialas, nun che las partidas sajan d’accord cun quai.
 
-#### 2. secziun Negligientscha e restituziun
+##### 2. secziun Negligientscha e restituziun
 
-##### Art. 147 Negligientscha e consequenzas <a id="art-147"></a>
+###### Art. 147 Negligientscha e consequenzas <a id="art-147"></a>
 
 <sup>1</sup> Ina partida è negligenta, sch’ella n’exequescha betg in act processual entaifer il termin fixà u sch’ella na cumpara betg ad in termin.
 
@@ -1243,7 +1249,7 @@ A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da desi
 
 <sup>3</sup> La dretgira renda attentas las partidas a las consequenzas da la negligientscha.
 
-##### Art. 148 Restituziun <a id="art-148"></a>
+###### Art. 148 Restituziun <a id="art-148"></a>
 
 <sup>1</sup> Sin dumonda d’ina partida negligenta po la dretgira conceder in termin posteriur u citar la partida ad in nov termin, sch’ella fa valair vardaivlamain ch’ella n’haja nagina culpa u mo ina pitschna culpa da la negligientscha.
 
@@ -1251,7 +1257,7 @@ A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da desi
 
 <sup>3</sup> Sch’ina decisiun è vegnida communitgada, po la restituziun vegnir pretendida mo entaifer 6 mais dapi che la decisiun è entrada en vigur.
 
-##### Art. 149 Procedura da restituziun <a id="art-149"></a>
+###### Art. 149 Procedura da restituziun <a id="art-149"></a>
 
 La dretgira dat a la cuntrapartida la pussaivladad da prender posiziun e decida alura definitivamain.
 
@@ -1305,7 +1311,7 @@ La dretgira fa sias conclusiuns giuditgond libramain las cumprovas.
 
 <sup>1</sup> La dretgira examinescha da tut temp las cumprovas, sche:
 
-- a. la lescha conceda in dretg correspundent;
+- a. la lescha conceda in dretg correspundent; u
 - b. la partida petenta fa valair vardaivlamain che las cumprovas èn periclitadas u ch’i dat in interess degn da vegnir protegì.
 
 <sup>2</sup> I vegnan applitgadas las disposiziuns davart las mesiras preventivas.
@@ -1316,9 +1322,9 @@ Sch’ina persuna giuridica è partida, vegnan ses organs tractads en la procedu
 
 #### 2. chapitel Obligaziun da cooperar e dretg da refusar la cooperaziun
 
-#### 1. secziun Disposiziuns generalas
+##### 1. secziun Disposiziuns generalas
 
-##### Art. 160 Obligaziun da cooperar <a id="art-160"></a>
+###### Art. 160 Obligaziun da cooperar <a id="art-160"></a>
 
 <sup>1</sup> Las partidas e terzas persunas èn obligadas da cooperar a la registraziun da las cumprovas. En spezial ston ellas:
 
@@ -1330,23 +1336,23 @@ Sch’ina persuna giuridica è partida, vegnan ses organs tractads en la procedu
 
 <sup>3</sup> Terzas persunas ch’èn obligadas da cooperar han il dretg da vegnir indemnisadas adequatamain.
 
-[^art_160-1]: Versiun tenor la cifra I 4 da la LF dals 28 da sett. 2012 davart l’adattaziun da disposiziuns da procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da matg 2013 (AS 2013 847; BBl 2011 8181). 
-[^art_160-2]: SR 935.62 
-[^art_160-3]: Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_160-1]: Versiun tenor la cifra I 4 da la LF dals 28 da sett. 2012 davart l’adattaziun da disposiziuns da procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da matg 2013 ([AS **2013** 847](https://fedlex.data.admin.ch/eli/oc/2013/177); [BBl **2011** 8181](https://fedlex.data.admin.ch/eli/fga/2011/1435)).
+[^art_160-2]: [SR **935.62**](https://fedlex.data.admin.ch/eli/cc/2011/312)
+[^art_160-3]: Versiun tenor l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
-##### Art. 161 Infurmaziun <a id="art-161"></a>
+###### Art. 161 Infurmaziun <a id="art-161"></a>
 
 <sup>1</sup> La dretgira infurmescha las partidas e terzas persunas davart l’obligaziun da cooperar, davart il dretg da refusar la cooperaziun e davart las consequenzas da la negligientscha.
 
 <sup>2</sup> Sch’ella tralascha l’infurmaziun davart il dretg da refusar la cooperaziun, dastga ella mo resguardar las cumprovas registradas, sche la persuna pertutgada dat ses consentiment u sche la refusa fiss stada nungiustifitgada.
 
-##### Art. 162 Cooperaziun refusada giustifitgadamain <a id="art-162"></a>
+###### Art. 162 Cooperaziun refusada giustifitgadamain <a id="art-162"></a>
 
 Sch’ina partida u ina terza persuna refusescha giustifitgadamain la cooperaziun, na dastga la dretgira trair naginas conclusiuns areguard il fatg che sto vegnir cumprovà.
 
-#### 2. secziun Dretg da las partidas da refusar la cooperaziun
+##### 2. secziun Dretg da las partidas da refusar la cooperaziun
 
-##### Art. 163 Dretg da refusa <a id="art-163"></a>
+###### Art. 163 Dretg da refusa <a id="art-163"></a>
 
 <sup>1</sup> Ina partida po refusar la cooperaziun, sch’ella:
 
@@ -1355,15 +1361,15 @@ Sch’ina partida u ina terza persuna refusescha giustifitgadamain la cooperaziu
 
 <sup>2</sup> Persunas che portan auters secrets ch’èn protegids tras la lescha pon refusar la cooperaziun, sch’ellas fan valair vardaivlamain che l’interess da tegnair secret predominescha l’interess da chattar la vardad.
 
-[^art_163-1]: SR 311.0 
+[^art_163-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-##### Art. 164 Refusa nungiustifitgada <a id="art-164"></a>
+###### Art. 164 Refusa nungiustifitgada <a id="art-164"></a>
 
 Sch’ina partida refusescha nungiustifitgadamain la cooperaziun, vegn quai resguardà da la dretgira cun giuditgar las cumprovas.
 
-#### 3. secziun Dretg da terzas persunas da refusar la cooperaziun
+##### 3. secziun Dretg da terzas persunas da refusar la cooperaziun
 
-##### Art. 165 Dretg cumplessiv da refusar la cooperaziun <a id="art-165"></a>
+###### Art. 165 Dretg cumplessiv da refusar la cooperaziun <a id="art-165"></a>
 
 <sup>1</sup> Refusar mintga cooperaziun po:
 
@@ -1377,9 +1383,9 @@ Sch’ina partida refusescha nungiustifitgadamain la cooperaziun, vegn quai resg
 
 <sup>3</sup> Ils mezs fragliuns han il medem status sco ils fragliuns.
 
-[^art_165-1]: Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_165-1]: Versiun tenor l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
-##### Art. 166 Dretg limità da refusar la cooperaziun <a id="art-166"></a>
+###### Art. 166 Dretg limità da refusar la cooperaziun <a id="art-166"></a>
 
 <sup>1</sup> Ina terza persuna po refusar la cooperaziun:
 
@@ -1393,11 +1399,11 @@ Sch’ina partida refusescha nungiustifitgadamain la cooperaziun, vegn quai resg
 
 <sup>3</sup> Resalvadas restan las disposiziuns spezialas dal dretg d’assicuranza sociala davart la communicaziun da datas.
 
-[^art_166-1]: SR 311.0 
-[^art_166-2]: Rectifitgà da la cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl; SR 171.10). 
-[^art_166-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_166-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_166-2]: Rectifitgà da la cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_166-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-##### Art. 167 Refusa nungiustifitgada <a id="art-167"></a>
+###### Art. 167 Refusa nungiustifitgada <a id="art-167"></a>
 
 <sup>1</sup> Sche la terza persuna refusescha nungiustifitgadamain la cooperaziun, po la dretgira:
 
@@ -1410,16 +1416,17 @@ Sch’ina partida refusescha nungiustifitgadamain la cooperaziun, vegn quai resg
 
 <sup>3</sup> Cunter l’ordinaziun giudiziala po la terza persuna far recurs.
 
-[^art_167-1]: SR 311.0 
+[^art_167-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 #### 3. chapitel Cumprovas
 
-#### 1. secziun Cumprovas admissiblas
+##### 1. secziun Cumprovas admissiblas
 
-##### Art. 168 <a id="art-168"></a>
+###### Art. 168 <a id="art-168"></a>
 
-<sup>1</sup> Sco cumprovas admissiblas valan: a. la perditga;
+<sup>1</sup> Sco cumprovas admissiblas valan:
 
+- a. la perditga;
 - b. documents;
 - c. l’inspecziun;
 - d. expertisas;
@@ -1428,13 +1435,13 @@ Sch’ina partida refusescha nungiustifitgadamain la cooperaziun, vegn quai resg
 
 <sup>2</sup> Resalvadas restan las disposiziuns davart ils interess dals uffants en chaussas dal dretg da famiglia.
 
-#### 2. secziun Dar perditga
+##### 2. secziun Dar perditga
 
-##### Art. 169 Object <a id="art-169"></a>
+###### Art. 169 Object <a id="art-169"></a>
 
 Tgi che n’è betg ina partida dal process, po dar perditga davart fatgs percepids directamain.
 
-##### Art. 170 Citaziun <a id="art-170"></a>
+###### Art. 170 Citaziun <a id="art-170"></a>
 
 <sup>1</sup> Las perditgas vegnan citadas da la dretgira.
 
@@ -1442,9 +1449,9 @@ Tgi che n’è betg ina partida dal process, po dar perditga davart fatgs percep
 
 <sup>3</sup> Las perditgas pon vegnir interrogadas al lieu da lur dimora. Las partidas ston vegnir infurmadas a temp en chaussa.
 
-##### Art. 171 Furma da l’interrogaziun <a id="art-171"></a>
+###### Art. 171 Furma da l’interrogaziun <a id="art-171"></a>
 
-<sup>1</sup> Avant l’interrogaziun vegn la perditga admonida da dir la vardad; sch’ella ha cumplenì il 14. onn da vegliadetgna, vegn ella plinavant infurmada davart las consequenzas penalas d’ina faussa perditga (art. 307 CP[^art_171-1].
+<sup>1</sup> Avant l’interrogaziun vegn la perditga admonida da dir la vardad; sch’ella ha cumplenì il 14. onn da vegliadetgna, vegn ella plinavant infurmada davart las consequenzas penalas d’ina faussa perditga (art. 307 CP[^art_171-1]).
 
 <sup>2</sup> La dretgira interroghescha mintga perditga individualmain ed en absenza da las autras perditgas; resalvada resta la confruntaziun.
 
@@ -1452,9 +1459,9 @@ Tgi che n’è betg ina partida dal process, po dar perditga davart fatgs percep
 
 <sup>4</sup> La dretgira excluda perditgas da l’ulteriura tractativa, uschè ditg ch’ellas n’èn betg relaschadas dal banc da perditga.
 
-[^art_171-1]: SR 311.0 
+[^art_171-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-##### Art. 172 Cuntegn da l’interrogaziun <a id="art-172"></a>
+###### Art. 172 Cuntegn da l’interrogaziun <a id="art-172"></a>
 
 La dretgira interroghescha las perditgas davart:
 
@@ -1462,19 +1469,19 @@ La dretgira interroghescha las perditgas davart:
 - b. lur relaziuns persunalas cun las partidas dal process sco er autras circumstanzas che pon esser impurtantas per la credibladad da lur deposiziun;
 - c. las observaziuns ch’ellas han fatg en connex cun la chaussa.
 
-##### Art. 173 Dumondas cumplementaras <a id="art-173"></a>
+###### Art. 173 Dumondas cumplementaras <a id="art-173"></a>
 
 Las partidas dal process pon pretender che la dretgira tschentia dumondas cumplementaras u pon tschentar sezzas talas dumondas cun la permissiun da la dretgira.
 
-##### Art. 174 Confruntaziun <a id="art-174"></a>
+###### Art. 174 Confruntaziun <a id="art-174"></a>
 
 Las perditgas pon vegnir confruntadas cun autras perditgas e cun las partidas dal process.
 
-##### Art. 175 Perditga tras in expert <a id="art-175"></a>
+###### Art. 175 Perditga tras in expert <a id="art-175"></a>
 
 Ad ina perditga cun enconuschientschas spezialas po la dretgira er tschentar dumondas davart ses giudicament dals fatgs.
 
-##### Art. 176 Protocol <a id="art-176"></a>
+###### Art. 176 Protocol <a id="art-176"></a>
 
 <sup>1</sup> Il cuntegn essenzial da las deposiziuns vegn protocollà, prelegì a la perditga u laschà leger da la perditga ed alura suttascrit da la perditga. Sch’ina partida pretenda quai, vegnan er protocolladas dumondas cumplementaras da las partidas ch’èn vegnidas refusadas.[^art_176-1]
 
@@ -1482,32 +1489,32 @@ Ad ina perditga cun enconuschientschas spezialas po la dretgira er tschentar dum
 
 <sup>3</sup> Sche las deposiziuns vegnan registradas durant ina tractativa cun meds auxiliars tecnics tenor l’alinea 2, po la dretgira u il commember interrogant da la dretgira desister da preleger il protocol a la persuna interrogada u da laschar leger la persuna interrogada il protocol e da laschar suttascriver quel. Las registraziuns vegnan agiuntadas a las actas e conservadas ensemen cun il protocol.[^art_176-2]
 
-[^art_176-1]: Versiun tenor la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
-[^art_176-2]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^art_176-1]: Versiun tenor la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
+[^art_176-2]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
 
-#### 3. secziun Documents
+##### 3. secziun Documents
 
-##### Art. 177 Noziun <a id="art-177"></a>
+###### Art. 177 Noziun <a id="art-177"></a>
 
 Sco documents valan per exempel scrittiras, dissegns, plans, fotografias, films, registraziuns sonoras, datotecas electronicas ed ulteriur material adattà per cumprovar fatgs giuridicamain relevants.
 
-##### Art. 178 Autenticitad <a id="art-178"></a>
+###### Art. 178 Autenticitad <a id="art-178"></a>
 
 Ina partida che sa referescha ad in document sto cumprovar l’autenticitad da quest document, sche l’autenticitad vegn contestada da l’autra partida; la contestaziun sto vegnir motivada suffizientamain.
 
-##### Art. 179 Forza da cumprova da registers e da documents publics <a id="art-179"></a>
+###### Art. 179 Forza da cumprova da registers e da documents publics <a id="art-179"></a>
 
 Ils registers ed ils documents publics cumprovan cumplainamain ils fatgs ch’els attestan, uschè ditg che l’incorrectadad da lur cuntegn n’è betg cumprovada.
 
-##### Art. 180 Inoltraziun <a id="art-180"></a>
+###### Art. 180 Inoltraziun <a id="art-180"></a>
 
 <sup>1</sup> Il document po vegnir inoltrà sco copia. La dretgira u ina partida po pretender ch’i vegnia inoltrà l’original u ina copia legalisada uffizialmain, sch’igl existan dubis motivads davart l’autenticitad.
 
 <sup>2</sup> En cas da documents voluminus sto vegnir inditgada la part relevanta per la registraziun da las cumprovas.
 
-#### 4. secziun Inspecziun
+##### 4. secziun Inspecziun
 
-##### Art. 181 Realisaziun <a id="art-181"></a>
+###### Art. 181 Realisaziun <a id="art-181"></a>
 
 <sup>1</sup> Sin dumonda d’ina partida u d’uffizi po la dretgira far ina inspecziun per constatar directamain ils fatgs u per survegnir ina meglra survista da la chaussa.
 
@@ -1515,13 +1522,13 @@ Ils registers ed ils documents publics cumprovan cumplainamain ils fatgs ch’el
 
 <sup>3</sup> L’object da l’inspecziun sto vegnir purtà davant dretgira, sche quai è pussaivel senza dischavantatgs.
 
-##### Art. 182 Protocol <a id="art-182"></a>
+###### Art. 182 Protocol <a id="art-182"></a>
 
 L’inspecziun sto vegnir protocollada. Eventualmain vegn il protocol cumplettà cun plans, cun dissegns, cun fotografias u cun auters meds tecnics.
 
-#### 5. secziun Expertisa
+##### 5. secziun Expertisa
 
-##### Art. 183 Princips <a id="art-183"></a>
+###### Art. 183 Princips <a id="art-183"></a>
 
 <sup>1</sup> Sin dumonda d’ina partida u d’uffizi po la dretgira incumbensar in u plirs experts da far in’expertisa. L’emprim taidla ella las partidas dal process.
 
@@ -1529,7 +1536,7 @@ L’inspecziun sto vegnir protocollada. Eventualmain vegn il protocol cumplettà
 
 <sup>3</sup> La dretgira sto infurmar las partidas dal process davart sia atgna savida spezialisada, per che quellas possian prender posiziun en chaussa.
 
-##### Art. 184 Dretgs ed obligaziuns da l’expert <a id="art-184"></a>
+###### Art. 184 Dretgs ed obligaziuns da l’expert <a id="art-184"></a>
 
 <sup>1</sup> L’expert è obligà da dir la vardad e sto furnir sia expertisa entaifer il termin fixà.
 
@@ -1537,9 +1544,9 @@ L’inspecziun sto vegnir protocollada. Eventualmain vegn il protocol cumplettà
 
 <sup>3</sup> L’expert ha il dretg da vegnir indemnisà. Cunter la decisiun giudiziala davart l’indemnisaziun pon ins far recurs.
 
-[^art_184-1]: SR 311.0 
+[^art_184-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-##### Art. 185 Incumbensa <a id="art-185"></a>
+###### Art. 185 Incumbensa <a id="art-185"></a>
 
 <sup>1</sup> La dretgira instruescha l’expert ed al tschenta – en scrit u a bucca en la tractativa – las dumondas ch’el ha da sclerir.
 
@@ -1547,13 +1554,13 @@ L’inspecziun sto vegnir protocollada. Eventualmain vegn il protocol cumplettà
 
 <sup>3</sup> La dretgira metta a disposiziun a l’expert las actas necessarias e fixescha in termin per furnir l’expertisa.
 
-##### Art. 186 Scleriments da l’expert <a id="art-186"></a>
+###### Art. 186 Scleriments da l’expert <a id="art-186"></a>
 
 <sup>1</sup> Cun il consentiment da la dretgira po l’expert fa agens scleriments. Quels ston vegnir preschentads en l’expertisa.
 
 <sup>2</sup> Sin dumonda d’ina partida u d’uffizi po la dretgira anc far ina giada ils scleriments tenor las reglas da la procedura da cumprova.
 
-##### Art. 187 Furniziun da l’expertisa <a id="art-187"></a>
+###### Art. 187 Furniziun da l’expertisa <a id="art-187"></a>
 
 <sup>1</sup> La dretgira po ordinar che l’expertisa vegnia furnida a bucca u en scrit. Ultra da quai po ella ordinar che l’expert explitgeschia en la tractativa sia expertisa redigida en scrit.
 
@@ -1563,13 +1570,13 @@ L’inspecziun sto vegnir protocollada. Eventualmain vegn il protocol cumplettà
 
 <sup>4</sup> La dretgira dat la chaschun a las partidas da laschar explitgar l’expertisa u da tschentar dumondas cumplementaras.
 
-##### Art. 188 Negligientscha e mancanzas <a id="art-188"></a>
+###### Art. 188 Negligientscha e mancanzas <a id="art-188"></a>
 
 <sup>1</sup> Sche l’expert na furnescha betg l’expertisa entaifer il termin fixà, po la dretgira revocar l’incumbensa ed incumbensar in auter expert.
 
 <sup>2</sup> Sin dumonda d’ina partida u d’uffizi po la dretgira cumplettar u laschar explitgar in’expertisa incumpletta, nunclera u motivada nunsuffizientamain ubain consultar in auter expert.
 
-##### Art. 189 Expertisa da cumpromiss <a id="art-189"></a>
+###### Art. 189 Expertisa da cumpromiss <a id="art-189"></a>
 
 <sup>1</sup> Las partidas pon fixar da procurar in’expertisa da cumpromiss davart fatgs dispitaivels.
 
@@ -1578,34 +1585,34 @@ L’inspecziun sto vegnir protocollada. Eventualmain vegn il protocol cumplettà
 <sup>3</sup> La dretgira è liada tras ils fatgs che vegnan constatads en l’expertisa da cumpromiss, sche:
 
 - a. las partidas pon disponer libramain davart la relaziun giuridica;
-- b. i n’eran avant maun nagins motivs da recusaziun cunter la persuna incumbensada;
+- b. i n’eran avant maun nagins motivs da recusaziun cunter la persuna incumbensada; e
 - c. l’expertisa da cumpromiss è vegnida redigida senza favurisar ina partida e n’è evidentamain betg faussa.
 
-#### 6. secziun Infurmaziun en scrit
+##### 6. secziun Infurmaziun en scrit
 
-##### Art. 190 <a id="art-190"></a>
+###### Art. 190 <a id="art-190"></a>
 
 <sup>1</sup> La dretgira po dumandar infurmaziuns en scrit dals uffizis.
 
 <sup>2</sup> Ella po dumandar infurmaziuns en scrit da persunas privatas, sch’i na para betg dad esser necessari d’interrogar perditgas.
 
-#### 7. secziun Interrogaziun da las partidas e deposiziun da cumprova
+##### 7. secziun Interrogaziun da las partidas e deposiziun da cumprova
 
-##### Art. 191 Interrogaziun da las partidas <a id="art-191"></a>
+###### Art. 191 Interrogaziun da las partidas <a id="art-191"></a>
 
 <sup>1</sup> La dretgira po interrogar ina u tuttas duas partidas davart ils fatgs giuridicamain relevants.
 
 <sup>2</sup> Avant l’interrogaziun vegnan las partidas admonidas da dir la vardad e rendidas attentas ch’ellas pon vegnir chastiadas cun ina multa disciplinara fin a 2000 francs ed en cas da repetiziun fin a 5000 francs, sch’ellas din aposta manzegnas.
 
-##### Art. 192 Deposiziun da cumprova <a id="art-192"></a>
+###### Art. 192 Deposiziun da cumprova <a id="art-192"></a>
 
 <sup>1</sup> Smanatschond sancziuns penalas po la dretgira obligar d’uffizi ina u tuttas duas partidas da dar pled e fatg.
 
-<sup>2</sup> Avant che dar pled e fatg vegnan las partidas admonidas da dir la vardad e rendidas attentas a las consequenzas penalas d’ina faussa deposiziun (art. 306 CP[^art_192-1].
+<sup>2</sup> Avant che dar pled e fatg vegnan las partidas admonidas da dir la vardad e rendidas attentas a las consequenzas penalas d’ina faussa deposiziun (art. 306 CP[^art_192-1]).
 
-[^art_192-1]: SR 311.0 
+[^art_192-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-##### Art. 193 Protocol <a id="art-193"></a>
+###### Art. 193 Protocol <a id="art-193"></a>
 
 Per protocollar l’interrogaziun da las partidas e la deposiziun da cumprova vala l’artitgel 176 confurm al senn.
 
@@ -1617,7 +1624,7 @@ Per protocollar l’interrogaziun da las partidas e la deposiziun da cumprova va
 
 <sup>2</sup> Ellas communitgeschan directamain ina cun l’autra[^art_194-1].
 
-[^art_194-1]: L’autoritad giudiziala svizra cumpetenta tut tenor il lieu per dumondas d’assistenza giudiziala pon ins eruir sin la pagina d’internet www.elorge.admin.ch. 
+[^art_194-1]: L’autoritad giudiziala svizra cumpetenta tut tenor il lieu per dumondas d’assistenza giudiziala pon ins eruir sin la pagina d’internet www.elorge.admin.ch.
 
 #### Art. 195 Acts processuals exequids directamain en in auter chantun <a id="art-195"></a>
 
@@ -1646,25 +1653,30 @@ La procedura da decisiun vegn precedida d’ina emprova da mediaziun davant in�
 La procedura da mediaziun scroda:
 
 - a. en la procedura summarica;
-- b. en cas da plants davart il stadi civil d’ina persuna; b<sup>bis</sup>.[^art_198-1] en cas da plants davart il mantegniment da l’uffant e davart ulteriuras dumondas concernent ils uffants, sch’in genitur ha appellà a l’autoritad per la protecziun d’uffants avant il plant (art. 298b e 298d CCS[^art_198-2];
+- a<sup>bis</sup>.[^art_198-1] en cas da plants pervia da violenza, smanatschas u persecuziuns tenor l’artitgel 28*b* CCS[^art_198-2] u concernent la surveglianza electronica tenor l’artitgel 28*c* CCS;
+- b. en cas da plants davart il stadi civil d’ina persuna;
+- b<sup>bis</sup>.[^art_198-3] en cas da plants davart il mantegniment da l’uffant e davart ulteriuras dumondas concernent ils uffants, sch’in genitur ha appellà a l’autoritad per la protecziun d’uffants avant il plant (art. 298*b* e 298*d* CCS);
 - c. en la procedura da divorzi;
-- d.[^art_198-3] en la procedura concernent la schliaziun e concernent la decleranza da nunvalaivladad dal partenadi registrà;
-- e. en cas da plants concernent la LSC[^art_198-4]: 1. plant sin abgiudicaziun dal debit (art. 83 al. 2 LSC),
-- 2. plant da constataziun (art. 85a LSC),
-- 3. plant d’opposiziun (art. 106 fin 109 LSC),
-- 4. plant da participaziun (art. 111 LSC),
-- 5. plant sin revendicaziun da terzas persunas e sin revendicaziun da la massa (art. 242 LSC),
-- 6. plant da collocaziun (art. 148 e 250 LSC),
-- 7. plant sin constataziun d’ina nova facultad (art. 265a LSC),
-- 8. plant sin restituziun d’objects da retenziun (art. 284 LEF);
+- d.[^art_198-4] en la procedura concernent la schliaziun e concernent la decleranza da nunvalaivladad dal partenadi registrà;
+  en cas da plants concernent la LSC[^art_198-5]:
+  - 1. plant sin abgiudicaziun dal debit (art. 83 al. 2 LSC),
+  - 2. plant da constataziun (art. 85*a* LSC),
+  - 3. plant d’opposiziun (art. 106 fin 109 LSC),
+  - 4. plant da participaziun (art. 111 LSC),
+  - 5. plant sin revendicaziun da terzas persunas e sin revendicaziun da la massa (art. 242 LSC),
+  - 6. plant da collocaziun (art. 148 e 250 LSC),
+  - 7. plant sin constataziun d’ina nova facultad (art. 265*a* LSC),
+  - 8. plant sin restituziun d’objects da retenziun (art. 284 LEF);
+- e.
 - f. en cas da dispitas, per las qualas è cumpetenta – tenor ils artitgels 5 e 6 da questa lescha – in’unica instanza chantunala;
 - g. en cas da l’intervenziun principala, dal cuntraplant e dal plant sin denunzia da la dispita;
 - h. sche la dretgira ha fixà in termin per in plant.
 
-[^art_198-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
-[^art_198-2]: SR 210 
-[^art_198-3]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
-[^art_198-4]: SR 281.1 
+[^art_198-1]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
+[^art_198-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_198-3]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_198-4]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_198-5]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### Art. 199 Renunzia a la procedura da mediaziun <a id="art-199"></a>
 
@@ -1676,7 +1688,7 @@ La procedura da mediaziun scroda:
 - b. sch’il lieu da dimora da la partida accusada n’è betg enconuschent;
 - c. en dispitas tenor la Lescha d’egualitad dals 24 da mars 1995[^art_199-1].
 
-[^art_199-1]: SR 151.1 
+[^art_199-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 
 ##### Art. 200 Autoritads da mediaziun pariteticas <a id="art-200"></a>
 
@@ -1684,7 +1696,7 @@ La procedura da mediaziun scroda:
 
 <sup>2</sup> En cas da dispitas tenor la Lescha d’egualitad dals 24 mars 1995[^art_200-1] consista l’autoritad da mediaziun d’in parsura e d’ina represchentanza paritetica da la vart dal patrun e da la vart da la persuna emploiada sco er dal sectur public e dal sectur privat; las schlattainas ston esser represchentadas en moda paritetica.
 
-[^art_200-1]: SR 151.1 
+[^art_200-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 
 ##### Art. 201 Incumbensas da l’autoritad da mediaziun <a id="art-201"></a>
 
@@ -1702,7 +1714,7 @@ La procedura da mediaziun scroda:
 
 <sup>3</sup> L’autoritad da mediaziun trametta immediatamain la dumonda da mediaziun a la cuntrapartida e citescha il medem mument las partidas a la mediaziun.
 
-<sup>4</sup> En las fatschentas tenor l’artitgel 200 po ella disponer, uschenavant ch’ina pro-posta da sentenzia tenor l’artitgel 210 u ina decisiun tenor l’artitgel 212 vegn en dumonda, ch’i vegnia procedì excepziunalmain per correspundenza.
+<sup>4</sup> En las fatschentas tenor l’artitgel 200 po ella disponer, uschenavant ch’ina proposta da sentenzia tenor l’artitgel 210 u ina decisiun tenor l’artitgel 212 vegn en dumonda, ch’i vegnia procedì excepziunalmain per correspundenza.
 
 ##### Art. 203 Tractativa <a id="art-203"></a>
 
@@ -1784,14 +1796,15 @@ La procedura da mediaziun scroda:
 
 ##### Art. 210 Proposta da sentenzia <a id="art-210"></a>
 
-<sup>1</sup> L’autoritad da mediaziun po proponer ina sentenzia a las partidas en: a. dispitas tenor la Lescha d’egualitad dals 24 da mars 1995[^art_210-1].
+<sup>1</sup> L’autoritad da mediaziun po proponer ina sentenzia a las partidas en:
 
-- b. dispitas che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula, uschenavant ch’i èn pertutgads il deposit da tschains da locaziun e da fittanza, la protecziun cunter tschains da locaziun e da fittanza abusivs, la protecziun cunter la desditga u la prolungaziun da la relaziun da locaziun e da fittanza;
+- a. dispitas tenor la Lescha d’egualitad dals 24 da mars 1995[^art_210-1].
+- b. dispitas che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula, uschenavant ch’i èn pertutgads il deposit da tschains da locaziun e da fittanza, la protecziun cunter tschains da locaziun e da fittanza abusivs, la protecziun cunter la disditga u la prolungaziun da la relaziun da locaziun e da fittanza;
 - c. las ulteriuras dispitas dal dretg patrimonial fin ad ina valur en dispita da 5000 francs.
 
 <sup>2</sup> La proposta da sentenzia po cuntegnair ina curta motivaziun; dal rest vala l’artitgel 238 confurm al senn.
 
-[^art_210-1]: SR 151.1 
+[^art_210-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 
 ##### Art. 211 Effects <a id="art-211"></a>
 
@@ -1850,12 +1863,12 @@ Las partidas pon pretender cuminaivlamain che l’accord cuntanschì en la media
 
 <sup>2</sup> En fatschentas dal dretg dals uffants han las partidas il dretg sin ina mediaziun extragiudiziala gratuita, sche:[^art_218-1]
 
-- a. ils meds finanzials necessaris las mancan;
+- a. ils meds finanzials necessaris las mancan; e
 - b. la dretgira recumonda da far ina mediaziun extragiudiziala.
 
 <sup>3</sup> Il dretg chantunal po prevair ulteriuras reducziuns dals custs.
 
-[^art_218-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_218-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ### 3. titel Procedura ordinaria
 
@@ -1957,18 +1970,18 @@ Sche las relaziuns pretendan quai, po la dretgira ordinar ina segunda correspund
 
 <sup>3</sup> Sche la dretgira sto sclerir d’uffizi ils fatgs, resguarda ella novs fatgs e novs meds da cumprova fin a la tractativa da la sentenzia.
 
-[^art_229-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_229-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
 
 ##### Art. 230 Midada dal plant <a id="art-230"></a>
 
 <sup>1</sup> En la tractativa principala èsi admess da midar il plant mo, sche:
 
-- a. las premissas tenor l’artitgel 227 alinea 1 èn dadas;
+- a. las premissas tenor l’artitgel 227 alinea 1 èn dadas; e
 - b.[^art_230-1] la midada dal plant sa basa sin novs fatgs u sin novas cumprovas.
 
 <sup>2</sup> L’artitgel 227 alineas 2 e 3 è applitgabel.
 
-[^art_230-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_230-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
 
 ##### Art. 231 Examinaziun da las cumprovas <a id="art-231"></a>
 
@@ -2047,7 +2060,7 @@ La decisiun cuntegna:
 
 <sup>3</sup> Resalvadas restan las disposiziuns da la Lescha federala dals 17 da zercladur 2005[^art_239-1] davart il Tribunal federal concernent la communicaziun da decisiuns, cunter las qualas i po vegnir recurrì tar il Tribunal federal.
 
-[^art_239-1]: SR 173.110 
+[^art_239-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ##### Art. 240 Communicaziun e publicaziun da la sentenzia <a id="art-240"></a>
 
@@ -2073,21 +2086,24 @@ Sche la procedura vegn terminada per auters motivs senza ina decisiun, vegn ella
 
 <sup>1</sup> La procedura simplifitgada vala per dispitas dal dretg patrimonial fin ad ina valur en dispita da 30 000 francs.
 
-<sup>2</sup> Ella vala senza resguardar la valur en dispita per dispitas:
+<sup>2</sup> Ella vala senza resguardar la valur en dispita en cas da dispitas:[^art_243-1]
 
-- a. tenor la Lescha d’egualitad dals 24 da mars 1995[^art_243-1];
-- b. pervia da violenza, pervia da smanatschas u pervia da persecuziuns tenor l’artitgel 28b CCS[^art_243-2];
-- c. che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula, uschenavant ch’i èn pertutgads il deposit da tschains da locaziun e da fittanza, la protecziun cunter tschains da locaziun e da fittanza abusivs, la protecziun cunter la desditga u la prolungaziun da la relaziun da locaziun u da fittanza; d. per far valair il dretg d’infurmaziun tenor la Lescha federala dals 19 da zercladur 1992[^art_243-3] davart la protecziun da datas;
-- e. tenor la Lescha da participaziun dals 17 da december 1993[^art_243-4];
-- f. che resultan tras assicuranzas supplementaras a l’assicuranza da malsaunas sociala tenor la Lescha federala dals 18 da mars 1994[^art_243-5] davart l’assicuranza da malsauns.
+- a. tenor la Lescha d’egualitad dals 24 da mars 1995[^art_243-2];
+- b.[^art_243-3] pervia da violenza, smanatschas u persecuziuns tenor l’artitgel 28*b* CCS[^art_243-4] u concernent la surveglianza electronica tenor l’artitgel 28*c* CCS;
+- c. che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula, uschenavant ch’i èn pertutgads il deposit da tschains da locaziun e da fittanza, la protecziun cunter tschains da locaziun e da fittanza abusivs, la protecziun cunter la disditga u la prolungaziun da la relaziun da locaziun u da fittanza;
+- d. per far valair il dretg d’infurmaziun tenor la Lescha federala dals 19 da zercladur 1992[^art_243-5] davart la protecziun da datas;
+- e. tenor la Lescha da participaziun dals 17 da december 1993[^art_243-6];
+- f. che resultan tras assicuranzas supplementaras a l’assicuranza da malsaunas sociala tenor la Lescha federala dals 18 da mars 1994[^art_243-7] davart l’assicuranza da malsauns.
 
 <sup>3</sup> Ella na vegn betg applitgada per dispitas davant l’unica instanza chantunala tenor ils artitgels 5 ed 8 e davant la dretgira commerziala tenor l’artitgel 6.
 
-[^art_243-1]: SR 151.1 
-[^art_243-2]: SR 210 
-[^art_243-3]: SR 235.1 
-[^art_243-4]: SR 822.14 
-[^art_243-5]: SR 832.10 
+[^art_243-1]: Versiun tenor la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
+[^art_243-2]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_243-3]: Versiun tenor la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
+[^art_243-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_243-5]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_243-6]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_243-7]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 #### Art. 244 Plant simplifitgà <a id="art-244"></a>
 
@@ -2126,8 +2142,10 @@ Sche la procedura vegn terminada per auters motivs senza ina decisiun, vegn ella
 <sup>2</sup> La dretgira constatescha d’uffizi ils fatgs:
 
 - a. en las fatschentas tenor l’artitgel 243 alinea 2;
-- b. fin ad ina valur en dispita da 30 000 francs: 1. en las ulteriuras dispitas che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula,
-- 2. en las ulteriuras dispitas dal dretg da lavur.
+  fin ad ina valur en dispita da 30 000 francs:
+  - 1. en las ulteriuras dispitas che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula,
+  - 2. en las ulteriuras dispitas dal dretg da lavur.
+- b.
 
 ### 5. titel Procedura summarica
 
@@ -2147,90 +2165,118 @@ La procedura summarica è applitgabla:
 
 La procedura summarica vala en spezial per las suandantas fatschentas:
 
-- a.[^art_249-1] dretg da persunas: 1. la fixaziun d’in termin per approvar fatschentas giuridicas d’ina persuna minorenna u d’ina persuna che stat sut curatella cumplessiva (art. 19a CCS[^art_249-2],
-- 2. il dretg da far ina replica (art. 28l CCS),
-- 3. la decleranza da spariziun (art. 35 fin 38 CCS),
-- 4. la correctura d’ina inscripziun en il register da stadi civil (art. 42 CCS);
-- b.[^art_249-3] … c. dretg d’ierta: 1. prender en consegna in testament a bucca (art. 507 CCS),
-- 2. la garanzia en cas da l’ertar d’ina persuna sparida (art. 546 CCS),
-- 3. il spustament da la partiziun d’ierta e la segirezza dals dretgs dals cunertavels envers ertavels insolvents (art. 604 al. 2 e 3 CCS);
-- d. dretgs reals: 1. las mesiras per mantegnair la valur e l’utilitad da la chaussa en cas da cumproprietad (art. 647 al. 2 cifra 1 CCS),
-- 2. l’inscripziun da dretgs reals vi da bains immobigliars en cas d’in acquist tras giudida extraordinari (art. 662 CCS),
-- 3. l’aboliziun dal dretg da far protesta cunter las disposiziuns davart in plaun (art. 712c al. 3 CCS),
-- 4. la nominaziun e la revocaziun da l’administratur en cas d’ina proprietad en condomini (art. 712q e 712r CCS),
-- 5. l’inscripziun provisorica da dretgs da pegn legals (art. 712i, 779d, 779k ed 837 fin 839 CCS),
-- 6. la fixaziun d’in termin per la garanzia en cas da la giudida ed en cas da la retratga dal possess (art. 760 e 762 CCS),
-- 7. l’ordinaziun da la liquidaziun dals debits da la facultad da giudida (art. 766 CCS),
-- 8. las mesiras a favur dal creditur da pegn per garantir il pegn immobigliar (art. 808 al. 1 e 2 sco er art. 809 fin 811 CCS),
-- 9.[^art_249-4] l’ordinaziun davart la represchentanza en cas d’ina brev ipotecara (art. 850 al. 3 CCS),
-- 10.[^art_249-5] l’annullaziun d’ina brev ipotecara (art. 856 e 865 CCS),
-- 11. la prenotaziun da restricziuns dal dretg da disponer ed inscripziuns provisoricas en il register funsil en cas da dispita (art. 960 al. 1 cifra 1, 961 al. 1 cifra 1 e 966 al. 2 CCS).
+  dretg da persunas:
+  - 1. la fixaziun d’in termin per approvar fatschentas giuridicas d’ina persuna minorenna u d’ina persuna che stat sut curatella cumplessiva (art. 19*a* CCS[^art_249-2]),
+  - 2. il dretg da far ina replica (art. 28*l* CCS),
+  - 3. la decleranza da spariziun (art. 35 fin 38 CCS),
+  - 4. la correctura d’ina inscripziun en il register da stadi civil (art. 42 CCS);
+- a.[^art_249-1]
+- b.[^art_249-3] ...
+  dretg d’ierta:
+  - 1. prender en consegna in testament a bucca (art. 507 CCS),
+  - 2. la garanzia en cas da l’ertar d’ina persuna sparida (art. 546 CCS),
+  - 3. il spustament da la partiziun d’ierta e la segirezza dals dretgs dals cunertavels envers ertavels insolvents (art. 604 al. 2 e 3 CCS);
+- c.
+  dretgs reals:
+  - 1. las mesiras per mantegnair la valur e l’utilitad da la chaussa en cas da cumproprietad (art. 647 al. 2 cifra 1 CCS),
+  - 2. l’inscripziun da dretgs reals vi da bains immobigliars en cas d’in acquist tras giudida extraordinari (art. 662 CCS),
+  - 3. l’aboliziun dal dretg da far protesta cunter las disposiziuns davart in plaun (art. 712*c* al. 3 CCS),
+  - 4. la nominaziun e la revocaziun da l’administratur en cas d’ina proprietad en condomini (art. 712*q* e 712*r* CCS),
+  - 5. l’inscripziun provisorica da dretgs da pegn legals (art. 712*i*, 779*d*, 779*k* ed 837 fin 839 CCS),
+  - 6. la fixaziun d’in termin per la garanzia en cas da la giudida ed en cas da la retratga dal possess (art. 760 e 762 CCS),
+  - 7. l’ordinaziun da la liquidaziun dals debits da la facultad da giudida (art. 766 CCS),
+  - 8. las mesiras a favur dal creditur da pegn per garantir il pegn immobigliar (art. 808 al. 1 e 2 sco er art. 809 fin 811 CCS),
+  - 9.[^art_249-4] l’ordinaziun davart la represchentanza en cas d’ina brev ipotecara (art. 850 al. 3 CCS),
+  - 10.[^art_249-5] l’annullaziun d’ina brev ipotecara (art. 856 e 865 CCS),
+  - 11. la prenotaziun da restricziuns dal dretg da disponer ed inscripziuns provisoricas en il register funsil en cas da dispita (art. 960 al. 1 cifra 1, 961 al. 1 cifra 1 e 966 al. 2 CCS).
+- d.
 
-[^art_249-1]: Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
-[^art_249-2]: SR 210 
-[^art_249-3]: Abolì tras l’agiunta 2 cifra 3, cun effect dapi il 1. da schan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
-[^art_249-4]: Versiun tenor la cifra II 3 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283). 
-[^art_249-5]: Versiun tenor la cifra II 3 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283). 
+[^art_249-1]: Versiun tenor l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_249-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_249-3]: Abolì tras l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_249-4]: Versiun tenor la cifra II 3 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_249-5]: Versiun tenor la cifra II 3 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ##### Art. 250 Dretg d’obligaziuns <a id="art-250"></a>
 
 La procedura summarica vala en spezial per las suandantas fatschentas:
 
-- a. part generala: 1. il deposit tar la dretgira d’in plainpudair extinguì (art. 36 al. 1 DO[^art_250-1],
-- 2. la fixaziun d’in termin adequat per la garanzia (art. 83 al. 2 DO),
-- 3. il deposit e la vendita da la chaussa debitada en cas d’in retard dal creditur (art. 92 al. 2 e 93 al. 2 DO),
-- 4. l’autorisaziun da far la prestaziun (art. 98 DO),
-- 5. la fixaziun d’in termin per ademplir il contract (art. 107 al. 1[^art_250-2] DO),
-- 6. il deposit d’ina summa dispitaivla (art. 168 al. 1 DO);
+  part generala:
+  - 1. il deposit tar la dretgira d’in plainpudair extinguì (art. 36 al. 1 DO[^art_250-1]),
+  - 2. la fixaziun d’in termin adequat per la garanzia (art. 83 al. 2 DO),
+  - 3. il deposit e la vendita da la chaussa debitada en cas d’in retard dal creditur (art. 92 al. 2 e 93 al. 2 DO),
+  - 4. l’autorisaziun da far la prestaziun (art. 98 DO),
+  - 5. la fixaziun d’in termin per ademplir il contract (art. 107 al. 1[^art_250-2] DO),
+  - 6. il deposit d’ina summa dispitaivla (art. 168 al. 1 DO);
+- a.
+  singulas relaziuns contractualas:
+  - 1. la designaziun d’in expert per la controlla posteriura dal resultat da la fatschenta u dal rendaquint da provisiun (art. 322*a* al. 2 e 322*c* al. 2 DO),
+  - 2. la fixaziun d’in termin per prestar ina garanzia, sch’il salari è periclità (art. 337*a* DO),
+  - 3. la fixaziun d’in termin en cas d’ina execuziun da la lavur cuntraria al contract (art. 366 al. 2 DO),
+  - 4. la designaziun d’in expert per examinar l’ovra (art. 367 DO),
+  - 5. la fixaziun d’in termin per ina nova ediziun d’ina ovra litterara u artistica (art. 383 al. 3 DO),
+  - 6. la restituziun da la chaussa depositada a chaschun d’in sequester (art. 480 DO),
+  - 7. il giudicament da la garanzia dal pegn immobigliar en cas d’ina garanzia solidarica (art. 496 al. 2 DO),
+  - 8. la suspensiun da la scussiun cunter il garant en cas da prestaziuns da garanzias realas (art. 501 al. 2 DO),
+  - 9. la segirezza dal debitur principal e la liberaziun da la garanzia (art. 506 DO);
+- b.
+  dretg da societads e register da commerzi:[^art_250-3]
+  - 1. la retratga provisorica da l’autorisaziun da represchentanza (art. 565 al. 2, 603 e 767 al. 1 DO),
+  - 2. la designaziun da la represchentanza cuminaivla (art. 690 al. 1, 764 al. 2, 792 cifra 1 ed 847 al. 4 DO),
+  - 3. la nominaziun, la revocaziun ed il remplazzament da liquidaturs (art. 583 al. 2, 619, 740, 741, 770, 826 al. 2 e 913 DO),
+  - 4. la vendita per in pretsch da cumpra global ed il gener da l’alienaziun da bains immobigliars (art. 585 al. 3 e 619 DO),
+  - 5. la designaziun da l’expert per controllar il quint da gudogn e da perdita sco er la bilantscha da la societad commanditara (art. 600 al. 3 DO),
+  - 6.[^art_250-4] la fixaziun d’in termin en cas d’in dumber nunsuffizient da commembers u en cas ch’ils organs necessaris mancan (art. 731*b*, 819, 908 e 941*a* DO),
+  - 7.[^art_250-5] l’ordinaziun da dar infurmaziuns als acziunaris ed als crediturs d’ina societad anonima, als commembers d’ina societad cun responsabladad limitada ed als associads (art. 697 al. 4, 802 al. 4, 857 al. 3 e 958*e* DO),
+  - 8. la controlla speziala tar la societad anonima (art. 697*a* fin 697*g* DO),
+  - 9. la convocaziun da la radunanza generala d’ina societad anonima u d’ina associaziun, la tractandaziun d’in object da la tractativa e la convocaziun da la radunanza dals associads d’ina societad cun responsabladad limitada (art. 699 al. 4, 805 al. 5 cifra 2 ed 881 al. 3 DO),
+  - 10. la designaziun d’ina represchentanza da la societad u da l’associaziun, sche conclus da la radunanza generala vegnan contestads da l’administraziun (art. 706*a* al. 2, 808*c* ed 891 al. 1 DO),
+  - 11. la nominaziun e la revocaziun dal post da revisiun (art. 731*b* DO),
+  - 12. il deposit d’imports pretendids en cas d’ina liquidaziun (art. 744, 770, 826 al. 2 e 913 DO),
+  - 13.[^art_250-6] la revocaziun da l’administraziun e dal post da revisiun da l’associaziun (art. 890 al. 2 DO),
+  - 14.[^art_250-7] la reinscripziun d’ina unitad giuridica stizzada en il register da commerzi (art. 935 DO);
+- c.
+  dretg da vaglias:
+  - 1. l’annullaziun da vaglias (art. 981 DO),
+  - 2. il scumond da pajar ina cambiala ed il deposit da la summa da la cambiala (art. 1072 DO),
+  - 3. l’extincziun dal plainpudair che la radunanza dals crediturs ha dà ad in represchentant en cas d’obligaziuns d’emprest (art. 1162 al. 4 DO),
+  - 4. la convocaziun d’ina radunanza dals crediturs che vegn pretendida dals crediturs d’emprest (art. 1165 al. 3 e 4 DO).
+- d.
 
-b. singulas relaziuns contractualas: 1. la designaziun d’in expert per la controlla posteriura dal resultat da la fatschenta u dal rendaquint da provisiun (art. 322a al. 2 e 322c al. 2 DO),
+[^art_250-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_250-2]: Rectifitgà da la cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_250-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-4]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_250-5]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_250-6]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_250-7]: Integrà tras la cifra 2 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
-- 2. la fixaziun d’in termin per prestar ina garanzia, sch’il salari è periclità (art. 337a DO),
-- 3. la fixaziun d’in termin en cas d’ina execuziun da la lavur cuntraria al contract (art. 366 al. 2 DO),
-- 4. la designaziun d’in expert per examinar l’ovra (art. 367 DO),
-- 5. la fixaziun d’in termin per ina nova ediziun d’ina ovra litterara u artistica (art. 383 al. 3 DO),
-- 6. la restituziun da la chaussa depositada a chaschun d’in sequester (art. 480 DO),
-- 7. il giudicament da la garanzia dal pegn immobigliar en cas d’ina garanzia solidarica (art. 496 al. 2 DO),
-- 8. la suspensiun da la scussiun cunter il garant en cas da prestaziuns da garanzias realas (art. 501 al. 2 DO),
-- 9. la segirezza dal debitur principal e la liberaziun da la garanzia (art. 506 DO);
-
-c. dretg da societads: 1. la retratga provisorica da l’autorisaziun da represchentanza (art. 565 al. 2, 603 e 767 al. 1 DO),
-
-- 2. la designaziun da la represchentanza cuminaivla (art. 690 al. 1, 764 al. 2, 792 cifra 1 ed 847 al. 4 DO),
-- 3. la nominaziun, la revocaziun ed il remplazzament da liquidaturs (art. 583 al. 2, 619, 740, 741, 770, 826 al. 2 e 913 DO),
-- 4. la vendita per in pretsch da cumpra global ed il gener da l’alienaziun da bains immobigliars (art. 585 al. 3 e 619 DO),
-- 5. la designaziun da l’expert per controllar il quint da gudogn e da perdita sco er la bilantscha da la societad commanditara (art. 600 al. 3 DO),
-- 6.[^art_250-3] la fixaziun d’in termin en cas d’in dumber nunsuffizient da commembers u en cas ch’ils organs necessaris mancan (art. 731b, 819, 908 e 941a DO), 7.[^art_250-4] l’ordinaziun da dar infurmaziuns als acziunaris ed als crediturs d’ina societad anonima, als commembers d’ina societad cun responsabladad limitada ed als associads (art. 697 al. 4, 802 al. 4, 857 al. 3 e 958e DO),
-- 8. la controlla speziala tar la societad anonima (art. 697a fin 697g DO),
-- 9. la convocaziun da la radunanza generala d’ina societad anonima u d’ina associaziun, la tractandaziun d’in object da la tractativa e la convocaziun da la radunanza dals associads d’ina societad cun responsabladad limitada (art. 699 al. 4, 805 al. 5 cifra 2 ed 881 al. 3 DO),
-- 10. la designaziun d’ina represchentanza da la societad u da l’associaziun, sche conclus da la radunanza generala vegnan contestads da l’administraziun (art. 706a al. 2, 808c ed 891 al. 1 DO),
-- 11. la nominaziun e la revocaziun dal post da revisiun (art. 731b DO),
-- 12. il deposit d’imports pretendids en cas d’ina liquidaziun (art. 744, 770, 826 al. 2 e 913 DO),
-- 13.[^art_250-5] la revocaziun da l’administraziun e dal post da revisiun da l’associaziun (art. 890 al. 2 DO);
-- d. dretg da vaglias: 1. l’annullaziun da vaglias (art. 981 DO),
-- 2. il scumond da pajar ina cambiala ed il deposit da la summa da la cambiala (art. 1072 DO),
-- 3. l’extincziun dal plainpudair che la radunanza dals crediturs ha dà ad in represchentant en cas d’obligaziuns d’emprest (art. 1162 al. 4 DO),
-- 4. la convocaziun d’ina radunanza dals crediturs che vegn pretendida dals crediturs d’emprest (art. 1165 al. 3 e 4 DO).
-
-[^art_250-1]: SR 220 
-[^art_250-2]: Rectifitgà da la cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl; SR 171.10). 
-[^art_250-3]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
-[^art_250-4]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
-[^art_250-5]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
-
-##### Art. 251 <a id="art-251"></a>
-
-Lescha federala dals 11 d’avrigl 1889 davart la scussiun ed il concurs
+##### Art. 251 Lescha federala dals 11 d’avrigl 1889 davart la scussiun ed il concurs <a id="art-251"></a>
 
 La procedura summarica vala en spezial per las suandantas fatschentas:
 
 - a. las decisiuns che vegnan prendidas da la dretgira da l’avertura da dretg, da la dretgira da concurs, da la dretgira d’arrest e da la dretgira da moratori;
-- b. la permissiun da l’opposiziun posteriura (art. 77 al. 3 LSC[^art_251-1] e da l’opposiziun en la scussiun da cambialas (art. 181 LSC);
+- b. la permissiun da l’opposiziun posteriura (art. 77 al. 3 LSC[^art_251-1]) e da l’opposiziun en la scussiun da cambialas (art. 181 LSC);
 - c. l’aboliziun u la sistida da la scussiun (art. 85 LSC);
-- d. la decisiun che nova facultad è avant maun (art. 265a al. 1 fin 3 LSC);
-- e. l’ordinaziun da la separaziun dals bains (art. 68b LSC).
+- d. la decisiun che nova facultad è avant maun (art. 265*a* al. 1 fin 3 LSC);
+- e. l’ordinaziun da la separaziun dals bains (art. 68*b* LSC).
 
-[^art_251-1]: SR 281.1 
+[^art_251-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+
+##### Art. 251*a*[^art_251a-1] Lescha federala dals 18 da december 1987 davart il dretg internaziunal privat <a id="art-251a"></a>
+
+La procedura summarica vala en spezial per las suandantas fatschentas:
+
+- a. la nominaziun ed il remplazzament da commembers da la dretgira da cumpromiss (art. 179 al. 2–5 LDIP[^art_251a-2]);
+- b. la refusa e la revocaziun d’in commember da la dretgira da cumpromiss (art. 180*a* al. 2 ed art. 180*b* al. 2 LDIP);
+- c. la cooperaziun da la dretgira statala a la realisaziun da mesiras preventivas (art. 183 al. 2 LDIP) ed a l’examinaziun da las cumprovas (art. 184 al. 2 LDIP);
+- d. l’ulteriura cooperaziun da la dretgira statala a la procedura da cumpromiss (art. 185 LDIP);
+- e. la cooperaziun da la dretgira statala a proceduras da cumpromiss estras (art. 185*a* LDIP);
+- f. il deposit da la decisiun da cumpromiss e l’emissiun d’ina decleranza d’executabilitad (art. 193 LDIP);
+- g. la renconuschientscha e l’execuziun da decisiuns da cumpromiss estras (art. 194 LDIP).
+
+[^art_251a-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_251a-2]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
 
 #### 2. chapitel Procedura e decisiun
 
@@ -2251,7 +2297,7 @@ Sche la dumonda na para betg dad esser evidentamain inadmissibla u evidentamain 
 <sup>2</sup> Autras cumprovas èn mo admissiblas:
 
 - a. sch’ellas na retardeschan betg considerablamain la procedura;
-- b. sche l’intent da la procedura pretenda quai;
+- b. sche l’intent da la procedura pretenda quai; u
 - c. sche la dretgira sto constatar d’uffizi ils fatgs.
 
 ##### Art. 255 Princip d’inquisiziun <a id="art-255"></a>
@@ -2273,7 +2319,7 @@ La dretgira constatescha d’uffizi ils fatgs:
 
 <sup>1</sup> La dretgira conceda ina protecziun giuridica en la procedura summarica, sche:
 
-- a. ils fatgs èn incontestads u cumprovabels immediatamain;
+- a. ils fatgs èn incontestads u cumprovabels immediatamain; e
 - b. la situaziun giuridica è clera.
 
 <sup>2</sup> Questa protecziun giuridica è exclusa, sche la fatschenta suttastat a la maxima uffiziala.
@@ -2300,18 +2346,18 @@ Il scumond sto vegnir communitgà publicamain e sto vegnir plazzà sin il bain i
 
 #### 5. chapitel Mesiras preventivas e document da protecziun
 
-#### 1. secziun Mesiras preventivas
+##### 1. secziun Mesiras preventivas
 
-##### Art. 261 Princip <a id="art-261"></a>
+###### Art. 261 Princip <a id="art-261"></a>
 
 <sup>1</sup> La dretgira prenda las mesiras preventivas necessarias, sche la partida petenta fa valair vardaivlamain, che:
 
-- a. in dretg ch’ella ha è violà u ch’igl è da temair ina violaziun;
+- a. in dretg ch’ella ha è violà u ch’igl è da temair ina violaziun; e
 - b. da questa violaziun la smanatscha in dischavantatg ch’è difficil da puspè vegnir fatg bun.
 
 <sup>2</sup> Sche la cuntrapartida dat ina garanzia adequata, po la dretgira desister da prender mesiras preventivas.
 
-##### Art. 262 Cuntegn <a id="art-262"></a>
+###### Art. 262 Cuntegn <a id="art-262"></a>
 
 Ina mesira preventiva po esser mintga ordinaziun giudiziala ch’è adattada da gidar ad evitar il dischavantatg smanatschant, en spezial:
 
@@ -2321,11 +2367,11 @@ Ina mesira preventiva po esser mintga ordinaziun giudiziala ch’è adattada da 
 - d. ina prestaziun materiala;
 - e. il pajament d’in import da daners en ils cas fixads da la lescha.
 
-##### Art. 263 Mesiras avant la litispendenza <a id="art-263"></a>
+###### Art. 263 Mesiras avant la litispendenza <a id="art-263"></a>
 
 Sch’il plant en la chaussa principala n’è betg anc pendent, fixescha la dretgira in termin per la partida petenta per inoltrar il plant, smanatschond che la mesira ordinada scrodia senz’auter, sch’il termin scadia senza ch’el saja vegnì duvrà.
 
-##### Art. 264 Garanzia ed indemnisaziun dal donn <a id="art-264"></a>
+###### Art. 264 Garanzia ed indemnisaziun dal donn <a id="art-264"></a>
 
 <sup>1</sup> Sch’igl è da temair ch’i dettia in donn per la cuntrapartida, po la dretgira decider che mesiras preventivas vegnian ordinadas, sche la partida petenta presta ina garanzia.
 
@@ -2333,7 +2379,7 @@ Sch’il plant en la chaussa principala n’è betg anc pendent, fixescha la dre
 
 <sup>3</sup> Ina garanzia prestada sto vegnir dada libra, cur ch’igl è cler ch’i na vegn inoltrà nagin plant sin indemnisaziun dal donn; en cas d’intschertezza fixescha la dretgira in termin per purtar plant.
 
-##### Art. 265 Mesiras superprovisoricas <a id="art-265"></a>
+###### Art. 265 Mesiras superprovisoricas <a id="art-265"></a>
 
 <sup>1</sup> Sch’igl è spezialmain urgent, oravant tut en cas d’in privel d’impediment, po la dretgira ordinar la mesira preventiva immediatamain e senza tadlar la cuntrapartida.
 
@@ -2341,24 +2387,25 @@ Sch’il plant en la chaussa principala n’è betg anc pendent, fixescha la dre
 
 <sup>3</sup> La dretgira po obligar d’uffizi la partida petenta da prestar ordavant ina garanzia.
 
-##### Art. 266 Mesiras cunter las medias <a id="art-266"></a>
+###### Art. 266 Mesiras cunter las medias <a id="art-266"></a>
 
 Cunter las medias che cumparan periodicamain dastga la dretgira ordinar ina mesira preventiva mo:
 
-- a. sche la violaziun da dretg che smanatscha la partida petenta po chaschunar in dischavantatg spezialmain grev per ella; b. sch’i n’è evidentamain betg avant maun in motiv che giustifitgass la violaziun; e
+- a. sche la violaziun da dretg che smanatscha la partida petenta po chaschunar in dischavantatg spezialmain grev per ella;
+- b. sch’i n’è evidentamain betg avant maun in motiv che giustifitgass la violaziun; e
 - c. sche la mesira na para betg dad esser sproporziunada.
 
-##### Art. 267 Execuziun <a id="art-267"></a>
+###### Art. 267 Execuziun <a id="art-267"></a>
 
 La dretgira che ordinescha la mesira preventiva prenda er las mesiras d’execuziun necessarias.
 
-##### Art. 268 Midada ed aboliziun <a id="art-268"></a>
+###### Art. 268 Midada ed aboliziun <a id="art-268"></a>
 
 <sup>1</sup> Sche las circumstanzas èn sa midadas u sche las mesiras preventivas sa mussan posteriuramain dad esser nungiustifitgadas, pon ellas vegnir midadas u abolidas.
 
 <sup>2</sup> Cun l’entrada en vigur da la decisiun en la chaussa principala scrodan las mesiras tras lescha. La dretgira po ordinar che las mesiras valian vinavant, sche quai serva a l’execuziun u sche la lescha prevesa quai.
 
-##### Art. 269 Resalva <a id="art-269"></a>
+###### Art. 269 Resalva <a id="art-269"></a>
 
 Resalvadas restan las disposiziuns:
 
@@ -2366,13 +2413,13 @@ Resalvadas restan las disposiziuns:
 - b. dal CCS[^art_269-2] concernent las disposiziuns da garanzia dal dretg d’ierta;
 - c. da la Lescha da patentas dals 25 da zercladur 1954[^art_269-3] concernent il plant sin concessiun da la licenza.
 
-[^art_269-1]: SR 281.1 
-[^art_269-2]: SR 210 
-[^art_269-3]: SR 232.14 
+[^art_269-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_269-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_269-3]: [SR **232.14**](https://fedlex.data.admin.ch/eli/cc/1955/871_893_899)
 
-#### 2. secziun Document da protecziun
+##### 2. secziun Document da protecziun
 
-##### Art. 270 <a id="art-270"></a>
+###### Art. 270 <a id="art-270"></a>
 
 <sup>1</sup> Tgi che ha motiv da supponer ch’i vegnia pretendì – senza al tadlar ordavant – d’ordinar ina mesira superprovisorica, in arrest tenor ils artitgels 271 fin 281 LSC[^art_270-1] u in’autra mesira cunter el, po preschentar preventivamain ses puntg da vista en in document da protecziun.[^art_270-2]
 
@@ -2380,8 +2427,8 @@ Resalvadas restan las disposiziuns:
 
 <sup>3</sup> Il document da protecziun na sto betg pli vegnir resguardà 6 mais suenter ch’el è vegnì inoltrà.
 
-[^art_270-1]: SR 281.1 
-[^art_270-2]: Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777). 
+[^art_270-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_270-2]: Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ### 6. titel Proceduras spezialas dal dretg matrimonial
 
@@ -2396,12 +2443,12 @@ La procedura summarica po vegnir applitgada – cun resalva dals artitgels 272 e
 - c. l’autorisaziun d’in conjugal da disponer da l’abitaziun da la famiglia (art. 169 al. 2 CCS);
 - d. l’obligaziun dals conjugals da dar infurmaziuns davart las entradas, davart la facultad e davart ils debits (art. 170 al. 2 CCS);
 - e. l’ordinaziun da la separaziun dals bains ed il reprender da l’anteriur urden dals bains (art. 185, 187 al. 2, 189 e 191 CCS);
-- f. l’obligaziun d’in conjugal da cooperar a far in inventari (art. 195a CCS);
+- f. l’obligaziun d’in conjugal da cooperar a far in inventari (art. 195*a* CCS);
 - g. la determinaziun da termins da pajament e da garanzias tranter conjugals ordaifer in process davart la liquidaziun dals bains matrimonials (art. 203 al. 2, 218, 235 al. 2 e 250 al. 2 CCS);
 - h. il consentiment d’in conjugal da refusar u d’acceptar ina ierta (art. 230 al. 2 CCS);
 - i. l’avis als debiturs e la garanzia dal mantegniment suenter il divorzi ordaifer in process davart il mantegniment suenter il divorzi (art. 132 CCS).
 
-[^art_271-1]: SR 210 
+[^art_271-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 ##### Art. 272 Princip d’inquisiziun <a id="art-272"></a>
 
@@ -2417,17 +2464,17 @@ La dretgira constatescha d’uffizi ils fatgs.
 
 #### 2. chapitel Procedura da divorzi
 
-#### 1. secziun Disposiziuns generalas
+##### 1. secziun Disposiziuns generalas
 
-##### Art. 274 Iniziaziun <a id="art-274"></a>
+###### Art. 274 Iniziaziun <a id="art-274"></a>
 
 La procedura da divorzi vegn iniziada cun inoltrar ina dumonda cuminaivla da divorzi u cun in plant da divorzi.
 
-##### Art. 275 Aboliziun da la chasada cuminaivla <a id="art-275"></a>
+###### Art. 275 Aboliziun da la chasada cuminaivla <a id="art-275"></a>
 
 Suenter l’entrada da la litispendenza po mintga conjugal abolir la chasada cuminaivla per la durada da la procedura da divorzi.
 
-##### Art. 276 Mesiras preventivas <a id="art-276"></a>
+###### Art. 276 Mesiras preventivas <a id="art-276"></a>
 
 <sup>1</sup> La dretgira prenda las mesiras preventivas necessarias. Las disposiziuns davart las mesiras per la protecziun da la cuminanza conjugala èn applitgablas tenor il senn.
 
@@ -2435,7 +2482,7 @@ Suenter l’entrada da la litispendenza po mintga conjugal abolir la chasada cum
 
 <sup>3</sup> La dretgira po ordinar mesiras preventivas er, sche la lètg è schliada e sche la procedura davart las consequenzas dal divorzi dura però anc.
 
-##### Art. 277 Constataziun dals fatgs <a id="art-277"></a>
+###### Art. 277 Constataziun dals fatgs <a id="art-277"></a>
 
 <sup>1</sup> Per la liquidaziun dals bains matrimonials e per il mantegniment suenter il divorzi vala il princip da tractativa.
 
@@ -2443,38 +2490,36 @@ Suenter l’entrada da la litispendenza po mintga conjugal abolir la chasada cum
 
 <sup>3</sup> Dal rest constatescha la dretgira d’uffizi ils fatgs.
 
-##### Art. 278 Preschientscha persunala <a id="art-278"></a>
+###### Art. 278 Preschientscha persunala <a id="art-278"></a>
 
 Las partidas ston esser preschentas persunalmain a las tractativas, nun che la dretgira las dispenseschia pervia da malsogna, pervia da vegliadetgna u per auters motivs impurtants.
 
-##### Art. 279 Approvaziun da la cunvegna <a id="art-279"></a>
+###### Art. 279 Approvaziun da la cunvegna <a id="art-279"></a>
 
-<sup>1</sup> La dretgira approvescha la cunvegna davart las consequenzas dal divorzi, sch’ella è persvadida ch’ils conjugals hajan fatg ella da libra voluntad e suenter madira reflexiun e ch’ella saja clera, cumpletta e betg evidentamain inadequata; resalvadas restan las disposiziuns davart la prevenziun professiunala.
+<sup>1</sup> La dretgira approvescha la cunvegna davart las consequenzas dal divorzi, sch’ella è persvadida ch’ils conjugals hajan fatg ella da libra voluntad e suenter madira reflexiun e ch’ella saja clera, cumpletta e betg evidentamain inadequata; resalvadas restan las disposiziuns davart il provendiment professiunal.
 
 <sup>2</sup> La cunvegna va pir en vigur, cur che la dretgira l’ha approvada. Ella sto vegnir integrada en il dispositiv da la decisiun.
 
-##### Art. 280 Cunvegna davart la prevenziun professiunala <a id="art-280"></a>
+###### Art. 280 Cunvegna davart il provediment professiunal <a id="art-280"></a>
 
-<sup>1</sup> La dretgira approvescha ina cunvegna davart la gulivaziun da las pretensiuns da la prevenziun professiunala, sche:[^art_280-1]
+<sup>1</sup> La dretgira approvescha ina cunvegna davart la gulivaziun da las pretensiuns da il provediment professiunal, sche:[^art_280-1]
 
 - a.[^art_280-2] ils conjugals èn s’accordads davart la gulivaziun sco er davart sia realisaziun;
-- b.[^art_280-3] ils conjugals preschentan ina conferma da las instituziuns da la prevenziun professiunala participadas davart la realisabladad da la regulaziun fixada e davart l’autezza dals dabuns u da las rentas; e
+- b.[^art_280-3] ils conjugals preschentan ina conferma da las instituziuns da il provediment professiunal participadas davart la realisabladad da la regulaziun fixada e davart l’autezza dals dabuns u da las rentas; e
 - c. la dretgira è sa persvadida che la cunvegna correspunda a la lescha.
 
 <sup>2</sup> La dretgira communitgescha a las instituziuns participadas ils puncts da la sentenzia valaivla che las concernan, inclusiv las indicaziuns necessarias per assegnar l’import fixà. La decisiun è lianta per las instituziuns.
 
-<sup>3</sup> Sch’ils conjugals sa cunvegnan da divergiar da la partiziun mez a mez u da desister da la cumpensaziun da la prevenziun professiunala, controllescha la dretgira d’uffizi, sch’ina prevenziun adequata da vegliadetgna e d’invaliditad resta garantida.[^art_280-4]
+<sup>3</sup> Sch’ils conjugals sa cunvegnan da divergiar da la partiziun mez a mez u da desister da la cumpensaziun da il provediment professiunal, controllescha la dretgira d’uffizi, sch’in provediment adequat da vegliadetgna e d’invaliditad resta garantì.[^art_280-4]
 
-[^art_280-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_280-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_280-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_280-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_280-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_280-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_280-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_280-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
-##### Art. 281 <a id="art-281"></a>
+###### Art. 281 Mancanza d’ina cunvegna davart la cumpensaziun da il provediment professiunal[^art_281-1] <a id="art-281"></a>
 
-Mancanza d’ina cunvegna davart la cumpensaziun da la prevenziun professiunala[^art_281-1]
-
-<sup>1</sup> Sch’i na reussescha betg da far ina cunvegna, ma sch’ils dabuns e las rentas èn clers, decida la dretgira tenor las prescripziuns dal CCS[^art_281-2] e da la Lescha dals 17 da december 1993[^art_281-3] davart la libra circulaziun (LFLP) davart la proporziun da la partiziun (art. 122–124e CCS en cumbinaziun cun art. 22–22f LFLP), fixescha l’import che sto vegnir assegnà e sa procura – fixond in termin – tar las instituziuns participadas da la prevenziun professiunala la conferma che la regulaziun ch’è vegnida prendida en mira è realisabla.[^art_281-4]
+<sup>1</sup> Sch’i na reussescha betg da far ina cunvegna, ma sch’ils dabuns e las rentas èn clers, decida la dretgira tenor las prescripziuns dal CCS[^art_281-2] e da la Lescha dals 17 da december 1993[^art_281-3] davart la libra circulaziun (LFLP) davart la proporziun da la partiziun (art. 122–124*e* CCS en cumbinaziun cun art. 22–22*f* LFLP), fixescha l’import che sto vegnir assegnà e sa procura – fixond in termin – tar las instituziuns participadas da il provediment professiunal la conferma che la regulaziun ch’è vegnida prendida en mira è realisabla.[^art_281-4]
 
 <sup>2</sup> L’artitgel 280 alinea 2 vala tenor il senn.
 
@@ -2482,18 +2527,18 @@ Mancanza d’ina cunvegna davart la cumpensaziun da la prevenziun professiunala[
 
 - a. la decisiun davart la proporziun da la partiziun;
 - b. la data da la maridaglia e la data dal divorzi;
-- c.[^art_281-6] las instituziuns da la prevenziun professiunala, nua ch’ils conjugals han previsiblamain dabuns, e l’autezza da quests dabuns;
-- d.[^art_281-7] las instituziuns da la prevenziun professiunala che pajan rentas als conjugals, l’autezza da questas rentas e las parts da rentas concedidas.
+- c.[^art_281-6] las instituziuns da il provediment professiunal, nua ch’ils conjugals han previsiblamain dabuns, e l’autezza da quests dabuns;
+- d.[^art_281-7] las instituziuns da il provediment professiunal che pajan rentas als conjugals, l’autezza da questas rentas e las parts da rentas concedidas.
 
-[^art_281-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_281-2]: SR 210 
-[^art_281-3]: SR 831.42
-[^art_281-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_281-5]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_281-6]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_281-7]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_281-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_281-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_281-3]: [SR **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_281-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_281-5]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_281-6]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_281-7]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
-##### Art. 282 Contribuziuns da mantegniment <a id="art-282"></a>
+###### Art. 282 Contribuziuns da mantegniment <a id="art-282"></a>
 
 <sup>1</sup> La cunvegna u la decisiun che fixescha contribuziuns da mantegniment sto inditgar:
 
@@ -2504,30 +2549,30 @@ Mancanza d’ina cunvegna davart la cumpensaziun da la prevenziun professiunala[
 
 <sup>2</sup> Sche la contribuziun da mantegniment per il conjugal vegn contestada, po l’instanza da recurs giuditgar da nov er las contribuziuns da mantegniment per ils uffants che n’èn betg vegnidas contestadas.
 
-##### Art. 283 Unitad da la decisiun <a id="art-283"></a>
+###### Art. 283 Unitad da la decisiun <a id="art-283"></a>
 
 <sup>1</sup> En la decisiun davart il divorzi decida la dretgira er davart sias consequenzas.
 
 <sup>2</sup> Per motivs impurtants po la liquidaziun dals bains matrimonials vegnir attribuida ad ina procedura separada.
 
-<sup>3</sup> La gulivaziun da pretensiuns da la prevenziun professiunala po vegnir attribuida sco unitad ad ina procedura separada, sch’i èn pertutgadas pretensiuns da prevenziun a l’exteriur e sche la gulivaziun permetta d’effectuar ina decisiun en il stadi respectiv. La dretgira po suspender la procedura separada, fin che la decisiun da l’exteriur è avant maun; ella po gia fixar la proporziun da la partiziun.[^art_283-1]
+<sup>3</sup> La gulivaziun da pretensiuns dal provediment professiunal po vegnir attribuida sco unitad ad ina procedura separada, sch’i èn pertutgadas pretensiuns da provediment a l’exteriur e sche la gulivaziun permetta d’effectuar ina decisiun en il stadi respectiv. La dretgira po suspender la procedura separada, fin che la decisiun da l’exteriur è avant maun; ella po gia fixar la proporziun da la partiziun.[^art_283-1]
 
-[^art_283-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_283-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
-##### Art. 284 Midada da consequenzas dal divorzi decididas cun vigur legala <a id="art-284"></a>
+###### Art. 284 Midada da consequenzas dal divorzi decididas cun vigur legala <a id="art-284"></a>
 
-<sup>1</sup> Las premissas e la cumpetenza materiala per midar la decisiun sa drizzan tenor ils artitgels 124e alinea 2, 129 e 134 CCS[^art_284-1].[^art_284-2]
+<sup>1</sup> Las premissas e la cumpetenza materiala per midar la decisiun sa drizzan tenor ils artitgels 124*e* alinea 2, 129 e 134 CCS[^art_284-1].[^art_284-2]
 
 <sup>2</sup> Midadas betg dispitaivlas pon las partidas fixar en ina simpla furma scritta; resalvadas restan las disposiziuns dal CCS concernent las dumondas d’uffants (art. 134 al. 3 CCS).
 
 <sup>3</sup> Per proceduras davart midadas dispitaivlas valan las disposiziuns davart il plant da divorzi confurm al senn.
 
-[^art_284-1]: SR 210
-[^art_284-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_284-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_284-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
-#### 2. secziun Divorzi sin dumonda cuminaivla
+##### 2. secziun Divorzi sin dumonda cuminaivla
 
-##### Art. 285 Inoltraziun en cas d’ina cunvegna cumpletta <a id="art-285"></a>
+###### Art. 285 Inoltraziun en cas d’ina cunvegna cumpletta <a id="art-285"></a>
 
 L’inoltraziun cuminaivla dals conjugals cuntegna:
 
@@ -2538,7 +2583,7 @@ L’inoltraziun cuminaivla dals conjugals cuntegna:
 - e. ils mussaments necessaris;
 - f. la data e las suttascripziuns.
 
-##### Art. 286 Inoltraziun en cas d’ina cunvegna parziala <a id="art-286"></a>
+###### Art. 286 Inoltraziun en cas d’ina cunvegna parziala <a id="art-286"></a>
 
 <sup>1</sup> En l’inoltraziun han ils conjugals da far la proposta che la dretgira giuditgeschia las consequenzas dal divorzi davart las qualas els n’èn betg perina.
 
@@ -2546,16 +2591,14 @@ L’inoltraziun cuminaivla dals conjugals cuntegna:
 
 <sup>3</sup> Dal rest vala l’artitgel 285 tenor il senn.
 
-##### Art. 287[^art_287-1] <a id="art-287"></a>
-
-Audiziun da las partidas
+###### Art. 287[^art_287-1] Audiziun da las partidas <a id="art-287"></a>
 
 Sche l’inoltraziun è cumpletta, citescha la dretgira las partidas ad in’audiziun. Quella sa drizza tenor las disposiziuns dal CCS[^art_287-2].
 
-[^art_287-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975). 
-[^art_287-2]: SR 210
+[^art_287-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
+[^art_287-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-##### Art. 288 Cuntinuaziun da la procedura e decisiun <a id="art-288"></a>
+###### Art. 288 Cuntinuaziun da la procedura e decisiun <a id="art-288"></a>
 
 <sup>1</sup> Sche las premissas per in divorzi sin dumonda cuminaivla èn ademplidas, pronunzia la dretgira il divorzi ed approvescha la cunvegna.
 
@@ -2563,29 +2606,29 @@ Sche l’inoltraziun è cumpletta, citescha la dretgira las partidas ad in’aud
 
 <sup>3</sup> Sche las premissas per in divorzi sin dumonda cuminaivla n’èn betg ademplidas, refusescha la dretgira la dumonda cuminaivla da divorzi e fixescha il medem mument in termin per mintga conjugal per inoltrar in plant da divorzi.[^art_288-2] Durant quest termin resta la procedura pendenta ed eventualas mesiras preventivas valan vinavant.
 
-[^art_288-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975). 
-[^art_288-2]: Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975). 
+[^art_288-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
+[^art_288-2]: Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
 
-##### Art. 289 Meds legals <a id="art-289"></a>
+###### Art. 289 Meds legals <a id="art-289"></a>
 
 Il divorzi da la lètg po vegnir contestà cun appellaziun mo pervia da mancanzas da voluntad.
 
-#### 3. secziun Plant da divorzi
+##### 3. secziun Plant da divorzi
 
-##### Art. 290 Inoltraziun dal plant <a id="art-290"></a>
+###### Art. 290 Inoltraziun dal plant <a id="art-290"></a>
 
 Il plant da divorzi po vegnir inoltrà senza ina motivaziun en scrit. El cuntegna:
 
 - a. ils nums e las adressas dals conjugals sco er la designaziun d’eventualas represchentanzas;
-- b. la pretensiun giuridica che la lètg stoppia vegnir divorziada sco er la designaziun dal motiv dal divorzi (art. 114 u 115 CCS[^art_290-1];
+- b. la pretensiun giuridica che la lètg stoppia vegnir divorziada sco er la designaziun dal motiv dal divorzi (art. 114 u 115 CCS[^art_290-1]);
 - c. las pretensiuns giuridicas areguard las consequenzas patrimonialas dal divorzi;
 - d. las pretensiuns giuridicas areguard ils uffants;
 - e. ils mussaments necessaris;
 - f. la data e las suttascripziuns.
 
-[^art_290-1]: SR 210
+[^art_290-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-##### Art. 291 Tractativa da cunvegna <a id="art-291"></a>
+###### Art. 291 Tractativa da cunvegna <a id="art-291"></a>
 
 <sup>1</sup> La dretgira citescha ils conjugals ad ina tractativa e sclerescha, sch’il motiv dal divorzi è avant maun.
 
@@ -2593,22 +2636,22 @@ Il plant da divorzi po vegnir inoltrà senza ina motivaziun en scrit. El cuntegn
 
 <sup>3</sup> Sch’il motiv dal divorzi n’è betg segir u sch’i na reussescha betg da cuntanscher ina cunvegna, fixescha la dretgira in termin per la partida accusanta per inoltrar posteriuramain ina motivaziun en scrit dal plant. Sch’il termin na vegn betg observà, vegn il plant stritgà pervia da mancanza d’object.
 
-##### Art. 292 Midada al divorzi sin dumonda cuminaivla <a id="art-292"></a>
+###### Art. 292 Midada al divorzi sin dumonda cuminaivla <a id="art-292"></a>
 
 <sup>1</sup> La procedura vegn cuntinuada tenor las prescripziuns davart il divorzi sin dumonda cuminaivla, sch’ils conjugals:
 
-- a. n’han betg vivì en moda separada dapi almain 2 onns, cur che la litispendenza entra;
+- a. n’han betg vivì en moda separada dapi almain 2 onns, cur che la litispendenza entra; e
 - b. van d’accord cun il divorzi.
 
 <sup>2</sup> Sch’il motiv che vegn fatg valair per il divorzi è segir, na datti nagina midada al divorzi sin dumonda cuminaivla.
 
-##### Art. 293 Midada dal plant <a id="art-293"></a>
+###### Art. 293 Midada dal plant <a id="art-293"></a>
 
 Il plant da divorzi po vegnir midà en in plant da separaziun fin al mument che la tractativa da la sentenzia cumenza.
 
-#### 4. secziun Plant sin nunvalaivladad da la lètg e plant da separaziun
+##### 4. secziun Plant sin nunvalaivladad da la lètg e plant da separaziun
 
-##### Art. 294 <a id="art-294"></a>
+###### Art. 294 <a id="art-294"></a>
 
 <sup>1</sup> La procedura en cas da plants sin nunvalaivladad da la lètg e da plants da separaziun sa drizza tenor il senn segund las prescripziuns davart il plant da divorzi.
 
@@ -2650,26 +2693,27 @@ Per plants independents vala la procedura simplifitgada.
 
 <sup>2</sup> Ella examinescha, sch’ella duai ordinar la represchentanza, en spezial sche:
 
-- a.[^art_299-1] ils geniturs fan differentas propostas areguard: 1. l’attribuziun da la tgira genituriala,
-- 2. l’attribuziun da la surveglianza,
-- 3. dumondas impurtantas da la relaziun persunala cun l’uffant,
-- 4. la repartiziun da l’assistenza,
-- 5. la contribuziun da mantegniment;
+  ils geniturs fan differentas propostas areguard:
+  - 1. l’attribuziun da la tgira genituriala,
+  - 2. l’attribuziun da la surveglianza,
+  - 3. dumondas impurtantas da la relaziun persunala cun l’uffant,
+  - 4. la repartiziun da l’assistenza,
+  - 5. la contribuziun da mantegniment;
+- a.[^art_299-1]
 - b.[^art_299-2] l’autoritad da protecziun d’uffants u in genitur dumonda ina represchentanza;
-- c. ella fa valair sa basond sin l’audiziun dals geniturs u da l’uffant ubain per auters motivs:[^art_299-3]
-- 1.[^art_299-4] dubis considerabels, sche las dumondas cuminaivlas dals geniturs areguard las dumondas tenor la litera a èn adequatas, u
-- 2. ponderaziuns da decretar mesiras per la protecziun da l’uffant.
+  ella fa valair sa basond sin l’audiziun dals geniturs u da l’uffant ubain per auters motivs:[^art_299-3]
+  - 1.[^art_299-4] dubis considerabels, sche las dumondas cuminaivlas dals geniturs areguard las dumondas tenor la litera a èn adequatas, u
+  - 2. ponderaziuns da decretar mesiras per la protecziun da l’uffant.
+- c.
 
 <sup>3</sup> Sche l’uffant ch’è abel da giuditgar fa la dumonda d’ina represchentanza, sto quella vegnir ordinada. L’uffant po contestar cun recurs, sche la represchentanza na vegn betg ordinada.
 
-[^art_299-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
-[^art_299-2]: Versiun tenor l’agiunta 2 cifra 3, en vigur dapi il 1. da schan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
-[^art_299-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
-[^art_299-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_299-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_299-2]: Versiun tenor l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_299-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_299-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-##### Art. 300[^art_300-1] <a id="art-300"></a>
-
-Cumpetenzas da la represchentanza
+##### Art. 300[^art_300-1] Cumpetenzas da la represchentanza <a id="art-300"></a>
 
 La represchentanza da l’uffant po far dumondas e far diever da meds legals, uschenavant ch’i sa tracta da las suandantas fatschentas:
 
@@ -2680,7 +2724,7 @@ La represchentanza da l’uffant po far dumondas e far diever da meds legals, us
 - e. la contribuziun da mantegniment;
 - f. las mesiras da protecziun da l’uffant.
 
-[^art_300-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_300-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ##### Art. 301 Communicaziun da la decisiun <a id="art-301"></a>
 
@@ -2688,18 +2732,18 @@ Ina decisiun vegn communitgada:
 
 - a. als geniturs;
 - b. a l’uffant che ha cumplenì il 14. onn da vegliadetgna;
-- c.[^art_301-1] eventualmain al procuratur, uschenavant ch’i sa tracta d’ina da las suandantas dumondas:
-- 1. l’attribuziun da la tgira genituriala.
-- 2. l’attribuziun da la surveglianza,
-- 3. dumondas impurtantas da la relaziun persunala cun l’uffant, 4. la repartiziun da l’assistenza,
-- 5. la contribuziun da mantegniment,
-- 6. las mesiras da protecziun da l’uffant.
+  eventualmain al procuratur, uschenavant ch’i sa tracta d’ina da las suandantas dumondas:
+  - 1. l’attribuziun da la tgira genituriala.
+  - 2. l’attribuziun da la surveglianza,
+  - 3. dumondas impurtantas da la relaziun persunala cun l’uffant,
+  - 4. la repartiziun da l’assistenza,
+  - 5. la contribuziun da mantegniment,
+  - 6. las mesiras da protecziun da l’uffant.
+- c.[^art_301-1]
 
-[^art_301-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_301-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-##### Art. 301a[^art_301a-1] <a id="art-301a"></a>
-
-Contribuziuns da mantegniment
+##### Art. 301*a*[^art_301a-1] Contribuziuns da mantegniment <a id="art-301a"></a>
 
 Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegniment u en la decisiun, stoi vegnir inditgà:
 
@@ -2708,33 +2752,31 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 - c. tge import che manca per cuvrir il mantegniment duì da mintga uffant;
 - d. sche ed en tge dimensiun che las contribuziuns da mantegniment vegnan adattadas a las midadas dals custs da viver.
 
-[^art_301a-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_301a-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-#### 2. chapitel Procedura summarica: Champ d’applicaziun[^2_chapitel_procedura_summarica_champ_d_a-1]
+#### 2. chapitel Procedura summarica: Champ d’applicaziun**[^2_chapitel_procedura_summarica_champ_d_a-1]**
 
-[^2_chapitel_procedura_summarica_champ_d_a-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^2_chapitel_procedura_summarica_champ_d_a-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-##### Art. 302 <a id="art-302"></a>
-
-…[^art_302-1]
+##### Art. 302 ...[^art_302-1] <a id="art-302"></a>
 
 <sup>1</sup> La procedura summarica è en spezial applitgabla per:
 
 - a. decisiuns tenor la Convenziun da Den Haag dals 25 d’october 1980[^art_302-2] davart ils aspects civils dal rapiment internaziunal d’uffants e tenor la Convenziun europeica dals 20 da matg 1980[^art_302-3] davart la renconuschientscha e l’execuziun da decisiuns areguard il dretg da tgira dals uffants e davart il restabiliment dal dretg da tgira;
-- b. il pajament d’ina contribuziun speziala en cas da basegns spezials imprevis da l’uffant (art. 286 al. 3 CCS[^art_302-4];
+- b. il pajament d’ina contribuziun speziala en cas da basegns spezials imprevis da l’uffant (art. 286 al. 3 CCS[^art_302-4]);
 - c. l’avis als debiturs e la garanzia dal mantegniment dals uffants suenter il divorzi ordaifer in process davart l’obligaziun da mantegniment suenter il divorzi dals geniturs (art. 291 e 292 CCS).
 
 <sup>2</sup> Resalvadas èn las disposiziuns da la Lescha federala dals 21 da december 2007[^art_302-5] davart il rapiment internaziunal d’uffants e davart las Convenziuns da Den Haag concernent la protecziun d’uffants e da persunas creschidas.
 
-[^art_302-1]: Abolì tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), cun effect dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
-[^art_302-2]: SR 0.211.230.02
-[^art_302-3]: SR 0.211.230.01
-[^art_302-4]: SR 210
-[^art_302-5]: SR 211.222.32
+[^art_302-1]: Abolì tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), cun effect dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_302-2]: [SR **0.211.230.02**](https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694)
+[^art_302-3]: [SR **0.211.230.01**](https://fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681)
+[^art_302-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_302-5]: [SR **211.222.32**](https://fedlex.data.admin.ch/eli/cc/2009/379)
 
-#### 3. chapitel Plant sin mantegniment e plant da paternitad[^3_chapitel_plant_sin_mantegniment_e_plan-1]
+#### 3. chapitel Plant sin mantegniment e plant da paternitad**[^3_chapitel_plant_sin_mantegniment_e_plan-1]**
 
-[^3_chapitel_plant_sin_mantegniment_e_plan-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^3_chapitel_plant_sin_mantegniment_e_plan-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ##### Art. 303 Mesiras preventivas <a id="art-303"></a>
 
@@ -2751,7 +2793,7 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 
 <sup>2</sup> En cas d’in plant sin mantegniment decida la dretgira er davart la tgira genituriala e davart las ulteriuras dumondas concernent ils uffants.[^art_304-1]
 
-[^art_304-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_304-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ### 8. titel Proceduras en cas d’in partenadi registrà
 
@@ -2762,15 +2804,16 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 La procedura summarica è en spezial applitgabla per:[^art_305-1]
 
 - a. la fixaziun da contribuziuns en daners per il mantegniment ed ordinaziun a la debitura u al debitur (art. 13 al. 2 e 3 da la Lescha da partenadi dals 18 da zercladur 2004[^art_305-2], LPart);
-- b. l’autorisaziun d’ina partenaria u d’in partenari da disponer da l’abitaziun cuminaivla (art. 14 al. 2 LPart); c. l’extensiun e la retratga da l’autorisaziun da represchentanza d’ina partenaria u d’in partenari per la cuminanza (art. 15 al. 2 lit. a e 4 LPart);
+- b. l’autorisaziun d’ina partenaria u d’in partenari da disponer da l’abitaziun cuminaivla (art. 14 al. 2 LPart);
+- c. l’extensiun e la retratga da l’autorisaziun da represchentanza d’ina partenaria u d’in partenari per la cuminanza (art. 15 al. 2 lit. a e 4 LPart);
 - d. l’obligaziun da la partenaria u dal partenari da dar infurmaziuns davart las entradas, davart la facultad e davart ils debits (art. 16 al. 2 LPart);
 - e. la fixaziun, l’adattaziun u l’aboliziun da las contribuziuns en daners e la regulaziun da l’utilisaziun da l’abitaziun e da la rauba da chasa (art. 17 al. 2 e 4 LPart);
 - f. l’obligaziun d’ina partenaria u d’in partenari da cooperar tar l’inventarisaziun (art. 20 al. 1 LPart);
 - g. la restricziun da l’autorisaziun d’ina partenaria u d’in partenari da disponer da tschertas valurs da facultad (art. 22 al. 1 LPart);
 - h. la concessiun da termins per pajar ils debits tranter las partenarias ed ils partenaris (art. 23 al. 1 LPart).
 
-[^art_305-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
-[^art_305-2]: SR 211.231
+[^art_305-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_305-2]: [SR **211.231**](https://fedlex.data.admin.ch/eli/cc/2005/782)
 
 ##### Art. 306 Procedura <a id="art-306"></a>
 
@@ -2782,13 +2825,11 @@ Per la procedura valan ils artitgels 272 e 273 tenor il senn.
 
 Per la procedura per schliar e per declerar sco nunvalaivel il partenadi registrà valan las disposiziuns davart la procedura da divorzi tenor il senn.
 
-#### 3. chapitel[^3_chapitel130-1]
+#### 3. chapitel**[^3_chapitel_dumondas_d_uffants_en_procedu-1]** Dumondas d’uffants en proceduras concernent il partenadi registrà
 
-[^3_chapitel130-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877). 
+[^3_chapitel_dumondas_d_uffants_en_procedu-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 ([AS **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [BBl **2015** 877](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-#### Dumondas d’uffants en proceduras concernent il partenadi registrà
-
-##### Art. 307a <a id="art-307a"></a>
+##### Art. 307*a* <a id="art-307a"></a>
 
 Sch’ina persuna ha adoptà l’uffant minoren da ses partenari registrà, valan ils artitgels 295–302 tenor il senn.
 
@@ -2796,9 +2837,9 @@ Sch’ina persuna ha adoptà l’uffant minoren da ses partenari registrà, vala
 
 #### 1. chapitel Appellaziun
 
-#### 1. secziun Decisiuns contestablas e motivs d’appellaziun
+##### 1. secziun Decisiuns contestablas e motivs d’appellaziun
 
-##### Art. 308 Decisiuns contestablas <a id="art-308"></a>
+###### Art. 308 Decisiuns contestablas <a id="art-308"></a>
 
 <sup>1</sup> Cun appellaziun pon vegnir contestads:
 
@@ -2807,45 +2848,47 @@ Sch’ina persuna ha adoptà l’uffant minoren da ses partenari registrà, vala
 
 <sup>2</sup> En fatschentas dal dretg patrimonial è l’appellaziun mo admissibla, sche la valur en dispita da las pretensiuns giuridicas mantegnidas sco ultimas importa almain 10 000 francs.
 
-##### Art. 309 Excepziuns <a id="art-309"></a>
+###### Art. 309 Excepziuns <a id="art-309"></a>
 
 L’appellaziun è inadmissibla:
 
 - a. cunter decisiuns da la dretgira d’execuziun;
-- b. en las suandantas fatschentas da la LSC[^art_309-1]: 1. aboliziun dal moratori (art. 57d LSC),
-- 2. permissiun d’ina opposiziun posteriura (art. 77 LSC),
-- 3. avertura da dretg (art. 80 fin 84 LSC),
-- 4. aboliziun u sistida da la scussiun (art. 85 LSC),
-- 5. permissiun da l’opposiziun en la scussiun da cambialas (art. 185 LSC),
-- 6.[^art_309-2] arrest (art. 272 e 278 LSC),
-- 7.[^art_309-3] decisiuns che tutgan tenor LSC en la cumpetenza da la dretgira da concurs u da la dretgira da moratori.
+  en las suandantas fatschentas da la LSC[^art_309-1]:
+  - 1. aboliziun dal moratori (art. 57*d* LSC),
+  - 2. permissiun d’ina opposiziun posteriura (art. 77 LSC),
+  - 3. avertura da dretg (art. 80 fin 84 LSC),
+  - 4. aboliziun u sistida da la scussiun (art. 85 LSC),
+  - 5. permissiun da l’opposiziun en la scussiun da cambialas (art. 185 LSC),
+  - 6.[^art_309-2] arrest (art. 272 e 278 LSC),
+  - 7.[^art_309-3] decisiuns che tutgan tenor LSC en la cumpetenza da la dretgira da concurs u da la dretgira da moratori.
+- b.
 
-[^art_309-1]: SR 281.1
-[^art_309-2]: Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777). 
-[^art_309-3]: Integrà tras l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777). 
+[^art_309-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_309-2]: Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
+[^art_309-3]: Integrà tras l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-##### Art. 310 Motivs d’appellaziun <a id="art-310"></a>
+###### Art. 310 Motivs d’appellaziun <a id="art-310"></a>
 
 Cun appellaziun pon ins far valair:
 
 - a. in’applicaziun fallada dal dretg;
 - b. constataziun fallada dals fatgs.
 
-#### 2. secziun Appellaziun, resposta a l’appellaziun ed appellaziun adesiva 
+##### 2. secziun Appellaziun, resposta a l’appellaziun ed appellaziun adesiva
 
-##### Art. 311 Inoltraziun da l’appellaziun <a id="art-311"></a>
+###### Art. 311 Inoltraziun da l’appellaziun <a id="art-311"></a>
 
 <sup>1</sup> L’appellaziun sto vegnir inoltrada en scrit e cun ina motivaziun a l’instanza da recurs entaifer 30 dis suenter la consegna da la decisiun motivada respectivamain suenter la consegna posteriura da la motivaziun da la decisiun (art. 239).
 
 <sup>2</sup> La decisiun contestada sto vegnir agiuntada.
 
-##### Art. 312 Resposta a l’appellaziun <a id="art-312"></a>
+###### Art. 312 Resposta a l’appellaziun <a id="art-312"></a>
 
 <sup>1</sup> L’instanza da recurs trametta l’appellaziun a la cuntrapartida per ch’ella possia prender posiziun en scrit, nun che l’appellaziun saja evidentamain inadmissibla u evidentamain nunmotivada.
 
 <sup>2</sup> Il termin per dar resposta a l’appellaziun importa 30 dis.
 
-##### Art. 313 Appellaziun adesiva <a id="art-313"></a>
+###### Art. 313 Appellaziun adesiva <a id="art-313"></a>
 
 <sup>1</sup> En sia resposta a l’appellaziun po la cuntrapartida far in’appellaziun adesiva.
 
@@ -2855,15 +2898,15 @@ Cun appellaziun pon ins far valair:
 - b. l’appellaziun vegn refusada sco evidentamain nunmotivada;
 - c. l’appellaziun vegn retratga avant ch’il tractament da la sentenzia ha cumenzà.
 
-##### Art. 314 Procedura summarica <a id="art-314"></a>
+###### Art. 314 Procedura summarica <a id="art-314"></a>
 
 <sup>1</sup> Cunter ina decisiun ch’è vegnida decretada en la procedura summarica importa il termin per inoltrar l’appellaziun e per la resposta a l’appellaziun mintgamai 10 dis.
 
 <sup>2</sup> L’appellaziun adesiva n’è betg admissibla.
 
-#### 3. secziun Effects e proceduras da l’appellaziun
+##### 3. secziun Effects e proceduras da l’appellaziun
 
-##### Art. 315 Effect suspensiv <a id="art-315"></a>
+###### Art. 315 Effect suspensiv <a id="art-315"></a>
 
 <sup>1</sup> L’appellaziun blochescha la vigur legala e l’executabilitad da la decisiun contestada en la dimensiun da las dumondas.
 
@@ -2878,7 +2921,7 @@ Cun appellaziun pon ins far valair:
 
 <sup>5</sup> L’execuziun da mesiras preventivas po vegnir suspendida excepziunalmain, sche la partida pertutgada vegn smanatschada d’in dischavantatg quasi irreparabel.
 
-##### Art. 316 Proceduras davant l’instanza da recurs <a id="art-316"></a>
+###### Art. 316 Proceduras davant l’instanza da recurs <a id="art-316"></a>
 
 <sup>1</sup> L’instanza da recurs po realisar ina tractativa u decider sin basa da las actas.
 
@@ -2886,28 +2929,30 @@ Cun appellaziun pon ins far valair:
 
 <sup>3</sup> Ella po examinar cumprovas.
 
-##### Art. 317 Novs fatgs, novs meds da cumprova e midada dal plant <a id="art-317"></a>
+###### Art. 317 Novs fatgs, novs meds da cumprova e midada dal plant <a id="art-317"></a>
 
 <sup>1</sup> Novs fatgs e novs meds da cumprova vegnan resguardads mo pli, sch’els:
 
-- a. vegnan preschentads senza retard;
+- a. vegnan preschentads senza retard; e
 - b. n’han betg gia pudì vegnir preschentads davant l’emprima instanza malgrà la premura pretendibla.
 
 <sup>2</sup> Igl è mo pli admess da midar il plant, sche:
 
-- a. las premissas tenor l’artitgel 227 alinea 1 èn dadas;
+- a. las premissas tenor l’artitgel 227 alinea 1 èn dadas; e
 - b.[^art_317-1] la midada dal plant sa basa sin novs fatgs u sin novas cumprovas.
 
-[^art_317-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_317-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
 
-##### Art. 318 Decisiun <a id="art-318"></a>
+###### Art. 318 Decisiun <a id="art-318"></a>
 
 <sup>1</sup> L’instanza da recurs po:
 
 - a. confermar la decisiun contestada;
-- b. decider da nov;
-- c. refusar la chaussa per mauns da l’emprima instanza, sche: 1. ina part essenziala dal plant n’è betg vegnida giuditgada, u sche
-- 2. ils fatgs ston vegnir cumplettads en parts essenzialas.
+- b. decider da nov; u
+  refusar la chaussa per mauns da l’emprima instanza, sche:
+  - 1. ina part essenziala dal plant n’è betg vegnida giuditgada, u sche
+  - 2. ils fatgs ston vegnir cumplettads en parts essenzialas.
+- c.
 
 <sup>2</sup> L’instanza da recurs communitgescha sia decisiun cun ina motivaziun en scrit.
 
@@ -2920,8 +2965,10 @@ Cun appellaziun pon ins far valair:
 Cun recurs pon vegnir contestads:
 
 - a. decisiuns finalas d’emprima instanza, decisiuns intermediaras e decisiuns davart mesiras preventivas cunter las qualas i na po betg vegnir fatga in’appellaziun;
-- b. autras decisiuns d’emprima instanza e disposiziuns processualas: 1. en ils cas ch’èn fixads da la lescha,
-- 2. sch’i smanatscha pervia dad ellas in dischavantatg quasi irreparabel;
+  autras decisiuns d’emprima instanza e disposiziuns processualas:
+  - 1. en ils cas ch’èn fixads da la lescha,
+  - 2. sch’i smanatscha pervia dad ellas in dischavantatg quasi irreparabel;
+- b.
 - c. en ils cas d’ina retardada da dretg.
 
 ##### Art. 320 Motivs da recurs <a id="art-320"></a>
@@ -2975,16 +3022,14 @@ L’instanza da recurs po supplitgar l’instanza precedenta da prender posiziun
 
 <sup>3</sup> Uschenavant ch’ella approvescha il recurs:
 
-- a. abolescha ella la decisiun u la disposiziun processuala e returna la chaussa a l’instanza precedenta;
+- a. abolescha ella la decisiun u la disposiziun processuala e returna la chaussa a l’instanza precedenta; u
 - b. decida ella da nov, sche la chaussa è madira per la sentenzia.
 
 <sup>4</sup> Sch’il recurs pervia da retardada dal dretg vegn approvà, po l’instanza da recurs fixar a l’instanza precedenta in termin per tractar la chaussa.
 
 <sup>5</sup> L’instanza da recurs communitgescha sia decisiun cun ina motivaziun en scrit.
 
-##### Art. 327a[^art_327a-1] <a id="art-327a"></a>
-
-Decleranza d’executabilitad tenor la Cunvegna da Lugano
+##### Art. 327*a*[^art_327a-1] Decleranza d’executabilitad tenor la Cunvegna da Lugano <a id="art-327a"></a>
 
 <sup>1</sup> Sch’il recurs sa drizza cunter ina decisiun da la dretgira d’execuziun tenor ils artitgels 38 fin 52 da la Cunvegna dals 30 d’october 2007[^art_327a-2] davart la cumpetenza giudiziala e la renconuschientscha e l’execuziun da decisiuns en chaussas civilas e commerzialas (Cunvegna da Lugano), examinescha l’instanza da recurs ils motivs da refusa ch’èn previs en la Cunvegna da Lugano cun tutta cogniziun.
 
@@ -2992,9 +3037,9 @@ Decleranza d’executabilitad tenor la Cunvegna da Lugano
 
 <sup>3</sup> Il termin dal recurs cunter la decleranza d’executabilitad sa drizza tenor l’artitgel 43 alinea 5 da la Cunvegna da Lugano.
 
-[^art_327a-1]: Integrà tras l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777). 
-[^art_327a-2]: SR 0.275.12 
-[^art_327a-3]: SR 281.1
+[^art_327a-1]: Integrà tras l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
+[^art_327a-2]: [SR **0.275.12**](https://fedlex.data.admin.ch/eli/cc/2010/801)
+[^art_327a-3]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 #### 3. chapitel Revisiun
 
@@ -3012,7 +3057,7 @@ Decleranza d’executabilitad tenor la Cunvegna da Lugano
 - b. ina indemnisaziun n’è betg adattada per egualisar las consequenzas da la violaziun; e
 - c. la revisiun è necessaria per eliminar la violaziun.
 
-[^art_328-1]: SR 0.101
+[^art_328-1]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 ##### Art. 329 Dumonda da revisiun e termins da revisiun <a id="art-329"></a>
 
@@ -3066,8 +3111,8 @@ Cunter la decisiun davart la dumonda da revisiun pon ins far recurs.
 
 <sup>3</sup> La renconuschientscha, la decleranza d’executabilitad e l’execuziun da decisiuns estras sa drizzan tenor quest chapitel, nun ch’in contract internaziunal u la LDIP[^art_335-2] fixeschia insatge auter.
 
-[^art_335-1]: SR 281.1
-[^art_335-2]: SR 291
+[^art_335-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_335-2]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
 
 ##### Art. 336 Executabilitad <a id="art-336"></a>
 
@@ -3100,13 +3145,11 @@ Cunter la decisiun davart la dumonda da revisiun pon ins far recurs.
 
 <sup>2</sup> La dretgira decida en la procedura summarica.
 
-##### Art. 340[^art_340-1] <a id="art-340"></a>
-
-Mesiras da segirezza
+##### Art. 340[^art_340-1] Mesiras da segirezza <a id="art-340"></a>
 
 La dretgira d’execuziun po ordinar mesiras da segirezza, en cas da basegn senza tadlar ordavant la cuntrapartida.
 
-[^art_340-1]: Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 (AS 2010 5601; BBl 2009 1777). 
+[^art_340-1]: Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ##### Art. 341 Examinaziun da l’executabilitad e posiziun da la partida che ha pers <a id="art-341"></a>
 
@@ -3116,9 +3159,7 @@ La dretgira d’execuziun po ordinar mesiras da segirezza, en cas da basegn senz
 
 <sup>3</sup> Materialmain po la partida che ha pers remartgar ch’i sajan entrads fatgs dapi la communicaziun da la decisiun, che s’opponan a l’execuziun, sco en spezial l’amortisaziun, la prorogaziun, la surannaziun u la scadenza da la prestaziun debitada. L’amortisaziun e la prorogaziun ston vegnir cumprovadas tras documents.
 
-##### Art. 342 <a id="art-342"></a>
-
-Execuziun d’ina prestaziun cundiziunada u d’ina prestaziun che dependa d’ina cuntraprestaziun
+##### Art. 342 Execuziun d’ina prestaziun cundiziunada u d’ina prestaziun che dependa d’ina cuntraprestaziun <a id="art-342"></a>
 
 La decisiun davart ina prestaziun cundiziunada u davart ina prestaziun che dependa d’ina cuntraprestaziun po vegnir exequida pir, cur che la dretgira d’execuziun ha constatà che la premissa è entrada u che la cuntraprestaziun è vegnida purschida, prestada u garantida en moda suffizienta.
 
@@ -3136,7 +3177,7 @@ La decisiun davart ina prestaziun cundiziunada u davart ina prestaziun che depen
 
 <sup>3</sup> La persuna che sto far l’execuziun po pretender l’agid da las autoritads cumpetentas.
 
-[^art_343-1]: SR 311.0
+[^art_343-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ##### Art. 344 Deposiziun d’ina decleranza da voluntad <a id="art-344"></a>
 
@@ -3164,10 +3205,12 @@ Terzas persunas, da las qualas ils dretgs èn pertutgads d’ina decisiun d’ex
 Documents publics davart prestaziuns da tut gener pon vegnir exequids sco decisiuns, sche:
 
 - a. la partida obligada ha declerà expressivamain en il document ch’ella renconuschia l’execuziun directa;
-- b. il motiv giuridic da la prestaziun debitada è numnà en il document;
-- c. la prestaziun debitada: 1. è definida suffizientamain en il document,
-- 2. è renconuschida en il document da la partida obligada, e
-- 3. sto vegnir prestada.
+- b. il motiv giuridic da la prestaziun debitada è numnà en il document; e
+  la prestaziun debitada:
+  - 1. è definida suffizientamain en il document,
+  - 2. è renconuschida en il document da la partida obligada, e
+  - 3. sto vegnir prestada.
+- c.
 
 ##### Art. 348 Excepziuns <a id="art-348"></a>
 
@@ -3179,15 +3222,15 @@ Betg directamain exequibels èn documents davart prestaziuns:
 - d. che resultan tras la relaziun da lavur e tenor la Lescha davart l’intermediaziun da lavur dals 6 d’october 1989[^art_348-3];
 - e. che resultan tras contracts cun consuments (art. 32).
 
-[^art_348-1]: SR 151.1
-[^art_348-2]: SR 822.14
-[^art_348-3]: SR 823.11
+[^art_348-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_348-2]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_348-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
 
 ##### Art. 349 Document davart ina prestaziun en daners <a id="art-349"></a>
 
 Il document exequibel davart ina prestaziun en daners vala sco titel definitiv per iniziar la procedura da dretg tenor ils artitgels 80 ed 81 LSC[^art_349-1].
 
-[^art_349-1]: SR 281.1
+[^art_349-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### Art. 350 Document davart in’autra prestaziun <a id="art-350"></a>
 
@@ -3213,9 +3256,10 @@ Il giudicament giudizial da la prestaziun debitada resta resalvà en mintga cas.
 
 <sup>1</sup> Las disposiziuns da questa part valan per proceduras davant dretgiras da cumpromiss cun sedia en Svizra, sche las disposiziuns dal 12. chapitel da la LDIP[^art_353-1] n’èn betg applitgablas.
 
-<sup>2</sup> Las partidas pon excluder la valaivladad da questa part tras ina decleranza expressiva en la cunvegna da cumpromiss u en ina cunvegna posteriura e fixar l’applicaziun da las disposiziuns dal 12. chapitel da la LDIP sco lianta. La decleranza sto avair la furma tenor l’artitgel 358.
+<sup>2</sup> Las partidas pon excluder la valaivladad da questa part tras ina decleranza en la cunvegna da cumpromiss u en ina cunvegna posteriura e fixar l’applicaziun da las disposiziuns dal 12. chapitel da la LDIP sco lianta. La decleranza sto avair la furma tenor l’artitgel 358.[^art_353-2]
 
-[^art_353-1]: SR 291
+[^art_353-1]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_353-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 354 Object d’ina procedura da cumpromiss <a id="art-354"></a>
 
@@ -3244,7 +3288,13 @@ L’object d’ina procedura da cumpromiss po esser mintga pretensiun, da la qua
 - b. prolungar la perioda d’uffizi da la dretgira da cumpromiss;
 - c. sustegnair la dretgira da cumpromiss en connex cun ils acts processuals.
 
-### 2. titel Cunvegna da cumpromiss
+<sup>3</sup> Cun excepziun da l’alinea 1 litera a decida la dretgira statala cumpetenta en la procedura summarica.[^art_356-1]
+
+[^art_356-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+### 2. titel Cunvegna da cumpromiss e clausula da cumpromiss**[^2_titel_cunvegna_da_cumpromiss_e_clausul-1]**
+
+[^2_titel_cunvegna_da_cumpromiss_e_clausul-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 357 Cunvegna da cumpromiss <a id="art-357"></a>
 
@@ -3254,7 +3304,11 @@ L’object d’ina procedura da cumpromiss po esser mintga pretensiun, da la qua
 
 #### Art. 358 Furma <a id="art-358"></a>
 
-La cunvegna da cumpromiss sto vegnir fatga en scrit u en in’autra furma che permetta da la cumprovar a maun d’in text.
+<sup>1</sup> La cunvegna da cumpromiss sto vegnir fatga en scrit u en in’autra furma che permetta da la cumprovar a maun d’in text.
+
+<sup>2</sup> Per clausulas da cumpromiss ch’èn previsas en acts giuridics unilaterals u en statuts, valan las disposiziuns da questa part tenor il senn.[^art_358-1]
+
+[^art_358-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 359 Contestaziun da la cumpetenza da la dretgira da cumpromiss <a id="art-359"></a>
 
@@ -3285,7 +3339,8 @@ La cunvegna da cumpromiss sto vegnir fatga en scrit u en in’autra furma che pe
 <sup>1</sup> Sche la cunvegna da cumpromiss na prevesa betg in auter organ per la nominaziun u sche quest organ na nominescha betg ils commembers entaifer in termin adequat, fa la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2 la nominaziun sin proposta d’ina partida, sche:
 
 - a. las partidas na pon betg s’accordar davart la nominaziun dal derschader singul da cumpromiss u dal president;
-- b. ina partida na nominescha betg ils commembers ch’ella sto designar entaifer 30 dis dapi ch’ella è vegnida intimada da far quai; c. ils derschaders da cumpromiss na s’accordan betg – entaifer 30 dis suenter lur nominaziun – davart l’elecziun d’in president.
+- b. ina partida na nominescha betg ils commembers ch’ella sto designar entaifer 30 dis dapi ch’ella è vegnida intimada da far quai; u
+- c. ils derschaders da cumpromiss na s’accordan betg – entaifer 30 dis suenter lur nominaziun – davart l’elecziun d’in president.
 
 <sup>2</sup> En cas d’ina chaussa da cumpromiss che cumpiglia pliras partidas po la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2 nominar tut ils commembers.
 
@@ -3318,17 +3373,19 @@ La cunvegna da cumpromiss sto vegnir fatga en scrit u en in’autra furma che pe
 - a. tras ina cunvegna tranter las partidas;
 - b. sin proposta d’ina partida u da la dretgira da cumpromiss tras ina decisiun da la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2.
 
-### 4. titel Refusa, revocaziun e remplazzament dals commembers da la dretgira da cumpromiss 
+### 4. titel Refusa, revocaziun e remplazzament dals commembers da la dretgira da cumpromiss
 
 #### Art. 367 Refusa d’in commember <a id="art-367"></a>
 
 <sup>1</sup> In commember da la dretgira da cumpromiss po vegnir refusà en ils suandants cas:
 
 - a. el na correspunda betg a las pretensiuns fixadas da las partidas;
-- b. igl è avant maun in motiv da refusa ch’è previs en l’urden da procedura che las partidas han fixà;
+- b. igl è avant maun in motiv da refusa ch’è previs en l’urden da procedura che las partidas han fixà; u
 - c. i dat dubis legitims davart sia independenza u imparzialitad.
 
-<sup>2</sup> Ina partida po refusar in commember ch’ella ha nominà u dal qual ella ha sustegnì la nominaziun mo per motivs ch’ella è vegnida a savair pir suenter la nominaziun. Il motiv da refusa sto vegnir communitgà immediatamain a la dretgira da cumpromiss ed a l’autra partida.
+<sup>2</sup> Ina partida po refusar in commember ch’ella ha nominà u dal qual ella ha sustegnì la nominaziun, mo per motivs ch’ella è vegnida a savair, malgrà l’attenziun necessaria, pir suenter la nominaziun.[^art_367-1] Il motiv da refusa sto vegnir communitgà immediatamain a la dretgira da cumpromiss ed a l’autra partida.
+
+[^art_367-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 368 Refusa da la dretgira da cumpromiss <a id="art-368"></a>
 
@@ -3342,21 +3399,26 @@ La cunvegna da cumpromiss sto vegnir fatga en scrit u en in’autra furma che pe
 
 <sup>1</sup> Las partidas pon fixar libramain la procedura da refusa.
 
-<sup>2</sup> Sch’ellas n’han fixà nagut auter, sto la dumonda da refusa vegnir drizzada en scrit e cun motivaziun al commember refusà e vegnir communitgada als ulteriurs commembers entaifer 30 dis suenter ch’il motiv da refusa è vegnì enconuschent.
+<sup>2</sup> Sch’ellas n’han fixà nagut auter e sche la procedura da cumpromiss n’è betg terminada, sto la dumonda da refusa vegnir drizzada en scrit e cun motivaziun al commember refusà e vegnir communitgada als ulteriurs commembers entaifer 30 dis suenter che la partida petenta ha survegnì enconuschientscha dal motiv da refusa u avess pudì survegnir enconuschientscha da quest motiv cun l’attenziun necessaria.[^art_369-1]
 
-<sup>3</sup> Sch’il commember refusà contesta la refusa, po la partida petenta pretender entaifer 30 dis ina decisiun da l’organ designà da las partidas u, sch’in tal organ n’è betg vegnì designà, da la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2.
+<sup>3</sup> Entaifer 30 dis suenter l’inoltraziun da la dumonda da refusa po la partida petenta pretender ina decisiun da l’organ designà da las partidas u, sch’in tal organ n’è betg vegnì designà, da la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2.[^art_369-2]
 
 <sup>4</sup> Sche las partidas n’han fixà nagut auter, po la dretgira da cumpromiss cuntinuar durant la procedura da refusa fin a la sentenzia da cumpromiss cun la procedura, senza excluder las persunas refusadas.
 
 <sup>5</sup> La decisiun davart la refusa po vegnir contestada mo ensemen cun in recurs cunter l’emprima sentenzia da cumpromiss.
 
+[^art_369-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_369-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
 #### Art. 370 Revocaziun <a id="art-370"></a>
 
 <sup>1</sup> Mintga commember da la dretgira da cumpromiss po vegnir revocà tras ina cunvegna en scrit da las partidas.
 
-<sup>2</sup> Sch’in commember da la dretgira da cumpromiss n’è betg en cas d’ademplir sia incumbensa entaifer in termin adequat u cun il quità necessari, po el vegnir revocà sin proposta d’ina partida tras l’organ designà da las partidas u, sch’in tal organ n’è betg vegnì designà, tras la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2.
+<sup>2</sup> Sch’in commember da la dretgira da cumpromiss n’è betg en cas d’ademplir sias incumbensas entaifer in termin adequat u cun il quità necessari e sche las partidas n’han fixà nagut auter, po el vegnir revocà sin proposta d’ina partida tras l’organ designà da las partidas u, sch’in tal organ n’è betg vegnì designà, tras la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2.[^art_370-1]
 
 <sup>3</sup> Per la contestaziun d’ina tala decisiun vala l’artitgel 369 alinea 5.
+
+[^art_370-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 371 Remplazzament d’in commember da la dretgira da cumpromiss <a id="art-371"></a>
 
@@ -3374,7 +3436,7 @@ La cunvegna da cumpromiss sto vegnir fatga en scrit u en in’autra furma che pe
 
 <sup>1</sup> La procedura da cumpromiss è pendenta:
 
-- a. uschespert ch’ina partida appellescha a la dretgira da cumpromiss ch’è designada en la cunvegna da cumpromiss;
+- a. uschespert ch’ina partida appellescha a la dretgira da cumpromiss ch’è designada en la cunvegna da cumpromiss; u
 - b. sche la cunvegna na designescha nagina dretgira da cumpromiss: uschespert ch’ina partida iniziescha la procedura per constituir la dretgira da cumpromiss u la procedura da mediaziun precedenta ch’è vegnida fixada da las partidas.
 
 <sup>2</sup> Sche plants che pertutgan il medem object da dispita e las medemas partidas vegnan inoltrads ad ina dretgira statala ed ad ina dretgira da cumpromiss, suspenda la dretgira ch’è vegnida appellada sco ultima la procedura, fin che la dretgira appellada sco emprima ha decidì davart la cumpetenza.
@@ -3395,7 +3457,9 @@ La cunvegna da cumpromiss sto vegnir fatga en scrit u en in’autra furma che pe
 
 <sup>5</sup> Mintga partida po sa laschar represchentar.
 
-<sup>6</sup> Cuntravenziuns cunter las reglas da la procedura ston vegnir contestadas immediatamain, uschiglio na pon ellas betg pli vegnir fatgas valair pli tard.
+<sup>6</sup> Cuntravenziuns cunter las reglas da procedura ston vegnir contestadas immediatamain, suenter ch’ellas èn vegnidas enconuschentas u fissan stadas d’enconuscher cun l’attenziun necessaria; uschiglio na pon ellas betg pli vegnir fatgas valair pli tard.[^art_373-1]
+
+[^art_373-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 374 Mesiras preventivas, segirezza ed indemnisaziun dal donn <a id="art-374"></a>
 
@@ -3417,13 +3481,11 @@ La cunvegna da cumpromiss sto vegnir fatga en scrit u en in’autra furma che pe
 
 <sup>3</sup> Ils commembers da la dretgira da cumpromiss pon prender part als acts processuals da la dretgira statala e far dumondas.
 
-#### Art. 376 <a id="art-376"></a>
-
-Litisconsorzi, accumulaziun da plants e participaziun da terzas persunas
+#### Art. 376 Litisconsorzi, accumulaziun da plants e participaziun da terzas persunas <a id="art-376"></a>
 
 <sup>1</sup> Ina procedura da cumpromiss po vegnir introducida da u cunter litisconsorts, sche:
 
-- a. tut las partidas èn colliadas tranter ellas tras ina u tras pliras cunvegnas da cumpromiss concordantas;
+- a. tut las partidas èn colliadas tranter ellas tras ina u tras pliras cunvegnas da cumpromiss concordantas; e
 - b. ils dretgs che vegnan fatgs valair èn identics u han in connex material.
 
 <sup>2</sup> Las pretensiuns che han in connex material tranter las medemas partidas pon vegnir giuditgadas en la medema procedura da cumpromiss, sch’ellas èn l’object da cunvegnas da cumpromiss concordantas da questas partidas.
@@ -3438,7 +3500,7 @@ Litisconsorzi, accumulaziun da plants e participaziun da terzas persunas
 
 #### Art. 378 Pajament anticipà dals custs <a id="art-378"></a>
 
-<sup>1</sup> La dretgira da cumpromiss po pretender in pajament anticipà per ils custs da pro-cedura presumptivs e far depender la realisaziun da la procedura da quest pajament. Sche las partidas n’han fixà nagut auter, fixescha ella l’import che mintga partida sto pajar anticipadamain.
+<sup>1</sup> La dretgira da cumpromiss po pretender in pajament anticipà per ils custs da procedura presumptivs e far depender la realisaziun da la procedura da quest pajament. Sche las partidas n’han fixà nagut auter, fixescha ella l’import che mintga partida sto pajar anticipadamain.
 
 <sup>2</sup> Sch’ina partida na presta betg il pajament anticipà che vegn pretendì dad ella, po l’autra partida ubain pajar anticipadamain tut ils custs ubain renunziar a la procedura da cumpromiss. Sch’ella renunzia a la procedura da cumpromiss, po ella iniziar ina nova procedura da cumpromiss u purtar plant davant la dretgira statala per questa chaussa.
 
@@ -3505,9 +3567,7 @@ Sche las partidas liquideschan la dispita durant la procedura da cumpromiss, fix
 
 Tras la communicaziun ha la sentenzia da cumpromiss l’effect d’ina decisiun giudiziala legalmain valaivla ed executabla.
 
-#### Art. 388 <a id="art-388"></a>
-
-Rectificaziun, explicaziun e cumplettaziun da la sentenzia da cumpromiss
+#### Art. 388 Rectificaziun, explicaziun e cumplettaziun da la sentenzia da cumpromiss <a id="art-388"></a>
 
 <sup>1</sup> Mintga partida po dumandar la dretgira da cumpromiss da:
 
@@ -3517,7 +3577,9 @@ Rectificaziun, explicaziun e cumplettaziun da la sentenzia da cumpromiss
 
 <sup>2</sup> La proposta sto vegnir fatga entaifer 30 dis dapi ch’il sbagl è vegnì scuvrì ubain dapi che las parts che basegnan explicaziuns e cumplettaziuns èn vegnidas pertschavidas, il pli tard dentant entaifer 1 onn dapi la consegna da la sentenzia da cumpromiss.
 
-<sup>3</sup> La proposta na suspenda betg ils termins da recurs. Sch’ina partida vegn engrevgiada tras il resultat da questa procedura, recumenza per ella il termin da recurs en quest punct.
+<sup>3</sup> La proposta na suspenda betg ils termins da recurs. Areguard la part da la sentenzia da cumpromiss ch’è vegnida rectifitgada, explitgada u cumplettada cumenza il termin da recurs da nov.[^art_388-1]
+
+[^art_388-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### 7. titel Meds legals
 
@@ -3529,7 +3591,7 @@ Rectificaziun, explicaziun e cumplettaziun da la sentenzia da cumpromiss
 
 <sup>2</sup> Per la procedura valan las disposiziuns da la Lescha federala dals 17 da zercladur 2005[^art_389-1] davart il Tribunal federal, sche quest chapitel na fixescha nagut auter.
 
-[^art_389-1]: SR 173.110
+[^art_389-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ##### Art. 390 Recurs tar la dretgira chantunala <a id="art-390"></a>
 
@@ -3559,9 +3621,7 @@ Ina sentenzia da cumpromiss po vegnir contestada mo, sche:
 - e. il resultat è arbitrar, perquai ch’el sa basa sin constataziuns dals fatgs che cuntrafan evidentamain a las actas u perquai ch’el sa basa sin ina violaziun evidenta dal dretg u da la duaivladad;
 - f. las indemnisaziuns e las expensas che la dretgira da cumpromiss ha fixà per ses commembers èn evidentamain excessivas.
 
-##### Art. 394 <a id="art-394"></a>
-
-Refusaziun per rectifitgar u per cumplettar la sentenzia da cumpromiss
+##### Art. 394 Refusaziun per rectifitgar u per cumplettar la sentenzia da cumpromiss <a id="art-394"></a>
 
 Suenter avair tadlà las partidas po l’instanza da recurs refusar la sentenzia da cumpromiss per mauns da la dretgira da cumpromiss e fixar in termin per rectifitgar e per cumplettar la sentenzia da cumpromiss.
 
@@ -3569,11 +3629,13 @@ Suenter avair tadlà las partidas po l’instanza da recurs refusar la sentenzia
 
 <sup>1</sup> Sch’ina sentenzia da cumpromiss na vegn betg refusada a la dretgira da cumpromiss u na vegn betg rectifitgada u cumplettada da tala a temp, decida l’instanza da recurs davart il recurs ed abolescha la sentenzia da cumpromiss, il mument ch’ella approvescha il recurs.
 
-<sup>2</sup> Sche la sentenzia da cumpromiss vegn abolida, decida la dretgira da cumpromiss da nov a norma da las consideraziuns en la decisiun da refusaziun.
+<sup>2</sup> Sche la sentenzia da cumpromiss vegn abolida, decida la dretgira da cumpromiss da nov a norma da las consideraziuns en la decisiun da refusaziun. Sch’ella n’è betg pli cumpletta, vegn applitgà l’artitgel 371.[^art_395-1]
 
 <sup>3</sup> L’aboliziun po vegnir restrenschida a singulas parts da la sentenzia da cumpromiss, sche las autras parts na dependan betg da quellas.
 
 <sup>4</sup> Sche la sentenzia da cumpromiss vegn contestada, perquai che las indemnisaziuns e las expensas dals derschaders da cumpromiss èn evidentamain excessivas, po l’instanza recurs decider sezza davart questas summas.
+
+[^art_395-1]: Integrà la segunda frasa tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### 2. chapitel Revisiun
 
@@ -3581,17 +3643,19 @@ Suenter avair tadlà las partidas po l’instanza da recurs refusar la sentenzia
 
 <sup>1</sup> Ina partida po pretender la revisiun da la sentenzia da cumpromiss tar la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 1, sche:
 
-- a. ella vegn a savair posteriuramain fatgs relevants u chatta meds da cumprova decisivs ch’ella n’ha betg pudì preschentar en la procedura precedenta; ex-clus èn fatgs e meds da cumprova ch’èn resultads pir suenter la sentenzia da cumpromiss;
+- a. ella vegn a savair posteriuramain fatgs relevants u chatta meds da cumprova decisivs ch’ella n’ha betg pudì preschentar en la procedura precedenta; exclus èn fatgs e meds da cumprova ch’èn resultads pir suenter la sentenzia da cumpromiss;
 - b. ina procedura penala ha mussà che la sentenzia da cumpromiss era vegnida influenzada tras in crim u tras in delict a disfavur da la partida respectiva; ina condemnaziun tras la dretgira penala n’è betg necessaria; sch’ina procedura penala n’è betg pussaivla, po la cumprova vegnir procurada sin in’autra via;
-- c. i vegn fatg valair che la renconuschientscha dal plant, la retratga dal plant u l’accord tras la dretgira da cumpromiss n’hajan nagin effect.
+- c. i vegn fatg valair che la renconuschientscha dal plant, la retratga dal plant u l’accord tras la dretgira da cumpromiss n’hajan nagin effect;
+- d.[^art_396-1] in motiv da refusa tenor l’artitgel 367 alinea 1 litera c è vegnì scuvrì, malgrà l’attenziun necessaria, pir suenter la terminaziun da la procedura da cumpromiss e nagins auters meds legals na stattan a disposiziun.
 
-<sup>2</sup> La revisiun pervia d’ina violaziun da la CEDU[^art_396-1] po vegnir pretendida, sche:
+<sup>2</sup> La revisiun pervia d’ina violaziun da la CEDU[^art_396-2] po vegnir pretendida, sche:
 
 - a. la curt europeica dals dretgs umans ha constatà en ina sentenzia definitiva che la CEDU u ch’ils protocols latiers èn vegnids violads;
-- b. ina indemnisaziun n’è betg adattada per cumpensar las consequenzas da la violaziun;
+- b. ina indemnisaziun n’è betg adattada per cumpensar las consequenzas da la violaziun; e
 - c. la revisiun è necessaria per eliminar la violaziun.
 
-[^art_396-1]: SR 0.101
+[^art_396-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_396-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 ##### Art. 397 Termins <a id="art-397"></a>
 
@@ -3607,7 +3671,7 @@ Per la procedura valan ils artitgels 330 e 331.
 
 <sup>1</sup> Sche la dretgira approvescha la dumonda da revisiun, abolescha ella la sentenzia da cumpromiss e refusescha la chaussa a la dretgira da cumpromiss per laschar giuditgar da nov.
 
-<sup>2</sup> Sche la dretgira da cumpromiss n’è betg cumpletta, vegn applitgà l’artitgel 371.
+<sup>2</sup> Sche la dretgira da cumpromiss n’è betg pli cumpletta, vegn applitgà l’artitgel 371.
 
 ## 4. part Disposiziuns finalas
 
@@ -3639,9 +3703,9 @@ La coordinaziun da las disposiziuns d’auters decrets cun las disposiziuns da q
 
 ### 3. titel Disposiziuns transitoricas
 
-#### 1. chapitel Disposiziuns transitoricas dals 19 da december 2008[^1_chapitel_disposiziuns_transitoricas_da-1]
+#### 1. chapitel Disposiziuns transitoricas dals 19 da december 2008**[^1_chapitel_disposiziuns_transitoricas_da-1]**
 
-[^1_chapitel_disposiziuns_transitoricas_da-1]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^1_chapitel_disposiziuns_transitoricas_da-1]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
 
 ##### Art. 404 Applitgabladad dal dretg vertent <a id="art-404"></a>
 
@@ -3669,39 +3733,41 @@ La valaivladad d’ina cunvegna davart la dretgira cumpetenta vegn definida teno
 
 <sup>4</sup> Per proceduras ch’èn pendentas il mument da l’entrada en vigur da questa lescha davant las dretgiras statalas ch’èn cumpetentas tenor l’artitgel 356 vala il dretg vertent.
 
-#### 2. chapitel[^2_chapitel151-1]
+#### 2. chapitel**[^2_chapitel_disposiziun_transitorica_da_l-1]** Disposiziun transitorica da la midada dals 28 da settember 2012
 
-[^2_chapitel151-1]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^2_chapitel_disposiziun_transitorica_da_l-1]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
 
-#### Disposiziun transitorica da la midada dals 28 da settember 2012
-
-##### Art. 407a <a id="art-407a"></a>
+##### Art. 407*a* <a id="art-407a"></a>
 
 En proceduras ch’èn pendentas il mument che la midada dals 28 da settember 2012 da questa lescha entra en vigur, vegnan ils acts processuals reglads tenor il dretg nov a partir dal mument da l’entrada en vigur.
 
-##### 3. chapitel[^3_chapitel152-1]
+#### 3. chapitel**[^3_chapitel_disposiziun_transitorica_da_l-1]** Disposiziun transitorica da la midada dals 20 da mars 2015
 
-[^3_chapitel152-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^3_chapitel_disposiziun_transitorica_da_l-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-#### Disposiziun transitorica da la midada dals 20 da mars 2015
-
-##### Art. 407b <a id="art-407b"></a>
+##### Art. 407*b* <a id="art-407b"></a>
 
 <sup>1</sup> Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada dals 20 da mars 2015 vala il dretg nov.
 
 <sup>2</sup> Novas pretensiuns giuridicas che vegnan iniziadas tras la midada dal dretg applitgabel èn admissiblas; las parts d’ina decisiun che na vegnan betg contestadas restan liantas, uschenavant ch’ellas n’èn betg colliadas materialmain en moda uschè stretga cun pretensiuns giuridicas che ston anc vegnir giuditgadas, ch’i sto vegnir fatg raschunaivlamain in giudicament cumplessiv.
 
-##### 4. chapitel[^4_chapitel153-1]
+#### 4. chapitel**[^4_chapitel_disposiziun_transitorica_da_l-1]** Disposiziun transitorica da la midada dals 19 da zercladur 2015
 
-[^4_chapitel153-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^4_chapitel_disposiziun_transitorica_da_l-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
-#### Disposiziun transitorica da la midada dals 19 da zercladur 2015
-
-##### Art. 407c <a id="art-407c"></a>
+##### Art. 407*c* <a id="art-407c"></a>
 
 <sup>1</sup> En proceduras da divorzi ch’èn pendentas il mument da l’entrada en vigur da la midada dals 19 da zercladur 2015 vala il dretg nov.
 
 <sup>2</sup> Novas pretensiuns giuridicas che vegnan iniziadas tras la midada dal dretg applitgabel èn admissiblas; las parts da la sentenzia che na vegnan betg contestadas restan liantas, uschenavant ch’ellas n’èn betg colliadas materialmain en moda uschè stretga cun pretensiuns giuridicas che ston anc vegnir giuditgadas, ch’i sto vegnir fatg raschunaivlamain in giudicament cumplessiv.
+
+#### 5. chapitel**[^5_chapitel_disposiziun_transitorica_da_l-1]** Disposiziun transitorica da la midada dals 14 da december 2018
+
+[^5_chapitel_disposiziun_transitorica_da_l-1]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
+
+**Art. 407**d
+
+Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada dals 14 da december 2018 vala il dretg nov.
 
 ### 4. titel Referendum ed entrada en vigur
 
@@ -3709,1121 +3775,64 @@ En proceduras ch’èn pendentas il mument che la midada dals 28 da settember 20
 
 <sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
-<sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur. Agiunta 1 (art. 402)
+<sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-#### Aboliziun e midada dal dretg vertent
+Data da l’entrada en vigur: 1. da schaner 2011[^art_408-1]
+
+[^art_408-1]: COCF dals 31 da mars 2010.
+
+## Agiunta 1
+
+(art. 402)
+
+### Aboliziun e midada dal dretg vertent
 
 #### I. Aboliziun dal dretg vertent
 
 La Lescha federala dals 24 da mars 2000[^i_aboliziun_dal_dretg_vertent-1] davart la cumpetenza en chaussas civilas vegn abolida.
 
-[^i_aboliziun_dal_dretg_vertent-1]: [AS 2000 2355, 2004 2617 agiunta cifra 3, 2005 5685 agiunta cifra 14, 2006 5379 agiunta cifra II 2] 
+[^i_aboliziun_dal_dretg_vertent-1]: [[AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374), [**2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)agiunta cifra 3, [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)agiunta cifra 14, [**2006** 5379](https://fedlex.data.admin.ch/eli/oc/2006/822)agiunta cifra II 2]
 
 #### II. Midada dal dretg vertent
 
-Las leschas federalas qua sutvart vegnan midadas sco suonda: Agiunta 2 (art. 403)
+Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
-#### Disposiziuns da coordinaziun
+…[^ii_midada_dal_dretg_vertent-1]
 
-##### 1. Coordinaziun dal cudesch da procedura civila svizzer cun la nova Lescha federala davart la responsabladad civila per l’energia nucleara 
+[^ii_midada_dal_dretg_vertent-1]: Las midadas pon vegnir consultadas en la [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262).
 
-Independentamain dal fatg, sche la Lescha federala dals 13 da zercladur 2008[^1_coordinaziun_dal_cudesch_da_procedura_-1] davart la responsabladad civila per l’energia nucleara (nova LRCN) u sch’il Cudesch da procedura civila svizzer dals 19 da december 2008 (CPC) entra en vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:
+## Agiunta 2
 
-Art. 5 al. 1 lit. e
+(art. 403)
 
-<sup>1</sup> Il dretg chantunal designescha la dretgira ch’è cumpetenta sco suletta instanza chantunala per:
+### Disposiziuns da coordinaziun
 
-- e. dispitas tenor la Lescha federala dals 13 da zercladur 2008[^1_coordinaziun_dal_cudesch_da_procedura_-2] davart la responsabladad civila per l’energia nucleara;
+#### 1. Coordinaziun dal cudesch da procedura civila svizzer cun la nova Lescha federala davart la responsabladad civila per l’energia nucleara
 
-[^1_coordinaziun_dal_cudesch_da_procedura_-1]: SR 732.44; BBl 2008 5341
-[^1_coordinaziun_dal_cudesch_da_procedura_-2]: SR 732.44; BBl 2008 5341
+*Independentamain dal fatg, sche la Lescha federala dals 13 da zercladur 2008*[^1_coordinaziun_dal_cudesch_da_procedura_-1] *davart la responsabladad civila per l’energia nucleara (nova LRCN) u sch’il Cudesch da procedura civila svizzer dals 19 da december 2008 (CPC) entra en vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:*
 
-###### Art. 38a Donns nuclears <a id="art-38a"></a>
+[^1_coordinaziun_dal_cudesch_da_procedura_-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
 
-<sup>1</sup> Per plants che resultan tras accidents nuclears è stringentamain cumpetenta la dretgira da quel chantun, nua che l’accident ha gì lieu.
+Art. 5 al. 1 lit. e1 Il dretg chantunal designescha la dretgira ch’è cumpetenta sco suletta instanza chantunala per: - e. dispitas tenor la Lescha federala dals 13 da zercladur 2008[^1_coordinaziun_dal_cudesch_da_procedura_-2] davart la responsabladad civila per l’energia nucleara;
 
-<sup>2</sup> Sche quest chantun na po betg vegnir definì cun tschertezza, è stringentamain cumpetenta la dretgira da quel chantun, nua che l’implant nuclear dal possessur responsabel è situà.
+[^1_coordinaziun_dal_cudesch_da_procedura_-2]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
 
-<sup>3</sup> Sch’igl existan pliras dretgiras cumpetentas tenor questas reglas, è stringentamain cumpetenta la dretgira da quel chantun che ha il liom il pli stretg cun l’accident e ch’è pertutgà il pli fitg da las consequenzas da l’accident.
+Art. 38a Donns nuclears1 Per plants che resultan tras accidents nuclears è stringentamain cumpetenta la dretgira da quel chantun, nua che l’accident ha gì lieu. 2 Sche quest chantun na po betg vegnir definì cun tschertezza, è stringentamain cumpetenta la dretgira da quel chantun, nua che l’implant nuclear dal possessur responsabel è situà. 3 Sch’igl existan pliras dretgiras cumpetentas tenor questas reglas, è stringentamain cumpetenta la dretgira da quel chantun che ha il liom il pli stretg cun l’accident e ch’è pertutgà il pli fitg da las consequenzas da l’accident.
 
-##### 2. Coordinaziun da la cifra 19 da l’agiunta 1 cun la nova LRCN
+#### 2. Coordinaziun da la cifra 19 da l’agiunta 1 cun la nova LRCN
 
-Independentamain dal fatg, sche la nova LRCN[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1] u sch’il CPC entra en vigur sco emprim, vegn midada la cifra 19 da l’agiunta 1 dal CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – e la nova LRCN vegn midada tenor la cifra 20 da l’agiunta 1 dal CPC.
+*Independentamain dal fatg, sche la nova LRCN*[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1] *u sch’il CPC entra en vigur sco emprim, vegn midada la cifra 19 da l’agiunta 1 dal CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – e la nova LRCN vegn midada tenor la cifra 20 da l’agiunta 1 dal CPC.*
 
-[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1]: SR 732.44; BBl 2008 5341
+[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
 
-##### 3. Coordinaziun cun la midada dals 19 da december 2008 dal CCS (protecziun da creschids, dretg da persunas e dretg dals uffants) 
+#### 3. Coordinaziun cun la midada dals 19 da december 2008 dal CCS (protecziun da creschids, dretg da persunas e dretg dals uffants)
 
-Independentamain dal fatg, sche la midada dals 19 da december 2008[^3_coordinaziun_cun_la_midada_dals_19_da_-1] dal CCS (protecziun da creschids, dretg da persunas e dretg dals uffants) u sch’il Cudesch da procedura civila svizzer (CPC) entra en vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:
+*Independentamain dal fatg, sche la midada dals 19 da december 2008*[^3_coordinaziun_cun_la_midada_dals_19_da_-1] *dal CCS (protecziun da creschids, dretg da persunas e dretg dals uffants) u sch**’**il Cudesch da procedura civila svizzer (CPC) entra en vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:*
 
-[^3_coordinaziun_cun_la_midada_dals_19_da_-1]: SR 210
+[^3_coordinaziun_cun_la_midada_dals_19_da_-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-#### Cuntegn
+…[^3_coordinaziun_cun_la_midada_dals_19_da_-2]
 
-## 1. part Disposiziuns generalas
+[^3_coordinaziun_cun_la_midada_dals_19_da_-2]: Las midadas pon vegnir consultadas en la [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262).
 
-### 1. titel Object e champ d’applicaziun
-
-Object ........................................................................................... Art. 1
-
-Relaziuns internaziunalas ............................................................. Art. 2
-
-Organisaziun da las dretgiras e da las autoritads da mediaziun ..................................................................................... Art. 3
-
-### 2. titel Cumpetenza da las dretgiras e recusaziun
-
-#### 1. chapitel Cumpetenza materiala e funcziunala
-
-Princips ......................................................................................... Art. 4
-
-Suletta instanza chantunala ........................................................... Art. 5
-
-Dretgira commerziala ................................................................... Art. 6
-
-Dretgira per dispitas che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala ..................... Art. 7
-
-Plant direct davant la dretgira superiura ........................................ Art. 8
-
-#### 2. chapitel Cumpetenza locala
-
-#### 1. secziun Disposiziuns generalas
-
-Cumpetenza stringenta .................................................................. Art. 9
-
-Domicil e sedia ........................................................................... Art. 10
-
-Lieu da dimora ............................................................................ Art. 11
-
-Fatschenta e filiala ...................................................................... Art. 12
-
-Mesiras preventivas .................................................................... Art. 13
-
-Cuntraplant ................................................................................. Art. 14
-
-Litisconsorzi ed accumulaziun da plants ..................................... Art. 15
-
-Plant sin denunzia da la dispita ................................................... Art. 16
-
-Cunvegna davart la dretgira cumpetenta ..................................... Art. 17
-
-Acceptaziun taciturna ................................................................. Art. 18
-
-Giurisdicziun voluntara ............................................................... Art. 19
-
-#### 2. secziun Dretg da persunas
-
-Protecziun da la persunalitad e protecziun da datas .................... Art. 20
-
-Decleranza da mort e da spariziun .............................................. Art. 21
-
-Rectificaziun dal register da stadi civil ....................................... Art. 22
-
-#### 3. secziun Dretg da famiglia
-
-Inoltraziuns e plants dal dretg matrimonial ................................. Art. 23
-
-Inoltraziuns e plants concernent il partenadi registrà .................. Art. 24
-
-Constataziun e contestaziun da la relaziun da figlialanza ........... Art. 25 Plants sin mantegniment e sin sustegn ......................................... Art. 26
-
-Pretensiuns da mammas betg maridadas ...................................... Art. 27
-
-#### 4. secziun Dretg d’ierta
-
-..................................................................................................... Art. 28
-
-#### 5. secziun Dretgs reals
-
-Bains immobigliars ...................................................................... Art. 29
-
-Chaussas moviblas ....................................................................... Art. 30
-
-#### 6. secziun Plants che resultan tras contracts
-
-Princip ......................................................................................... Art. 31
-
-Contracts cun consuments ........................................................... Art. 32
-
-Locaziun e fittanza da chaussas immoviblas ............................... Art. 33
-
-Dretg da lavur .............................................................................. Art. 34
-
-Renunzia a las dretgiras cumpetentas tenor la lescha................... Art. 35
-
-#### 7. secziun Plants che resultan d’acziuns scumandadas
-
-Princip ......................................................................................... Art. 36
-
-Indemnisaziun dal donn en cas da mesiras preventivas nungiustifitgadas .......................................................................... Art. 37
-
-Accidents da vehichels a motor e da velos................................... Art. 38
-
-Plant d’adesiun ............................................................................ Art. 39
-
-#### 8. secziun Dretg da commerzi
-
-Dretg da societads ........................................................................ Art. 40
-
-Abolì ............................................................................................ Art. 41
-
-Fusiuns, partiziuns, transfurmaziuns e transferiments da facultad ........................................................................................ Art. 42
-
-Annullaziun da vaglias e da polissas d’assicuranza; scumond da pajament .................................................................. Art. 43
-
-Obligaziuns d’emprest ................................................................. Art. 44
-
-Investiziuns collectivas ................................................................ Art. 45
-
-#### 9. secziun Dretg da scussiun e da concurs
-
-..................................................................................................... Art. 46
-
-#### 3. chapitel Recusaziun
-
-Motivs da recusaziun ................................................................... Art. 47
-
-Obligaziun d’annunzia ................................................................. Art. 48
-
-Dumonda da recusaziun ............................................................... Art. 49
-
-Decisiun ....................................................................................... Art. 50
-
-Consequenzas da la violaziun da las prescripziuns da recusaziun .................................................................................... Art. 51
-
-### 3. titel Princips da procedura e premissas per in process 
-
-#### 1. chapitel Princips da procedura
-
-Agir en buna fai .......................................................................... Art. 52
-
-Attenziun giuridica ..................................................................... Art. 53
-
-Publicitad da la procedura ........................................................... Art. 54
-
-Princip da tractativa e d’inquisiziun ............................................ Art. 55
-
-Interrogaziun tras la dretgira ....................................................... Art. 56
-
-Dretg applitgà d’uffizi ................................................................ Art. 57
-
-Princip da disposiziun e maxima uffiziala .................................. Art. 58
-
-#### 2. chapitel Premissas per in process
-
-Princip ......................................................................................... Art. 59
-
-Examinaziun da las premissas per in process .............................. Art. 60
-
-Cunvegna da cumpromiss ........................................................... Art. 61
-
-### 4. titel Litispendenza e consequenzas da la retratga dal plant 
-
-Cumenzament da la litispendenza ............................................... Art. 62
-
-Litispendenza en cas che la cumpetenza manca ed en cas ch’il tip da procedura è fauss ...................................................... Art. 63
-
-Effects da la litispendenza .......................................................... Art. 64
-
-Consequenzas da la retratga dal plant ......................................... Art. 65
-
-### 5. titel Partidas e participaziun da terzas persunas
-
-#### 1. chapitel Capacitad d’esser partida e da processar
-
-Capacitad d’esser partida ............................................................ Art. 66
-
-Capacitad da processar ................................................................ Art. 67
-
-#### 2. chapitel Represchentanza da las partidas
-
-Represchentanza contractuala ..................................................... Art. 68
-
-Incapacitad d’ina partida ............................................................. Art. 69
-
-#### 3. chapitel Litisconsorzi
-
-Litisconsorzi necessari ................................................................ Art. 70
-
-Litisconsorzi simpel .................................................................... Art. 71
-
-Represchentanza cuminaivla ....................................................... Art. 72
-
-#### 4. chapitel Intervenziun
-
-#### 1. secziun Intervenziun principala
-
-.................................................................................................... Art. 73
-
-#### 2. secziun Intervenziun accessorica
-
-Princip ......................................................................................... Art. 74
-
-Dumonda ..................................................................................... Art. 75
-
-Dretgs da l’intervenient ............................................................... Art. 76
-
-Effects da l’intervenziun .............................................................. Art. 77
-
-#### 5. chapitel Convocaziun en ina dispita e delegaziun d’ina dispita 
-
-#### 1. secziun Convocaziun simpla en ina dispita
-
-Princips ........................................................................................ Art. 78
-
-Posiziun dal convocà ................................................................... Art. 79
-
-Effects da la delegaziun da la dispita ........................................... Art. 80
-
-#### 2. secziun Delegaziun d’ina dispita
-
-Princips ........................................................................................ Art. 81
-
-Procedura ..................................................................................... Art. 82
-
-#### 6. chapitel Midada da partida
-
-..................................................................................................... Art. 83
-
-### 6. titel Plants
-
-Plant sin condemnaziun ad ina prestaziun ................................... Art. 84
-
-Plant sin ina pretensiun betg quantifitgada .................................. Art. 85
-
-Plant parzial ................................................................................. Art. 86
-
-Plant constitutiv ........................................................................... Art. 87
-
-Plant da constataziun ................................................................... Art. 88
-
-Plant collectiv .............................................................................. Art. 89
-
-Accumulaziun da plants ............................................................... Art. 90
-
-### 7. titel Valur en dispita
-
-Princip ......................................................................................... Art. 91
-
-Utilisaziuns e prestaziuns periodicas ........................................... Art. 92
-
-Litisconsorzi simpel ed accumulaziun da plants .......................... Art. 93
-
-Cuntraplant .................................................................................. Art. 94
-
-### 8. titel Custs da process e giurisdicziun gratuita
-
-#### 1. chapitel Custs da process
-
-Noziuns ........................................................................................ Art. 95
-
-Tariffas ........................................................................................ Art. 96
-
-Infurmaziun davart ils custs da process ....................................... Art. 97
-
-Pajament anticipà dals custs ........................................................ Art. 98 Garanzia per l’indemnisaziun da la partida ................................. Art. 99
-
-Gener ed autezza da la garanzia ................................................ Art. 100
-
-Prestaziun dal pajament anticipà e da la garanzia ..................... Art. 101
-
-Pajament anticipà per la registraziun da las cumprovas ............ Art. 102
-
-Meds legals ............................................................................... Art. 103
-
-#### 2. chapitel Repartiziun e liquidaziun dals custs da process 
-
-Decisiun davart ils custs da process .......................................... Art. 104
-
-Fixaziun e repartiziun dals custs da process .............................. Art. 105
-
-Princips da repartiziun .............................................................. Art. 106
-
-Repartiziun tenor agen giudicat ................................................ Art. 107
-
-Custs da process nunnecessaris ................................................. Art. 108
-
-Repartiziun en cas d’accord ...................................................... Art. 109
-
-Meds legals ............................................................................... Art. 110
-
-Liquidaziun dals custs da process ............................................. Art. 111
-
-Prorogaziun, relasch, scadenza e tschains dals custs da dretgira ...................................................................................... Art. 112
-
-#### 3. chapitel Regulaziuns spezialas areguard ils custs
-
-Procedura da mediaziun ............................................................ Art. 113
-
-Procedura da decisiun ............................................................... Art. 114
-
-Obligaziun da surpigliar ils custs .............................................. Art. 115
-
-Liberaziun dals custs tenor il dretg chantunal ........................... Art. 116
-
-#### 4. chapitel Giurisdicziun gratuita
-
-Dretg ......................................................................................... Art. 117
-
-Dimensiun ................................................................................. Art. 118
-
-Dumonda e procedura ............................................................... Art. 119
-
-Retratga da la giurisdicziun gratuita ......................................... Art. 120
-
-Meds legals ............................................................................... Art. 121
-
-Liquidaziun dals custs da process ............................................. Art. 122
-
-Restituziun ................................................................................ Art. 123
-
-### 9. titel Direcziun dal process, agir processual e termins 
-
-#### 1. chapitel Direcziun dal process
-
-Princips ..................................................................................... Art. 124
-
-Simplificaziun dal process ........................................................ Art. 125
-
-Sistida da la procedura .............................................................. Art. 126
-
-Surdada en cas da proceduras connexas .................................... Art. 127 Disciplina en la procedura e process da levsenn ........................ Art. 128
-
-#### 2. chapitel Furmas da l’agir processual
-
-#### 1. secziun Lingua da procedura
-
-................................................................................................... Art. 129
-
-#### 2. secziun Inoltraziuns da las partidas
-
-Furma......................................................................................... Art. 130
-
-Dumber ...................................................................................... Art. 131
-
-Inoltraziuns manglusas, querulantas e giuridicamain abusivas ..................................................................................... Art. 132
-
-#### 3. secziun Citaziun giudiziala
-
-Cuntegn ..................................................................................... Art. 133
-
-Termin ....................................................................................... Art. 134
-
-Spustament dal termin d’audiziun ............................................. Art. 135
-
-#### 4. secziun Consegna giudiziala
-
-Documents da consegnar ........................................................... Art. 136
-
-En cas da represchentanza ......................................................... Art. 137
-
-Furma......................................................................................... Art. 138
-
-Consegna electronica ................................................................. Art. 139
-
-Domicil da consegna.................................................................. Art. 140
-
-Publicaziun uffiziala .................................................................. Art. 141
-
-#### 3. chapitel Periodas da scadenza, negligientscha e restituziun 
-
-#### 1. secziun Periodas da scadenza
-
-Cumenzament e calculaziun ...................................................... Art. 142
-
-Observaziun ............................................................................... Art. 143
-
-Prolungaziun .............................................................................. Art. 144
-
-Interrupziun da las periodas da scadenza ................................... Art. 145
-
-Effects da l’interrupziun ............................................................ Art. 146
-
-#### 2. secziun Negligientscha e restituziun
-
-Negligientscha e consequenzas .................................................. Art. 147
-
-Restituziun ................................................................................. Art. 148
-
-Procedura da restituziun ............................................................ Art. 149
-
-### 10. titel Cumprova
-
-#### 1. chapitel Disposiziuns generalas
-
-Object da la cumprova ............................................................... Art. 150
-
-Fatgs enconuschents .................................................................. Art. 151 Dretg d’inoltrar cumprovas ....................................................... Art. 152
-
-Cumprovas registradas d’uffizi ................................................. Art. 153
-
-Decrets areguard las cumprovas ............................................... Art. 154
-
-Examinaziun da las cumprovas ................................................. Art. 155
-
-Protecziun d’interess degns da vegnir protegids ....................... Art. 156
-
-Liber giudicat a basa da las cumprovas ..................................... Art. 157
-
-Cumprovas preventivas ............................................................. Art. 158
-
-Organs d’ina persuna giuridica ................................................. Art. 159
-
-#### 2. chapitel Obligaziun da cooperar e dretg da refusar la cooperaziun 
-
-#### 1. secziun Disposiziuns generalas
-
-Obligaziun da cooperar ............................................................. Art. 160
-
-Infurmaziun .............................................................................. Art. 161
-
-Cooperaziun refusada giustifitgadamain ................................... Art. 162
-
-#### 2. secziun Dretg da las partidas da refusar la cooperaziun 
-
-Dretg da refusa .......................................................................... Art. 163
-
-Refusa nungiustifitgada ............................................................ Art. 164
-
-#### 3. secziun Dretg da terzas persunas da refusar la cooperaziun 
-
-Dretg cumplessiv da refusar la cooperaziun ............................. Art. 165
-
-Dretg limità da refusar la cooperaziun ...................................... Art. 166
-
-Refusa nungiustifitgada ............................................................ Art. 167
-
-#### 3. chapitel Cumprovas
-
-#### 1. secziun Cumprovas admissiblas
-
-.................................................................................................. Art. 168
-
-#### 2. secziun Dar perditga
-
-Object ....................................................................................... Art. 169
-
-Citaziun ..................................................................................... Art. 170
-
-Furma da l’interrogaziun .......................................................... Art. 171
-
-Cuntegn da l’interrogaziun ....................................................... Art. 172
-
-Dumondas cumplementaras ...................................................... Art. 173
-
-Confruntaziun ........................................................................... Art. 174
-
-Perditga tras in expert ............................................................... Art. 175
-
-Protocol ..................................................................................... Art. 176
-
-#### 3. secziun Documents
-
-Noziun ....................................................................................... Art. 177
-
-Autenticitad ............................................................................... Art. 178
-
-Forza da cumprova da registers e da documents publics ........... Art. 179
-
-Inoltraziun.................................................................................. Art. 180
-
-#### 4. secziun Inspecziun
-
-Realisaziun ................................................................................ Art. 181
-
-Protocol ..................................................................................... Art. 182
-
-#### 5. secziun Expertisa
-
-Princips ...................................................................................... Art. 183
-
-Dretgs ed obligaziuns da l’expert .............................................. Art. 184
-
-Incumbensa ................................................................................ Art. 185
-
-Scleriments da l’expert .............................................................. Art. 186
-
-Furniziun da l’expertisa ............................................................. Art. 187
-
-Negligientscha e mancanzas ...................................................... Art. 188
-
-Expertisa da cumpromiss ........................................................... Art. 189
-
-#### 6. secziun Infurmaziun en scrit
-
-................................................................................................... Art. 190
-
-#### 7. secziun Interrogaziun da las partidas e deposiziun da cumprova 
-
-Interrogaziun da las partidas ...................................................... Art. 191
-
-Deposiziun da cumprova ........................................................... Art. 192
-
-Protocol ..................................................................................... Art. 193
-
-### 11. titel Assistenza giudiziala tranter dretgiras svizras 
-
-Princip ....................................................................................... Art. 194
-
-Acts processuals exequids directamain en in auter chantun ....... Art. 195
-
-Assistenza giudiziala ................................................................. Art. 196
-
-## 2. part Disposiziuns spezialas
-
-### 1. titel Emprova da mediaziun
-
-#### 1. chapitel Champ d’applicaziun ed autoritad da mediaziun 
-
-Princip ....................................................................................... Art. 197
-
-Excepziuns ................................................................................. Art. 198
-
-Renunzia a la procedura da mediaziun ...................................... Art. 199 Autoritads da mediaziun pariteticas .......................................... Art. 200
-
-Incumbensas da l’autoritad da mediaziun ................................. Art. 201
-
-#### 2. chapitel Procedura da mediaziun
-
-Iniziaziun .................................................................................. Art. 202
-
-Tractativa .................................................................................. Art. 203
-
-Preschientscha persunala .......................................................... Art. 204
-
-Confidenzialitad da la procedura .............................................. Art. 205
-
-Negligientscha .......................................................................... Art. 206
-
-Custs da la procedura da mediaziun .......................................... Art. 207
-
-#### 3. chapitel Cunvegna e permissiun da purtar plant
-
-Consens da las partidas ............................................................. Art. 208
-
-Permissiun da purtar plant ........................................................ Art. 209
-
-#### 4. chapitel Proposta da sentenzia e decisiun
-
-Proposta da sentenzia ................................................................ Art. 210
-
-Effects ....................................................................................... Art. 211
-
-Decisiun .................................................................................... Art. 212
-
-### 2. titel Mediaziun extragiudiziala
-
-Mediaziun extragiudiziala empè d’ina procedura da mediaziun ................................................................................. Art. 213
-
-Mediaziun extragiudiziala en la procedura da decisiun ............ Art. 214
-
-Organisaziun e realisaziun da la mediaziun extragiudiziala ...... Art. 215
-
-Relaziun envers la procedura giudiziala ................................... Art. 216
-
-Approvaziun d’in accord .......................................................... Art. 217
-
-Custs da la mediaziun extragiudiziala ....................................... Art. 218
-
-### 3. titel Procedura ordinaria
-
-#### 1. chapitel Champ d’applicaziun
-
-.................................................................................................. Art. 219
-
-#### 2. chapitel Correspundenza e preparaziun da la tractativa principala 
-
-Cumenzament ........................................................................... Art. 220
-
-Plant .......................................................................................... Art. 221
-
-Resposta al plant ....................................................................... Art. 222
-
-Resposta al plant negligida ....................................................... Art. 223
-
-Cuntraplant ............................................................................... Art. 224
-
-Segunda correspundenza ........................................................... Art. 225
-
-Audienzas d’instrucziun ........................................................... Art. 226 Midada dal plant ........................................................................ Art. 227
-
-#### 3. chapitel Tractativa principala
-
-Emprims pleds da las partidas ................................................... Art. 228
-
-Novs fatgs e novas cumprovas ................................................... Art. 229
-
-Midada dal plant ........................................................................ Art. 230
-
-Examinaziun da las cumprovas .................................................. Art. 231
-
-Pleds finals................................................................................. Art. 232
-
-Renunzia a la tractativa principala ............................................. Art. 233
-
-Negligientscha a la tractativa principala .................................... Art. 234
-
-#### 4. chapitel Protocol
-
-................................................................................................... Art. 235
-
-#### 5. chapitel Decisiun
-
-Decisiun finala ........................................................................... Art. 236
-
-Decisiun intermediara ................................................................ Art. 237
-
-Cuntegn ..................................................................................... Art. 238
-
-Communicaziun e motivaziun ................................................... Art. 239
-
-Communicaziun e publicaziun da la sentenzia .......................... Art. 240
-
-#### 6. chapitel Terminaziun da la procedura senza decisiun
-
-Accord, acceptanza dal plant, retratga dal plant ......................... Art. 241
-
-Ina procedura che ha pers ses object per auters motivs .............. Art. 242
-
-### 4. titel Procedura simplifitgada
-
-Champ d’applicaziun ................................................................. Art. 243
-
-Plant simplifitgà ......................................................................... Art. 244
-
-Citaziun a la tractativa e prender posiziun ................................. Art. 245
-
-Disposiziuns processualas.......................................................... Art. 246
-
-Constataziun dals fatgs .............................................................. Art. 247
-
-### 5. titel Procedura summarica
-
-#### 1. chapitel Champ d’applicaziun
-
-Princip ....................................................................................... Art. 248
-
-Cudesch civil svizzer ................................................................. Art. 249
-
-Dretg d’obligaziuns ................................................................... Art. 250
-
-Lescha federala dals 11 d’avrigl 1889 davart la scussiun ed il concurs ............................................................................... Art. 251
-
-#### 2. chapitel Procedura e decisiun
-
-Dumonda ................................................................................... Art. 252
-
-Posiziun ..................................................................................... Art. 253 Cumprovas ................................................................................ Art. 254
-
-Princip d’inquisiziun ................................................................. Art. 255
-
-Decisiun .................................................................................... Art. 256
-
-#### 3. chapitel Protecziun giuridica en cas clers
-
-.................................................................................................. Art. 257
-
-#### 4. chapitel Scumond giudizial
-
-Princip ....................................................................................... Art. 258
-
-Publicaziun ............................................................................... Art. 259
-
-Protesta ..................................................................................... Art. 260
-
-#### 5. chapitel Mesiras preventivas e document da protecziun 
-
-#### 1. secziun Mesiras preventivas
-
-Princip ....................................................................................... Art. 261
-
-Cuntegn ..................................................................................... Art. 262
-
-Mesiras avant la litispendenza .................................................. Art. 263
-
-Garanzia ed indemnisaziun dal donn ........................................ Art. 264
-
-Mesiras superprovisoricas ......................................................... Art. 265
-
-Mesiras cunter las medias ......................................................... Art. 266
-
-Execuziun ................................................................................. Art. 267
-
-Midada ed aboliziun ................................................................. Art. 268
-
-Resalva ..................................................................................... Art. 269
-
-#### 2. secziun Document da protecziun
-
-.................................................................................................. Art. 270
-
-### 6. titel Proceduras spezialas dal dretg matrimonial
-
-#### 1. chapitel Fatschentas da la procedura summarica
-
-Champ d’applicaziun ................................................................ Art. 271
-
-Princip d’inquisiziun ................................................................. Art. 272
-
-Procedura .................................................................................. Art. 273
-
-#### 2. chapitel Procedura da divorzi
-
-#### 1. secziun Disposiziuns generalas
-
-Iniziaziun .................................................................................. Art. 274
-
-Aboliziun da la chasada cuminaivla .......................................... Art. 275
-
-Mesiras preventivas .................................................................. Art. 276
-
-Constataziun dals fatgs ............................................................. Art. 277
-
-Preschientscha persunala .......................................................... Art. 278
-
-Approvaziun da la cunvegna ..................................................... Art. 279 Cunvegna davart la prevenziun professiunala ............................ Art. 280
-
-Mancanza d’ina cunvegna davart la cumpensaziun da la prevenziun professiunala ........................................................... Art. 281
-
-Contribuziuns da mantegniment ................................................ Art. 282
-
-Unitad da la decisiun ................................................................. Art. 283
-
-Midada da consequenzas dal divorzi decididas cun vigur legala ......................................................................................... Art. 284
-
-#### 2. secziun Divorzi sin dumonda cuminaivla
-
-Inoltraziun en cas d’ina cunvegna cumpletta ............................. Art. 285
-
-Inoltraziun en cas d’ina cunvegna parziala ................................ Art. 286
-
-Audiziun da las partidas ............................................................. Art. 287
-
-Cuntinuaziun da la procedura e decisiun ................................... Art. 288
-
-Meds legals ................................................................................ Art. 289
-
-#### 3. secziun Plant da divorzi
-
-Inoltraziun dal plant ................................................................... Art. 290
-
-Tractativa da cunvegna .............................................................. Art. 291
-
-Midada al divorzi sin dumonda cuminaivla ............................... Art. 292
-
-Midada dal plant ........................................................................ Art. 293
-
-#### 4. secziun Plant sin nunvalaivladad da la lètg e plant da separaziun 
-
-................................................................................................... Art. 294
-
-### 7. titel Interess dals uffants en fatschentas dal dretg da famiglia 
-
-#### 1. chapitel Disposiziuns generalas
-
-Princip ....................................................................................... Art. 295
-
-Princip d’inquisiziun e maxima uffiziala ................................... Art. 296
-
-Audiziun dals geniturs e mediaziun extragiudiziala .................. Art. 297
-
-Audiziun da l’uffant ................................................................... Art. 298
-
-Ordinaziun d’ina represchentanza da l’uffant ............................ Art. 299
-
-Cumpetenzas da la represchentanza ........................................... Art. 300
-
-Communicaziun da la decisiun .................................................. Art. 301
-
-Contribuziuns da mantegniment .............................................. Art. 301a
-
-#### 2. chapitel Procedura summarica: Champ d’applicaziun
-
-................................................................................................... Art. 302
-
-#### 3. chapitel Plant sin mantegniment e plant da paternitad
-
-Mesiras preventivas ................................................................... Art. 303 Cumpetenza .............................................................................. Art. 304
-
-### 8. titel Proceduras en cas d’in partenadi registrà
-
-#### 1. chapitel Fatschentas da la procedura summarica
-
-Champ d’applicaziun ................................................................ Art. 305
-
-Procedura .................................................................................. Art. 306
-
-#### 2. chapitel Schliaziun e nunvalaivladad dal partenadi registrà 
-
-.................................................................................................. Art. 307
-
-#### 3. chapitel Dumondas d’uffants en proceduras concernent il partenadi registrà 
-
-................................................................................................ Art. 307a
-
-### 9. titel Meds legals
-
-#### 1. chapitel Appellaziun
-
-#### 1. secziun Decisiuns contestablas e motivs d’appellaziun
-
-Decisiuns contestablas .............................................................. Art. 308
-
-Excepziuns ................................................................................ Art. 309
-
-Motivs d’appellaziun ................................................................ Art. 310
-
-#### 2. secziun Appellaziun, resposta a l’appellaziun ed appellaziun adesiva 
-
-Inoltraziun da l’appellaziun ...................................................... Art. 311
-
-Resposta a l’appellaziun ........................................................... Art. 312
-
-Appellaziun adesiva .................................................................. Art. 313
-
-Procedura summarica ................................................................ Art. 314
-
-#### 3. secziun Effects e proceduras da l’appellaziun
-
-Effect suspensiv ........................................................................ Art. 315
-
-Proceduras davant l’instanza da recurs ..................................... Art. 316
-
-Novs fatgs, novs meds da cumprova e midada dal plant ........... Art. 317
-
-Decisiun .................................................................................... Art. 318
-
-#### 2. chapitel Recurs
-
-Object contestà ......................................................................... Art. 319
-
-Motivs da recurs ....................................................................... Art. 320
-
-Inoltraziun dal recurs ................................................................ Art. 321
-
-Resposta al recurs ..................................................................... Art. 322 Recurs successiv ........................................................................ Art. 323
-
-Posiziun da l’instanza precedenta .............................................. Art. 324
-
-Effect suspensiv ......................................................................... Art. 325
-
-Novas dumondas, novs fatgs e novs meds da cumprova ........... Art. 326
-
-Procedura e decisiun .................................................................. Art. 327
-
-Decleranza d’executabilitad tenor la Cunvegna da Lugano ..... Art. 327a
-
-#### 3. chapitel Revisiun
-
-Motivs da revisiun ..................................................................... Art. 328
-
-Dumonda da revisiun e termins da revisiun ............................... Art. 329
-
-Posiziun da la cuntrapartida ....................................................... Art. 330
-
-Effect suspensiv ......................................................................... Art. 331
-
-Decisiun davart la dumonda da revisiun .................................... Art. 332
-
-Nova decisiun en chaussa .......................................................... Art. 333
-
-#### 4. chapitel Explicaziun e rectificaziun
-
-................................................................................................... Art. 334
-
-### 10. titel Execuziun
-
-#### 1. chapitel Execuziun da decisiuns
-
-Champ d’applicaziun ................................................................. Art. 335
-
-Executabilitad ............................................................................ Art. 336
-
-Execuziun directa ...................................................................... Art. 337
-
-Dumonda d’execuziun ............................................................... Art. 338
-
-Cumpetenza e procedura ............................................................ Art. 339
-
-Mesiras da segirezza .................................................................. Art. 340
-
-Examinaziun da l’executabilitad e posiziun da la partida che ha pers ................................................................................. Art. 341
-
-Execuziun d’ina prestaziun cundiziunada u d’ina prestaziun che dependa d’ina cuntraprestaziun .......................... Art. 342
-
-Obligaziun da far, da tralaschar u da tolerar insatge .................. Art. 343
-
-Deposiziun d’ina decleranza da voluntad .................................. Art. 344
-
-Indemnisaziun dal donn e transfurmaziun en daners ................. Art. 345
-
-Meds legals da terzas persunas .................................................. Art. 346
-
-#### 2. chapitel Execuziun da documents publics
-
-Executabilitad ............................................................................ Art. 347
-
-Excepziuns ................................................................................. Art. 348
-
-Document davart ina prestaziun en daners ................................. Art. 349
-
-Document davart in’autra prestaziun ......................................... Art. 350
-
-Procedura davant la dretgira d’execuziun .................................. Art. 351 Giudicament giudizial ............................................................... Art. 352
-
-## 3. part Giurisdicziun da cumpromiss
-
-### 1. titel Disposiziuns generalas
-
-Champ d’applicaziun ................................................................ Art. 353
-
-Object d’ina procedura da cumpromiss ..................................... Art. 354
-
-Sedia da la dretgira da cumpromiss .......................................... Art. 355
-
-Dretgiras statalas cumpetentas .................................................. Art. 356
-
-### 2. titel Cunvegna da cumpromiss
-
-Cunvegna da cumpromiss ......................................................... Art. 357
-
-Furma ........................................................................................ Art. 358
-
-Contestaziun da la cumpetenza da la dretgira da cumpromiss ............................................................................... Art. 359
-
-### 3. titel Constituziun da la dretgira da cumpromiss
-
-Dumber da commembers .......................................................... Art. 360
-
-Nominaziun tras las partidas ..................................................... Art. 361
-
-Nominaziun tras la dretgira statala ............................................ Art. 362
-
-Obligaziun da transparenza ....................................................... Art. 363
-
-Acceptaziun da l’uffizi .............................................................. Art. 364
-
-Secretariat ................................................................................. Art. 365
-
-Perioda d’uffizi ......................................................................... Art. 366
-
-### 4. titel Refusa, revocaziun e remplazzament dals commembers da la dretgira da cumpromiss 
-
-Refusa d’in commember ........................................................... Art. 367
-
-Refusa da la dretgira da cumpromiss ........................................ Art. 368
-
-Procedura da refusa ................................................................... Art. 369
-
-Revocaziun ............................................................................... Art. 370
-
-Remplazzament d’in commember da la dretgira da cumpromiss ............................................................................... Art. 371
-
-### 5. titel Procedura da cumpromiss
-
-Litispendenza ............................................................................ Art. 372
-
-Reglas generalas da procedura .................................................. Art. 373
-
-Mesiras preventivas, segirezza ed indemnisaziun dal donn ...... Art. 374
-
-Examinaziun da las cumprovas e cooperaziun da la dretgira statala ........................................................................... Art. 375 Litisconsorzi, accumulaziun da plants e participaziun da terzas persunas ........................................................................... Art. 376
-
-Cumpensaziun e cuntraplant ...................................................... Art. 377
-
-Pajament anticipà dals custs ...................................................... Art. 378
-
-Garanzia d’indemnisaziun da la partida ..................................... Art. 379
-
-Giurisdicziun gratuita ................................................................ Art. 380
-
-### 6. titel Sentenzia da cumpromiss
-
-Dretg applitgabel ....................................................................... Art. 381
-
-Tractativa e votaziun.................................................................. Art. 382
-
-Sentenzias da cumpromiss intermediaras e parzialas ................. Art. 383
-
-Cuntegn da la sentenzia da cumpromiss .................................... Art. 384
-
-Cunvegna da las partidas ........................................................... Art. 385
-
-Consegna e deposit da la sentenzia da cumpromiss ................... Art. 386
-
-Effects da la sentenzia da cumpromiss ...................................... Art. 387
-
-Rectificaziun, explicaziun e cumplettaziun da la sentenzia da cumpromiss ........................................................................... Art. 388
-
-### 7. titel Meds legals
-
-#### 1. chapitel Recurs
-
-Recurs tar il Tribunal federal ..................................................... Art. 389
-
-Recurs tar la dretgira chantunala ................................................ Art. 390
-
-Subsidiaritad .............................................................................. Art. 391
-
-Sentenzias da cumpromiss contestablas ..................................... Art. 392
-
-Motivs da recurs ........................................................................ Art. 393
-
-Refusaziun per rectifitgar u per cumplettar la sentenzia da cumpromiss ........................................................................... Art. 394
-
-Decisiun ..................................................................................... Art. 395
-
-#### 2. chapitel Revisiun
-
-Motivs da revisiun ..................................................................... Art. 396
-
-Termins ...................................................................................... Art. 397
-
-Procedura ................................................................................... Art. 398
-
-Refusaziun a la dretgira da cumpromiss .................................... Art. 399
-
-## 4. part Disposiziuns finalas
-
-### 1. titel Execuziun
-
-Princips ...................................................................................... Art. 400
-
-Projects da pilot ......................................................................... Art. 401
-
-### 2. titel Adattaziun da leschas
-
-Aboliziun e midada dal dretg vertent ........................................ Art. 402
-
-Disposiziuns da coordinaziun ................................................... Art. 403
-
-### 3. titel Disposiziuns transitoricas
-
-#### 1. chapitel Disposiziuns transitoricas dals 19 da december 2008 
-
-Applitgabladad dal dretg vertent ............................................... Art. 404
-
-Meds legals ............................................................................... Art. 405
-
-Cunvegna davart la dretgira cumpetenta ................................... Art. 406
-
-Giurisdicziun da cumpromiss ................................................... Art. 407
-
-#### 2. chapitel Disposiziun transitorica da la midada dals 28 da settember 2012 
-
-................................................................................................ Art. 407a
-
-#### 3. chapitel Disposiziun transitorica da la midada dals 
-
-#### 20 da mars 2015
-
-................................................................................................ Art. 407b
-
-#### 4. chapitel Disposiziun transitorica da la midada dals 
-
-#### 19 da zercladur 2015
-
-................................................................................................. Art. 407c
-
-### 4. titel Referendum ed entrada en vigur
-
-.................................................................................................. Art. 408
+Cuntegn
