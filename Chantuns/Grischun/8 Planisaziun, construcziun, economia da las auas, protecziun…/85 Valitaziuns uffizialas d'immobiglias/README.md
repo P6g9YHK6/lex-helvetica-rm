@@ -9,4 +9,4 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [850.100](850.100%20Lescha%20davart%20las%20valitaziuns%20uffizialas%20d%27immobiglias%20%28LVI%29.md) | Lescha davart las valitaziuns uffizialas d'immobiglias | LVI | 2004-01-01 | 2018-01-01 ([GR 2017-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3358/pdf_file)) |
-| [850.110](850.110%20Ordinaziun%20davart%20las%20valitaziuns%20uffizialas%20d%27immobiglias%20%28OVI%29.md) | Ordinaziun davart las valitaziuns uffizialas d'immobiglias | OVI | 2004-07-01 | 2020-06-01 ([GR 2020-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36641/pdf_file)) |
+| [850.110](850.110%20Ordinaziun%20davart%20las%20valitaziuns%20uffizialas%20d%27immobiglias%20%28OVI%29.md) | Ordinaziun davart las valitaziuns uffizialas d'immobiglias | OVI | 2004-07-01 | 2021-01-01 ([GR 2020-052](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36719/pdf_file)) |
