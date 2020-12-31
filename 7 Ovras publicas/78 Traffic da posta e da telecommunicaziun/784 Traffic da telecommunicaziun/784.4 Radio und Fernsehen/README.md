@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [784.40](784.40%20Lescha%20federala%20davart%20radio%20e%20televisiun%20%28LRTV%29.md) | Lescha federala dals 24 da mars 2006 davart radio e televisiun (LRTV) | LRTV | 2007-04-01 | 2017-01-01 ([AS 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
+| [784.40](784.40%20Lescha%20federala%20davart%20radio%20e%20televisiun%20%28LRTV%29.md) | Lescha federala dals 24 da mars 2006 davart radio e televisiun (LRTV) | LRTV | 2007-04-01 | 2021-01-01 ([AS 2020 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019)) |
