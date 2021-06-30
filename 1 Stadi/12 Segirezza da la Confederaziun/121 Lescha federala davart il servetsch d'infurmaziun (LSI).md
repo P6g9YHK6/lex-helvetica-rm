@@ -3,8 +3,8 @@ sr: "121"
 title: "Lescha federala dals 25 da settember 2015 davart il servetsch d'infurmaziun (LSI)"
 short: "LSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20200324/rm"
-version_date: "2020-03-24"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20210701/rm"
+version_date: "2021-07-01"
 type: "Lescha federala"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -13,20 +13,21 @@ source_format: "xml"
 
 # Lescha federala davart il servetsch d’infurmaziun
 
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun,numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 (LSI)
 
-dals 25 da settember 2015 (versiun dal 24 da mars 2020)
+dals 25 da settember 2015 (versiun dal 1. da fanadur 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
-sa basond sin ils artitgels 54 alinea 1 e 173 alinea 2 da la Constituziun federala[^preamble-1], suenter avair gì invista da la missiva dal Cussegl federal dals 19 da favrer 2014[^preamble-2],
+sa basond sin ils artitgels 54 alinea 1, 123 alinea 1 e 173 alinea 2 da la Constituziun federala[^preamble-1],[^preamble-2] suenter avair gì invista da la missiva dal Cussegl federal dals 19 da favrer 2014[^preamble-3],
 
 concluda:
 
 [^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
-[^preamble-2]: [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)
+[^preamble-2]: Versiun tenor la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
+[^preamble-3]: [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)
 
 ## 1. chapitel Disposiziuns generalas e princips da la procuraziun d’infurmaziuns
 
@@ -316,7 +317,7 @@ Funtaunas d’infurmaziun publicas èn en spezial:
 <sup>4</sup> Il Cussegl federal fixescha en ina glista betg publica, tge andaments e tge constataziuns che ston vegnir communitgads al SIC senza intimaziun da sia vart. El circumscriva la dimensiun da l’obligaziun d’annunzia e la procedura d’al dar infurmaziuns.
 
 [^art_20-1]: [SR **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
-[^art_20-2]: La rectificaziun da la Cumissiun da redacziun da la AF dals 12 da mars 2020, publitgada ils 24 da mars 2020, concerna mo il text franzos ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
+[^art_20-2]: La rectificaziun da la Cumissiun da redacziun da l’AF dals 12 da mars 2020, publitgada ils 24 da mars 2020, concerna mo il text franzos ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 21 Secret professiunal <a id="art-21"></a>
 
@@ -423,7 +424,7 @@ En cas d’infurmaziuns tenor l’artitgel 19 u 20 resta observà il secret prof
 
 <sup>7</sup> Sch’ina prolungaziun è necessaria, fa il SIC ina dumonda da prolungaziun motivada tenor l’alinea 1 avant che la durada permessa è scadida.
 
-<sup>8</sup> Il president da la partiziun cumpetenta dal Tribunal administrativ federal fa mintga onn in rapport da lavur per mauns da la Delegaziun da las Cumissiuns da gestiun (DelCG).
+<sup>8</sup> Il president da la partiziun cumpetenta dal Tribunal administrativ federal fa mintga onn in rapport da lavur per mauns da la Delegaziun da las Cumissiuns da gestiun (DelCdG).
 
 #### Art. 30 Autorisaziun <a id="art-30"></a>
 
@@ -799,7 +800,7 @@ Il SIC attribuescha las datas ch’entran sco suonda:
 - d. la segirezza da las datas.
 
 [^art_58-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_58-2]: Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_58-2]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR **171.10**).
 
 ### 4. secziun Disposiziuns spezialas davart la protecziun da datas
 
@@ -940,7 +941,7 @@ La Lescha federala dals 17 da december 2004[^art_67-1] davart il princip da la t
 <sup>1</sup> Il Cussegl federal procura per la direcziun politica dal SIC ed ademplescha en quest connex en spezial las suandantas incumbensas:
 
 - a. conceder al SIC l’incarica da basa e renovar tala almain mintga 4 onns; l’incarica da basa è secreta;
-- b. approvar annualmain la glista d’observaziun tenor l’artitgel 72 e trametter questa glista a la DelCG; la glista d’observaziun è confidenziala;
+- b. approvar annualmain la glista d’observaziun tenor l’artitgel 72 e trametter questa glista a la DelCdG; la glista d’observaziun è confidenziala;
 - c. determinar annualmain las gruppaziuns che ston vegnir consideradas sco extremisticas violentas e prender enconuschientscha dal dumber d’extremists violents che na pon anc vegnir attribuidas a naginas gruppaziuns enconuschentas;
 - d. giuditgar annualmain e – sche necessari – en cas d’eveniments spezials la situaziun da smanatscha ed infurmar las Chombras federalas e la publicitad;
 - e. ordinar las mesiras necessarias en cas da situaziuns da smanatscha spezialas;
@@ -958,7 +959,7 @@ La Lescha federala dals 17 da december 2004[^art_67-1] davart il princip da la t
 
 <sup>3</sup> En cas da mesiras da procuraziun suttamessas ad in’autorisaziun sto vegnir observada la procedura d’approvaziun tenor ils artitgels 26–33.
 
-<sup>4</sup> Sch’il Cussegl federal dat ina incumbensa tenor l’alinea 1, infurmescha el entaifer 24 uras la DelCG en chaussa.
+<sup>4</sup> Sch’il Cussegl federal dat ina incumbensa tenor l’alinea 1, infurmescha el entaifer 24 uras la DelCdG en chaussa.
 
 #### Art. 72 Glista d’observaziun <a id="art-72"></a>
 
@@ -985,19 +986,26 @@ La Lescha federala dals 17 da december 2004[^art_67-1] davart il princip da la t
 
 <sup>1</sup> Il Cussegl federal po scumandar in’organisaziun u ina gruppaziun che propaghescha, sustegna e promova en autra moda directamain u indirectamain activitads terroristicas u l’extremissem violent e periclitescha uschia concretamain la segirezza interna u externa.
 
-<sup>2</sup> In scumond sa basa sin in conclus correspundent da las Naziuns Unidas u da l’Organisaziun per la segirezza e la collavuraziun en l’Europa; il Cussegl federal consultescha las cumissiuns ch’èn cumpetentas per la politica da segirezza.
+<sup>2</sup> In scumond sa basa sin in conclus da scumond u da sancziun che las Naziuns Unidas han pronunzià per l’organisaziun u per la gruppaziun respectiva; il Cussegl federal consultescha las cumissiuns ch’èn cumpetentas per la politica da segirezza.[^art_74-1]
 
 <sup>3</sup> In scumond po vegnir pronunzià per maximalmain 5 onns. Sche las premissas èn anc adina ademplidas suenter la scadenza da quest temp, po il scumond vegnir prolungà per maximalmain 5 ulteriurs onns.
 
-<sup>4</sup> Tgi che – sin territori svizzer – sa participescha ad ina gruppaziun u ad in’organisaziun ch’è scumandada tenor l’alinea 1, la sustegna persunalmain u materialmain, organisescha per ella u per sias finamiras acziuns da propaganda, recrutescha per ella u promova sias activitads en autra moda e maniera, vegn, nun ch’i vegnian applitgadas disposiziuns penalas pli severas, chastià cun in chasti d’empraschunament fin a 3 onns u cun in chasti pecuniar.
+<sup>4</sup> Tgi che sa participescha – sin territori svizzer – ad in’organisaziun u ad ina gruppaziun ch’è scumandada tenor l’alinea 1, la sustegna persunalmain u materialmain, organisescha per ella u per sias finamiras acziuns da propaganda, recrutescha per ella u promova sias activitads en autra moda e maniera, vegn chastià cun in chasti da detenziun fin 5 onns u cun in chasti pecuniar.[^art_74-2]
 
-<sup>5</sup> Chastiabel è er tgi che commetta il malfatg a l’exteriur, sch’el vegn arrestà en Svizra e sch’el na vegn betg extradì. L’artitgel 7 alineas 4 e 5 CP[^art_74-1] è applitgabel.
+<sup>4bis</sup> La dretgira po diminuir il chasti tenor l’alinea 4 (art. 48*a* CP[^art_74-3]), sch’il delinquent sa stenta d’impedir ulteriuras activitads da l’organisaziun u da la gruppaziun.[^art_74-4]
 
-<sup>6</sup> Las disposiziuns generalas dal Cudesch penal davart la confiscaziun da valurs, en spezial ils artitgels 70 alinea 5 e 72 èn applitgablas.
+<sup>5</sup> Chastiabel è er tgi che commetta il malfatg a l’exteriur, sch’el vegn arrestà en Svizra e sch’el na vegn betg extradì. L’artitgel 7 alineas 4 e 5 CP è applitgabel.
 
-<sup>7</sup> Las autoritads cumpetentas communitgeschan tut las sentenzias, tut las decisiuns penalas e tut ils conclus da sistida immediatamain, gratuitamain e cumplettamain a la procura publica federala, al SIC ed a l’Uffizi federal da polizia.
+<sup>6</sup> La persecuziun ed il giudicament da las acziuns tenor ils alineas 4 e 5 suttastattan a la giurisdicziun federala.[^art_74-5]
 
-[^art_74-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+<sup>7</sup> Las autoritads cumpetentas communitgeschan tut las sentenzias, tut las decisiuns penalas e tut ils conclus da sistida immediatamain, gratuitamain e cumplettamain al SIC.[^art_74-6]
+
+[^art_74-1]: Versiun tenor la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
+[^art_74-2]: Versiun tenor la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
+[^art_74-3]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_74-4]: Integrà tras la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
+[^art_74-5]: Versiun tenor la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
+[^art_74-6]: Versiun tenor la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 
 ### 2. secziun Controlla e surveglianza dal SIC
 
@@ -1030,8 +1038,8 @@ Il SIC garantescha cun mesiras adattadas per segirar la qualitad e da controlla 
 
 <sup>4</sup> La relaziun da lavur dal manader sco er dal persunal da l’autoritad independenta da surveglianza sa drizza tenor la Lescha dals 24 da mars 2000[^art_77-1] davart il persunal da la Confederaziun. Il manader n’è betg suttamess al sistem da giudicat tenor l’artitgel 4 alinea 3 da la Lescha davart il persunal da la Confederaziun.[^art_77-2]
 
-[^art_77-1]: [SR **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
-[^art_77-2]: La rectificaziun da la Cumissiun da redacziun da la AF dals 12 da mars 2020, publitgada ils 24 da mars 2020, concerna mo il text franzos ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
+[^art_77-1]: SR **172.220.1**
+[^art_77-2]: La rectificaziun da la Cumissiun da redacziun da l’AF dals 12 da mars 2020, publitgada ils 24 da mars 2020, concerna mo il text franzos ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 78 Incumbensas, recumandaziuns e dretgs da survegnir infurmaziuns da l’autoritad da surveglianza <a id="art-78"></a>
 
@@ -1070,13 +1078,13 @@ Il SIC garantescha cun mesiras adattadas per segirar la qualitad e da controlla 
 
 <sup>3</sup> Cunvegnas administrativas internaziunalas che vegnan fatgas dal SIC, che cumpiglian ina perioda pli lunga, che han consequenzas finanzialas substanzialas u da las qualas il Cussegl federal stuess avair enconuschientscha per motivs giuridics u politics, ston vegnir approvadas dal Cussegl federal. La resalva d’approvaziun vala er per cunvegnas che na vegnan betg fixadas en scrit. Las cunvegnas dastgan vegnir exequidas pir suenter ch’ellas èn vegnidas approvadas.
 
-<sup>4</sup> Il DDPS orientescha il Cussegl federal e la DelCG annualmain u tenor basegn davart l’intent ed il dumber da las identitads da finta che vegnan applitgadas dals collavuraturs dal SIC u dals organs da segirezza dals chantuns. Il dumber dals documents d’identitad emess da nov sto vegnir cumprovà separadamain.
+<sup>4</sup> Il DDPS orientescha il Cussegl federal e la DelCdG annualmain u tenor basegn davart l’intent ed il dumber da las identitads da finta che vegnan applitgadas dals collavuraturs dal SIC u dals organs da segirezza dals chantuns. Il dumber dals documents d’identitad emess da nov sto vegnir cumprovà separadamain.
 
-<sup>5</sup> Il Cussegl federal orientescha la DelCG annualmain e tenor basegn davart scumonds d’activitads e davart ils resultats da la controlla regulara tenor l’artitgel 73 alinea 3 sco er davart scumonds d’organisaziuns.
+<sup>5</sup> Il Cussegl federal orientescha la DelCdG annualmain e tenor basegn davart scumonds d’activitads e davart ils resultats da la controlla regulara tenor l’artitgel 73 alinea 3 sco er davart scumonds d’organisaziuns.
 
 #### Art. 81 Surveglianza suprema parlamentara <a id="art-81"></a>
 
-<sup>1</sup> La surveglianza suprema parlamentara da l’activitad dal SIC e dals organs executivs dals chantuns che ageschan per incumbensa da la Confederaziun per exequir questa lescha è – tut tenor ils secturs da cumpetenza respectivs – chaussa da la DelCG e da la Delegaziun da finanzas a norma da la Lescha dal parlament dals 13 da december 2002[^art_81-1].
+<sup>1</sup> La surveglianza suprema parlamentara da l’activitad dal SIC e dals organs executivs dals chantuns che ageschan per incumbensa da la Confederaziun per exequir questa lescha è – tut tenor ils secturs da cumpetenza respectivs – chaussa da la DelCdG e da la Delegaziun da finanzas a norma da la Lescha dal parlament dals 13 da december 2002[^art_81-1].
 
 <sup>2</sup> Ils organs da surveglianza parlamentars chantunals pon controllar l’execuziun tenor l’artitgel 85 alinea 1.
 
@@ -1142,7 +1150,7 @@ L’aboliziun e la midada d’auters decrets vegnan regladas en l’agiunta.
 
 …[^art_87-1]
 
-[^art_87-1]: La disposiziun da coordinaziun po vegnir consultada en la [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
+[^art_87-1]: La disposiziun da coordinaziun po vegnir consultada en la AS **2017** 4095.
 
 ### Art. 88 Referendum ed entrada en vigur <a id="art-88"></a>
 
@@ -1172,4 +1180,4 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 
 …[^aboliziun_e_midada_d_auters_decrets-2]
 
-[^aboliziun_e_midada_d_auters_decrets-2]: Las midadas pon vegnir consultadas en la [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
+[^aboliziun_e_midada_d_auters_decrets-2]: Las midadas pon vegnir consultadas en la [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)..
