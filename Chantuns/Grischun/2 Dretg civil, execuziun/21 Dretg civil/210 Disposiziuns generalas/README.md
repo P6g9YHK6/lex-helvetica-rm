@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [210.100](210.100%20Lescha%20introductiva%20tar%20il%20cudesch%20civil%20svizzer%20%28LItCCS%29.md) | Lescha introductiva tar il cudesch civil svizzer | LItCCS | 2005-11-01 | 2019-04-01 ([GR 2019-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3511/pdf_file)) |
+| [210.100](210.100%20Lescha%20introductiva%20tar%20il%20cudesch%20civil%20svizzer%20%28LItCCS%29.md) | Lescha introductiva tar il cudesch civil svizzer | LItCCS | 2005-11-01 | 2021-07-01 ([GR 2021-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36860/pdf_file)) |
 | [210.200](210.200%20Lescha%20introductiva%20tar%20il%20dretg%20d%27obligaziuns%20svizzer%20%28LItDO%29.md) | Lescha introductiva tar il dretg d'obligaziuns svizzer | LItDO | 2005-01-01 | 2017-01-01 ([GR 2016-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
 | [210.300](210.300%20Lescha%20davart%20il%20notariat%20%28LNot%29.md) | Lescha davart il notariat | LNot | 2005-01-01 | 2017-01-01 ([GR 2016-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
 | [210.350](210.350%20Ordinaziun%20davart%20il%20notariat%20%28ONot%29.md) | Ordinaziun davart il notariat | ONot | 2005-05-01 | 2019-01-01 ([GR 2018-017](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3478/pdf_file)) |
