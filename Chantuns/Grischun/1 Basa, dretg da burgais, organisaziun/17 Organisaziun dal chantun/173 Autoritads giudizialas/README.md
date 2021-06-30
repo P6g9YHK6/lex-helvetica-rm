@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [173.000](173.000%20Lescha%20davart%20l%27organisaziun%20giudiziala%20%28LOG%29.md) | Lescha davart l'organisaziun giudiziala | LOG | 2007-01-01 | 2017-01-01 ([GR 2016-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
+| [173.000](173.000%20Lescha%20davart%20l%27organisaziun%20giudiziala%20-%20Attenziun%20-%20pertutg%C3%A0%20da%20la%20Refurma%20da%20las%20dretgiras%203%E2%80%A6%20%28LOG%29.md) | Lescha davart l'organisaziun giudiziala - Attenziun: pertutgà da la Refurma da las dretgiras 3; guardar CUL 2023-008 e CUL 2024-003 | LOG | 2007-01-01 | 2021-07-01 ([GR 2021-020](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36857/pdf_file)) |
 | [173.050](173.050%20Lescha%20davart%20ils%20salaris%20e%20davart%20la%20prevenziun%20professiunala%20da%20las%20commembras%E2%80%A6%20%28LSPD%29.md) | Lescha davart ils salaris e davart la prevenziun professiunala da las commembras e dals commembers da la dretgira chantunala e da la dretgira administrativa | LSPD | 2007-01-01 | 2017-01-01 |
 | [173.100](173.100%20Ordinaziun%20davart%20l%27organisaziun%20da%20la%20dretgira%20chantunala.md) | Ordinaziun davart l'organisaziun da la dretgira chantunala | ordinaziun davart la dretgira chantunala, ODC | 2009-01-01 | 2017-01-01 |
 | [173.300](173.300%20Ordinaziun%20davart%20l%27organisaziun%20da%20la%20dretgira%20administrativa%20%28ODA%29.md) | Ordinaziun davart l'organisaziun da la dretgira administrativa | ODA | 2007-01-01 | 2021-01-01 |
