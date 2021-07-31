@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [954.1](954.1%20Lescha%20federala%20davart%20ils%20instituts%20da%20finanzas%20%28Lescha%20davart%20ils%20instituts%20da%20finanzas%2C%20LIFin%29.md) | Lescha federala dals 15 da zercladur 2018 davart ils instituts da finanzas (Lescha davart ils instituts da finanzas, LIFin) | LIFin | 2020-01-01 | 2021-02-01 ([AS 2021 33](https://fedlex.data.admin.ch/eli/oc/2021/33)) |
+| [954.1](954.1%20Lescha%20federala%20davart%20ils%20instituts%20da%20finanzas%20%28Lescha%20davart%20ils%20instituts%20da%20finanzas%2C%20LIFin%29.md) | Lescha federala dals 15 da zercladur 2018 davart ils instituts da finanzas (Lescha davart ils instituts da finanzas, LIFin) | LIFin | 2020-01-01 | 2021-08-01 ([AS 2021 33](https://fedlex.data.admin.ch/eli/oc/2021/33)) |
