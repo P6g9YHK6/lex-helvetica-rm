@@ -9,7 +9,7 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [170.050](170.050%20Lescha%20davart%20la%20responsabladad%20dal%20stadi%20%28LRS%29.md) | Lescha davart la responsabladad dal stadi | LRS | 2005-05-01 | 2017-01-01 ([GR 2016-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
-| [170.100](170.100%20Lescha%20davart%20il%20cussegl%20grond%20%28LCG%29.md) | Lescha davart il cussegl grond | LCG | 2006-06-01 | 2021-04-01 ([GR 2021-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36833/pdf_file)) |
+| [170.100](170.100%20Lescha%20davart%20il%20cussegl%20grond%20%28LCG%29.md) | Lescha davart il cussegl grond | LCG | 2006-06-01 | 2021-10-01 ([GR 2021-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36893/pdf_file)) |
 | [170.140](170.140%20Urden%20da%20gestiun%20dal%20cussegl%20grond%20%28UGCG%29.md) | Urden da gestiun dal cussegl grond | UGCG | 2006-06-01 | 2019-08-01 ([GR 2019-020](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3577/pdf_file)) |
 | [170.300](170.300%20Lescha%20davart%20l%27organisaziun%20da%20la%20regenza%20e%20da%20l%27administraziun%20%28LORA%29.md) | Lescha davart l'organisaziun da la regenza e da l'administraziun | LORA | 2007-01-01 | 2017-01-01 ([GR 2016-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
 | [170.310](170.310%20Ordinaziun%20davart%20l%27organisaziun%20da%20la%20regenza%20e%20da%20l%27administraziun%20%28OORA%29.md) | Ordinaziun davart l'organisaziun da la regenza e da l'administraziun | OORA | 2007-01-01 | 2020-04-01 ([GR 2020-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/27602/pdf_file)) |
