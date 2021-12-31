@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [974.1](974.1%20Lescha%20federala%20davart%20la%20collavuraziun%20cun%20ils%20stadis%20da%20l%27Europa%20da%20l%27Ost.md) | Lescha federala dals 30 da settember 2016 davart la collavuraziun cun ils stadis da l'Europa da l'Ost |  | 2017-06-01 | 2021-12-01 ([AS 2021 650](https://fedlex.data.admin.ch/eli/oc/2021/650)) |
+| [974.1](974.1%20Lescha%20federala%20davart%20la%20collavuraziun%20cun%20ils%20stadis%20da%20l%27Europa%20da%20l%27Ost.md) | Lescha federala dals 30 da settember 2016 davart la collavuraziun cun ils stadis da l'Europa da l'Ost |  | 2017-06-01 | 2022-01-01 ([AS 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
