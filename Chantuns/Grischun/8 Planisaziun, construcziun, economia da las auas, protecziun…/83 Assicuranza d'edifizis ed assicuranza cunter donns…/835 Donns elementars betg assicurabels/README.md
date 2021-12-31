@@ -9,4 +9,4 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [835.100](835.100%20Lescha%20davart%20l%27indemnisaziun%20da%20donns%20elementars%20betg%20assicurabels%20%28LIDE%29.md) | Lescha davart l'indemnisaziun da donns elementars betg assicurabels | LIDE | 1985-01-01 | 2007-01-01 |
-| [835.120](835.120%20Ordinaziun%20tar%20la%20lescha%20davart%20l%27indemnisaziun%20da%20donns%20elementars%20betg%20assicurabels%20%28OIDE%29.md) | Ordinaziun tar la lescha davart l'indemnisaziun da donns elementars betg assicurabels | OIDE | 2011-01-01 | 2018-01-01 ([GR 2017-035](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3361/pdf_file)) |
+| [835.120](835.120%20Ordinaziun%20tar%20la%20lescha%20davart%20l%27indemnisaziun%20da%20donns%20elementars%20betg%20assicurabels%20%28OIDE%29.md) | Ordinaziun tar la lescha davart l'indemnisaziun da donns elementars betg assicurabels | OIDE | 2011-01-01 | 2022-01-01 ([GR 2021-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36866/pdf_file)) |
