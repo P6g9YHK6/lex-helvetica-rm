@@ -5,6 +5,8 @@ short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20210101/rm"
 version_date: "2021-01-01"
+stale: true
+current_version_date: "2022-01-01"
 type: "Lescha federala"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
