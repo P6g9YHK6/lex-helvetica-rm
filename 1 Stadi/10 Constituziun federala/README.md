@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [101](101%20Constituziun%20federala%20da%20la%20Confederaziun%20svizra%20%28Cst.%29.md) | Constituziun federala da la Confederaziun svizra dals 18 d'avrigl 1999 | Cst. | 2000-01-01 | 2021-11-28 ([AS 2022 240](https://fedlex.data.admin.ch/eli/oc/2022/240)) |
+| [101](101%20Constituziun%20federala%20da%20la%20Confederaziun%20svizra%20%28Cst.%29.md) | Constituziun federala da la Confederaziun svizra dals 18 d'avrigl 1999 | Cst. | 2000-01-01 | 2022-02-13 ([AS 2022 241](https://fedlex.data.admin.ch/eli/oc/2022/241)) |
