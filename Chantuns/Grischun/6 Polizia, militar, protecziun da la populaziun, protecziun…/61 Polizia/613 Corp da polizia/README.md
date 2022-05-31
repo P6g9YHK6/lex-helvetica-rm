@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
+![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
 
 ## Decrets
 
@@ -15,3 +15,4 @@
 | [613.160](613.160%20Cunvegna%20interchantunala%20davart%20la%20collavuraziun%20da%20la%20polizia.md) | Cunvegna interchantunala davart la collavuraziun da la polizia |  | 1977-12-01 | 1977-12-01 |
 | [613.170](613.170%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20las%20mesiras%20cunter%20la%20violenza%20a%20chaschun%E2%80%A6.md) | Participaziun dal chantun Grischun al concordat davart las mesiras cunter la violenza a chaschun d'occurrenzas da sport |  | 2010-01-01 | 2015-05-21 |
 | [613.180](613.180%20Concordat%20davart%20las%20mesiras%20cunter%20la%20violenza%20a%20chaschun%20d%27occurrenzas%20da%20sport.md) | Concordat davart las mesiras cunter la violenza a chaschun d'occurrenzas da sport |  | 2010-01-01 | 2015-05-21 |
+| [613.190](613.190%20Ordinaziun%20tar%20la%20Lescha%20federala%20davart%20mesiras%20per%20mantegnair%20la%20segirezza%20interna%20%28OtLMSI%29.md) | Ordinaziun tar la Lescha federala davart mesiras per mantegnair la segirezza interna | OtLMSI | 2022-06-01 | 2022-06-01 ([GR 2022-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37025/pdf_file)) |
