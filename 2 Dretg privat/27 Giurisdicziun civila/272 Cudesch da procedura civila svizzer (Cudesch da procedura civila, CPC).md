@@ -3,10 +3,8 @@ sr: "272"
 title: "Cudesch da procedura civila svizzer dals 19 da december 2008 (Cudesch da procedura civila, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20210101/rm"
-version_date: "2021-01-01"
-stale: true
-current_version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20220701/rm"
+version_date: "2022-07-01"
 type: "Lescha federala"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -19,7 +17,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 (Cudesch da procedura civila, CPC)
 
-dals 19 da december 2008 (versiun dal 1. da schaner 2021)
+dals 19 da december 2008 (versiun dal 1. da fanadur 2022)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -71,25 +69,26 @@ L’organisaziun da las dretgiras e da las autoritads da mediaziun è chaussa da
 - b. dispitas dal dretg da cartels;
 - c. dispitas davart l’utilisaziun d’ina firma;
 - d. dispitas tenor la Lescha federala dals 19 da december 1986[^art_5-1] davart la concurrenza illoiala, sche la valur en dispita importa passa 30 000 francs u sche la Confederaziun fa diever da ses dretg da purtar plant;
-- e. dispitas tenor la Lescha federala dals 18 da mars 1983[^art_5-2] davart la responsabladad civila per l’energia nucleara;
+- e.[^art_5-2] dispitas tenor la Lescha federala dals 13 da zercladur 2008 davart la responsabladad civila per l’energia nucleara[^art_5-3];
 - f. plants cunter la Confederaziun;
-- g. la nominaziun d’in controllader spezial tenor l’artitgel 697*b* dal Dretg d’obligaziuns[^art_5-3] (DO);
-- h.[^art_5-4] dispitas tenor la Lescha dals 23 da zercladur 2006[^art_5-5] davart las investiziuns collectivas, tenor la Lescha dals 19 da zercladur 2015[^art_5-6] da las infrastructuras da finanzas e tenor la Lescha federala dals 15 da zercladur 2018[^art_5-7] davart ils instituts da finanzas;
-- i.[^art_5-8] dispitas tenor la Lescha dals 21 da zercladur 2013[^art_5-9] davart la protecziun da las vopnas, tenor la Lescha federala dals 25 da mars 1954[^art_5-10] davart la protecziun da l’emblem e dal num da la Crusch Cotschna e tenor la Lescha federala dals 15 da december 1961[^art_5-11] davart la protecziun dals nums e dals emblems da l’Organisaziun da las Naziuns Unidas e d’autras organisaziuns interguvernamentalas.
+- g. la nominaziun d’in controllader spezial tenor l’artitgel 697*b* dal Dretg d’obligaziuns[^art_5-4] (DO);
+- h.[^art_5-5] dispitas tenor la Lescha dals 23 da zercladur 2006[^art_5-6] davart las investiziuns collectivas, tenor la Lescha dals 19 da zercladur 2015[^art_5-7] da las infrastructuras da finanzas e tenor la Lescha federala dals 15 da zercladur 2018[^art_5-8] davart ils instituts da finanzas;
+- i.[^art_5-9] dispitas tenor la Lescha dals 21 da zercladur 2013[^art_5-10] davart la protecziun da las vopnas, tenor la Lescha federala dals 25 da mars 1954[^art_5-11] davart la protecziun da l’emblem e dal num da la Crusch Cotschna e tenor la Lescha federala dals 15 da december 1961[^art_5-12] davart la protecziun dals nums e dals emblems da l’Organisaziun da las Naziuns Unidas e d’autras organisaziuns interguvernamentalas.
 
 <sup>2</sup> Questa instanza è er cumpetenta per ordinar mesiras preventivas avant l’entrada da la litispendenza d’in plant.
 
 [^art_5-1]: [SR **241**](https://fedlex.data.admin.ch/eli/cc/1988/223_223_223)
-[^art_5-2]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43)
-[^art_5-3]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_5-4]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 15 da zer. 2018 davart ils instituts da finanzas, en vigur dapi il 1. da schan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
-[^art_5-5]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
-[^art_5-6]: [SR **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
-[^art_5-7]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
-[^art_5-8]: Integrà tras la cifra II 3 da l’agiunta 3 da la Lescha da las vopnas dals 21 da zer. 2013 davart la protecziun, en vigur dapi il 1. da schan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
-[^art_5-9]: [SR **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
-[^art_5-10]: [SR **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
-[^art_5-11]: [SR **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
+[^art_5-2]: Versiun tenor la cifra 1 da l’agiunta 2, en vigur dapi il 1. da schan. 2022 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
+[^art_5-3]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43)
+[^art_5-4]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_5-5]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 15 da zer. 2018 davart ils instituts da finanzas, en vigur dapi il 1. da schan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_5-6]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
+[^art_5-7]: [SR **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
+[^art_5-8]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
+[^art_5-9]: Integrà tras la cifra II 3 da l’agiunta 3 da la Lescha da las vopnas dals 21 da zer. 2013 davart la protecziun, en vigur dapi il 1. da schan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
+[^art_5-10]: [SR **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
+[^art_5-11]: [SR **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
+[^art_5-12]: [SR **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
 
 ##### Art. 6 Dretgira commerziala <a id="art-6"></a>
 
@@ -97,8 +96,8 @@ L’organisaziun da las dretgiras e da las autoritads da mediaziun è chaussa da
 
 <sup>2</sup> I sa tracta d’ina dispita dal dretg commerzial, sche:
 
-- a. l’activitad commerziala d’almain ina partida è pertutgada; u
-- b. ins po far recurs en chaussas civilas tar il Tribunal federal cunter la decisiun;
+- a. l’activitad commerziala d’almain ina partida è pertutgada;
+- b. ins po far recurs en chaussas civilas tar il Tribunal federal cunter la decisiun; e
 - c. las partidas èn inscrittas en il register svizzer da commerzi u en in register ester cumparegliabel.
 
 <sup>3</sup> Sche mo la partida accusada è inscritta en il register svizzer da commerzi u en in register ester cumparegliabel, ma sche las ulteriuras premissas èn ademplidas, po la partida accusanta tscherner tranter la dretgira commerziala e la dretgira ordinaria.
@@ -213,9 +212,9 @@ Per dumondas che concernan ina decleranza da mort u da spariziun (art. 34 fin 38
 
 [^art_21-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-###### Art. 22 Rectificaziun dal register da stadi civil <a id="art-22"></a>
+###### Art. 22 Rectificaziun dal register dal stadi civil <a id="art-22"></a>
 
-Per plants che concernan ina rectificaziun dal register da stadi civil è stringentamain cumpetenta la dretgira da quel circul d’uffizi, en il qual la documentaziun è vegnida rectifitgada u avess stuì vegnir rectifitgada.
+Per plants che concernan ina rectificaziun dal register dal stadi civil è stringentamain cumpetenta la dretgira da quel circul d’uffizi, en il qual la documentaziun è vegnida rectifitgada u avess stuì vegnir rectifitgada.
 
 ##### 3. secziun Dretg da famiglia
 
@@ -328,6 +327,16 @@ Per plants sin indemnisaziun dal donn che resultan tras mesiras preventivas nung
 <sup>2</sup> Per plants cunter il biro naziunal d’assicuranza (art. 74 da la Lescha federala dals 19 da december 1958[^art_38-1] davart il traffic sin via; LTV) u cunter il fond naziunal da garanzia (art. 76 LTV) è ultra da quai cumpetenta la dretgira al lieu d’ina filiala da questas instituziuns.
 
 [^art_38-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+
+###### Art. 38*a*[^art_38a-1] Donns nuclears <a id="art-38a"></a>
+
+<sup>1</sup> Per plants che resultan tras accidents nuclears è stringentamain cumpetenta la dretgira da quel chantun, nua che l’accident ha gì lieu.
+
+<sup>2</sup> Sche quest chantun na po betg vegnir definì cun tschertezza, è stringentamain cumpetenta la dretgira da quel chantun, nua che l’implant nuclear dal possessur responsabel è situà.
+
+<sup>3</sup> Sch’i existan pliras dretgiras cumpetentas tenor questas reglas, è stringentamain cumpetenta la dretgira da quel chantun che ha il liom il pli stretg cun l’accident e ch’è pertutgà il pli fitg da las consequenzas da l’accident.
+
+[^art_38a-1]: Integrà tras la cifra 1 da l’agiunta 2, en vigur dapi il 1. da schan. 2022 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 
 ###### Art. 39 Plant d’adesiun <a id="art-39"></a>
 
@@ -567,7 +576,7 @@ Capabel d’esser partida è tgi ch’è capabel da giudair dretgs u tgi che das
 
 <sup>4</sup> La dretgira po ordinar ch’ina partida represchentada stoppia sa preschentar persunalmain davant dretgira.
 
-[^art_68-1]: [SR **935.61**](https://fedlex.data.admin.ch/eli/cc/2002/153)
+[^art_68-1]: SR **935****.****61**
 [^art_68-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### Art. 69 Incapacitad d’ina partida <a id="art-69"></a>
@@ -976,7 +985,7 @@ En la procedura da decisiun na vegnan concedids nagins custs da dretgira en disp
 
 Ina persuna ha il dretg sin la giurisdicziun gratuita, sche:
 
-- a. ella n’ha betg ils meds finanzials necessaris; u
+- a. ella n’ha betg ils meds finanzials necessaris; e
 - b. sia pretensiun giuridica na para betg dad esser invana.
 
 ##### Art. 118 Dimensiun <a id="art-118"></a>
@@ -2105,7 +2114,7 @@ Sche la procedura vegn terminada per auters motivs senza ina decisiun, vegn ella
 [^art_243-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 [^art_243-5]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 [^art_243-6]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_243-7]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_243-7]: SR **832****.****10**
 
 #### Art. 244 Plant simplifitgà <a id="art-244"></a>
 
@@ -2171,7 +2180,7 @@ La procedura summarica vala en spezial per las suandantas fatschentas:
   - 1. la fixaziun d’in termin per approvar fatschentas giuridicas d’ina persuna minorenna u d’ina persuna che stat sut curatella cumplessiva (art. 19*a* CCS[^art_249-2]),
   - 2. il dretg da far ina replica (art. 28*l* CCS),
   - 3. la decleranza da spariziun (art. 35 fin 38 CCS),
-  - 4. la correctura d’ina inscripziun en il register da stadi civil (art. 42 CCS);
+  - 4. la correctura d’ina inscripziun en il register dal stadi civil (art. 42 CCS);
 - a.[^art_249-1]
 - b.[^art_249-3] ...
   dretg d’ierta:
@@ -2498,30 +2507,30 @@ Las partidas ston esser preschentas persunalmain a las tractativas, nun che la d
 
 ###### Art. 279 Approvaziun da la cunvegna <a id="art-279"></a>
 
-<sup>1</sup> La dretgira approvescha la cunvegna davart las consequenzas dal divorzi, sch’ella è persvadida ch’ils conjugals hajan fatg ella da libra voluntad e suenter madira reflexiun e ch’ella saja clera, cumpletta e betg evidentamain inadequata; resalvadas restan las disposiziuns davart il provendiment professiunal.
+<sup>1</sup> La dretgira approvescha la cunvegna davart las consequenzas dal divorzi, sch’ella è persvadida ch’ils conjugals hajan fatg ella da libra voluntad e suenter madira reflexiun e ch’ella saja clera, cumpletta e betg evidentamain inadequata; resalvadas restan las disposiziuns davart il provediment professiunal.
 
 <sup>2</sup> La cunvegna va pir en vigur, cur che la dretgira l’ha approvada. Ella sto vegnir integrada en il dispositiv da la decisiun.
 
 ###### Art. 280 Cunvegna davart il provediment professiunal <a id="art-280"></a>
 
-<sup>1</sup> La dretgira approvescha ina cunvegna davart la gulivaziun da las pretensiuns da il provediment professiunal, sche:[^art_280-1]
+<sup>1</sup> La dretgira approvescha ina cunvegna davart la gulivaziun da las pretensiuns dal provediment professiunal, sche:[^art_280-1]
 
 - a.[^art_280-2] ils conjugals èn s’accordads davart la gulivaziun sco er davart sia realisaziun;
-- b.[^art_280-3] ils conjugals preschentan ina conferma da las instituziuns da il provediment professiunal participadas davart la realisabladad da la regulaziun fixada e davart l’autezza dals dabuns u da las rentas; e
+- b.[^art_280-3] ils conjugals preschentan ina conferma da las instituziuns dal provediment professiunal participadas davart la realisabladad da la regulaziun fixada e davart l’autezza dals dabuns u da las rentas; e
 - c. la dretgira è sa persvadida che la cunvegna correspunda a la lescha.
 
 <sup>2</sup> La dretgira communitgescha a las instituziuns participadas ils puncts da la sentenzia valaivla che las concernan, inclusiv las indicaziuns necessarias per assegnar l’import fixà. La decisiun è lianta per las instituziuns.
 
-<sup>3</sup> Sch’ils conjugals sa cunvegnan da divergiar da la partiziun mez a mez u da desister da la cumpensaziun da il provediment professiunal, controllescha la dretgira d’uffizi, sch’in provediment adequat da vegliadetgna e d’invaliditad resta garantì.[^art_280-4]
+<sup>3</sup> Sch’ils conjugals sa cunvegnan da divergiar da la partiziun mez a mez u da desister da la cumpensaziun dal provediment professiunal, controllescha la dretgira d’uffizi, sch’in provediment adequat da vegliadetgna e d’invaliditad resta garantì.[^art_280-4]
 
 [^art_280-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_280-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_280-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_280-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
-###### Art. 281 Mancanza d’ina cunvegna davart la cumpensaziun da il provediment professiunal[^art_281-1] <a id="art-281"></a>
+###### Art. 281 Mancanza d’ina cunvegna davart la cumpensaziun dal provediment professiunal[^art_281-1] <a id="art-281"></a>
 
-<sup>1</sup> Sch’i na reussescha betg da far ina cunvegna, ma sch’ils dabuns e las rentas èn clers, decida la dretgira tenor las prescripziuns dal CCS[^art_281-2] e da la Lescha dals 17 da december 1993[^art_281-3] davart la libra circulaziun (LFLP) davart la proporziun da la partiziun (art. 122–124*e* CCS en cumbinaziun cun art. 22–22*f* LFLP), fixescha l’import che sto vegnir assegnà e sa procura – fixond in termin – tar las instituziuns participadas da il provediment professiunal la conferma che la regulaziun ch’è vegnida prendida en mira è realisabla.[^art_281-4]
+<sup>1</sup> Sch’i na reussescha betg da far ina cunvegna, ma sch’ils dabuns e las rentas èn clers, decida la dretgira tenor las prescripziuns dal CCS[^art_281-2] e da la Lescha dals 17 da december 1993[^art_281-3] davart la libra circulaziun (LFLP) davart la proporziun da la partiziun (art. 122–124*e* CCS en cumbinaziun cun art. 22–22*f* LFLP), fixescha l’import che sto vegnir assegnà e sa procura – fixond in termin – tar las instituziuns participadas dal provediment professiunal la conferma che la regulaziun ch’è vegnida prendida en mira è realisabla.[^art_281-4]
 
 <sup>2</sup> L’artitgel 280 alinea 2 vala tenor il senn.
 
@@ -2529,8 +2538,8 @@ Las partidas ston esser preschentas persunalmain a las tractativas, nun che la d
 
 - a. la decisiun davart la proporziun da la partiziun;
 - b. la data da la maridaglia e la data dal divorzi;
-- c.[^art_281-6] las instituziuns da il provediment professiunal, nua ch’ils conjugals han previsiblamain dabuns, e l’autezza da quests dabuns;
-- d.[^art_281-7] las instituziuns da il provediment professiunal che pajan rentas als conjugals, l’autezza da questas rentas e las parts da rentas concedidas.
+- c.[^art_281-6] las instituziuns dal provediment professiunal, nua ch’ils conjugals han previsiblamain dabuns, e l’autezza da quests dabuns;
+- d.[^art_281-7] las instituziuns dal provediment professiunal che pajan rentas als conjugals, l’autezza da questas rentas e las parts da rentas concedidas.
 
 [^art_281-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_281-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
@@ -2711,7 +2720,7 @@ Per plants independents vala la procedura simplifitgada.
 <sup>3</sup> Sche l’uffant ch’è abel da giuditgar fa la dumonda d’ina represchentanza, sto quella vegnir ordinada. L’uffant po contestar cun recurs, sche la represchentanza na vegn betg ordinada.
 
 [^art_299-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
-[^art_299-2]: Versiun tenor l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_299-2]: Versiun tenor l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899))..
 [^art_299-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 [^art_299-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -2756,7 +2765,7 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 
 [^art_301a-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-#### 2. chapitel Procedura summarica: Champ d’applicaziun**[^2_chapitel_procedura_summarica_champ_d_a-1]**
+#### 2. chapitel Procedura summarica: champ d’applicaziun**[^2_chapitel_procedura_summarica_champ_d_a-1]**
 
 [^2_chapitel_procedura_summarica_champ_d_a-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -2778,7 +2787,7 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 
 #### 3. chapitel Plant sin mantegniment e plant da paternitad**[^3_chapitel_plant_sin_mantegniment_e_plan-1]**
 
-[^3_chapitel_plant_sin_mantegniment_e_plan-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^3_chapitel_plant_sin_mantegniment_e_plan-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS **2****015** 4299; [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ##### Art. 303 Mesiras preventivas <a id="art-303"></a>
 
@@ -2952,7 +2961,7 @@ Cun appellaziun pon ins far valair:
 - a. confermar la decisiun contestada;
 - b. decider da nov; u
   refusar la chaussa per mauns da l’emprima instanza, sche:
-  - 1. ina part essenziala dal plant n’è betg vegnida giuditgada, u sche
+  - 1. ina part essenziala dal plant n’è betg vegnida giuditgada, u
   - 2. ils fatgs ston vegnir cumplettads en parts essenzialas.
 - c.
 
@@ -3055,11 +3064,12 @@ L’instanza da recurs po supplitgar l’instanza precedenta da prender posiziun
 
 <sup>2</sup> La revisiun pervia d’ina violaziun da la Convenziun europeica dals dretgs umans dals 4 da november 1950[^art_328-1] (CEDU) po vegnir pretendida, sche:
 
-- a. la Curt europeica dals dretgs umans ha constatà en ina sentenzia definitiva che la CEDU u ch’ils protocols latiers èn vegnids violads;
+- a.[^art_328-2] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
 - b. ina indemnisaziun n’è betg adattada per egualisar las consequenzas da la violaziun; e
 - c. la revisiun è necessaria per eliminar la violaziun.
 
 [^art_328-1]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_328-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 329 Dumonda da revisiun e termins da revisiun <a id="art-329"></a>
 
@@ -3175,11 +3185,15 @@ La decisiun davart ina prestaziun cundiziunada u davart ina prestaziun che depen
 - d. ina mesira repressiva sco la confiscaziun d’ina chaussa movibla u sco la rumida d’in bain immobigliar; u
 - e. in’execuziun d’uffizi.
 
+<sup>1bis</sup> Sche la decisiun cuntegna in scumond tenor l’artitgel 28*b* CCS[^art_343-2], po la dretgira d’execuziun ordinar – sin dumonda dal petent – ina surveglianza electronica tenor l’artitgel 28*c* CCS.[^art_343-3]
+
 <sup>2</sup> La partida che ha pers e terzas persunas ston dar las infurmaziuns necessarias e tolerar las perquisiziuns necessarias.
 
 <sup>3</sup> La persuna che sto far l’execuziun po pretender l’agid da las autoritads cumpetentas.
 
 [^art_343-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_343-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_343-3]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da schan. 2022 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 344 Deposiziun d’ina decleranza da voluntad <a id="art-344"></a>
 
@@ -3652,12 +3666,13 @@ Suenter avair tadlà las partidas po l’instanza da recurs refusar la sentenzia
 
 <sup>2</sup> La revisiun pervia d’ina violaziun da la CEDU[^art_396-2] po vegnir pretendida, sche:
 
-- a. la curt europeica dals dretgs umans ha constatà en ina sentenzia definitiva che la CEDU u ch’ils protocols latiers èn vegnids violads;
+- a.[^art_396-3] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
 - b. ina indemnisaziun n’è betg adattada per cumpensar las consequenzas da la violaziun; e
 - c. la revisiun è necessaria per eliminar la violaziun.
 
 [^art_396-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 [^art_396-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_396-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 397 Termins <a id="art-397ter"></a>
 
@@ -3793,7 +3808,7 @@ Data da l’entrada en vigur: 1. da schaner 2011[^art_408-1]
 
 La Lescha federala dals 24 da mars 2000[^i_aboliziun_dal_dretg_vertent-1] davart la cumpetenza en chaussas civilas vegn abolida.
 
-[^i_aboliziun_dal_dretg_vertent-1]: [[AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374), [**2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)agiunta cifra 3, [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)agiunta cifra 14, [**2006** 5379](https://fedlex.data.admin.ch/eli/oc/2006/822)agiunta cifra II 2]
+[^i_aboliziun_dal_dretg_vertent-1]: [[AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [**2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)agiunta cifra 3; [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)agiunta cifra 14; [**2006** 5379](https://fedlex.data.admin.ch/eli/oc/2006/822)agiunta cifra II 2]
 
 #### II. Midada dal dretg vertent
 
@@ -3809,32 +3824,28 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
 ### Disposiziuns da coordinaziun
 
-#### 1. Coordinaziun dal cudesch da procedura civila svizzer cun la nova Lescha federala davart la responsabladad civila per l’energia nucleara
+#### 1. Coordinaziun dal Cudesch da procedura civila svizzer cun la nova Lescha federala davart la responsabladad civila per l’energia nucleara
 
-*Independentamain dal fatg, sche la Lescha federala dals 13 da zercladur 2008*[^1_coordinaziun_dal_cudesch_da_procedura_-1] *davart la responsabladad civila per l’energia nucleara (nova LRCN) u sch’il Cudesch da procedura civila svizzer dals 19 da december 2008 (CPC) entra en vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:*
+*Independentamain dal fatg, sche la Lescha federala dals 13 da zercladur 2008*[^1_coordinaziun_dal_cudesch_da_procedura_-1] *davart la responsabladad civila per l’energia nucleara (nova LRCN) u sch’il Cudesch* *da procedur**a civila svizzer dals 19 da december 2008 (CPC) entra en vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:*
 
-[^1_coordinaziun_dal_cudesch_da_procedura_-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
+[^1_coordinaziun_dal_cudesch_da_procedura_-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); en vigur dapi il 1. da schan. 2022, publitgà ils 27 da schan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
 
-Art. 5 al. 1 lit. e1 Il dretg chantunal designescha la dretgira ch’è cumpetenta sco suletta instanza chantunala per: - e. dispitas tenor la Lescha federala dals 13 da zercladur 2008[^1_coordinaziun_dal_cudesch_da_procedura_-2] davart la responsabladad civila per l’energia nucleara;
+…[^1_coordinaziun_dal_cudesch_da_procedura_-2]
 
-[^1_coordinaziun_dal_cudesch_da_procedura_-2]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
-
-Art. 38a Donns nuclears1 Per plants che resultan tras accidents nuclears è stringentamain cumpetenta la dretgira da quel chantun, nua che l’accident ha gì lieu. 2 Sche quest chantun na po betg vegnir definì cun tschertezza, è stringentamain cumpetenta la dretgira da quel chantun, nua che l’implant nuclear dal possessur responsabel è situà. 3 Sch’igl existan pliras dretgiras cumpetentas tenor questas reglas, è stringentamain cumpetenta la dretgira da quel chantun che ha il liom il pli stretg cun l’accident e ch’è pertutgà il pli fitg da las consequenzas da l’accident.
+[^1_coordinaziun_dal_cudesch_da_procedura_-2]: Las midadas pon vegnir consultadas en la [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262).
 
 #### 2. Coordinaziun da la cifra 19 da l’agiunta 1 cun la nova LRCN
 
-*Independentamain dal fatg, sche la nova LRCN*[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1] *u sch’il CPC entra en vigur sco emprim, vegn midada la cifra 19 da l’agiunta 1 dal CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – e la nova LRCN vegn midada tenor la cifra 20 da l’agiunta 1 dal CPC.*
+*Independentamain dal fatg, sche la nova LRCN*[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1] *u sch’il CPC entra en vigur sco emprim, vegn midada la cifra 19 da l’agiunta 1 dal CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem tem**p – e la nova LRCN vegn midada tenor la cifra 20 da l’agiunta 1 dal CPC.*
 
-[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
+[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); en vigur dapi il 1. da schan. 2022, publitgà ils 27 da schan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
 
 #### 3. Coordinaziun cun la midada dals 19 da december 2008 dal CCS (protecziun da creschids, dretg da persunas e dretg dals uffants)
 
-*Independentamain dal fatg, sche la midada dals 19 da december 2008*[^3_coordinaziun_cun_la_midada_dals_19_da_-1] *dal CCS (protecziun da creschids, dretg da persunas e dretg dals uffants) u sch**’**il Cudesch da procedura civila svizzer (CPC) entra en vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:*
+*Independentamain dal fatg, sche la midada dals 19 da* *december 2008*[^3_coordinaziun_cun_la_midada_dals_19_da_-1] *dal CCS (protecziun da creschids, dretg da persunas e dretg dals uffants) u sch**’**il Cudesch da procedura civila svizzer (CPC) entra en vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en cas che las duas lesch**as entran en vigur a medem temp – sco suonda:*
 
 [^3_coordinaziun_cun_la_midada_dals_19_da_-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 …[^3_coordinaziun_cun_la_midada_dals_19_da_-2]
 
-[^3_coordinaziun_cun_la_midada_dals_19_da_-2]: Las midadas pon vegnir consultadas en la [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262).
-
-Cuntegn
+[^3_coordinaziun_cun_la_midada_dals_19_da_-2]: Las midadas pon vegnir consultadas en la [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)..
