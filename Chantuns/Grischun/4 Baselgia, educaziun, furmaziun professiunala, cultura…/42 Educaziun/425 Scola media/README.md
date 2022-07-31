@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 15](https://img.shields.io/badge/Decrets-15-A3261F)
+![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
 
 ## Decrets
 
@@ -19,7 +19,4 @@
 | [425.140](425.140%20Ordinaziun%20davart%20la%20scola%20media%20spezialisada%20%28OSMS%29.md) | Ordinaziun davart la scola media spezialisada | OSMS | 2005-08-01 | 2021-09-01 ([GR 2021-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36884/pdf_file)) |
 | [425.170](425.170%20Ordinaziun%20davart%20las%20chasas%20da%20dimora%20en%20ils%20fatgs%20da%20scola%20media%20%28ODM%29.md) | Ordinaziun davart las chasas da dimora en ils fatgs da scola media | ODM | 2019-08-01 | 2019-08-01 ([GR 2019-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3550/pdf_file)) |
 | [425.185](425.185%20Renconuschientscha%20da%20l%27examen%20da%20qualificaziun%20per%20magisters%20secundars%20e%20magisters%20spezialisads%E2%80%A6.md) | Renconuschientscha da l'examen da qualificaziun per magisters secundars e magisters spezialisads dal stgalim da la scola secundara a l'universitad da Turitg |  | 1983-02-07 | 1983-02-07 |
-| [425.400](425.400%20Curs%20da%20rumantsch%20per%20na%20Rumantschs%20a%20la%20scola%20chantunala%20grischuna.md) | Curs da rumantsch per na Rumantschs a la scola chantunala grischuna |  | 1947-09-01 | 1947-09-01 |
-| [425.450](425.450%20Reglament%20per%20la%20musica%20da%20cadettas%20e%20da%20cadets%20da%20la%20scola%20chantunala.md) | Reglament per la musica da cadettas e da cadets da la scola chantunala |  | 2005-09-01 | 2005-09-01 |
 | [425.500](425.500%20Ordinaziun%20davart%20il%20diever%20e%20las%20taxas%20da%20las%20scolas%20medias%E2%80%A6%20%28ODT%20da%20las%20scolas%20medias%20chantunalas%29.md) | Ordinaziun davart il diever e las taxas da las scolas medias cun purtaders chantunals | ODT da las scolas medias chantunalas | 1998-08-01 | 2022-08-01 ([GR 2022-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36980/pdf_file)) |
-| [425.550](425.550%20Ordinaziun%20davart%20las%20collecziuns%20da%20meds%20d%27instrucziun%20e%20davart%20las%20bibliotecas%20da%20scola%20a%20la%20scola%E2%80%A6.md) | Ordinaziun davart las collecziuns da meds d'instrucziun e davart las bibliotecas da scola a la scola chantunala grischuna |  | 2005-09-01 | 2012-12-01 |
