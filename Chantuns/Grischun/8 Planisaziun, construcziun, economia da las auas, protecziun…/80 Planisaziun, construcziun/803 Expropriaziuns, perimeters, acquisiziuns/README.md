@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
+![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
 
 ## Decrets
 
@@ -12,8 +12,6 @@
 | [803.110](803.110%20Ordinaziun%20d%27expropriaziun%20dal%20chantun%20Grischun%20%28OExp%29.md) | Ordinaziun d'expropriaziun dal chantun Grischun | OExp | 2000-03-28 | 2009-01-01 ([GR 2008-053](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1867/pdf_file)) |
 | [803.200](803.200%20Lescha%20da%20perimeter%20dal%20chantun%20Grischun.md) | Lescha da perimeter dal chantun Grischun |  | 2005-11-01 | 2018-01-01 ([GR 2017-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3358/pdf_file)) |
 | [803.210](803.210%20Directivas%20per%20las%20cumissiuns%20da%20perimeter%20numnadas%20da%20la%20regenza.md) | Directivas per las cumissiuns da perimeter numnadas da la regenza |  | 1981-01-01 | 2008-01-01 |
-| [803.300](803.300%20Lescha%20da%20submissiun%20%28LSub%29.md) | Lescha da submissiun | LSub | 2004-07-01 | 2014-01-01 |
-| [803.310](803.310%20Ordinaziun%20da%20submissiun%20%28Osub%29.md) | Ordinaziun da submissiun | Osub | 2004-07-01 | 2004-07-01 |
 | [803.500](803.500%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20interchantunala%20davart%20las%20acquisiziuns%20publicas.md) | Participaziun dal chantun Grischun a la cunvegna interchantunala davart las acquisiziuns publicas dals 15 da mars 2001 |  | 2004-05-25 | 2004-05-25 ([GR 2004-020](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/979/pdf_file)) |
 | [803.510](803.510%20Cunvegna%20interchantunala%20davart%20las%20acquisiziuns%20publicas%20%28CIAP%29.md) | Cunvegna interchantunala davart las acquisiziuns publicas | CIAP | 2004-05-25 | 2004-05-25 |
 | [803.600](803.600%20Lescha%20introductiva%20tar%20la%20Cunvegna%20interchantunala%20davart%20las%20acquisiziuns%20publicas%20%28LItCIAP%29.md) | Lescha introductiva tar la Cunvegna interchantunala davart las acquisiziuns publicas | LItCIAP | 2022-10-01 | 2022-10-01 ([GR 2022-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37043/pdf_file)) |
