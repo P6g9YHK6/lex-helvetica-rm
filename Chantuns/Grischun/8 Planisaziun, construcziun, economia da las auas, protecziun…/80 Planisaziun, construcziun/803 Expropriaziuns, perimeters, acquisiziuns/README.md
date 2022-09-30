@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 9](https://img.shields.io/badge/Decrets-9-A3261F)
+![Decrets: 10](https://img.shields.io/badge/Decrets-10-A3261F)
 
 ## Decrets
 
@@ -17,3 +17,4 @@
 | [803.500](803.500%20Participaziun%20dal%20chantun%20Grischun%20a%20la%20cunvegna%20interchantunala%20davart%20las%20acquisiziuns%20publicas.md) | Participaziun dal chantun Grischun a la cunvegna interchantunala davart las acquisiziuns publicas dals 15 da mars 2001 |  | 2004-05-25 | 2004-05-25 ([GR 2004-020](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/979/pdf_file)) |
 | [803.510](803.510%20Cunvegna%20interchantunala%20davart%20las%20acquisiziuns%20publicas%20%28CIAP%29.md) | Cunvegna interchantunala davart las acquisiziuns publicas | CIAP | 2004-05-25 | 2004-05-25 |
 | [803.600](803.600%20Lescha%20introductiva%20tar%20la%20Cunvegna%20interchantunala%20davart%20las%20acquisiziuns%20publicas%20%28LItCIAP%29.md) | Lescha introductiva tar la Cunvegna interchantunala davart las acquisiziuns publicas | LItCIAP | 2022-10-01 | 2022-10-01 ([GR 2022-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37043/pdf_file)) |
+| [803.610](803.610%20Ordinaziun%20tar%20la%20Lescha%20introductiva%20tar%20la%20Cunvegna%20interchantunala%20davart%20las%E2%80%A6%20%28ORtLItCIAP%29.md) | Ordinaziun tar la Lescha introductiva tar la Cunvegna interchantunala davart las acquisiziuns publicas | ORtLItCIAP | 2022-10-01 | 2022-10-01 ([GR 2022-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37046/pdf_file)) |
