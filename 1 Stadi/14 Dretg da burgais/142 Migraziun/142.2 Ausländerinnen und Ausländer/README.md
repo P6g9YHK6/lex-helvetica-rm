@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [142.20](142.20%20Lescha%20federala%20davart%20las%20persunas%20estras%20%28LEst%29.md) | Lescha federala dals 16 da december 2005 davart las persunas estras (LEst) | LEst | 2008-01-01 | 2022-09-01 ([AS 2022 462](https://fedlex.data.admin.ch/eli/oc/2022/462)) |
+| [142.20](142.20%20Lescha%20federala%20davart%20las%20persunas%20estras%20%28LEst%29.md) | Lescha federala dals 16 da december 2005 davart las persunas estras (LEst) | LEst | 2008-01-01 | 2022-11-22 ([AS 2021 365](https://fedlex.data.admin.ch/eli/oc/2021/365)) |
