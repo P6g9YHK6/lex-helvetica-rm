@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
+![Decrets: 8](https://img.shields.io/badge/Decrets-8-A3261F)
 
 ## Decrets
 
@@ -14,4 +14,5 @@
 | [710.200](710.200%20Ordinaziun%20da%20finanzas%20per%20las%20vischnancas.md) | Ordinaziun da finanzas per las vischnancas |  | 2012-12-01 | 2015-01-01 ([GR 2014-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2959/pdf_file)) |
 | [710.300](710.300%20Lescha%20davart%20la%20surveglianza%20da%20las%20finanzas%20%28LSFi%29.md) | Lescha davart la surveglianza da las finanzas | LSFi | 2012-03-01 | 2017-01-01 ([GR 2016-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
 | [710.300](710.300%20Ordinaziun%20davart%20la%20controlla%20da%20finanzas%20dal%20chantun%20Grischun%20%281997%29.md) | Ordinaziun davart la controlla da finanzas dal chantun Grischun |  | 1997-01-01 | 2008-01-01 |
+| [710.400](710.400%20Ordinaziun%20davart%20la%20realisaziun%20da%20la%20public%20corporate%20governance%20per%20il%20chantun%20Grischun.md) | Ordinaziun davart la realisaziun da la public corporate governance per il chantun Grischun |  | 2011-01-01 | 2023-01-01 ([GR 2022-051](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37109/pdf_file)) |
 | [710.600](710.600%20Reglament%20per%20pajar%20contribuziuns%20or%20da%20la%20finanziaziun%E2%80%A6%20%28reglament%20davart%20la%20lottaria%20naziunala%2C%20RLN%29.md) | Reglament per pajar contribuziuns or da la finanziaziun speziala "lottaria naziunala" | reglament davart la lottaria naziunala, RLN | 1998-01-01 | 2018-01-01 ([GR 2017-040](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3376/pdf_file)) |
