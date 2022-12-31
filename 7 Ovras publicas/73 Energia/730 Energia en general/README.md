@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [730.0](730.0%20Lescha%20d%27energia%20%28LEn%29.md) | Lescha dals 30 da settember 2016 d'energia (LEn) | LEn | 2018-01-01 | 2022-10-01 ([AS 2022 543](https://fedlex.data.admin.ch/eli/oc/2022/543)) |
+| [730.0](730.0%20Lescha%20d%27energia%20%28LEn%29.md) | Lescha dals 30 da settember 2016 d'energia (LEn) | LEn | 2018-01-01 | 2023-01-01 ([AS 2022 729](https://fedlex.data.admin.ch/eli/oc/2022/729)) |
