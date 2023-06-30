@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [910.1](910.1%20Lescha%20federala%20davart%20l%27agricultura%20%28Lescha%20d%27agricultura%2C%20LAgr%29.md) | Lescha federala dals 29 d'avrigl 1998 davart l'agricultura (Lescha d'agricultura, LAgr) | LAgr | 1999-01-01 | 2023-01-01 ([AS 2022 263](https://fedlex.data.admin.ch/eli/oc/2022/263)) |
+| [910.1](910.1%20Lescha%20federala%20davart%20l%27agricultura%20%28Lescha%20d%27agricultura%2C%20LAgr%29.md) | Lescha federala dals 29 d'avrigl 1998 davart l'agricultura (Lescha d'agricultura, LAgr) | LAgr | 1999-01-01 | 2023-07-01 ([AS 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
