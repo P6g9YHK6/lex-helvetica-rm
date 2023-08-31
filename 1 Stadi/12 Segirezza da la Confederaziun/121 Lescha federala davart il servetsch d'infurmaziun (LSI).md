@@ -3,8 +3,8 @@ sr: "121"
 title: "Lescha federala dals 25 da settember 2015 davart il servetsch d'infurmaziun (LSI)"
 short: "LSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20210701/rm"
-version_date: "2021-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20230901/rm"
+version_date: "2023-09-01"
 type: "Lescha federala"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -17,7 +17,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 (LSI)
 
-dals 25 da settember 2015 (versiun dal 1. da fanadur 2021)
+dals 25 da settember 2015 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -192,8 +192,10 @@ Funtaunas d’infurmaziun publicas èn en spezial:
 
 - a. las medias accessiblas a la publicitad;
 - b. ils registers da las autoritads da la Confederaziun e dals chantuns ch’èn accessibels a la publicitad;
-- c. las collecziuns da datas da persunas privatas ch’ellas han rendì accessiblas a la publicitad;
+- c.[^art_13-1] las datas persunalas che persunas privatas han rendì accessiblas a la publicitad;
 - d. las decleraziuns fatgas en la publicitad.
+
+[^art_13-1]: Versiun tenor la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 14 Observaziuns en lieus publics ed accessibels libramain <a id="art-14"></a>
 
@@ -606,13 +608,15 @@ En cas d’infurmaziuns tenor l’artitgel 19 u 20 resta observà il secret prof
 
 #### Art. 44 Princips <a id="art-44"></a>
 
-<sup>1</sup> Il SIC e las autoritads executivas chantunalas dastgan elavurar datas da persunas, inclusiv datas spezialmain sensiblas e profils da persunalitad.
+<sup>1</sup> Il SIC e las autoritads executivas chantunalas dastgan elavurar datas persunalas, inclusiv datas persunalas che permettan da giuditgar il grad da privlusadad d’ina persuna, e quai independentamain dal fatg, sch’i sa tracta da datas persunalas spezialmain sensiblas u betg.[^art_44-1]
 
 <sup>2</sup> Il SIC po cuntinuar ad elavurar infurmaziuns che sa mussan sco dischinfurmaziuns u sco infurmaziuns faussas, sche quai è necessari per giuditgar la situaziun u ina funtauna. El designescha las datas respectivas sco betg correctas.
 
 <sup>3</sup> El po transferir las medemas datas en plirs sistems d’infurmaziun. Valair valan las prescripziuns dal sistem d’infurmaziun respectiv.
 
 <sup>4</sup> El po correlar las datas entaifer in sistem d’infurmaziun ed evaluar quellas en moda automatisada.
+
+[^art_44-1]: Versiun tenor la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 45 Garanzia da qualitad <a id="art-45"></a>
 
@@ -634,11 +638,13 @@ En cas d’infurmaziuns tenor l’artitgel 19 u 20 resta observà il secret prof
 
 #### Art. 46 Elavuraziun da datas en ils chantuns <a id="art-46"></a>
 
-<sup>1</sup> Las autoritads executivas chantunalas na mainan naginas atgnas collecziuns da datas applitgond questa lescha.
+<sup>1</sup> Las autoritads executivas chantunalas na mainan naginas atgnas bancas da datas en applicaziun da questa lescha.[^art_46-1]
 
 <sup>2</sup> Sch’ils chantuns elavuran datas en atgna cumpetenza, procuran els che las datas chantunalas na cuntegnian naginas infurmaziuns davart l’existenza e davart il cuntegn da las datas da la Confederaziun.
 
 <sup>3</sup> Las autoritads executivas chantunalas dastgan dar vinavant giudicaments da la situaziun e datas ch’ellas han survegnì dal SIC, sche quai è necessari per giuditgar mesiras per proteger la segirezza u per impedir ina periclitaziun considerabla. Il Cussegl federal regla a tge posts che questas datas dastgan vegnir surdadas ed en tge dimensiun che quai è admess.
+
+[^art_46-1]: Versiun tenor la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### 2. secziun Sistems d’infurmaziun per las activitads infurmativas
 
@@ -800,7 +806,7 @@ Il SIC attribuescha las datas ch’entran sco suonda:
 - d. la segirezza da las datas.
 
 [^art_58-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_58-2]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR **171.10**).
+[^art_58-2]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 
 ### 4. secziun Disposiziuns spezialas davart la protecziun da datas
 
@@ -825,7 +831,7 @@ Il SIC examinescha avant mintga communicaziun da datas da persunas u da products
 
 <sup>1</sup> Il SIC po communitgar datas da persunas u glistas da datas da persunas a l’exteriur. Avant mintga communicaziun examinescha el, sche las premissas giuridicas per la communicaziun èn ademplidas.
 
-<sup>2</sup> Sche la legislaziun dal stadi che retschaiva las datas na garantescha nagina protecziun da datas adequata, pon vegnir communitgadas datas da persunas a quest stadi – en divergenza da l’artitgel 6 alinea 2 da la Lescha federala dals 19 da zercladur 1992[^art_61-1] davart la protecziun da datas (LPD) – mo, sche la Svizra tgira relaziuns diplomaticas cun quel ed ina da las suandantas premissas è ademplida:
+<sup>2</sup> Sche la legislaziun dal stadi che retschaiva las datas na garantescha nagina protecziun da datas adequata, pon vegnir communitgadas datas da persunas a quest stadi – en divergenza da l’artitgel 16 alinea 1 da la Lescha federala dals 25 da settember 2020[^art_61-1] davart la protecziun da datas (LPD) – mo, sche la Svizra tgira relaziuns diplomaticas cun tal e sch’ina da las suandantas premissas è ademplida:[^art_61-2]
 
 - a. la Svizra è obligada da communitgar ad el las datas da persunas sin fundament d’ina lescha u d’in contract internaziunal;
 - b. quai è necessari per proteger in interess da segirezza public predominant da la Svizra u dal stadi che retschaiva las datas da persunas sco per impedir u per sclerir in delict grev ch’è chastiabel er en Svizra;
@@ -837,12 +843,13 @@ Il SIC examinescha avant mintga communicaziun da datas da persunas u da products
 
 <sup>4</sup> El po communitgar en la procedura d’invista datas da persunas ad organs da segirezza da l’exteriur, dals quals ils stadis garanteschan in nivel da protecziun da datas adequat e cun ils quals la Svizra ha fatg in contract tenor l’artitgel 70 alinea 3.
 
-<sup>5</sup> Las datas da persunas na dastgan betg vegnir communitgadas ad in organ da segirezza da l’exteriur, sche la persuna pertutgada è exponida tras quai al privel d’in chasti dubel ubain a dischavantatgs serius per il corp e per la vita en il senn da la Convenziun dals 4 da november 1950[^art_61-2] per la protecziun dals dretgs umans u d’autras cunvegnas internaziunalas ch’èn vegnidas ratifitgadas da la Svizra.
+<sup>5</sup> Las datas da persunas na dastgan betg vegnir communitgadas ad in organ da segirezza da l’exteriur, sche la persuna pertutgada è exponida tras quai al privel d’in chasti dubel ubain a dischavantatgs serius per il corp e per la vita en il senn da la Convenziun dals 4 da november 1950[^art_61-3] per la protecziun dals dretgs umans u d’autras cunvegnas internaziunalas ch’èn vegnidas ratifitgadas da la Svizra.
 
 <sup>6</sup> Sche las datas da persunas vegnan duvradas en ina procedura giuridica, valan las disposiziuns decisivas davart l’assistenza giudiziala.
 
 [^art_61-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_61-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_61-2]: Versiun tenor la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_61-3]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 #### Art. 62 Communicaziun da datas da persunas a terzas persunas <a id="art-62"></a>
 
@@ -877,27 +884,31 @@ La communicaziun da datas da persunas a terzas persunas è admissibla mo, sche:
 
 <sup>1</sup> Il IFPDT fa l’examinaziun tenor l’artitgel 63 alinea 3 sin dumonda da la persuna petenta.
 
-<sup>2</sup> El communitgescha a quella ubain ch’i na vegnian betg elavuradas illegalmain datas davart ella ubain ch’el haja drizzà al SIC ina recumandaziun en il senn da l’artitgel 27 LPD[^art_64-1] per eliminar sbagls ch’el haja constatà tar l’elavuraziun da las datas u concernent la suspensiun da l’infurmaziun.
+<sup>2</sup> Il IFPDT communitgescha a la persuna petenta che naginas datas davart ella na vegnian elavuradas illegalmain, ubain ch’el haja constatà sbagls tar l’elavuraziun da las datas u concernent la suspensiun da l’infurmaziun ed haja avert ina inquisiziun tenor l’artitgel 49 LPD[^art_64-1].[^art_64-2]
 
-<sup>3</sup> El renda attent la persuna petenta ch’ella possia pretender dal Tribunal administrativ federal d’examinar questa communicaziun ubain l’execuziun da la recumandaziun.
+<sup>3</sup> …[^art_64-3]
 
-<sup>4</sup> Per la recumandaziun tenor l’alinea 2 vala l’artitgel 27 alineas 4–6 LPD confurm al senn.
+<sup>4</sup> Sch’il IFPDT constatescha sbagls tar l’elavuraziun da las datas u concernent la suspensiun da l’infurmaziun, dispona el, ch’il SIC elimineschia quests sbagls.[^art_64-4]
 
-<sup>5</sup> Sche la persuna petenta preschenta en moda vardaivla ch’ella haja in donn considerabel ed irreparabal pervia da la suspensiun d’ina infurmaziun, po il IFPDT recumandar al SIC da dar excepziunalmain immediatamain infurmaziuns, nun ch’i resultia da quai ina periclitaziun da la segirezza interna u externa.
+<sup>5</sup> Sche la persuna petenta preschenta en moda vardaivla ch’ella haja in donn considerabel ed irreparabel pervia da la suspensiun d’ina infurmaziun, po il IFPDT disponer, ch’il SIC dettia excepziunalmain immediatamain infurmaziuns, premess che quai na chaschunia betg ina periclitaziun da la segirezza interna u externa.[^art_64-5]
 
 [^art_64-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_64-2]: Versiun tenor la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_64-3]: Abolì tras la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, cun effect dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_64-4]: Versiun tenor la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_64-5]: Versiun tenor la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
-#### Art. 65 Examinaziun tras il Tribunal administrativ federal <a id="art-65"></a>
+#### Art. 65[^art_65-1] <a id="art-65"></a>
 
-<sup>1</sup> Sin dumonda da la persuna petenta fa il Tribunal administrativ federal l’examinaziun tenor l’artitgel 64 alinea 3 e la communitgescha suenter, ch’el haja fatg quella.
-
-<sup>2</sup> Sch’igl ha dà sbagls tar l’elavuraziun da las datas ubain concernent la suspensiun da l’infurmaziun, drizza il Tribunal administrativ federal ina disposiziun al SIC per eliminar quels. Il medem vala, sche la recumandaziun dal IFPDT na vegn betg observada. Quel po far recurs cunter questa disposiziun tar il Tribunal federal.
+[^art_65-1]: Abolì tras la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, cun effect dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 66 Furma da la communicaziun ed exclusiun dals meds legals <a id="art-66"></a>
 
-<sup>1</sup> Las communicaziuns tenor ils artitgels 63 alinea 3, 64 alinea 2 e 65 alinea 1 vegnan adina formuladas da maniera identica e na vegnan betg motivadas.
+<sup>1</sup> Las communicaziuns tenor ils artitgels 63 alinea 3 e 64 alinea 2 vegnan adina formuladas da maniera identica e na vegnan betg motivadas.[^art_66-1]
 
 <sup>2</sup> Ellas na pon betg vegnir contestadas da las persunas pertutgadas cun meds legals.
+
+[^art_66-1]: Versiun tenor la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 67 Excepziun dal princip da transparenza <a id="art-67"></a>
 
@@ -994,18 +1005,19 @@ La Lescha federala dals 17 da december 2004[^art_67-1] davart il princip da la t
 
 <sup>4bis</sup> La dretgira po diminuir il chasti tenor l’alinea 4 (art. 48*a* CP[^art_74-3]), sch’il delinquent sa stenta d’impedir ulteriuras activitads da l’organisaziun u da la gruppaziun.[^art_74-4]
 
-<sup>5</sup> Chastiabel è er tgi che commetta il malfatg a l’exteriur, sch’el vegn arrestà en Svizra e sch’el na vegn betg extradì. L’artitgel 7 alineas 4 e 5 CP è applitgabel.
+<sup>5</sup> Chastiabel è er tgi che commetta il malfatg a l’exteriur, sch’el vegn arrestà en Svizra e sch’el na vegn betg extradì. L’artitgel 7 alineas 4 e 5 CP[^art_74-5] è applitgabel.
 
-<sup>6</sup> La persecuziun ed il giudicament da las acziuns tenor ils alineas 4 e 5 suttastattan a la giurisdicziun federala.[^art_74-5]
+<sup>6</sup> La persecuziun ed il giudicament da las acziuns tenor ils alineas 4 e 5 suttastattan a la giurisdicziun federala.[^art_74-6]
 
-<sup>7</sup> Las autoritads cumpetentas communitgeschan tut las sentenzias, tut las decisiuns penalas e tut ils conclus da sistida immediatamain, gratuitamain e cumplettamain al SIC.[^art_74-6]
+<sup>7</sup> Las autoritads cumpetentas communitgeschan tut las sentenzias, tut las decisiuns penalas e tut ils conclus da sistida immediatamain, gratuitamain e cumplettamain al SIC.[^art_74-7]
 
 [^art_74-1]: Versiun tenor la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_74-2]: Versiun tenor la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 [^art_74-3]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 [^art_74-4]: Integrà tras la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
-[^art_74-5]: Versiun tenor la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
+[^art_74-5]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 [^art_74-6]: Versiun tenor la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
+[^art_74-7]: Versiun tenor la cifra II 1 da l’agiunta dal COF dals 25 da sett. 2020 davart l’approvaziun e la realisaziun da la Convenziun dal Cussegl da l’Europa per la prevenziun dal terrorissem e da ses protocol supplementar sco er davart il rinforzament da l’instrumentari penal cunter il terrorissem e la criminalitad organisada, en vigur dapi il 1. da fan. 2021 ([AS **2021** 360](https://fedlex.data.admin.ch/eli/oc/2021/360); [BBl **2018** 6427](https://fedlex.data.admin.ch/eli/fga/2018/2301)).
 
 ### 2. secziun Controlla e surveglianza dal SIC
 
@@ -1038,7 +1050,7 @@ Il SIC garantescha cun mesiras adattadas per segirar la qualitad e da controlla 
 
 <sup>4</sup> La relaziun da lavur dal manader sco er dal persunal da l’autoritad independenta da surveglianza sa drizza tenor la Lescha dals 24 da mars 2000[^art_77-1] davart il persunal da la Confederaziun. Il manader n’è betg suttamess al sistem da giudicat tenor l’artitgel 4 alinea 3 da la Lescha davart il persunal da la Confederaziun.[^art_77-2]
 
-[^art_77-1]: SR **172.220.1**
+[^art_77-1]: [SR **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
 [^art_77-2]: La rectificaziun da la Cumissiun da redacziun da l’AF dals 12 da mars 2020, publitgada ils 24 da mars 2020, concerna mo il text franzos ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 78 Incumbensas, recumandaziuns e dretgs da survegnir infurmaziuns da l’autoritad da surveglianza <a id="art-78"></a>
@@ -1051,11 +1063,13 @@ Il SIC garantescha cun mesiras adattadas per segirar la qualitad e da controlla 
 
 <sup>4</sup> Ella ha access a tut las infurmaziuns utilas ed a tut ils documents utils sco er a tut las localitads dals posts survegliads. Ella po pretender copias dals documents. En il rom da sia activitad da surveglianza po ella pretender infurmaziuns e l’invista da las actas d’auters posts da la Confederaziun e dals chantuns, uschenavant che questas infurmaziuns han in connex cun la collavuraziun da quests posts cun ils posts survegliads.
 
-<sup>5</sup> Per ademplir sia activitad da surveglianza po ella acceder a tut ils sistems d’infurmaziun ed a tut las collecziuns da datas dals posts survegliads; ella po er acceder a datas persunalas spezialmain sensiblas. Las datas retschertgadas en quest connex dastga ella arcunar mo fin che la controlla è terminada. Ils access a las differentas collecziuns da datas ston vegnir protocollads dal possessur da la collecziun da datas respectiva.
+<sup>5</sup> Per ademplir sia activitad da surveglianza po ella acceder a tut ils sistems d’infurmaziun ed a tut las bancas da datas dals posts survegliads; ella po er acceder a datas persunalas spezialmain sensiblas. Las datas retschertgadas en quest connex dastga ella arcunar mo, fin che la controlla è terminada. La persuna responsabla sto protocollar ils access als differents sistems d’infurmaziun ed a las differentas bancas da datas.[^art_78-1]
 
 <sup>6</sup> L’autoritad independenta da surveglianza communitgescha al DDPS en scrit il resultat da sias controllas. Ella po far recumandaziuns.
 
 <sup>7</sup> Il DDPS procura che las recumandaziuns vegnian realisadas. Sch’il DDPS refusa ina recumandaziun, suttametta el quella al Cussegl federal per laschar decider en chaussa.
+
+[^art_78-1]: Versiun tenor la cifra II 2 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 79 Instanza independenta da controlla per l’exploraziun via radio e via cabel <a id="art-79"></a>
 
@@ -1150,7 +1164,7 @@ L’aboliziun e la midada d’auters decrets vegnan regladas en l’agiunta.
 
 …[^art_87-1]
 
-[^art_87-1]: La disposiziun da coordinaziun po vegnir consultada en la AS **2017** 4095.
+[^art_87-1]: La disposiziun da coordinaziun po vegnir consultada en la [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
 
 ### Art. 88 Referendum ed entrada en vigur <a id="art-88"></a>
 
@@ -1172,7 +1186,7 @@ I
 
 La Lescha federala dals 3 d’october 2008[^aboliziun_e_midada_d_auters_decrets-1] davart las cumpetenzas en il sectur dal servetsch d’infurmaziun civil vegn abolida.
 
-[^aboliziun_e_midada_d_auters_decrets-1]: [[AS **2009** 6565](https://fedlex.data.admin.ch/eli/oc/2009/809), [**2012** 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)agiunta cifra 1 [5525](https://fedlex.data.admin.ch/eli/oc/2012/637), [**2014** 3223](https://fedlex.data.admin.ch/eli/oc/2014/553)]
+[^aboliziun_e_midada_d_auters_decrets-1]: [[AS **2009** 6565](https://fedlex.data.admin.ch/eli/oc/2009/809); [**2012** 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)agiunta cifra 1, [5525](https://fedlex.data.admin.ch/eli/oc/2012/637); [**2014** 3223](https://fedlex.data.admin.ch/eli/oc/2014/553)]
 
 II
 
@@ -1180,4 +1194,4 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 
 …[^aboliziun_e_midada_d_auters_decrets-2]
 
-[^aboliziun_e_midada_d_auters_decrets-2]: Las midadas pon vegnir consultadas en la [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)..
+[^aboliziun_e_midada_d_auters_decrets-2]: Las midadas pon vegnir consultadas en la [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
