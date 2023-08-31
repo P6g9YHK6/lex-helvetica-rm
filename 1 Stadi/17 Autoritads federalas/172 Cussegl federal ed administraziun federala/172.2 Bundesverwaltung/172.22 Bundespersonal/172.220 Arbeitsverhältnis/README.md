@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [172.220.1](172.220.1%20Lescha%20davart%20il%20persunal%20da%20la%20Confederaziun%20%28LPers%29.md) | Lescha dals 24 da mars 2000 davart il persunal da la Confederaziun (LPers) | LPers | 2001-01-01 | 2023-01-23 ([AS 2022 600](https://fedlex.data.admin.ch/eli/oc/2022/600)) |
+| [172.220.1](172.220.1%20Lescha%20davart%20il%20persunal%20da%20la%20Confederaziun%20%28LPers%29.md) | Lescha dals 24 da mars 2000 davart il persunal da la Confederaziun (LPers) | LPers | 2001-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
