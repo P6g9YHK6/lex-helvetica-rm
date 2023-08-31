@@ -3,8 +3,8 @@ sr: "272"
 title: "Cudesch da procedura civila svizzer dals 19 da december 2008 (Cudesch da procedura civila, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230101/rm"
-version_date: "2023-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230901/rm"
+version_date: "2023-09-01"
 type: "Lescha federala"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -17,7 +17,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 (Cudesch da procedura civila, CPC)
 
-dals 19 da december 2008 (versiun dal 1. da schaner 2023)
+dals 19 da december 2008 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -203,9 +203,10 @@ La dretgira al domicil u a la sedia d’ina da las partidas è cumpetenta per:
 - a. plants che resultan tras la violaziun da la persunalitad;
 - b. dumondas concernent il dretg da replica;
 - c. plants sin protecziun dal num e sin contestaziun d’ina midada dal num;
-- d. plants e dumondas tenor l’artitgel 15 da la Lescha federala dals 19 da zercladur 1992[^art_20-1] davart la protecziun da datas.
+- d.[^art_20-1] plants e dumondas tenor la Lescha federala dals 25 da settember 2020[^art_20-2] davart la protecziun da datas (LPD).
 
-[^art_20-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_20-1]: Versiun tenor la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_20-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ###### Art. 21 Decleranza da mort e da spariziun <a id="art-21"></a>
 
@@ -821,7 +822,11 @@ La dretgira po pretender da la partida accusanta in pajament anticipà fin a l�
 
 - a. en la procedura simplifitgada, cun excepziun da las dispitas dal dretg patrimonial tenor l’artitgel 243 alinea 1;
 - b. en la procedura da divorzi;
-- c. en proceduras summaricas, cun excepziun da la protecziun giuridica en cas clers (art. 257).
+- c. en proceduras summaricas, cun excepziun da la protecziun giuridica en cas clers (art. 257);
+- d.[^art_99-1] en proceduras pervia d’ina dispita tenor la LPD[^art_99-2].
+
+[^art_99-1]: Integrà tras la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_99-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 100 Gener ed autezza da la garanzia <a id="art-100"></a>
 
@@ -938,13 +943,16 @@ La decisiun da custs è contestabla en moda independenta mo cun in recurs.
 - c. che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula;
 - d. che resultan tras la relaziun da lavur sco er tenor la Lescha dals 6 d’october 1989[^art_113-3] davart l’intermediaziun da lavur fin ad ina valur en dispita da 30 000 francs;
 - e. tenor la Lescha da participaziun dals 17 da december 1993[^art_113-4];
-- f. che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala tenor la Lescha federala dals 18 da mars 1994[^art_113-5] davart l’assicuranza da malsauns.
+- f. che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala tenor la Lescha federala dals 18 da mars 1994[^art_113-5] davart l’assicuranza da malsauns;
+- g.[^art_113-6] tenor la LPD[^art_113-7].
 
 [^art_113-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_113-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
 [^art_113-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
 [^art_113-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
 [^art_113-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_113-6]: Integrà tras la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_113-7]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 114 Procedura da decisiun <a id="art-114"></a>
 
@@ -955,7 +963,8 @@ En la procedura da decisiun na vegnan concedids nagins custs da dretgira en disp
 - c. che resultan tras la relaziun da lavur sco er tenor la Lescha dals 6 d’october 1989[^art_114-3] davart l’intermediaziun da lavur fin ad ina valur en dispita da 30 000 francs;
 - d. tenor la Lescha da participaziun dals 17 da december 1993[^art_114-4];
 - e. che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala tenor la Lescha federala dals 18 da mars 1994[^art_114-5] davart l’assicuranza da malsauns;
-- f.[^art_114-6] pervia da violenza, smanatschas u persecuziuns tenor l’artitgel 28*b* CCS[^art_114-7] u concernent la surveglianza electronica tenor l’artitgel 28*c* CCS.
+- f.[^art_114-6] pervia da violenza, smanatschas u persecuziuns tenor l’artitgel 28*b* CCS[^art_114-7] u concernent la surveglianza electronica tenor l’artitgel 28*c* CCS;
+- g.[^art_114-8] tenor la LPD[^art_114-9].
 
 [^art_114-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_114-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
@@ -964,6 +973,8 @@ En la procedura da decisiun na vegnan concedids nagins custs da dretgira en disp
 [^art_114-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 [^art_114-6]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_114-7]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_114-8]: Integrà tras la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_114-9]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 115 Obligaziun da surpigliar ils custs <a id="art-115"></a>
 
@@ -2103,9 +2114,9 @@ Sche la procedura vegn terminada per auters motivs senza ina decisiun, vegn ella
 - a. tenor la Lescha d’egualitad dals 24 da mars 1995[^art_243-2];
 - b.[^art_243-3] pervia da violenza, smanatschas u persecuziuns tenor l’artitgel 28*b* CCS[^art_243-4] u concernent la surveglianza electronica tenor l’artitgel 28*c* CCS;
 - c. che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula, uschenavant ch’i èn pertutgads il deposit da tschains da locaziun e da fittanza, la protecziun cunter tschains da locaziun e da fittanza abusivs, la protecziun cunter la disditga u la prolungaziun da la relaziun da locaziun u da fittanza;
-- d. per far valair il dretg d’infurmaziun tenor la Lescha federala dals 19 da zercladur 1992[^art_243-5] davart la protecziun da datas;
-- e. tenor la Lescha da participaziun dals 17 da december 1993[^art_243-6];
-- f. che resultan tras assicuranzas supplementaras a l’assicuranza da malsaunas sociala tenor la Lescha federala dals 18 da mars 1994[^art_243-7] davart l’assicuranza da malsauns.
+- d.[^art_243-5] per far valair il dretg d’infurmaziun tenor l’artitgel 25 LPD[^art_243-6];
+- e. tenor la Lescha da participaziun dals 17 da december 1993[^art_243-7];
+- f. che resultan tras assicuranzas supplementaras a l’assicuranza da malsaunas sociala tenor la Lescha federala dals 18 da mars 1994[^art_243-8] davart l’assicuranza da malsauns.
 
 <sup>3</sup> Ella na vegn betg applitgada per dispitas davant l’unica instanza chantunala tenor ils artitgels 5 ed 8 e davant la dretgira commerziala tenor l’artitgel 6.
 
@@ -2113,9 +2124,10 @@ Sche la procedura vegn terminada per auters motivs senza ina decisiun, vegn ella
 [^art_243-2]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_243-3]: Versiun tenor la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_243-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_243-5]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_243-6]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_243-7]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_243-5]: Versiun tenor la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_243-6]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_243-7]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_243-8]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 #### Art. 244 Plant simplifitgà <a id="art-244"></a>
 
@@ -3789,9 +3801,17 @@ En proceduras ch’èn pendentas il mument che la midada dals 28 da settember 20
 
 [^5_chapitel_disposiziun_transitorica_da_l-1]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
-**Art. 407**d
+##### Art. 407*d* <a id="art-407d"></a>
 
 Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada dals 14 da december 2018 vala il dretg nov.
+
+#### 6. chapitel:[^6_chapitel_disposiziun_transitorica_da_l-1] Disposiziun transitorica da la midada dals 25 da settember 2020
+
+[^6_chapitel_disposiziun_transitorica_da_l-1]: Integrà tras la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+
+##### Art. 407*e* <a id="art-407e"></a>
+
+Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada dals 25 da settember 2020 vala il dretg nov.
 
 ### 4. titel Referendum ed entrada en vigur
 
