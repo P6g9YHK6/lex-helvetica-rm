@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [170.512](170.512%20Lescha%20federala%20davart%20las%20collecziuns%20dal%20dretg%20federal%20e%20davart%20il%20Fegl%20uffizial%20federal%20%28Lescha%E2%80%A6.md) | Lescha federala dals 24 da mars 1995 davart las collecziuns dal dretg federal e davart il Fegl uffizial federal (Lescha davart las publicaziuns uffizialas, LPubl) | LPubl | 2005-01-01 | 2022-07-01 ([AS 2015 3977](https://fedlex.data.admin.ch/eli/oc/2015/669)) |
+| [170.512](170.512%20Lescha%20federala%20davart%20las%20collecziuns%20dal%20dretg%20federal%20e%20davart%20il%20Fegl%20uffizial%20federal%20%28Lescha%E2%80%A6.md) | Lescha federala dals 24 da mars 1995 davart las collecziuns dal dretg federal e davart il Fegl uffizial federal (Lescha davart las publicaziuns uffizialas, LPubl) | LPubl | 2005-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
