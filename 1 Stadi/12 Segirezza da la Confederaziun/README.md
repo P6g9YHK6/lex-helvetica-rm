@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [121](121%20Lescha%20federala%20davart%20il%20servetsch%20d%27infurmaziun%20%28LSI%29.md) | Lescha federala dals 25 da settember 2015 davart il servetsch d'infurmaziun (LSI) | LSI | 2017-09-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [121](121%20Lescha%20federala%20davart%20il%20servetsch%20d%27infurmaziun%20%28LSI%29.md) | Lescha federala dals 25 da settember 2015 davart il servetsch d'infurmaziun (LSI) | LSI | 2017-09-01 | 2024-01-01 ([AS 2022 232](https://fedlex.data.admin.ch/eli/oc/2022/232)) |
