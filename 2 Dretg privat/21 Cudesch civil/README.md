@@ -14,4 +14,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [210](210%20Cudesch%20civil%20svizzer%20%28CCS%29.md) | Cudesch civil svizzer dals 10 da december 1907 | CCS | 1912-01-01 | 2023-09-01 ([AS 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [210](210%20Cudesch%20civil%20svizzer%20%28CCS%29.md) | Cudesch civil svizzer dals 10 da december 1907 | CCS | 1912-01-01 | 2024-01-01 ([AS 2022 452](https://fedlex.data.admin.ch/eli/oc/2022/452)) |
