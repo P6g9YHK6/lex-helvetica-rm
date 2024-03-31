@@ -2,10 +2,11 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 1](https://img.shields.io/badge/Decrets-1-A3261F)
+![Decrets: 2](https://img.shields.io/badge/Decrets-2-A3261F)
 
 ## Decrets
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
+| [177.100](177.100%20Lescha%20davart%20l%27administraziun%20digitala%20%28LAD%29.md) | Lescha davart l'administraziun digitala | LAD | 2024-04-01 | 2024-04-01 ([GR 2024-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37259/pdf_file)) |
 | [177.110](177.110%20Ordinaziun%20davart%20il%20e%E2%80%91conto%20%28OECo%29.md) | Ordinaziun davart il e‑conto | OECo | 2023-06-01 | 2023-06-01 ([GR 2023-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37157/pdf_file)) |
