@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [281.1](281.1%20Lescha%20federala%20dadavart%20la%20scussiun%20ed%20il%20concurs%20%28LSC%29.md) | Lescha federala dals 11 d'avrigl 1889 dadavart la scussiun ed il concurs (LSC) | LSC | 1892-01-01 | 2023-01-01 ([AS 2020 4005](https://fedlex.data.admin.ch/eli/oc/2020/746)) |
+| [281.1](281.1%20Lescha%20federala%20dadavart%20la%20scussiun%20ed%20il%20concurs%20%28LSC%29.md) | Lescha federala dals 11 d'avrigl 1889 dadavart la scussiun ed il concurs (LSC) | LSC | 1892-01-01 | 2024-07-01 ([AS 2023 678](https://fedlex.data.admin.ch/eli/oc/2023/678)) |
