@@ -9,4 +9,4 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [0.441.1](0.441.1%20Convenziun%20da%20basa%20per%20proteger%20las%20minoritads%20naziunalas%20%281995%29.md) | Convenziun da basa dals 1. da favrer 1995 per proteger las minoritads naziunalas |  | 1999-02-01 | 2024-09-26 ([AS 2024 530](https://fedlex.data.admin.ch/eli/oc/2024/530)) |
-| [0.441.2](0.441.2%20Charta%20europeica%20da%20las%20linguas%20regiunalas%20u%20minoritaras%20%281992%29.md) | Charta europeica dals 5 da november 1992 da las linguas regiunalas u minoritaras |  | 1998-04-01 | 2013-08-14 ([AS 2003 2506](https://fedlex.data.admin.ch/eli/oc/2003/381)) |
+| [0.441.2](0.441.2%20Charta%20europeica%20da%20las%20linguas%20regiunalas%20u%20minoritaras%20%281992%29.md) | Charta europeica dals 5 da november 1992 da las linguas regiunalas u minoritaras |  | 1998-04-01 | 2024-09-26 ([AS 2024 531](https://fedlex.data.admin.ch/eli/oc/2024/531)) |
