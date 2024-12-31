@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 16](https://img.shields.io/badge/Decrets-16-A3261F)
+![Decrets: 17](https://img.shields.io/badge/Decrets-17-A3261F)
 
 ## Decrets
 
@@ -17,6 +17,7 @@
 | [173.135](173.135%20Urden%20da%20gestiun%20da%20la%20Dretgira%20regiunala%20Plaun.md) | Urden da gestiun da la Dretgira regiunala Plaun |  | 2025-01-01 | 2025-01-01 ([GR 2025-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37409/pdf_file)) |
 | [173.140](173.140%20Urden%20da%20gestiun%20da%20la%20Dretgira%20regiunala%20Landquart.md) | Urden da gestiun da la Dretgira regiunala Landquart |  | 2025-01-01 | 2025-01-01 ([GR 2025-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37412/pdf_file)) |
 | [173.145](173.145%20Urden%20da%20gestiun%20da%20la%20Dretgira%20regiunala%20Moesa.md) | Urden da gestiun da la Dretgira regiunala Moesa |  | 2025-01-01 | 2025-01-01 ([GR 2025-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37415/pdf_file)) |
+| [173.150](173.150%20Urden%20da%20gestiun%20da%20la%20Dretgira%20regiunala%20Mal%C3%B6gia.md) | Urden da gestiun da la Dretgira regiunala Malögia |  | 2025-01-01 | 2025-01-01 ([GR 2025-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37418/pdf_file)) |
 | [173.180](173.180%20Reglament%20davart%20l%27organisaziun%20dal%20Post%20da%20stab%20da%20las%20dretgiras%20regiunalas%20%28ROStR%29.md) | Reglament davart l'organisaziun dal Post da stab da las dretgiras regiunalas | ROStR | 2025-01-01 | 2025-01-01 ([GR 2024-049](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37433/pdf_file)) |
 | [173.190](173.190%20Ordinaziun%20davart%20l%27organisaziun%20e%20la%20gestiun%20da%20las%20autoritads%20da%20mediaziun.md) | Ordinaziun davart l'organisaziun e la gestiun da las autoritads da mediaziun | ordinaziun davart las autoritads da mediaziun, OAM | 2025-01-01 | 2025-01-01 ([GR 2024-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37337/pdf_file)) |
 | [173.200](173.200%20Ordinaziun%20davart%20la%20surveglianza%20giudiziala%20%28OSurvG%29.md) | Ordinaziun davart la surveglianza giudiziala | OSurvG | 2025-01-01 | 2025-01-01 ([GR 2024-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37340/pdf_file)) |
