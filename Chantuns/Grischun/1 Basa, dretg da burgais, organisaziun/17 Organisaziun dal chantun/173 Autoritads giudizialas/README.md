@@ -9,7 +9,7 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [173.000](173.000%20Lescha%20davart%20l%27organisaziun%20giudiziala%20%28LOG%29.md) | Lescha davart l'organisaziun giudiziala | LOG | 2007-01-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
-| [173.010](173.010%20Ordinaziun%20transitorica%20da%20la%20Dretgira%20superiura%20%28OTDS%29.md) | Ordinaziun transitorica da la Dretgira superiura | OTDS | 2024-02-15 | 2024-07-15 ([GR 2024-022](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37304/pdf_file)) |
+| [173.010](173.010%20Ordinaziun%20davart%20l%27organisaziun%20e%20la%20gestiun%20da%20la%20Dretgira%20superiura%20%28OOG%29.md) | Ordinaziun davart l'organisaziun e la gestiun da la Dretgira superiura | OOG | 2024-02-15 | 2025-01-01 ([GR 2024-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37331/pdf_file)) |
 | [173.050](173.050%20Lescha%20davart%20ils%20salaris%20e%20davart%20la%20prevenziun%20professiunala%20da%20las%20commembras%E2%80%A6%20%28LSPD%29.md) | Lescha davart ils salaris e davart la prevenziun professiunala da las commembras e dals commembers da la dretgira chantunala e da la dretgira administrativa | LSPD | 2007-01-01 | 2021-07-01 |
 | [173.100](173.100%20Ordinaziun%20davart%20l%27organisaziun%20da%20la%20dretgira%20chantunala.md) | Ordinaziun davart l'organisaziun da la dretgira chantunala | ordinaziun davart la dretgira chantunala, ODC | 2009-01-01 | 2017-01-01 |
 | [173.300](173.300%20Ordinaziun%20davart%20l%27organisaziun%20da%20la%20dretgira%20administrativa%20%28ODA%29.md) | Ordinaziun davart l'organisaziun da la dretgira administrativa | ODA | 2007-01-01 | 2021-01-01 |
