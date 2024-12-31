@@ -3,8 +3,8 @@ sr: "272"
 title: "Cudesch da procedura civila svizzer dals 19 da december 2008 (Cudesch da procedura civila, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230901/rm"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20250101/rm"
+version_date: "2025-01-01"
 type: "Lescha federala"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -17,7 +17,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 (Cudesch da procedura civila, CPC)
 
-dals 19 da december 2008 (versiun dal 1. da settember 2023)
+dals 19 da december 2008 (versiun dal 1. da schaner 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -25,7 +25,7 @@ sa basond sin l’artitgel 122 alinea 1 da la Constituziun federala[^preamble-1]
 
 concluda:
 
-[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)
 
 ## 1. part Disposiziuns generalas
@@ -45,7 +45,7 @@ Questa lescha regla la procedura davant las instanzas chantunalas per:
 
 Las disposiziuns dal dretg da contracts internaziunals e las disposiziuns da la Lescha federala dals 18 da december 1987[^art_2-1] davart il dretg internaziunal privat (LDIP) restan resalvadas.
 
-[^art_2-1]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_2-1]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 
 #### Art. 3 Organisaziun da las dretgiras e da las autoritads da mediaziun <a id="art-3"></a>
 
@@ -70,26 +70,27 @@ L’organisaziun da las dretgiras e da las autoritads da mediaziun è chaussa da
 - c. dispitas davart l’utilisaziun d’ina firma;
 - d. dispitas tenor la Lescha federala dals 19 da december 1986[^art_5-1] davart la concurrenza illoiala, sche la valur en dispita importa passa 30 000 francs u sche la Confederaziun fa diever da ses dretg da purtar plant;
 - e.[^art_5-2] dispitas tenor la Lescha federala dals 13 da zercladur 2008 davart la responsabladad civila per l’energia nucleara[^art_5-3];
-- f. plants cunter la Confederaziun;
-- g.[^art_5-4] dispitas davart l’introducziun e la realisaziun d’ina controlla speziala tenor ils artitgels 697*c–*697*h*<sup>bis</sup> dal Dretg d’obligaziuns (DO)[^art_5-5];
-- h.[^art_5-6] dispitas tenor la Lescha dals 23 da zercladur 2006[^art_5-7] davart las investiziuns collectivas, tenor la Lescha dals 19 da zercladur 2015[^art_5-8] da las infrastructuras da finanzas e tenor la Lescha federala dals 15 da zercladur 2018[^art_5-9] davart ils instituts da finanzas;
-- i.[^art_5-10] dispitas tenor la Lescha dals 21 da zercladur 2013[^art_5-11] davart la protecziun da las vopnas, tenor la Lescha federala dals 25 da mars 1954[^art_5-12] davart la protecziun da l’emblem e dal num da la Crusch Cotschna e tenor la Lescha federala dals 15 da december 1961[^art_5-13] davart la protecziun dals nums e dals emblems da l’Organisaziun da las Naziuns Unidas e d’autras organisaziuns interguvernamentalas.
+- f.[^art_5-4] plants cunter la Confederaziun, sche la valur en dispita importa dapli che 30 000 francs;
+- g.[^art_5-5] dispitas davart l’introducziun e la realisaziun d’ina controlla speziala tenor ils artitgels 697*c–*697*h*<sup>bis</sup> dal Dretg d’obligaziuns (DO)[^art_5-6];
+- h.[^art_5-7] dispitas tenor la Lescha dals 23 da zercladur 2006[^art_5-8] davart las investiziuns collectivas, tenor la Lescha dals 19 da zercladur 2015[^art_5-9] da las infrastructuras da finanzas e tenor la Lescha federala dals 15 da zercladur 2018[^art_5-10] davart ils instituts da finanzas;
+- i.[^art_5-11] dispitas tenor la Lescha dals 21 da zercladur 2013[^art_5-12] davart la protecziun da las vopnas, tenor la Lescha federala dals 25 da mars 1954[^art_5-13] davart la protecziun da l’emblem e dal num da la Crusch Cotschna e tenor la Lescha federala dals 15 da december 1961[^art_5-14] davart la protecziun dals nums e dals emblems da l’Organisaziun da las Naziuns Unidas e d’autras organisaziuns interguvernamentalas.
 
 <sup>2</sup> Questa instanza è er cumpetenta per ordinar mesiras preventivas avant l’entrada da la litispendenza d’in plant.
 
-[^art_5-1]: [SR **241**](https://fedlex.data.admin.ch/eli/cc/1988/223_223_223)
+[^art_5-1]: [SR **241**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6122)
 [^art_5-2]: Versiun tenor la cifra 1 da l’agiunta 2, en vigur dapi il 1. da schan. 2022 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
-[^art_5-3]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43)
-[^art_5-4]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_5-5]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_5-6]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 15 da zer. 2018 davart ils instituts da finanzas, en vigur dapi il 1. da schan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
-[^art_5-7]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
-[^art_5-8]: [SR **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
-[^art_5-9]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
-[^art_5-10]: Integrà tras la cifra II 3 da l’agiunta 3 da la Lescha da las vopnas dals 21 da zer. 2013 davart la protecziun, en vigur dapi il 1. da schan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
-[^art_5-11]: [SR **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
-[^art_5-12]: [SR **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
-[^art_5-13]: [SR **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
+[^art_5-3]: [SR **732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8560)
+[^art_5-4]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_5-5]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_5-6]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
+[^art_5-7]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 15 da zer. 2018 davart ils instituts da finanzas, en vigur dapi il 1. da schan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_5-8]: [SR **951.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11533)
+[^art_5-9]: [SR **958.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11626)
+[^art_5-10]: [SR **954.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11589)
+[^art_5-11]: Integrà tras la cifra II 3 da l’agiunta 3 da la Lescha da las vopnas dals 21 da zer. 2013 davart la protecziun, en vigur dapi il 1. da schan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
+[^art_5-12]: [SR **232.21**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5987)
+[^art_5-13]: [SR **232.22**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5989)
+[^art_5-14]: [SR **232.23**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5991)
 
 ##### Art. 6 Dretgira commerziala <a id="art-6"></a>
 
@@ -98,29 +99,49 @@ L’organisaziun da las dretgiras e da las autoritads da mediaziun è chaussa da
 <sup>2</sup> I sa tracta d’ina dispita dal dretg commerzial, sche:
 
 - a. l’activitad commerziala d’almain ina partida è pertutgada;
-- b. ins po far recurs en chaussas civilas tar il Tribunal federal cunter la decisiun; e
-- c. las partidas èn inscrittas en il register svizzer da commerzi u en in register ester cumparegliabel.
+- b.[^art_6-1] la valur en dispita importa dapli che 30 000 francs u i sa tracta d’ina dispita da dretg betg patrimonial;
+- c.[^art_6-2] las partidas èn inscrittas sco unitads giuridicas en il register svizzer da commerzi u en in register ester cumparegliabel; e
+- d.[^art_6-3] la dispita n’è betg resultada ord la relaziun da lavur, sin basa la Lescha dals 6 d’october 1989[^art_6-4] davart l’intermediaziun da lavur, sin basa la Lescha d’egualitad dals 24 da mars 1995[^art_6-5], ord la locaziun e la fittanza da locals d’abitar e da fatschenta u ord la fittanza agricula.
 
-<sup>3</sup> Sche mo la partida accusada è inscritta en il register svizzer da commerzi u en in register ester cumparegliabel, ma sche las ulteriuras premissas èn ademplidas, po la partida accusanta tscherner tranter la dretgira commerziala e la dretgira ordinaria.
+<sup>3</sup> Sche mo la partida accusada è inscritta sco unitad giuridica en il register svizzer da commerzi u en in register ester cumparegliabel, ma sche las ulteriuras premissas èn ademplidas, po la partida accusanta tscherner tranter la dretgira commerziala e la dretgira ordinaria.[^art_6-6]
 
 <sup>4</sup> Ultra da quai pon ils chantuns attribuir a la dretgira commerziala:
 
 - a. las dispitas tenor l’artitgel 5 alinea 1;
-- b. las dispitas che concernan il dretg da societads commerzialas e d’associaziuns.
+- b. las dispitas che concernan il dretg da societads commerzialas e d’associaziuns;
+  dispitas che adempleschan las suandantas cundiziuns:
+  - 1. la dispita pertutga l’activitad commerziala d’almain ina partida,
+  - 2. la valur en dispita importa almain 100 000 francs,
+  - 3. las partidas èn d’accord che la cumpetenza vegn attribuida a la dretgira commerziala,
+  - 4. cura che quest consentiment vegn dà, ha almain ina partida ses domicil, ses lieu da dimora usità u sia sedia a l’exteriur.
+- c.[^art_6-7]
 
 <sup>5</sup> La dretgira commerziala è er cumpetenta per ordinar mesiras preventivas avant l’entrada da la litispendenza d’in plant.
+
+<sup>6</sup> Sche betg tut ils litisconsorts n’èn – en cas da plants – inscrits sco unitads giuridicas en il register svizzer da commerzi u en in register ester cumparegliabel, è la dretgira commerziala mo cumpetenta, sche tut ils plants pertutgan sia cumpetenza.[^art_6-8]
+
+[^art_6-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-3]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-4]: [SR **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
+[^art_6-5]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_6-6]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-7]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_6-8]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 7 Dretgira per dispitas che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala <a id="art-7"></a>
 
 Ils chantuns pon designar ina dretgira ch’è cumpetenta sco suletta instanza chantunala per dispitas che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala tenor la Lescha federala dals 18 da mars 1994[^art_7-1] davart l’assicuranza da malsauns.
 
-[^art_7-1]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_7-1]: [SR **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 
 ##### Art. 8 Plant direct davant la dretgira superiura <a id="art-8"></a>
 
 <sup>1</sup> Sche la valur en dispita d’ina dispita dal dretg patrimonial importa almain 100 000 francs, po la partida accusanta sa drizzar directamain a la dretgira superiura, sche la partida accusada è d’accord.
 
-<sup>2</sup> Questa dretgira decida sco suletta instanza chantunala.
+<sup>2</sup> Questa dretgira decida sco suletta instanza chantunala. Ella è er cumpetenta per ordinar mesiras preventivas avant l’entrada da la litispendenza.[^art_8-1]
+
+[^art_8-1]: Integrà la segunda frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### 2. chapitel Cumpetenza locala
 
@@ -138,12 +159,13 @@ Ils chantuns pon designar ina dretgira ch’è cumpetenta sco suletta instanza c
 
 - a. la dretgira a ses domicil per plants cunter ina persuna natirala;
 - b. la dretgira a sia sedia per plants cunter ina persuna giuridica, cunter instituziuns e cunter corporaziuns dal dretg public sco er cunter societads collectivas e commanditaras;
-- c. la dretgira superiura dal chantun Berna u la dretgira superiura da quel chantun, en il qual la partida accusanta ha ses domicil, sia sedia u sia dimora usitada, per plants cunter la Confederaziun;
+- c.[^art_10-1] la dretgira en la citad da Berna u la dretgira al domicil, a la sedia u a la dimora usitada da la partida accusanta, per plants cunter la Confederaziun;
 - d. ina dretgira a la chapitala dal chantun per plants cunter in chantun.
 
-<sup>2</sup> Il domicil sa determinescha tenor il Cudesch civil svizzer[^art_10-1] (CCS). L’artitgel 24 CCS n’è betg applitgabel.
+<sup>2</sup> Il domicil sa determinescha tenor il Cudesch civil svizzer[^art_10-2] (CCS). L’artitgel 24 CCS n’è betg applitgabel.
 
-[^art_10-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_10-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_10-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 11 Lieu da dimora <a id="art-11"></a>
 
@@ -206,13 +228,13 @@ La dretgira al domicil u a la sedia d’ina da las partidas è cumpetenta per:
 - d.[^art_20-1] plants e dumondas tenor la Lescha federala dals 25 da settember 2020[^art_20-2] davart la protecziun da datas (LPD).
 
 [^art_20-1]: Versiun tenor la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_20-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_20-2]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ###### Art. 21 Decleranza da mort e da spariziun <a id="art-21"></a>
 
 Per dumondas che concernan ina decleranza da mort u da spariziun (art. 34 fin 38 CCS[^art_21-1]) è stringentamain cumpetenta la dretgira a l’ultim domicil enconuschent da la persuna sparida.
 
-[^art_21-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_21-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 22 Rectificaziun dal register dal stadi civil <a id="art-22"></a>
 
@@ -299,7 +321,7 @@ Per plants che resultan tras la locaziun e tras la fittanza da chaussas immovibl
 
 <sup>2</sup> Per plants che vegnan inoltrads d’ina persuna che tschertga ina plazza e d’in lavurant sin basa da la Lescha federala dals 6 d’october 1989[^art_34-1] davart l’intermediaziun da lavur e l’emprest da persunal è ultra da quai cumpetenta la dretgira al lieu da la sedia da la fatschenta da l’intermediatur u da l’emprestader.
 
-[^art_34-1]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
+[^art_34-1]: [SR **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
 
 ###### Art. 35 Renunzia a las dretgiras cumpetentas tenor la lescha <a id="art-35"></a>
 
@@ -328,7 +350,7 @@ Per plants sin indemnisaziun dal donn che resultan tras mesiras preventivas nung
 
 <sup>2</sup> Per plants cunter il biro naziunal d’assicuranza (art. 74 da la Lescha federala dals 19 da december 1958[^art_38-1] davart il traffic sin via; LTV) u cunter il fond naziunal da garanzia (art. 76 LTV) è ultra da quai cumpetenta la dretgira al lieu d’ina filiala da questas instituziuns.
 
-[^art_38-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^art_38-1]: [SR **741.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8613)
 
 ###### Art. 38*a*[^art_38a-1] Donns nuclears <a id="art-38a"></a>
 
@@ -363,7 +385,7 @@ Per giuditgar plants civils che vegnan fatgs valair sin via d’adesiun resta re
 
 Per plants che sa basan sin la Lescha da fusiun dals 3 d’october 2003[^art_42-1] è cumpetenta la dretgira a la sedia d’in dals subjects giuridics participads.
 
-[^art_42-1]: [SR **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_42-1]: [SR **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
 
 ###### Art. 43 Annullaziun da vaglias e da polissas d’assicuranza; scumond da pajament <a id="art-43"></a>
 
@@ -379,7 +401,7 @@ Per plants che sa basan sin la Lescha da fusiun dals 3 d’october 2003[^art_42-
 
 La cumpetenza locala per l’autorisaziun da convocar la radunanza dals crediturs sa drizza tenor l’artitgel 1165 DO[^art_44-1].
 
-[^art_44-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_44-1]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ###### Art. 45 Investiziuns collectivas <a id="art-45"></a>
 
@@ -391,7 +413,7 @@ Per plants dals investiders sco er dal represchentant da la cuminanza dals inves
 
 Per plants tenor la Lescha federala dals 11 d’avrigl 1889[^art_46-1] davart la scussiun ed il concurs (LSC) vegn la cumpetenza locala determinada tenor quest chapitel, nun che la LSC prevesia ina dretgira cumpetenta.
 
-[^art_46-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_46-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 #### 3. chapitel Recusaziun
 
@@ -414,7 +436,7 @@ Per plants tenor la Lescha federala dals 11 d’avrigl 1889[^art_46-1] davart la
 - d. a l’ordinaziun da mesiras preventivas;
 - e. a la procedura per la protecziun da la lètg.
 
-[^art_47-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_47-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 48 Obligaziun d’annunzia <a id="art-48"></a>
 
@@ -438,7 +460,9 @@ La persuna giudiziala pertutgada annunzia a temp in eventual motiv da recusaziun
 
 <sup>2</sup> Mesiras da cumprova che na pon betg vegnir repetidas dastgan vegnir resguardadas da la dretgira.
 
-<sup>3</sup> Sch’il motiv da recusaziun vegn scuvrì pir suenter la finiziun da la procedura, valan las disposiziuns davart la revisiun.
+<sup>3</sup> Sch’il motiv da recusaziun vegn scuvrì pir suenter la finiziun da la procedura e sche nagins auters meds legals na stattan pli a disposiziun, valan las disposiziuns davart la revisiun.[^art_51-1]
+
+[^art_51-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 3. titel Princips da procedura e premissas per in process
 
@@ -446,13 +470,21 @@ La persuna giudiziala pertutgada annunzia a temp in eventual motiv da recusaziun
 
 ##### Art. 52 Agir en buna fai <a id="art-52"></a>
 
-Tut las persunas participadas a la procedura ston agir en buna fai.
+<sup>1</sup> Tut las persunas participadas a la procedura ston agir en buna fai.
+
+<sup>2</sup> Faussas indicaziuns da meds legals pon vegnir fatgas valair envers tut las dretgiras, uschenavant ch’ellas portan in avantatg a la partida che sa basa sin ellas.[^art_52-1]
+
+[^art_52-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 53 Attenziun giuridica <a id="art-53"></a>
 
 <sup>1</sup> Las partidas han il dretg d’attenziun giuridica.
 
 <sup>2</sup> En spezial pon ellas prender invista da las actas e laschar far copias, nun che interess publics u privats predominants s’opponian a quai.
+
+<sup>3</sup> Ellas dastgan prender posiziun davart tut las inoltraziuns da la cuntrapartida. Per quest intent fixescha la dretgira per ellas in termin d’almain 10 dis. Sch’ellas laschan scader quest termin, vegni supponì ch’ellas renunzian da prender posiziun.[^art_53-1]
+
+[^art_53-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 54 Publicitad da la procedura <a id="art-54"></a>
 
@@ -521,13 +553,14 @@ Sche las partidas han fatg ina cunvegna da cumpromiss davart ina chaussa dispita
 
 #### Art. 63 Litispendenza en cas che la cumpetenza manca ed en cas ch’il tip da procedura è fauss <a id="art-63"></a>
 
-<sup>1</sup> Sch’in plant, ch’è vegnì retratg u refusà per mancanza da cumpetenza, vegn purtà da nov davant l’autoritad da mediaziun u davant la dretgira cumpetenta entaifer 1 mais dapi la retratga u dapi la decisiun da betg entrar en chaussa, vala la data da l’emprima inoltraziun sco mument da l’entrada da la litispendenza.
+<sup>1</sup> Sch’in plant, ch’è vegnì retratg u refusà per mancanza da cumpetenza, vegn purtà da nov davant l’autoritad da mediaziun u davant la dretgira cumpetenta entaifer 1 mais dapi la retratga u dapi la decisiun da betg entrar en chaussa, u sch’el vegn tramess vinavant tenor l’artitgel 143 alinea 1<sup>bis</sup>, vala la data da l’emprima inoltraziun sco mument da l’entrada da la litispendenza.[^art_63-1]
 
 <sup>2</sup> Il medem vala, sch’in plant n’è betg vegnì inoltrà cun la dretga procedura.
 
-<sup>3</sup> Resalvads restan ils termins legals spezials per purtar plant tenor la LSC[^art_63-1].
+<sup>3</sup> Resalvads restan ils termins legals spezials per purtar plant tenor la LSC[^art_63-2].
 
-[^art_63-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_63-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_63-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 #### Art. 64 Effects da la litispendenza <a id="art-64"></a>
 
@@ -578,8 +611,8 @@ Capabel d’esser partida è tgi ch’è capabel da giudair dretgs u tgi che das
 
 <sup>4</sup> La dretgira po ordinar ch’ina partida represchentada stoppia sa preschentar persunalmain davant dretgira.
 
-[^art_68-1]: [SR **935.61**](https://fedlex.data.admin.ch/eli/cc/2002/153)
-[^art_68-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_68-1]: [SR **935.61**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11119)
+[^art_68-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 69 Incapacitad d’ina partida <a id="art-69"></a>
 
@@ -597,13 +630,17 @@ Capabel d’esser partida è tgi ch’è capabel da giudair dretgs u tgi che das
 
 <sup>2</sup> Ils acts processuals ch’in dals litisconsorts exequescha a temp han in effect er sin ils litisconsorts negligents; exceptà da quai è l’inoltraziun da meds legals.
 
-##### Art. 71 Litisconsorzi simpel <a id="art-71"></a>
+##### Art. 71[^art_71-1] Litisconsorzi simpel <a id="art-71"></a>
 
-<sup>1</sup> Sch’i duain vegnir giuditgads dretgs ed obligaziuns che sa basan sin fatgs u sin motivs giuridics sumegliants, pon pliras persunas accusar u vegnir accusadas cuminaivlamain.
+<sup>1</sup> Pliras persunas pon accusar u vegnir accusadas cuminaivlamain:
 
-<sup>2</sup> Il litisconsorzi simpel è exclus, sch’il medem tip da procedura n’è betg applitgabel per ils singuls plants.
+- a. sch’i duain vegnir giuditgads dretgs ed obligaziuns che sa basan sin fatgs u sin motivs giuridics sumegliants;
+- b. sch’il medem tip da procedura è applitgabel per ils singuls plants; e
+- c. sche la medema dretgira è cumpetenta en chaussa.
 
-<sup>3</sup> Mintga litisconsort po manar il process independentamain dals auters litisconsorts.
+<sup>2</sup> Mintga litisconsort po manar il process independentamain dals auters litisconsorts.
+
+[^art_71-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 72 Represchentanza cuminaivla <a id="art-72"></a>
 
@@ -671,21 +708,30 @@ L’artitgel 77 vala confurm al senn.
 
 ###### Art. 81 Princips <a id="art-81"></a>
 
-<sup>1</sup> La partida che deleghescha la dispita po far valair ils dretgs ch’ella crai d’avair cunter il convocà en la dispita davant la dretgira ch’è fatschentada cun il plant principal.
+<sup>1</sup> La partida denunzianta po far valair davant la dretgira che s’occupa dal plant principal, las pretensiuns ch’ella crai d’avair cunter il denunzià u ch’ella tema ch’il denunzià fetschia valair cunter ella, en cas ch’ella perda il process, sche:
+
+- a. las pretensiuns stattan en in connex material cun il plant principal;
+- b. la dretgira è cumpetenta en chaussa; e
+- c. il plant principal e las pretensiuns ston vegnir giuditgads en la procedura ordinaria.[^art_81-1]
 
 <sup>2</sup> Il convocà na po da sia vart betg delegar la dispita ad autras persunas.
 
-<sup>3</sup> En la procedura simplifitgada ed en la procedura summarica n’è il plant sin denunzia da la dispita betg admissibel.
+<sup>3</sup> …[^art_81-2]
+
+[^art_81-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_81-2]: Abolì tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), cun effect dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 82 Procedura <a id="art-82"></a>
 
-<sup>1</sup> L’admissiun dal plant sin denunzia da la dispita sto vegnir dumandada cun la resposta al plant u cun la replica en il process principal. Las pretensiuns giuridicas che la partida denunzianta ha l’intenziun da far cunter il denunzià ston vegnir numnadas e motivadas curtamain.
+<sup>1</sup> L’admissiun dal plant sin denunzia da la dispita sto vegnir dumandada cun la resposta al plant u cun la replica en il process principal. Las pretensiuns giuridicas che la partida denunzianta ha l’intenziun da far valair cunter il denunzià ston vegnir numnadas e motivadas curtamain. Ellas na ston betg vegnir quantifitgadas, sch’ellas pertutgan la prestaziun, che la partida denunzianta vegn obligada da furnir en la procedura principala.[^art_82-1]
 
 <sup>2</sup> La dretgira dat la pussaivladad da prender posiziun a la cuntrapartida sco er al denunzià.
 
 <sup>3</sup> Sch’il plant sin denunzia da la dispita vegn admess, fixescha la dretgira il mument e la dimensiun da la correspundenza respectiva; l’artitgel 125 resta resalvà.
 
 <sup>4</sup> Cunter la decisiun davart l’admissiun dal plant pon ins far recurs.
+
+[^art_82-1]: Integrà la terza frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### 6. chapitel Midada da partida
 
@@ -711,7 +757,9 @@ L’artitgel 77 vala confurm al senn.
 
 <sup>1</sup> Sch’i n’è betg pussaivel u betg pretendibel che la partida accusanta quantifitgeschia sia pretensiun gia al cumenzament dal process, po ella inoltrar in plant sin ina pretensiun betg quantifitgada. Ella sto dentant inditgar ina valur minimala che vala sco valur en dispita provisorica.
 
-<sup>2</sup> Suenter la finiziun da la procedura da cumprova u suenter la furniziun da las infurmaziuns necessarias tras la partida accusada sto la partida accusanta quantifitgar sia pretensiun uschespert ch’ella è en cas da far quai. La dretgira appellada resta cumpetenta, er sche la valur en dispita surpassa la cumpetenza materiala.
+<sup>2</sup> Suenter che la procedura da cumprova è terminada u suenter che las partidas u terzas persunas han furnì las infurmaziuns necessarias, fixescha la dretgira in termin per las partidas per quantifitgar lur plant.[^art_85-1] La dretgira appellada resta cumpetenta, er sche la valur en dispita surpassa la cumpetenza materiala.
+
+[^art_85-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 86 Plant parzial <a id="art-86"></a>
 
@@ -739,10 +787,14 @@ Cun in plant da constataziun pretenda la partida accusanta ch’i vegnia constat
 
 #### Art. 90 Accumulaziun da plants <a id="art-90"></a>
 
-La partida accusanta po unir en in plant pliras pretensiuns cunter la medema partida, sche:
+<sup>1</sup> La partida accusanta po unir en in plant pliras pretensiuns cunter la medema partida, sche:
 
 - a. la medema dretgira ha la cumpetenza materiala en chaussa; e
 - b. il medem tip da procedura è applitgabel.
+
+<sup>2</sup> L’accumulaziun da plants è er admissibla, sch’ina cumpetenza materiala u in tip da procedura sa differenziescha mo sin basa da la valur en dispita. Sche differents tips da procedura èn applitgabels per las singulas pretensiuns, vegnan ellas giuditgadas ensemen en la procedura ordinaria.[^art_90-1]
+
+[^art_90-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 7. titel Valur en dispita
 
@@ -770,6 +822,16 @@ La partida accusanta po unir en in plant pliras pretensiuns cunter la medema par
 
 <sup>2</sup> Per determinar ils custs da process vegnan adidas las valurs en dispita, nun ch’il plant ed il cuntraplant excludian in l’auter.
 
+<sup>3</sup> Sch’il plant principal è in plant parzial, vegnan ils custs da process calculads unicamain sin basa da la valur en dispita dal plant principal.[^art_94-1]
+
+[^art_94-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+#### Art. 94*a*[^art_94a-1] Plant collectiv <a id="art-94a"></a>
+
+Sche las partidas n’arrivan – en cas d’in plant collectiv – betg da sa cunvegnir davart la valur da dispita u sche lur indicaziuns èn evidentamain faussas, fixescha la dretgira la valur en dispita tenor liber appreziar, resguardond l’interess dals singuls commembers da la gruppa da persunas pertutgada e considerond l’impurtanza dal cas.
+
+[^art_94a-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
 ### 8. titel Custs da process e giurisdicziun gratuita
 
 #### 1. chapitel Custs da process
@@ -795,17 +857,31 @@ La partida accusanta po unir en in plant pliras pretensiuns cunter la medema par
 - b. ils custs d’ina represchentanza professiunala;
 - c. en cas motivads: ina indemnisaziun adequata per malcumadaivladads, sch’ina partida n’ha betg gì in represchentant professiunal.
 
-##### Art. 96 Tariffas <a id="art-96"></a>
+##### Art. 96[^art_96-1] Tariffas e dretg da la represchentanza sin indemnisaziun da partida <a id="art-96"></a>
 
-Ils chantuns fixeschan las tariffas per ils custs da process.
+<sup>1</sup> Ils chantuns fixeschan las tariffas per ils custs da process. Resalvada resta la regulaziun da taxas tenor l’artitgel 16 alinea 1 LSC[^art_96-2].
+
+<sup>2</sup> Ils chantuns pon prevair, che l’advocat haja in dretg exclusiv sin ils onuraris e sin las spesas che vegnan concedids sco indemnisaziun da partida.
+
+[^art_96-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_96-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 97 Infurmaziun davart ils custs da process <a id="art-97"></a>
 
 Sch’ina partida n’è betg represchentada tras in advocat, l’infurmescha la dretgira davart l’autezza presumtiva dals custs da process sco er davart la giurisdicziun gratuita.
 
-##### Art. 98 Pajament anticipà dals custs <a id="art-98"></a>
+##### Art. 98[^art_98-1] Pajament anticipà dals custs <a id="art-98"></a>
 
-La dretgira po pretender da la partida accusanta in pajament anticipà fin a l’autezza dals custs da dretgira presumtivs.
+<sup>1</sup> La dretgira e l’autoritad da mediaziun pon pretender da la partida accusanta in pajament anticipà da maximalmain la mesadad dals custs da dretgira presumtivs.
+
+<sup>2</sup> Ellas pon pretender in pajament anticipà fin a l’autezza dals custs da dretgira presumtivs en:
+
+- a. proceduras tenor l’artitgel 6 alinea 4 litera c e tenor l’artitgel 8;
+- b. proceduras da mediaziun;
+- c. proceduras summaricas, cun excepziun da las mesiras preventivas tenor l’artitgel 248 litera d e da las dispitas dal dretg da famiglia tenor ils artitgels 271, 276, 302 e 305;
+- d. proceduras da meds legals.
+
+[^art_98-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 99 Garanzia per l’indemnisaziun da la partida <a id="art-99"></a>
 
@@ -826,7 +902,7 @@ La dretgira po pretender da la partida accusanta in pajament anticipà fin a l�
 - d.[^art_99-1] en proceduras pervia d’ina dispita tenor la LPD[^art_99-2].
 
 [^art_99-1]: Integrà tras la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_99-2]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_99-2]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ##### Art. 100 Gener ed autezza da la garanzia <a id="art-100"></a>
 
@@ -878,7 +954,9 @@ Cunter las decisiuns davart la prestaziun da pajaments anticipads e da garanzia 
 
 <sup>2</sup> Sche ni l’ina ni l’autra partida n’ha gudagnà cumplettamain, vegnan ils custs da process repartids tenor il resultat da la procedura.
 
-<sup>3</sup> Sche pliras persunas èn participadas al process sco partidas principalas u secundaras, fixescha la dretgira la part dals custs da process che mintgina sto surpigliar. Ella po er decider che mintgina stoppia star buna solidaricamain.
+<sup>3</sup> Sche pliras persunas èn participadas al process sco partidas principalas u secundaras, fixescha la dretgira, a norma da lur participaziun, la cumpart dals custs da process che mintgina sto surpigliar. En cas d’in litisconsorzi necessari po la dretgira decider, ch’ellas stoppian star bunas solidaricamain.[^art_106-1]
+
+[^art_106-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 107 Repartiziun tenor agen giudicat <a id="art-107"></a>
 
@@ -916,11 +994,14 @@ La decisiun da custs è contestabla en moda independenta mo cun in recurs.
 
 ##### Art. 111 Liquidaziun dals custs da process <a id="art-111"></a>
 
-<sup>1</sup> Ils custs da dretgira vegnan cumpensads cun ils pajaments anticipads che las partidas han prestà. La summa restanta va a quint da la partida ch’è sentenziada da pajar ils custs.
+<sup>1</sup> En ils cas che la partida, che ha prestà in pajament anticipà, è obligada da surpigliar ils custs, vegnan ils custs da dretgira scuntrads cun ils pajaments anticipads prestads. En ils ulteriurs cas vegn restituì il pajament anticipà. L’import che n’è betg cuvrì tras ils pajaments anticipads, vegn incassà da la partida ch’è obligada da pajar ils custs.[^art_111-1]
 
-<sup>2</sup> La partida ch’è sentenziada da pajar ils custs sto restituir a l’autra partida ils pajaments anticipads prestads e pajar l’indemnisaziun che la dretgira ha concedì a la partida.
+<sup>2</sup> La partida ch’è obligada da pajar ils custs, sto pajar a l’autra partida l’indemnisaziun ch’è vegnida concedida a la partida.[^art_111-2]
 
 <sup>3</sup> Resalvadas restan las disposiziuns davart la giurisdicziun gratuita.
+
+[^art_111-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_111-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 112 Prorogaziun, relasch, scadenza e tschains dals custs da dretgira <a id="art-112"></a>
 
@@ -946,13 +1027,13 @@ La decisiun da custs è contestabla en moda independenta mo cun in recurs.
 - f. che resultan tras assicuranzas supplementaras a l’assicuranza da malsauns sociala tenor la Lescha federala dals 18 da mars 1994[^art_113-5] davart l’assicuranza da malsauns;
 - g.[^art_113-6] tenor la LPD[^art_113-7].
 
-[^art_113-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
-[^art_113-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
-[^art_113-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
-[^art_113-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_113-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_113-1]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_113-2]: [SR **151.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4926)
+[^art_113-3]: [SR **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
+[^art_113-4]: [SR **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_113-5]: [SR **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 [^art_113-6]: Integrà tras la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_113-7]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_113-7]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ##### Art. 114 Procedura da decisiun <a id="art-114"></a>
 
@@ -966,15 +1047,15 @@ En la procedura da decisiun na vegnan concedids nagins custs da dretgira en disp
 - f.[^art_114-6] pervia da violenza, smanatschas u persecuziuns tenor l’artitgel 28*b* CCS[^art_114-7] u concernent la surveglianza electronica tenor l’artitgel 28*c* CCS;
 - g.[^art_114-8] tenor la LPD[^art_114-9].
 
-[^art_114-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
-[^art_114-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
-[^art_114-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
-[^art_114-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_114-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_114-1]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_114-2]: [SR **151.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4926)
+[^art_114-3]: [SR **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
+[^art_114-4]: [SR **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_114-5]: [SR **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 [^art_114-6]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_114-7]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_114-7]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_114-8]: Integrà tras la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_114-9]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_114-9]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 ##### Art. 115 Obligaziun da surpigliar ils custs <a id="art-115"></a>
 
@@ -982,7 +1063,7 @@ En la procedura da decisiun na vegnan concedids nagins custs da dretgira en disp
 
 <sup>2</sup> En cas da dispitas tenor l’artitgel 114 litera f pon ils custs da dretgira vegnir adossads a la partida che ha pers, sch’i vegn ordinà in scumond cunter ella tenor l’artitgel 28*b* CCS[^art_115-1] u ina surveglianza electronica tenor l’artitgel 28*c* CCS.[^art_115-2]
 
-[^art_115-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_115-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_115-2]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 116 Liberaziun dals custs tenor il dretg chantunal <a id="art-116"></a>
@@ -1008,9 +1089,11 @@ Ina persuna ha il dretg sin la giurisdicziun gratuita, sche:
 - b. la liberaziun dals custs da dretgira;
 - c. la nominaziun giudiziala d’in assistent giuridic, sche quai è necessari per defender ils dretgs, en spezial sche la cuntrapartida è represchentada tras in advocat; l’assistent giuridic po vegnir nominà gia per la preparaziun dal process.
 
-<sup>2</sup> La giurisdicziun gratuita po vegnir concedida per part u cumplainamain.
+<sup>2</sup> La giurisdicziun gratuita po vegnir concedida per part u cumplainamain. Ella po er vegnir concedida per la registraziun preventiva da cumprovas.[^art_118-1]
 
 <sup>3</sup> Ella na liberescha betg da pajar ina indemnisaziun a la cuntrapartida.
+
+[^art_118-1]: Integrà la segunda frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 119 Dumonda e procedura <a id="art-119"></a>
 
@@ -1100,7 +1183,14 @@ Per simplifitgar il process po la dretgira en spezial:
 
 ###### Art. 129 <a id="art-129"></a>
 
-La procedura vegn manada en la lingua uffiziala dal chantun cumpetent. En cas da pliras linguas uffizialas reglan ils chantuns il diever da las linguas.
+<sup>1</sup> La procedura vegn manada en la lingua uffiziala dal chantun cumpetent. En cas da pliras linguas uffizialas reglan ils chantuns il diever da las linguas.
+
+<sup>2</sup> Il dretg chantunal po prevair, che las suandantas linguas vegnian utilisadas sin dumonda da tut las partidas:
+
+- a. in’autra lingua naziunala; nagina partida na po dentant desister ordavant da la lingua da procedura tenor l’alinea 1;
+- b. englais en dispitas commerzialas internaziunalas tenor l’artitgel 6 alinea 4 litera c davant la dretgira commerziala u davant la dretgira ordinaria.[^art_129-1]
+
+[^art_129-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### 2. secziun Inoltraziuns da las partidas
 
@@ -1115,7 +1205,7 @@ La procedura vegn manada en la lingua uffiziala dal chantun cumpetent. En cas da
 - c. las premissas, sut las qualas i po vegnir pretendì ch’ils documents vegnian anc tramess sin palpiri en cas da problems tecnics.
 
 [^art_130-1]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
-[^art_130-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_130-2]: [SR **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 ###### Art. 131 Dumber <a id="art-131"></a>
 
@@ -1138,10 +1228,12 @@ La citaziun cuntegna:
 - a. il num e l’adressa da la persuna citada;
 - b. l’object dal process e las partidas;
 - c. la qualitad, en la quala la persuna vegn citada;
-- d. il lieu, la data e las uras che la persuna citada sto cumparair;
+- d.[^art_133-1] il lieu, la data e las uras che la persuna citada sto cumparair u ch’ella sto esser disponibla, en cas ch’i vegnan applitgads meds electronics per la transmissiun audiovisuala;
 - e. l’act processual, al qual la persuna vegn citada;
 - f. las consequenzas da la negligientscha;
 - g. la data da la citaziun e la suttascripziun da la dretgira.
+
+[^art_133-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 134 Termin <a id="art-134ter"></a>
 
@@ -1193,7 +1285,7 @@ Sch’ina partida vegn represchentada, vegnan ils documents tramess al represche
 - d. il mument, il qual la citaziun, la disposiziun u la decisiun vala sco consegnada.
 
 [^art_139-1]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
-[^art_139-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
+[^art_139-2]: [SR **943.03**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11301)
 
 ###### Art. 140 Domicil da consegna <a id="art-140"></a>
 
@@ -1209,6 +1301,30 @@ A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da desi
 
 <sup>2</sup> La consegna vegn considerada sco succedida il di da la publicaziun.
 
+##### 5. secziun[^5_secziun_applicaziun_da_meds_electronic-1] Applicaziun da meds electronics per la transmissiun audiovisuala
+
+[^5_secziun_applicaziun_da_meds_electronic-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+###### Art. 141*a* Princips <a id="art-141a"></a>
+
+<sup>1</sup> Sin dumonda u d’uffizi po la dretgira exequir acts processuals orals cun agid da meds electronics per la transmissiun audiovisuala, en spezial via conferenza da video, u permetter a las persunas participadas a la procedura da sa participar cun agid da tals meds, sche la lescha na dispona nagut auter e sche tut las partidas èn d’accord.
+
+<sup>2</sup> Sche questa lescha pretenda che las partidas cumparian persunalmain, dastgan meds electronics vegnir applitgads mo, sche las partidas èn d’accord e sche nagins interess publics u privats predominants na s’opponan a quai.
+
+<sup>3</sup> Sche questa lescha prevesa ch’ina tractativa saja publica, conceda la dretgira sin dumonda l’access al lieu. La dretgira po conceder l’access sur meds electronics er senza ina dumonda precedenta.
+
+###### Art. 141*b* Premissas <a id="art-141b"></a>
+
+<sup>1</sup> Per pudair applitgar meds electronics per la transmissiun audiovisuala ston esser ademplidas las suandantas premissas:
+
+- a. la transmissiun audiovisuala ha lieu il medem mument tranter tut las persunas participadas a l’act processual;
+- b. interrogaziuns da perditgas, interrogaziuns da partidas, deposiziuns da cumprovas ed audiziuns persunalas vegnan registradas; las ulteriuras tractativas pon excepziunalmain vegnir registradas sin dumonda u d’uffizi, sch’ina tractativa na serva betg unicamain a la libra discussiun davart l’object da dispita ubain a l’emprova da chattar in accord;
+- c. la protecziun da datas e la segirezza da las datas ston esser garantidas.
+
+<sup>2</sup> Cun il consentiment da las persunas pertutgadas poi excepziunalmain vegnir desistì da transmetter il maletg, sch’igl è avant maun in’urgenza particulara u autras circumstanzas spezialas dal cas singul.
+
+<sup>3</sup> Il Cussegl federal regla las premissas tecnicas e las pretensiuns envers la protecziun da datas ed envers la segirezza da las datas.
+
 #### 3. chapitel Periodas da scadenza, negligientscha e restituziun
 
 ##### 1. secziun Periodas da scadenza
@@ -1217,19 +1333,26 @@ A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da desi
 
 <sup>1</sup> Periodas da scadenza che dependan d’ina communicaziun u d’in eveniment, cumenzan il di suenter.
 
+<sup>1bis</sup> Sch’ina spediziun vegn consegnada per posta normala (art. 138 al. 4) ina sonda, ina dumengia u in auter firà ch’è renconuschì tenor il dretg federal u chantunal al lieu da dretgira, vala la communicaziun tenor l’alinea 1 sco succedida l’emprim lavurdi suandant.[^art_142-1]
+
 <sup>2</sup> Sche la perioda da scadenza è calculada en mais, finescha ella l’ultim mais, e quai quel di che ha la medema cifra sco il di che la perioda da scadenza ha cumenzà. Sch’il di correspundent manca, finescha il termin l’ultim di dal mais.
 
 <sup>3</sup> Sche l’ultim di d’ina perioda da scadenza è ina sonda, ina dumengia u in firà renconuschì en il lieu da dretgira tras il dretg federal u chantunal, finescha il termin il proxim lavurdi.
+
+[^art_142-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 143 Observaziun <a id="art-143"></a>
 
 <sup>1</sup> Las inoltraziuns ston vegnir consegnadas a la dretgira il pli tard l’ultim di da la perioda da scadenza u surdadas – per mauns da la dretgira – a la Posta svizra u ad ina represchentanza svizra diplomatica u consulara.
 
-<sup>2</sup> Per l’observaziun d’in termin en cas d’ina inoltraziun electronica è decisiv il mument, il qual vegn emessa la quittanza che conferma che la partida ha terminà tut ils pass ch’èn necessaris per la transmissiun.[^art_143-1]
+<sup>1bis</sup> Inoltraziuns che vegnan bain consegnadas entaifer il termin fixà, ma per sbagl ad ina dretgira svizra betg cumpetenta, valan sco inoltradas a temp. Sch’ina autra dretgira svizra è cumpetenta, la trametta la dretgira betg cumpetenta d’uffizi l’inoltraziun.[^art_143-1]
+
+<sup>2</sup> Per l’observaziun d’in termin en cas d’ina inoltraziun electronica è decisiv il mument, il qual vegn emessa la quittanza che conferma che la partida ha terminà tut ils pass ch’èn necessaris per la transmissiun.[^art_143-2]
 
 <sup>3</sup> La perioda da scadenza per in pajament a la dretgira è observada, sche l’import è vegnì surdà a la Posta svizra u pajà sin in conto da posta u da banca en Svizra a favur da la dretgira, e quai il pli tard l’ultim di da la perioda da scadenza.
 
-[^art_143-1]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
+[^art_143-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_143-2]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 
 ###### Art. 144 Prolungaziun <a id="art-144"></a>
 
@@ -1252,9 +1375,10 @@ A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da desi
 
 <sup>3</sup> Las partidas ston vegnir rendidas attentas a las excepziuns tenor l’alinea 2.
 
-<sup>4</sup> Resalvadas restan las disposiziuns da la LSC[^art_145-1] davart las vacanzas da scussiun e davart il moratori.
+<sup>4</sup> Las disposiziuns da questa lescha pertutgant la suspensiun dals termins èn applitgablas per tut ils plants tenor la LSC[^art_145-1], ch’èn d’inoltrar ad ina dretgira. Per il recurs davant l’autoritad da surveglianza n’èn ellas betg applitgablas.[^art_145-2]
 
-[^art_145-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_145-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_145-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 146 Effects da l’interrupziun <a id="art-146"></a>
 
@@ -1280,9 +1404,11 @@ A partidas cun domicil u cun sedia a l’exteriur po la dretgira ordinar da desi
 
 <sup>3</sup> Sch’ina decisiun è vegnida communitgada, po la restituziun vegnir pretendida mo entaifer 6 mais dapi che la decisiun è entrada en vigur.
 
-###### Art. 149 Procedura da restituziun <a id="art-149"></a>
+###### Art. 149[^art_149-1] Procedura da restituziun <a id="art-149"></a>
 
-La dretgira dat a la cuntrapartida la pussaivladad da prender posiziun e decida alura definitivamain.
+La dretgira dat a la cuntrapartida la pussaivladad da prender posiziun e decida alura definitivamain, nun che la refusa da la restituziun haja per consequenza ch’il dretg giaja definitivamain a perder.
+
+[^art_149-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 10. titel Cumprova
 
@@ -1360,7 +1486,7 @@ Sch’ina persuna giuridica è partida, vegnan ses organs tractads en la procedu
 <sup>3</sup> Terzas persunas ch’èn obligadas da cooperar han il dretg da vegnir indemnisadas adequatamain.
 
 [^art_160-1]: Versiun tenor la cifra I 4 da la LF dals 28 da sett. 2012 davart l’adattaziun da disposiziuns da procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da matg 2013 ([AS **2013** 847](https://fedlex.data.admin.ch/eli/oc/2013/177); [BBl **2011** 8181](https://fedlex.data.admin.ch/eli/fga/2011/1435)).
-[^art_160-2]: [SR **935.62**](https://fedlex.data.admin.ch/eli/cc/2011/312)
+[^art_160-2]: [SR **935.62**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11120)
 [^art_160-3]: Versiun tenor l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### Art. 161 Infurmaziun <a id="art-161"></a>
@@ -1384,7 +1510,7 @@ Sch’ina partida u ina terza persuna refusescha giustifitgadamain la cooperaziu
 
 <sup>2</sup> Persunas che portan auters secrets ch’èn protegids tras la lescha pon refusar la cooperaziun, sch’ellas fan valair vardaivlamain che l’interess da tegnair secret predominescha l’interess da chattar la vardad.
 
-[^art_163-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_163-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### Art. 164 Refusa nungiustifitgada <a id="art-164"></a>
 
@@ -1422,7 +1548,7 @@ Sch’ina partida refusescha nungiustifitgadamain la cooperaziun, vegn quai resg
 
 <sup>3</sup> Resalvadas restan las disposiziuns spezialas dal dretg d’assicuranza sociala davart la communicaziun da datas.
 
-[^art_166-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_166-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_166-2]: Versiun tenor la cifra 5 da l’agiunta 1 da la Lescha dals 18 da dec. 2020 davart la segirezza da las infurmaziuns, en vigur dapi il 1. da schan. 2023 ([AS **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232), [750](https://fedlex.data.admin.ch/eli/oc/2022/750); [BBl **2017** 2953](https://fedlex.data.admin.ch/eli/fga/2017/647)).
 [^art_166-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
@@ -1439,7 +1565,25 @@ Sch’ina partida refusescha nungiustifitgadamain la cooperaziun, vegn quai resg
 
 <sup>3</sup> Cunter l’ordinaziun giudiziala po la terza persuna far recurs.
 
-[^art_167-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_167-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+
+##### 4. secziun[^4_secziun_dretg_da_refusa_en_connex_cun_-1] Dretg da refusa en connex cun l’activitad d’in servetsch giuridic intern d’ina interpresa
+
+[^4_secziun_dretg_da_refusa_en_connex_cun_-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+###### Art. 167*a* <a id="art-167a"></a>
+
+<sup>1</sup> Ina partida po refusar la cooperaziun e la consegna da documents en connex cun l’activitad dal servetsch giuridic intern da sia interpresa, sche:
+
+- a. ella è inscritta sco unitad giuridica en il register svizzer da commerzi u en in register ester cumparegliabel;
+- b. il servetsch giuridic vegn manà d’ina persuna che ha ina patenta chantunala d’advocat u che ademplescha en ses stadi da derivanza las premissas professiunalas necessarias per exequir la professiun d’advocat; e
+- c. l’activitad respectiva valess sco specifica per la professiun, sch’ella vegniss exequida d’in advocat.
+
+<sup>2</sup> Sut las premissas da l’alinea 1 po ina terza persuna refusar da cooperar e da consegnar documents che stattan en connex cun sia activitad per in servetsch giuridic intern d’ina interpresa.
+
+<sup>3</sup> Las partidas e las terzas persunas pon far recurs cunter las decisiuns da refusar la cooperaziun tenor ils alineas 1 e 2.
+
+<sup>4</sup> Ils custs per dispitas davart il dretg da refusa tenor ils alineas 1 e 2 vegnan adossads a la partida u la terza persuna ch’è sa basada sin quest dretg.
 
 #### 3. chapitel Cumprovas
 
@@ -1472,6 +1616,12 @@ Tgi che n’è betg ina partida dal process, po dar perditga davart fatgs percep
 
 <sup>3</sup> Las perditgas pon vegnir interrogadas al lieu da lur dimora. Las partidas ston vegnir infurmadas a temp en chaussa.
 
+###### Art. 170*a*[^art_170a-1] Interrogaziun via conferenza da video <a id="art-170a"></a>
+
+La dretgira po interrogar ina perditga via conferenza da video u via auters meds electronics per la transmissiun audiovisuala u tschentar dumondas ad ina perditga cun agid da tals meds, entant ch’ils ulteriurs participants èn preschents en las localitads da la dretgira, sche nagins interess publics u privats predominants, en spezial la segirezza da la perditga, na s’opponan a quai.
+
+[^art_170a-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
 ###### Art. 171 Furma da l’interrogaziun <a id="art-171"></a>
 
 <sup>1</sup> Avant l’interrogaziun vegn la perditga admonida da dir la vardad; sch’ella ha cumplenì il 14. onn da vegliadetgna, vegn ella plinavant infurmada davart las consequenzas penalas d’ina faussa perditga (art. 307 CP[^art_171-1]).
@@ -1482,7 +1632,7 @@ Tgi che n’è betg ina partida dal process, po dar perditga davart fatgs percep
 
 <sup>4</sup> La dretgira excluda perditgas da l’ulteriura tractativa, uschè ditg ch’ellas n’èn betg relaschadas dal banc da perditga.
 
-[^art_171-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_171-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### Art. 172 Cuntegn da l’interrogaziun <a id="art-172"></a>
 
@@ -1510,16 +1660,28 @@ Ad ina perditga cun enconuschientschas spezialas po la dretgira er tschentar dum
 
 <sup>2</sup> Supplementarmain pon las deposiziuns vegnir registradas sin bindel magnetic, sin video u cun auters meds tecnics adattads.
 
-<sup>3</sup> Sche las deposiziuns vegnan registradas durant ina tractativa cun meds auxiliars tecnics tenor l’alinea 2, po la dretgira u il commember interrogant da la dretgira desister da preleger il protocol a la persuna interrogada u da laschar leger la persuna interrogada il protocol e da laschar suttascriver quel. Las registraziuns vegnan agiuntadas a las actas e conservadas ensemen cun il protocol.[^art_176-2]
+<sup>3</sup> …[^art_176-2]
 
 [^art_176-1]: Versiun tenor la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
-[^art_176-2]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun), en vigur dapi il 1. da matg 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
+[^art_176-2]: Integrà tras la cifra I 1 da la LF dals 28 da sett. 2012 (prescripziuns da protocollaziun) ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)). Abolì tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), cun effect dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+###### Art. 176*a*[^art_176a-1] Protocollaziun en cas da registraziun <a id="art-176a"></a>
+
+Sche las deposiziuns vegnan registradas durant ina tractativa cun meds auxiliars tecnics, valan las suandantas excepziuns per la protocollaziun:
+
+- a. il protocol po vegnir scrit posteriuramain sin basa da la registraziun;
+- b. la dretgira u il commember da la dretgira che fa l’interrogaziun, po desister da preleger il protocol a la perditga u da laschar leger e suttascriver la perditga il protocol;
+- c. la registraziun vegn agiuntada a las actas.
+
+[^art_176a-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### 3. secziun Documents
 
-###### Art. 177 Noziun <a id="art-177"></a>
+###### Art. 177[^art_177-1] Noziun <a id="art-177"></a>
 
-Sco documents valan per exempel scrittiras, dissegns, plans, fotografias, films, registraziuns sonoras, datotecas electronicas ed ulteriur material adattà per cumprovar fatgs giuridicamain relevants.
+Sco documents valan actas ch’èn adattadas per cumprovar fatgs giuridicamain relevants, sco scrittiras, dissegns, plans, fotografias, films, registraziuns sonoras, datotecas electronicas e chaussas sumegliantas sco er expertisas privatas da las partidas.
+
+[^art_177-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 178 Autenticitad <a id="art-178"></a>
 
@@ -1567,7 +1729,7 @@ L’inspecziun sto vegnir protocollada. Eventualmain vegn il protocol cumplettà
 
 <sup>3</sup> L’expert ha il dretg da vegnir indemnisà. Cunter la decisiun giudiziala davart l’indemnisaziun pon ins far recurs.
 
-[^art_184-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_184-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ###### Art. 185 Incumbensa <a id="art-185"></a>
 
@@ -1585,13 +1747,16 @@ L’inspecziun sto vegnir protocollada. Eventualmain vegn il protocol cumplettà
 
 ###### Art. 187 Furniziun da l’expertisa <a id="art-187"></a>
 
-<sup>1</sup> La dretgira po ordinar che l’expertisa vegnia furnida a bucca u en scrit. Ultra da quai po ella ordinar che l’expert explitgeschia en la tractativa sia expertisa redigida en scrit.
+<sup>1</sup> La dretgira po ordinar che l’expertisa vegnia furnida a bucca u en scrit. Ultra da quai po ella ordinar che l’expert explitgeschia en la tractativa sia expertisa redigida en scrit. L’artitgel 170*a* vala tenor il senn.[^art_187-1]
 
-<sup>2</sup> In’expertisa a bucca sto vegnir protocollada analogamain a l’artitgel 176.
+<sup>2</sup> In’expertisa a bucca sto vegnir protocollada analogamain als artitgels 176 e 176*a*.[^art_187-2]
 
 <sup>3</sup> Sche plirs experts èn vegnids incumbensads, furnescha mintgin dad els in’expertisa, nun che la dretgira disponia insatge auter.
 
 <sup>4</sup> La dretgira dat la chaschun a las partidas da laschar explitgar l’expertisa u da tschentar dumondas cumplementaras.
+
+[^art_187-1]: Integrà la terza frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_187-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 188 Negligientscha e mancanzas <a id="art-188"></a>
 
@@ -1633,11 +1798,13 @@ L’inspecziun sto vegnir protocollada. Eventualmain vegn il protocol cumplettà
 
 <sup>2</sup> Avant che dar pled e fatg vegnan las partidas admonidas da dir la vardad e rendidas attentas a las consequenzas penalas d’ina faussa deposiziun (art. 306 CP[^art_192-1]).
 
-[^art_192-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_192-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
-###### Art. 193 Protocol <a id="art-193"></a>
+###### Art. 193[^art_193-1] Protocol e conferenza da video <a id="art-193"></a>
 
-Per protocollar l’interrogaziun da las partidas e la deposiziun da cumprova vala l’artitgel 176 confurm al senn.
+Per l’interrogaziun da las partidas e per la deposiziun da las cumprovas valan ils artitgels 170*a*, 176 e 176*a* tenor il senn.
+
+[^art_193-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 11. titel Assistenza giudiziala tranter dretgiras svizras
 
@@ -1678,7 +1845,7 @@ La procedura da mediaziun scroda:
 - a. en la procedura summarica;
 - a<sup>bis</sup>.[^art_198-1] en cas da plants pervia da violenza, smanatschas u persecuziuns tenor l’artitgel 28*b* CCS[^art_198-2] u concernent la surveglianza electronica tenor l’artitgel 28*c* CCS;
 - b. en cas da plants davart il stadi civil d’ina persuna;
-- b<sup>bis</sup>.[^art_198-3] en cas da plants davart il mantegniment da l’uffant e davart ulteriuras dumondas concernent ils uffants, sch’in genitur ha appellà a l’autoritad per la protecziun d’uffants avant il plant (art. 298*b* e 298*d* CCS);
+- b<sup>bis</sup>.[^art_198-3] en cas da plants davart il mantegniment d’uffants minorens e maiorens e davart ulteriuras dumondas concernent ils uffants;
 - c. en la procedura da divorzi;
 - d.[^art_198-4] en la procedura concernent la schliaziun e concernent la decleranza da nunvalaivladad dal partenadi registrà;
   en cas da plants concernent la LSC[^art_198-5]:
@@ -1691,15 +1858,19 @@ La procedura da mediaziun scroda:
   - 7. plant sin constataziun d’ina nova facultad (art. 265*a* LSC),
   - 8. plant sin restituziun d’objects da retenziun (art. 284 LEF);
 - e.
-- f. en cas da dispitas, per las qualas è cumpetenta – tenor ils artitgels 5 e 6 da questa lescha – in’unica instanza chantunala;
+- f.[^art_198-6] en cas da dispitas, per las qualas in’unica instanza chantunala è cumpetenta tenor l’artitgel 7 da questa lescha;
 - g. en cas da l’intervenziun principala, dal cuntraplant e dal plant sin denunzia da la dispita;
-- h. sche la dretgira ha fixà in termin per in plant.
+- h.[^art_198-7] en cas da plants, per ils quals la dretgira ha fixà in termin, sco er en cas da plants che vegnan unids cun in tal plant, uschenavant ch’ils plants stattan en in connex material in cun l’auter;
+- i.[^art_198-8] en cas da plants davant il Tribunal federal da patentas.
 
 [^art_198-1]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_198-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_198-3]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_198-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_198-3]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants) ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)). Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 [^art_198-4]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_198-5]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_198-5]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_198-6]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_198-7]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_198-8]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 199 Renunzia a la procedura da mediaziun <a id="art-199"></a>
 
@@ -1711,7 +1882,10 @@ La procedura da mediaziun scroda:
 - b. sch’il lieu da dimora da la partida accusada n’è betg enconuschent;
 - c. en dispitas tenor la Lescha d’egualitad dals 24 da mars 1995[^art_199-1].
 
-[^art_199-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+<sup>3</sup> En cas da plants, per ils quals ina suletta instanza chantunala è cumpetenta tenor ils artitgels 5, 6 ed 8, po la partida accusanta inoltrar il plant directamain a la dretgira.[^art_199-2]
+
+[^art_199-1]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_199-2]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 200 Autoritads da mediaziun pariteticas <a id="art-200"></a>
 
@@ -1719,7 +1893,7 @@ La procedura da mediaziun scroda:
 
 <sup>2</sup> En cas da dispitas tenor la Lescha d’egualitad dals 24 mars 1995[^art_200-1] consista l’autoritad da mediaziun d’in parsura e d’ina represchentanza paritetica da la vart dal patrun e da la vart da la persuna emploiada sco er dal sectur public e dal sectur privat; las schlattainas ston esser represchentadas en moda paritetica.
 
-[^art_200-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_200-1]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
 
 ##### Art. 201 Incumbensas da l’autoritad da mediaziun <a id="art-201"></a>
 
@@ -1737,13 +1911,15 @@ La procedura da mediaziun scroda:
 
 <sup>3</sup> L’autoritad da mediaziun trametta immediatamain la dumonda da mediaziun a la cuntrapartida e citescha il medem mument las partidas a la mediaziun.
 
-<sup>4</sup> En las fatschentas tenor l’artitgel 200 po ella disponer, uschenavant ch’ina proposta da sentenzia tenor l’artitgel 210 u ina decisiun tenor l’artitgel 212 vegn en dumonda, ch’i vegnia procedì excepziunalmain per correspundenza.
+<sup>4</sup> En las fatschentas tenor l’artitgel 200 po ella disponer, uschenavant ch’ina proposta da decisiun[^art_202-1] tenor l’artitgel 210 u ina decisiun tenor l’artitgel 212 vegn en dumonda, ch’i vegnia procedì excepziunalmain per correspundenza.
+
+[^art_202-1]: Expressiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)). Questa midada è vegnida resguardada en l’entir decret.
 
 ##### Art. 203 Tractativa <a id="art-203"></a>
 
 <sup>1</sup> La tractativa sto vegnir fatga entaifer 2 mais suenter che la dumonda è entrada u lura suenter che la correspundenza è terminada.
 
-<sup>2</sup> L’autoritad da mediaziun prenda invista d’eventuals documents e po far ina inspecziun. Uschenavant ch’ina proposta da sentenzia tenor l’artitgel 210 u ina decisiun tenor l’artitgel 212 vegn en dumonda, po ella er examinar las ulteriuras cumprovas, sche quai na retardescha betg essenzialmain la procedura.
+<sup>2</sup> L’autoritad da mediaziun prenda invista d’eventuals documents e po far ina inspecziun. Uschenavant ch’ina proposta da decisiun tenor l’artitgel 210 u ina decisiun tenor l’artitgel 212 vegn en dumonda, po ella er examinar las ulteriuras cumprovas, sche quai na retardescha betg essenzialmain la procedura.
 
 <sup>3</sup> La tractativa n’è betg publica. En las fatschentas tenor l’artitgel 200 po l’autoritad da mediaziun admetter la publicitad per part u dal tuttafatg, sch’igl exista in interess public.
 
@@ -1751,23 +1927,29 @@ La procedura da mediaziun scroda:
 
 ##### Art. 204 Preschientscha persunala <a id="art-204"></a>
 
-<sup>1</sup> Las partidas ston esser preschentas persunalmain a la tractativa da mediaziun.
+<sup>1</sup> Las partidas ston esser preschentas persunalmain a la tractativa da mediaziun. Sch’ina persuna giuridica è partida, sto cumparair per ella in organ u ina persuna che ha in mandat commerzial, il dretg da manar in process sco er da stabilir in accord e bunas enconuschientschas da l’object da dispita.[^art_204-1]
 
-<sup>2</sup> Ellas pon sa laschar accumpagnar d’ina assistenza giuridica u d’ina persuna da confidenza.
+<sup>2</sup> Las partidas pon sa laschar accumpagnar d’ina assistenza giuridica u d’ina persuna da confidenza.[^art_204-2]
 
 <sup>3</sup> Betg esser preschent persunalmain, respectivamain sa laschar represchentar dastga, tgi che:
 
-- a. ha ses domicil en in auter chantun u a l’exteriur;
+- a.[^art_204-3] ha ses domicil u sia sedia en in auter chantun u a l’exteriur;
 - b. è impedì pervia da malsogna, pervia da vegliadetgna u pervia d’auters motivs impurtants;
-- c. deleghescha – en dispitas tenor l’artitgel 243 – sco patrun respectivamain sco assicurader ina persuna emploiada u sco locatur l’administraziun d’immobiglias cun ina autorisaziun en scrit da far in accord.
+- c. deleghescha – en dispitas tenor l’artitgel 243 – sco patrun respectivamain sco assicurader ina persuna emploiada u sco locatur l’administraziun d’immobiglias cun ina autorisaziun en scrit da far in accord;
+- d.[^art_204-4] è ina da pliras partidas accusantas u accusadas, uschenavant ch’ina da las partidas è preschenta ed ha il dretg da represchentar las autras partidas accusantas u accusadas e da stabilir in accord en lur num.
 
 <sup>4</sup> La cuntrapartida sto vegnir orientada ordavant davart la represchentanza.
+
+[^art_204-1]: Integrà la segunda frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_204-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_204-3]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_204-4]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 205 Confidenzialitad da la procedura <a id="art-205"></a>
 
 <sup>1</sup> Deposiziuns da las partidas na dastgan ni vegnir protocolladas ni vegnir duvradas pli tard en la procedura da decisiun.
 
-<sup>2</sup> Resalvada resta l’utilisaziun da las deposiziuns en cas che l’autoritad da mediaziun propona ina sentenzia u prenda ina decisiun.
+<sup>2</sup> Resalvada resta l’utilisaziun da las deposiziuns en cas che l’autoritad da mediaziun propona u prenda ina decisiun.
 
 ##### Art. 206 Negligientscha <a id="art-206"></a>
 
@@ -1776,6 +1958,10 @@ La procedura da mediaziun scroda:
 <sup>2</sup> En cas d’ina negligientscha da la partida accusada proceda l’autoritad da mediaziun sco sch’i n’avess dà nagina cunvegna (art. 209 fin 212).
 
 <sup>3</sup> En cas d’ina negligientscha da tuttas duas partidas vegn la procedura stritgada pervia da mancanza d’object.
+
+<sup>4</sup> Ina partida negligenta po vegnir chastiada cun ina multa disciplinara da fin 1000 francs.[^art_206-1]
+
+[^art_206-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 207 Custs da la procedura da mediaziun <a id="art-207"></a>
 
@@ -1813,40 +1999,48 @@ La procedura da mediaziun scroda:
 
 <sup>3</sup> Sche la permissiun da purtar plant è vegnida averta, permetta ella durant 3 mais d’inoltrar il plant a la dretgira.
 
-<sup>4</sup> En cas da dispitas che resultan tras la locaziun e tras la fittanza da localitads d’abitar e da fatschenta sco er tras la fittanza agricula importa il termin da purtar plant 30 dis. Resalvads restan ulteriurs termins legals spezials e giuridics per purtar plant.
+<sup>4</sup> En cas da dispitas che resultan tras la locaziun e tras la fittanza da localitads d’abitar e da fatschenta sco er tras la fittanza agricula importa il termin da purtar plant 30 dis.[^art_209-1]
 
-#### 4. chapitel Proposta da sentenzia e decisiun
+[^art_209-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
-##### Art. 210 Proposta da sentenzia <a id="art-210"></a>
+#### 4. chapitel Proposta da decisiun e decisiun
 
-<sup>1</sup> L’autoritad da mediaziun po proponer ina sentenzia a las partidas en:
+##### Art. 210 Proposta da decisiun <a id="art-210"></a>
 
-- a. dispitas tenor la Lescha d’egualitad dals 24 da mars 1995[^art_210-1].
+<sup>1</sup> L’autoritad da mediaziun po proponer ina decisiun a las partidas en:[^art_210-1]
+
+- a. dispitas tenor la Lescha d’egualitad dals 24 da mars 1995[^art_210-2].
 - b. dispitas che resultan tras la locaziun e tras la fittanza da locals d’abitar e da fatschenta sco er tras la fittanza agricula, uschenavant ch’i èn pertutgads il deposit da tschains da locaziun e da fittanza, la protecziun cunter tschains da locaziun e da fittanza abusivs, la protecziun cunter la disditga u la prolungaziun da la relaziun da locaziun e da fittanza;
-- c. las ulteriuras dispitas dal dretg patrimonial fin ad ina valur en dispita da 5000 francs.
+- c.[^art_210-3] las ulteriuras dispitas dal dretg patrimonial fin ad ina valur en dispita da 10 000 francs.
 
-<sup>2</sup> La proposta da sentenzia po cuntegnair ina curta motivaziun; dal rest vala l’artitgel 238 confurm al senn.
+<sup>2</sup> La proposta da decisiun po cuntegnair ina curta motivaziun; dal rest vala l’artitgel 238 confurm al senn.
 
-[^art_210-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_210-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_210-2]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_210-3]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 211 Effects <a id="art-211"></a>
 
-<sup>1</sup> La proposta da sentenzia vala sco acceptada ed ha l’effect d’ina decisiun legalmain valaivla, sche nagina partida na la refusescha entaifer 20 dis dapi la communicaziun en scrit. La refusa na sto betg vegnir motivada.
+<sup>1</sup> La proposta da decisiun vala sco acceptada ed ha l’effect d’ina decisiun legalmain valaivla, sche nagina partida na la refusescha entaifer 20 dis dapi la communicaziun en scrit. La refusa na sto betg vegnir motivada.
 
 <sup>2</sup> Suenter che la refusa è entrada, consegna l’autoritad da mediaziun la permissiun da purtar plant:
 
 - a. en las fatschentas tenor l’artitgel 210 alinea 1 litera b: a la partida refusanta;
 - b. en ils ulteriurs cas: a la partida accusanta.
 
-<sup>3</sup> Sch’il plant en las fatschentas tenor l’artitgel 210 alinea 1 litera b na vegn betg inoltrà a temp, vala la proposta da sentenzia sco renconuschida ed ella ha l’effect d’ina decisiun legalmain valaivla.
+<sup>3</sup> Sch’il plant en las fatschentas tenor l’artitgel 210 alinea 1 litera b na vegn betg inoltrà a temp, vala la proposta da decisiun sco renconuschida ed ella ha l’effect d’ina decisiun legalmain valaivla.
 
-<sup>4</sup> En la proposta da sentenzia ston las partidas vegnir rendidas attentas als effects tenor ils alineas 1 fin 3.
+<sup>4</sup> En la proposta da decisiun ston las partidas vegnir rendidas attentas als effects dals alineas 1 fin 3.
 
 ##### Art. 212 Decisiun <a id="art-212"></a>
 
 <sup>1</sup> Dispitas dal dretg patrimonial fin ad ina valur en dispita da 2000 francs po decider l’autoritad da mediaziun, sche la partida accusanta fa ina proposta correspundenta.
 
 <sup>2</sup> La procedura vegn fatga a bucca.
+
+<sup>3</sup> En cas d’ina decisiun tenor l’alinea 1 fixescha l’autoritad da mediaziun ils custs da dretgira e l’indemnisaziun da partida.[^art_212-1]
+
+[^art_212-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 2. titel Mediaziun extragiudiziala
 
@@ -1947,9 +2141,16 @@ La procedura ordinaria cumenza cun inoltrar il plant.
 
 <sup>1</sup> En la resposta al plant po la partida accusada purtar cuntraplant, sche la pretensiun che vegn fatga valair sto vegnir giuditgada tenor il medem tip da procedura sco il plant principal.
 
+<sup>1bis</sup> Il cuntraplant è medemamain admissibel e sto vegnir giuditgà ensemen cun il plant principal en la procedura ordinaria, sche:
+
+- a. la pretensiun che vegn fatga valair, sto vegnir giuditgada mo sin basa da la valur en dispita en la procedura simplifitgada, entant ch’il plant principal è da giuditgar en la procedura ordinaria; u
+- b. il cuntraplant vul laschar constatar l’inexistenza d’in dretg u d’ina relaziun giuridica, suenter che mo ina part d’ina pretensiun or da quest dretg u or da questa relaziun giuridica è vegnida fatga valair cun il plant principal, uschia che la procedura simplifitgada vegn applitgada mo sin basa da la valur en dispita.[^art_224-1]
+
 <sup>2</sup> Sche la valur en dispita dal cuntraplant surpassa la cumpetenza materiala da la dretgira, sto quella transferir tuts dus plants a la dretgira che ha ina cumpetenza materiala pli auta.
 
 <sup>3</sup> Sch’i vegn fatg in cuntraplant, fixescha la dretgira in termin per la partida accusanta per dar resposta en scrit. I n’è betg admess da far in cuntraplant cunter in cuntraplant.
+
+[^art_224-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 225 Segunda correspundenza <a id="art-225"></a>
 
@@ -1984,16 +2185,20 @@ Sche las relaziuns pretendan quai, po la dretgira ordinar ina segunda correspund
 
 ##### Art. 229 Novs fatgs e novas cumprovas <a id="art-229"></a>
 
-<sup>1</sup> En la tractativa principala vegnan resguardads novs fatgs e novas cumprovas mo pli, sch’els vegnan preschentads senza retard e:
+<sup>1</sup> Sche ni ina segunda correspundenza ni in’audienza d’instrucziun n’ha gì lieu, pon vegnir preschentads illimitadamain novs fatgs e novs meds da cumprova en la tractativa principala a chaschun da l’emprim pled da la partida tenor l’artitgel 228 alinea 1.[^art_229-1]
 
-- a.[^art_229-1] sch’els èn resultads pir suenter che la correspundenza è stada terminada u suenter l’ultima audienza d’instrucziun (novums autentics); u
-- b. sch’els èn stads avant maun gia avant che la correspundenza è stada terminada u avant l’ultima audienza d’instrucziun, ma n’han betg pudì vegnir preschentads pli baud malgrà la premura che po vegnir pretendida (novums nunautentics).
+<sup>2</sup> En ils auters cas pon novs fatgs e novs meds da cumprova vegnir preschentads entaifer in termin fixà da la dretgira u – per mancanza d’in tal termin – il pli tard fin a l’emprim pled da la partida tenor l’artitgel 228 alinea 1, sch’els:
 
-<sup>2</sup> Sch’i n’ha gì lieu ni ina segunda correspundenza ni in’audienza d’instrucziun, pon vegnir preschentads illimitadamain novs fatgs e novs meds da cumprova al cumenzament da la tractativa principala.
+- a. èn resultads pir suenter che la correspundenza è stada terminada u suenter l’ultima audienza d’instrucziun (novums autentics); u
+- b. èn stads avant maun gia avant che la correspundenza è stada terminada u avant l’ultima audienza d’instrucziun, ma n’han betg pudì vegnir preschentads pli baud malgrà la premura che po vegnir pretendida (novums nunautentics).[^art_229-2]
+
+<sup>2bis</sup> Suenter ils emprims pleds da las partidas vegnan novs fatgs e novs meds da cumprova tenor l’alinea 2 literas a e b mo pli resguardads, sch’els vegnan preschentads entaifer il termin fixà da la dretgira u – per mancanza d’in tal termin – il pli tard fin a chaschun da la proxima tractativa.[^art_229-3]
 
 <sup>3</sup> Sche la dretgira sto sclerir d’uffizi ils fatgs, resguarda ella novs fatgs e novs meds da cumprova fin a la tractativa da la sentenzia.
 
-[^art_229-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_229-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_229-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_229-3]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 230 Midada dal plant <a id="art-230"></a>
 
@@ -2069,27 +2274,33 @@ La decisiun cuntegna:
 - d. il dispositiv da la sentenzia;
 - e. las indicaziuns da las persunas e da las autoritads, a las qualas la decisiun sto vegnir communitgada;
 - f. ina indicaziun dals meds legals, nun che las partidas hajan renunzià als meds legals;
-- g. eventualmain ils motivs, sin ils quals la decisiun sa basa;
+- g.[^art_238-1] eventualmain ils motivs da natira effectiva e giuridica ch’èn essenzials per la decisiun;
 - h. la suttascripziun da la dretgira.
+
+[^art_238-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 239 Communicaziun e motivaziun <a id="art-239"></a>
 
-<sup>1</sup> La dretgira po communitgar sia decisiun senza ina motivaziun en scrit:
+<sup>1</sup> La dretgira communitgescha sia decisiun per regla senza ina motivaziun en scrit:[^art_239-1]
 
 - a. en la tractativa principala cun surdar il dispositiv en scrit a las partidas cun ina curta motivaziun a bucca;
-- b. cun consegnar il dispositiv a las partidas.
+- b.[^art_239-2] cun consegnar speditivamain il dispositiv a las partidas.
 
 <sup>2</sup> Ina motivaziun en scrit sto vegnir furnida posteriuramain, sch’ina partida pretenda quai entaifer 10 dis suenter la communicaziun da la decisiun. Sch’i na vegn betg pretendì ina motivaziun, vala quai sco renunzia da contestar la decisiun tras appellaziun u tras recurs.
 
-<sup>3</sup> Resalvadas restan las disposiziuns da la Lescha federala dals 17 da zercladur 2005[^art_239-1] davart il Tribunal federal concernent la communicaziun da decisiuns, cunter las qualas i po vegnir recurrì tar il Tribunal federal.
+<sup>3</sup> Resalvadas restan las disposiziuns da la Lescha federala dals 17 da zercladur 2005[^art_239-3] davart il Tribunal federal concernent la communicaziun da decisiuns, cunter las qualas i po vegnir recurrì tar il Tribunal federal.
 
-[^art_239-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_239-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_239-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_239-3]: [SR **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ##### Art. 240 Communicaziun e publicaziun da la sentenzia <a id="art-240"></a>
 
 Sche la lescha prevesa quai u sche quai serva a l’execuziun, vegn la decisiun communitgada ad autoritads u a terzas persunas pertutgadas ubain publitgada.
 
-#### 6. chapitel Terminaziun da la procedura senza decisiun
+#### 6. chapitel Terminaziun da la procedura senza decisiun materiala[^6_chapitel_terminaziun_da_la_procedura_s-1]
+
+[^6_chapitel_terminaziun_da_la_procedura_s-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 241 Accord, acceptanza dal plant, retratga dal plant <a id="art-241"></a>
 
@@ -2099,9 +2310,11 @@ Sche la lescha prevesa quai u sche quai serva a l’execuziun, vegn la decisiun 
 
 <sup>3</sup> La dretgira annullescha la procedura.
 
-##### Art. 242 Ina procedura che ha pers ses object per auters motivs <a id="art-242"></a>
+##### Art. 242[^art_242-1] Procedura che ha pers ses object per auters motivs <a id="art-242"></a>
 
-Sche la procedura vegn terminada per auters motivs senza ina decisiun, vegn ella annullada.
+Sche la procedura vegn terminada per auters motivs senza decisiun materiala, pronunzia la dretgira ina decisiun da stritgada.
+
+[^art_242-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 4. titel Procedura simplifitgada
 
@@ -2121,13 +2334,13 @@ Sche la procedura vegn terminada per auters motivs senza ina decisiun, vegn ella
 <sup>3</sup> Ella na vegn betg applitgada per dispitas davant l’unica instanza chantunala tenor ils artitgels 5 ed 8 e davant la dretgira commerziala tenor l’artitgel 6.
 
 [^art_243-1]: Versiun tenor la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_243-2]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_243-2]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
 [^art_243-3]: Versiun tenor la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
-[^art_243-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_243-4]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_243-5]: Versiun tenor la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_243-6]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_243-7]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_243-8]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_243-6]: [SR **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
+[^art_243-7]: [SR **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_243-8]: [SR **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
 
 #### Art. 244 Plant simplifitgà <a id="art-244"></a>
 
@@ -2149,9 +2362,12 @@ Sche la procedura vegn terminada per auters motivs senza ina decisiun, vegn ella
 
 #### Art. 245 Citaziun a la tractativa e prender posiziun <a id="art-245"></a>
 
-<sup>1</sup> Sch’il plant na cuntegna betg ina motivaziun, al trametta la dretgira a la partida accusada e citescha il medem mument las partidas a la tractativa.
+<sup>1</sup> Sch’il plant na cuntegna betg ina motivaziun, al trametta la dretgira a la partida accusada e citescha il medem mument las partidas a la tractativa. Sch’ina partida tralascha da cumparair a la tractativa, envida la dretgira immediatamain anc in’unica giada las partidas a la tractativa e las renda attent a las consequenzas d’ina eventuala ulteriura negligientscha. La tractativa ha lieu entaifer 30 dis dapi l’emprima tractativa.[^art_245-1]
 
-<sup>2</sup> Sch’il plant cuntegna ina motivaziun, fixescha la dretgira l’emprim in termin per la partida accusada per ch’ella possia prender posiziun en scrit.
+<sup>2</sup> Sch’il plant cuntegna ina motivaziun, fixescha la dretgira l’emprim in termin per la partida accusada per ch’ella possia prender posiziun en scrit. Sche la dretgira envida las partidas a la tractativa, vala l’artitgel 234 tenor il senn en cas da negligientscha.[^art_245-2]
+
+[^art_245-1]: Integrà la segunda e la terza frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_245-2]: Integrà la segunda frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 246 Disposiziuns processualas <a id="art-246"></a>
 
@@ -2187,15 +2403,16 @@ La procedura summarica è applitgabla:
 
 ##### Art. 249 Cudesch civil svizzer <a id="art-249"></a>
 
-La procedura summarica vala en spezial per las suandantas fatschentas:
+La procedura summarica vala per las suandantas fatschentas:[^art_249-1]
 
   dretg da persunas:
-  - 1. la fixaziun d’in termin per approvar fatschentas giuridicas d’ina persuna minorenna u d’ina persuna che stat sut curatella cumplessiva (art. 19*a* CCS[^art_249-2]),
+  - 1. la fixaziun d’in termin per approvar fatschentas giuridicas d’ina persuna minorenna u d’ina persuna che stat sut curatella cumplessiva (art. 19*a* CCS[^art_249-3]),
   - 2. il dretg da far ina replica (art. 28*l* CCS),
   - 3. la decleranza da spariziun (art. 35 fin 38 CCS),
-  - 4. la correctura d’ina inscripziun en il register dal stadi civil (art. 42 CCS);
-- a.[^art_249-1]
-- b.[^art_249-3] ...
+  - 4. la correctura d’ina inscripziun en il register dal stadi civil (art. 42 CCS),
+  - 5.[^art_249-4] mesiras en cas da mancanzas en l’organisaziun d’ina uniun (art. 69*c* CCS);
+- a.[^art_249-2]
+- b.[^art_249-5] ...
   dretg d’ierta:
   - 1. prender en consegna in testament a bucca (art. 507 CCS),
   - 2. la garanzia en cas da l’ertar d’ina persuna sparida (art. 546 CCS),
@@ -2210,27 +2427,29 @@ La procedura summarica vala en spezial per las suandantas fatschentas:
   - 6. la fixaziun d’in termin per la garanzia en cas da la giudida ed en cas da la retratga dal possess (art. 760 e 762 CCS),
   - 7. l’ordinaziun da la liquidaziun dals debits da la facultad da giudida (art. 766 CCS),
   - 8. las mesiras a favur dal creditur da pegn per garantir il pegn immobigliar (art. 808 al. 1 e 2 sco er art. 809 fin 811 CCS),
-  - 9.[^art_249-4] l’ordinaziun davart la represchentanza en cas d’ina brev ipotecara (art. 850 al. 3 CCS),
-  - 10.[^art_249-5] l’annullaziun d’ina brev ipotecara (art. 856 e 865 CCS),
+  - 9.[^art_249-6] l’ordinaziun davart la represchentanza en cas d’ina brev ipotecara (art. 850 al. 3 CCS),
+  - 10.[^art_249-7] l’annullaziun d’ina brev ipotecara (art. 856 e 865 CCS),
   - 11. la prenotaziun da restricziuns dal dretg da disponer ed inscripziuns provisoricas en il register funsil en cas da dispita (art. 960 al. 1 cifra 1, 961 al. 1 cifra 1 e 966 al. 2 CCS).
 - d.
 
-[^art_249-1]: Versiun tenor l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_249-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_249-3]: Abolì tras l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_249-4]: Versiun tenor la cifra II 3 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
-[^art_249-5]: Versiun tenor la cifra II 3 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_249-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_249-2]: Versiun tenor l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_249-3]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_249-4]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_249-5]: Abolì tras l’agiunta 2 cifra 3 da la LF dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_249-6]: Versiun tenor la cifra II 3 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_249-7]: Versiun tenor la cifra II 3 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en ils dretgs reals), en vigur dapi il 1. da schan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ##### Art. 250 Dretg d’obligaziuns <a id="art-250"></a>
 
-La procedura summarica vala en spezial per las suandantas fatschentas:
+La procedura summarica vala per las suandantas fatschentas:[^art_250-1]
 
   part generala:
-  - 1. il deposit tar la dretgira d’in plainpudair extinguì (art. 36 al. 1 DO[^art_250-1]),
+  - 1. il deposit tar la dretgira d’in plainpudair extinguì (art. 36 al. 1 DO[^art_250-2]),
   - 2. la fixaziun d’in termin adequat per la garanzia (art. 83 al. 2 DO),
   - 3. il deposit e la vendita da la chaussa debitada en cas d’in retard dal creditur (art. 92 al. 2 e 93 al. 2 DO),
   - 4. l’autorisaziun da far la prestaziun (art. 98 DO),
-  - 5. la fixaziun d’in termin per ademplir il contract (art. 107 al. 1[^art_250-2] DO),
+  - 5. la fixaziun d’in termin per ademplir il contract (art. 107 al. 1[^art_250-3] DO),
   - 6. il deposit d’ina summa dispitaivla (art. 168 al. 1 DO);
 - a.
   singulas relaziuns contractualas:
@@ -2244,22 +2463,23 @@ La procedura summarica vala en spezial per las suandantas fatschentas:
   - 8. la suspensiun da la scussiun cunter il garant en cas da prestaziuns da garanzias realas (art. 501 al. 2 DO),
   - 9. la segirezza dal debitur principal e la liberaziun da la garanzia (art. 506 DO);
 - b.
-  dretg da societads e register da commerzi:[^art_250-3]
+  dretg da societads e register da commerzi:[^art_250-4]
   - 1. la retratga provisorica da l’autorisaziun da represchentanza (art. 565 al. 2, 603 e 767 al. 1 DO),
   - 2. la designaziun da la represchentanza cuminaivla (art. 690 al. 1, 764 al. 2, 792 cifra 1 ed 847 al. 4 DO),
   - 3. la nominaziun, la revocaziun ed il remplazzament da liquidaturs (art. 583 al. 2, 619, 740, 741, 770, 826 al. 2 e 913 DO),
   - 4. la vendita per in pretsch da cumpra global ed il gener da l’alienaziun da bains immobigliars (art. 585 al. 3 e 619 DO),
   - 5. la designaziun da l’expert per controllar il quint da gudogn e da perdita sco er la bilantscha da la societad commanditara (art. 600 al. 3 DO),
-  - 6.[^art_250-4] la fixaziun d’in termin en cas d’in dumber nunsuffizient da commembers u en cas ch’ils organs necessaris mancan (art. 731*b*, 819, 908 e 941*a* DO),
-  - 7.[^art_250-5] l’ordinaziun da dar infurmaziuns als crediturs sco er als acziunaris, als commembers d’ina societad cun responsabladad limitada ed als associads (art. 697*b*, 802 al. 4, 857 al. 3 e 958*e* DO),
-  - 8.[^art_250-6] la controlla speziala (art. 697*c*–697*h*<sup>bis</sup> DO),
-  - 9.[^art_250-7] la convocaziun da la radunanza generala, la tractandaziun d’in object da tractativa e l’integraziun da propostas e da curtas motivaziuns en l’invitaziun a la radunanza generala (art. 699 al. 5, 699*b* al. 4, 805 al. 5 cifra 2 e 3 ed 881 al. 3 DO),
-  - 10.[^art_250-8] la designaziun d’ina represchentanza da la societad u da l’associaziun, sche conclus da la radunanza generala vegnan contestads da l’administraziun (art. 706*a* al. 2, 808*c* ed 891 al. 1 DO),
-  - 11.[^art_250-9] la nominaziun e la revocaziun dal post da revisiun (art. 731*b*, 819 e 908 DO),
+  - 6.[^art_250-5] mesiras en cas da mancanzas en l’organisaziun da la societad u da l’associaziun (art. 731*b*, 819 ed 908 DO),
+  - 7.[^art_250-6] l’ordinaziun da dar infurmaziuns als crediturs sco er als acziunaris, als commembers d’ina societad cun responsabladad limitada ed als associads (art. 697*b*, 802 al. 4, 857 al. 3 e 958*e* DO),
+  - 8.[^art_250-7] la controlla speziala (art. 697*c*–697*h*<sup>bis</sup> DO),
+  - 9.[^art_250-8] la convocaziun da la radunanza generala, la tractandaziun d’in object da tractativa e l’integraziun da propostas e da curtas motivaziuns en l’invitaziun a la radunanza generala (art. 699 al. 5, 699*b* al. 4, 805 al. 5 cifra 2 e 3 ed 881 al. 3 DO),
+  - 10.[^art_250-9] la designaziun d’ina represchentanza da la societad u da l’associaziun, sche conclus da la radunanza generala vegnan contestads da l’administraziun (art. 706*a* al. 2, 808*c* ed 891 al. 1 DO),
+  - 11.[^art_250-10] …
   - 12. il deposit d’imports pretendids en cas d’ina liquidaziun (art. 744, 770, 826 al. 2 e 913 DO),
-  - 13.[^art_250-10] la revocaziun da l’administraziun e dal post da revisiun da l’associaziun (art. 890 al. 2 DO),
-  - 14.[^art_250-11] la reinscripziun d’ina unitad giuridica stizzada en il register da commerzi (art. 935 DO),
-  - 15.[^art_250-12] l’ordinaziun da dissolver la societad e da liquidar la societad tenor las prescripziuns davart il concurs (art. 731*b*, 819 e 908 DO);
+  - 13.[^art_250-11] la revocaziun da l’administraziun e dal post da revisiun da l’associaziun (art. 890 al. 2 DO),
+  - 14.[^art_250-12] la reinscripziun d’ina unitad giuridica stizzada en il register da commerzi (art. 935 DO),
+  - 15.[^art_250-13] l’ordinaziun da dissolver la societad e da liquidar la societad tenor las prescripziuns davart il concurs (art. 731*b*, 819 e 908 DO),
+  - 16.[^art_250-14] la stizzada d’ina unitad giuridica (art. 934 al. 3 DO);
 - c.
   dretg da vaglias:
   - 1. l’annullaziun da vaglias (art. 981 DO),
@@ -2268,36 +2488,39 @@ La procedura summarica vala en spezial per las suandantas fatschentas:
   - 4. la convocaziun d’ina radunanza dals crediturs che vegn pretendida dals crediturs d’emprest (art. 1165 al. 3 e 4 DO).
 - d.
 
-[^art_250-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_250-2]: Rectifitgà da la cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
-[^art_250-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
-[^art_250-4]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_250-5]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_250-2]: [SR **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
+[^art_250-3]: Rectifitgà da la cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; [SR **171.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4991)).
+[^art_250-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-5]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 [^art_250-6]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_250-7]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_250-8]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
 [^art_250-9]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
-[^art_250-10]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_250-11]: Integrà tras la cifra 2 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
-[^art_250-12]: Integrà tras la cifra 3 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-10]: Abolì tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), cun effect dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_250-11]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_250-12]: Integrà tras la cifra 2 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-13]: Integrà tras la cifra 3 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 ([AS **2020** 4005](https://fedlex.data.admin.ch/eli/oc/2020/746); [**2022** 109](https://fedlex.data.admin.ch/eli/oc/2022/109), [110](https://fedlex.data.admin.ch/eli/oc/2022/110); [BBl **2017** 399](https://fedlex.data.admin.ch/eli/fga/2017/112)).
+[^art_250-14]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [**2024** 235](https://fedlex.data.admin.ch/eli/oc/2024/235); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 251 Lescha federala dals 11 d’avrigl 1889 davart la scussiun ed il concurs <a id="art-251"></a>
 
-La procedura summarica vala en spezial per las suandantas fatschentas:
+La procedura summarica vala per las suandantas fatschentas:[^art_251-1]
 
 - a. las decisiuns che vegnan prendidas da la dretgira da l’avertura da dretg, da la dretgira da concurs, da la dretgira d’arrest e da la dretgira da moratori;
-- b. la permissiun da l’opposiziun posteriura (art. 77 al. 3 LSC[^art_251-1]) e da l’opposiziun en la scussiun da cambialas (art. 181 LSC);
+- b. la permissiun da l’opposiziun posteriura (art. 77 al. 3 LSC[^art_251-2]) e da l’opposiziun en la scussiun da cambialas (art. 181 LSC);
 - c. l’aboliziun u la sistida da la scussiun (art. 85 LSC);
 - d. la decisiun che nova facultad è avant maun (art. 265*a* al. 1 fin 3 LSC);
 - e. l’ordinaziun da la separaziun dals bains (art. 68*b* LSC).
 
-[^art_251-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_251-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_251-2]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 251*a*[^art_251a-1] Lescha federala dals 18 da december 1987 davart il dretg internaziunal privat <a id="art-251a"></a>
 
-La procedura summarica vala en spezial per las suandantas fatschentas:
+<sup>1</sup> La procedura summarica vala per las suandantas fatschentas:[^art_251a-2]
 
-- a. la nominaziun ed il remplazzament da commembers da la dretgira da cumpromiss (art. 179 al. 2–5 LDIP[^art_251a-2]);
+- a. la nominaziun ed il remplazzament da commembers da la dretgira da cumpromiss (art. 179 al. 2–5 LDIP[^art_251a-3]);
 - b. la refusa e la revocaziun d’in commember da la dretgira da cumpromiss (art. 180*a* al. 2 ed art. 180*b* al. 2 LDIP);
 - c. la cooperaziun da la dretgira statala a la realisaziun da mesiras preventivas (art. 183 al. 2 LDIP) ed a l’examinaziun da las cumprovas (art. 184 al. 2 LDIP);
 - d. l’ulteriura cooperaziun da la dretgira statala a la procedura da cumpromiss (art. 185 LDIP);
@@ -2305,8 +2528,12 @@ La procedura summarica vala en spezial per las suandantas fatschentas:
 - f. il deposit da la decisiun da cumpromiss e l’emissiun d’ina decleranza d’executabilitad (art. 193 LDIP);
 - g. la renconuschientscha e l’execuziun da decisiuns da cumpromiss estras (art. 194 LDIP).
 
+<sup>2</sup> Il dretg chantunal po prevair che l’englais vegnia utilisà, sin dumonda da tut las partidas, sco lingua da procedura, sche l’englais vegn utilisà sco lingua da procedura en la procedura da cumpromiss per la cunvegna da cumpromiss u per la clausula da cumpromiss.[^art_251a-4]
+
 [^art_251a-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_251a-2]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_251a-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_251a-3]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
+[^art_251a-4]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### 2. chapitel Procedura e decisiun
 
@@ -2421,9 +2648,11 @@ Sch’il plant en la chaussa principala n’è betg anc pendent, fixescha la dre
 
 Cunter las medias che cumparan periodicamain dastga la dretgira ordinar ina mesira preventiva mo:
 
-- a. sche la violaziun da dretg che smanatscha la partida petenta po chaschunar in dischavantatg spezialmain grev per ella;
+- a.[^art_266-1] sche la violaziun da dretg existenta u smanatschanta chaschuna u po chaschunar in grond dischavantatg per la partida petenta;
 - b. sch’i n’è evidentamain betg avant maun in motiv che giustifitgass la violaziun; e
 - c. sche la mesira na para betg dad esser sproporziunada.
+
+[^art_266-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 267 Execuziun <a id="art-267"></a>
 
@@ -2443,9 +2672,9 @@ Resalvadas restan las disposiziuns:
 - b. dal CCS[^art_269-2] concernent las disposiziuns da garanzia dal dretg d’ierta;
 - c. da la Lescha da patentas dals 25 da zercladur 1954[^art_269-3] concernent il plant sin concessiun da la licenza.
 
-[^art_269-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_269-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_269-3]: [SR **232.14**](https://fedlex.data.admin.ch/eli/cc/1955/871_893_899)
+[^art_269-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_269-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_269-3]: [SR **232.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5975)
 
 ##### 2. secziun Document da protecziun
 
@@ -2457,7 +2686,7 @@ Resalvadas restan las disposiziuns:
 
 <sup>3</sup> Il document da protecziun na sto betg pli vegnir resguardà 6 mais suenter ch’el è vegnì inoltrà.
 
-[^art_270-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_270-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_270-2]: Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ### 6. titel Proceduras spezialas dal dretg matrimonial
@@ -2478,7 +2707,7 @@ La procedura summarica po vegnir applitgada – cun resalva dals artitgels 272 e
 - h. il consentiment d’in conjugal da refusar u d’acceptar ina ierta (art. 230 al. 2 CCS);
 - i. l’avis als debiturs e la garanzia dal mantegniment suenter il divorzi ordaifer in process davart il mantegniment suenter il divorzi (art. 132 CCS).
 
-[^art_271-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_271-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ##### Art. 272 Princip d’inquisiziun <a id="art-272"></a>
 
@@ -2561,8 +2790,8 @@ Las partidas ston esser preschentas persunalmain a las tractativas, nun che la d
 - d.[^art_281-7] las instituziuns dal provediment professiunal che pajan rentas als conjugals, l’autezza da questas rentas e las parts da rentas concedidas.
 
 [^art_281-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
-[^art_281-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_281-3]: [SR **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_281-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_281-3]: [SR **831.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10100)
 [^art_281-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_281-5]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 [^art_281-6]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
@@ -2597,7 +2826,7 @@ Las partidas ston esser preschentas persunalmain a las tractativas, nun che la d
 
 <sup>3</sup> Per proceduras davart midadas dispitaivlas valan las disposiziuns davart il plant da divorzi confurm al senn.
 
-[^art_284-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_284-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_284-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ##### 2. secziun Divorzi sin dumonda cuminaivla
@@ -2626,18 +2855,20 @@ L’inoltraziun cuminaivla dals conjugals cuntegna:
 Sche l’inoltraziun è cumpletta, citescha la dretgira las partidas ad in’audiziun. Quella sa drizza tenor las disposiziuns dal CCS[^art_287-2].
 
 [^art_287-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
-[^art_287-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_287-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 288 Cuntinuaziun da la procedura e decisiun <a id="art-288"></a>
 
 <sup>1</sup> Sche las premissas per in divorzi sin dumonda cuminaivla èn ademplidas, pronunzia la dretgira il divorzi ed approvescha la cunvegna.
 
-<sup>2</sup> Sche consequenzas dal divorzi èn restadas dispitaivlas, vegn la procedura cuntinuada en moda cuntradictorica concernent questas consequenzas.[^art_288-1] La dretgira po reparter las rollas da las partidas.
+<sup>2</sup> Sche consequenzas dal divorzi èn restadas dispitaivlas, vegn la procedura cuntinuada en moda cuntradictorica concernent questas consequenzas.[^art_288-1] Valair vala la procedura simplifitgada.[^art_288-2] La dretgira po reparter las rollas da las partidas.[^art_288-3]
 
-<sup>3</sup> Sche las premissas per in divorzi sin dumonda cuminaivla n’èn betg ademplidas, refusescha la dretgira la dumonda cuminaivla da divorzi e fixescha il medem mument in termin per mintga conjugal per inoltrar in plant da divorzi.[^art_288-2] Durant quest termin resta la procedura pendenta ed eventualas mesiras preventivas valan vinavant.
+<sup>3</sup> Sche las premissas per in divorzi sin dumonda cuminaivla n’èn betg ademplidas, refusescha la dretgira la dumonda cuminaivla da divorzi e fixescha il medem mument in termin per mintga conjugal per inoltrar in plant da divorzi.[^art_288-4] Durant quest termin resta la procedura pendenta ed eventualas mesiras preventivas valan vinavant.
 
 [^art_288-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
-[^art_288-2]: Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
+[^art_288-2]: Integrà la segunda frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_288-3]: Oriundamain: segunda frasa.
+[^art_288-4]: Versiun tenor la cifra II da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da schan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
 
 ###### Art. 289 Meds legals <a id="art-289"></a>
 
@@ -2656,7 +2887,7 @@ Il plant da divorzi po vegnir inoltrà senza ina motivaziun en scrit. El cuntegn
 - e. ils mussaments necessaris;
 - f. la data e las suttascripziuns.
 
-[^art_290-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_290-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ###### Art. 291 Tractativa da cunvegna <a id="art-291"></a>
 
@@ -2664,7 +2895,9 @@ Il plant da divorzi po vegnir inoltrà senza ina motivaziun en scrit. El cuntegn
 
 <sup>2</sup> Sch’il motiv dal divorzi è segir, emprova la dretgira da cuntanscher tranter ils conjugals ina cunvegna davart las consequenzas dal divorzi.
 
-<sup>3</sup> Sch’il motiv dal divorzi n’è betg segir u sch’i na reussescha betg da cuntanscher ina cunvegna, fixescha la dretgira in termin per la partida accusanta per inoltrar posteriuramain ina motivaziun en scrit dal plant. Sch’il termin na vegn betg observà, vegn il plant stritgà pervia da mancanza d’object.
+<sup>3</sup> Sch’il motiv dal divorzi n’è betg segir u sch’i na reussescha betg da cuntanscher ina cunvegna, dat la dretgira a la partida accusanta l’occasiun da motivar u da cumplettar il plant. La procedura vegn cuntinuada en moda cuntradictorica. Valair vala la procedura simplifitgada.[^art_291-1]
+
+[^art_291-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 292 Midada al divorzi sin dumonda cuminaivla <a id="art-292"></a>
 
@@ -2691,9 +2924,11 @@ Il plant da divorzi po vegnir midà en in plant da separaziun fin al mument che 
 
 #### 1. chapitel Disposiziuns generalas
 
-##### Art. 295 Princip <a id="art-295"></a>
+##### Art. 295[^art_295-1] Princip <a id="art-295"></a>
 
-Per plants independents vala la procedura simplifitgada.
+Per plants independents davart il mantegniment d’uffants minorens e maiorens e davart ulteriuras dumondas concernent ils uffants vala la procedura simplifitgada.
+
+[^art_295-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 296 Princip d’inquisiziun e maxima uffiziala <a id="art-296"></a>
 
@@ -2713,9 +2948,13 @@ Per plants independents vala la procedura simplifitgada.
 
 <sup>1</sup> L’uffant vegn tadlà persunalmain en moda adattada da la dretgira u d’ina terza persuna incumbensada, nun che sia vegliadetgna u auters motivs impurtants pledian cunter quai.
 
+<sup>1bis</sup> Meds electronics per la transmissiun audiovisuala èn scumandads.[^art_298-1]
+
 <sup>2</sup> En il protocol da l’audiziun vegnan menziunads mo ils resultats ch’èn essenzials per la decisiun. Ils geniturs ed il procuratur vegnan infurmads davart quests resultats.
 
 <sup>3</sup> L’uffant ch’è abel da giuditgar po contestar cun recurs la refusa da l’audiziun.
+
+[^art_298-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 299 Ordinaziun d’ina represchentanza da l’uffant <a id="art-299"></a>
 
@@ -2799,10 +3038,10 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 <sup>2</sup> Resalvadas èn las disposiziuns da la Lescha federala dals 21 da december 2007[^art_302-5] davart il rapiment internaziunal d’uffants e davart las Convenziuns da Den Haag concernent la protecziun d’uffants e da persunas creschidas.
 
 [^art_302-1]: Abolì tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), cun effect dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
-[^art_302-2]: [SR **0.211.230.02**](https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694)
-[^art_302-3]: [SR **0.211.230.01**](https://fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681)
-[^art_302-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_302-5]: [SR **211.222.32**](https://fedlex.data.admin.ch/eli/cc/2009/379)
+[^art_302-2]: [SR **0.211.230.02**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/856)
+[^art_302-3]: [SR **0.211.230.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/855)
+[^art_302-4]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_302-5]: [SR **211.222.32**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5742)
 
 #### 3. chapitel Plant sin mantegniment e plant da paternitad[^3_chapitel_plant_sin_mantegniment_e_plan-1]
 
@@ -2821,9 +3060,9 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 
 <sup>1</sup> La dretgira ch’è cumpetenta per giuditgar il plant decida davart il deposit, davart il pajament provisoric, davart il sbursament da contribuziuns depositadas e davart la restituziun da pajaments provisorics.
 
-<sup>2</sup> En cas d’in plant sin mantegniment decida la dretgira er davart la tgira genituriala e davart las ulteriuras dumondas concernent ils uffants.[^art_304-1]
+<sup>2</sup> En cas d’in plant sin mantegniment decida la dretgira er davart la tgira genituriala e davart las ulteriuras dumondas concernent ils uffants. Sche la relaziun da figlialanza è clera, han ils geniturs il status da partidas. La dretgira po reparter las rollas da las partidas.[^art_304-1]
 
-[^art_304-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_304-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals uffants) ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)). Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 8. titel Proceduras en cas d’in partenadi registrà
 
@@ -2831,7 +3070,7 @@ Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegnim
 
 ##### Art. 305 Champ d’applicaziun <a id="art-305"></a>
 
-La procedura summarica è en spezial applitgabla per:[^art_305-1]
+La procedura summarica è applitgabla per:[^art_305-1]
 
 - a. la fixaziun da contribuziuns en daners per il mantegniment ed ordinaziun a la debitura u al debitur (art. 13 al. 2 e 3 da la Lescha da partenadi dals 18 da zercladur 2004[^art_305-2], LPart);
 - b. l’autorisaziun d’ina partenaria u d’in partenari da disponer da l’abitaziun cuminaivla (art. 14 al. 2 LPart);
@@ -2842,8 +3081,8 @@ La procedura summarica è en spezial applitgabla per:[^art_305-1]
 - g. la restricziun da l’autorisaziun d’ina partenaria u d’in partenari da disponer da tschertas valurs da facultad (art. 22 al. 1 LPart);
 - h. la concessiun da termins per pajar ils debits tranter las partenarias ed ils partenaris (art. 23 al. 1 LPart).
 
-[^art_305-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
-[^art_305-2]: [SR **211.231**](https://fedlex.data.admin.ch/eli/cc/2005/782)
+[^art_305-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_305-2]: [SR **211.231**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5750)
 
 ##### Art. 306 Procedura <a id="art-306"></a>
 
@@ -2893,7 +3132,7 @@ L’appellaziun è inadmissibla:
   - 7.[^art_309-3] decisiuns che tutgan tenor LSC en la cumpetenza da la dretgira da concurs u da la dretgira da moratori.
 - b.
 
-[^art_309-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_309-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_309-2]: Versiun tenor l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 [^art_309-3]: Integrà tras l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
@@ -2925,14 +3164,19 @@ Cun appellaziun pon ins far valair:
 <sup>2</sup> L’appellaziun adesiva scroda, sche:
 
 - a. l’instanza da recurs n’entra betg en l’appellaziun;
-- b. l’appellaziun vegn refusada sco evidentamain nunmotivada;
+- b.[^art_313-1] …
 - c. l’appellaziun vegn retratga avant ch’il tractament da la sentenzia ha cumenzà.
+
+[^art_313-1]: Abolì tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), cun effect dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 314 Procedura summarica <a id="art-314"></a>
 
-<sup>1</sup> Cunter ina decisiun ch’è vegnida decretada en la procedura summarica importa il termin per inoltrar l’appellaziun e per la resposta a l’appellaziun mintgamai 10 dis.
+<sup>1</sup> Cunter ina decisiun ch’è vegnida decretada en la procedura summarica importa il termin per inoltrar l’appellaziun e per la resposta a l’appellaziun mintgamai 10 dis. L’appellaziun adesiva n’è betg admissibla.[^art_314-1]
 
-<sup>2</sup> L’appellaziun adesiva n’è betg admissibla.
+<sup>2</sup> En dispitas dal dretg da famiglia tenor ils artitgels 271, 276, 302 e 305 importa il termin per inoltrar l’appellaziun e per la resposta a l’appellaziun mintgamai 30 dis. L’appellaziun adesiva è admissibla.[^art_314-2]
+
+[^art_314-1]: Integrà la segunda frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_314-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### 3. secziun Effects e proceduras da l’appellaziun
 
@@ -2940,16 +3184,26 @@ Cun appellaziun pon ins far valair:
 
 <sup>1</sup> L’appellaziun blochescha la vigur legala e l’executabilitad da la decisiun contestada en la dimensiun da las dumondas.
 
-<sup>2</sup> L’instanza da recurs po permetter l’execuziun anticipada. En cas da basegn ordinescha ella che mesiras da segirezza vegnian prendidas u ch’ina garanzia vegnia prestada.
-
-<sup>3</sup> Sche l’appellaziun sa drizza cunter ina decisiun da concepziun, na po l’effect suspensiv betg vegnir retratg.
-
-<sup>4</sup> Nagin effect suspensiv n’ha l’appellaziun cunter decisiuns davart:
+<sup>2</sup> Nagin effect suspensiv n’ha l’appellaziun cunter decisiuns davart:
 
 - a. il dretg da far ina replica;
-- b. mesiras preventivas.
+- b. mesiras preventivas;
+- c. avis als debiturs;
+- d. la garanzia dal mantegniment.[^art_315-1]
 
-<sup>5</sup> L’execuziun da mesiras preventivas po vegnir suspendida excepziunalmain, sche la partida pertutgada vegn smanatschada d’in dischavantatg quasi irreparabel.
+<sup>3</sup> Sche l’appellaziun sa drizza cunter ina decisiun da concepziun, ha ella adina in effect suspensiv.[^art_315-2]
+
+<sup>4</sup> Sche la partida pertutgada sto temair da subir in dischavantatg quasi irreparabel, po l’instanza da meds legals, sin dumonda:
+
+- a. permetter l’executabilitad anticipada ed ordinar, sche necessari, mesiras da segirezza u la prestaziun d’ina garanzia; u
+- b. suspender excepziunalmain l’executabilitad en ils cas tenor l’alinea 2.[^art_315-3]
+
+<sup>5</sup> L’instanza da meds legals po decider gia avant l’inoltraziun da l’appellaziun. Sia decisiun scroda senz’auter, sch’i na vegn betg pretendì ina motivaziun da la decisiun d’emprima instanza u sch’i na vegn betg fatg recurs entaifer il termin previs.[^art_315-4]
+
+[^art_315-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_315-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_315-3]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_315-4]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ###### Art. 316 Proceduras davant l’instanza da recurs <a id="art-316"></a>
 
@@ -2966,12 +3220,15 @@ Cun appellaziun pon ins far valair:
 - a. vegnan preschentads senza retard; e
 - b. n’han betg gia pudì vegnir preschentads davant l’emprima instanza malgrà la premura pretendibla.
 
+<sup>1bis</sup> Sche l’instanza da meds legals sto examinar d’uffizi ils fatgs, resguarda ella novs fatgs e novs meds da cumprova fin a la tractativa da la sentenzia.[^art_317-1]
+
 <sup>2</sup> Igl è mo pli admess da midar il plant, sche:
 
 - a. las premissas tenor l’artitgel 227 alinea 1 èn dadas; e
-- b.[^art_317-1] la midada dal plant sa basa sin novs fatgs u sin novas cumprovas.
+- b.[^art_317-2] la midada dal plant sa basa sin novs fatgs u sin novas cumprovas.
 
-[^art_317-1]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_317-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_317-2]: Versiun tenor la cifra II da la LF dals 25 da sett. 2015 (represchentanza professiunala en la procedura d’execuziun sfurzada), en vigur dapi il 1. da schan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
 
 ###### Art. 318 Decisiun <a id="art-318"></a>
 
@@ -2984,9 +3241,11 @@ Cun appellaziun pon ins far valair:
   - 2. ils fatgs ston vegnir cumplettads en parts essenzialas.
 - c.
 
-<sup>2</sup> L’instanza da recurs communitgescha sia decisiun cun ina motivaziun en scrit.
+<sup>2</sup> Per communitgar e per motivar la decisiun vala l’artitgel 239 tenor il senn.[^art_318-1]
 
 <sup>3</sup> Sche l’instanza da recurs prenda ina nova decisiun, decida ella er davart ils custs da la procedura d’emprima instanza.
+
+[^art_318-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### 2. chapitel Recurs
 
@@ -3012,11 +3271,13 @@ Cun il recurs pon vegnir fatgas valair:
 
 <sup>1</sup> Il recurs sto vegnir inoltrà en scrit e cun ina motivaziun a l’instanza da recurs entaifer 30 dis suenter la consegna da la decisiun motivada ubain suenter la consegna posteriura da la motivaziun da la decisiun (art. 239).
 
-<sup>2</sup> Sch’i vegn recurrì cunter ina decisiun ch’è vegnida decretada en la procedura summarica u cunter ina disposiziun processuala, importa il termin da recurs 10 dis, nun che questa lescha disponia insatge auter.
+<sup>2</sup> Sch’i vegn recurrì cunter ina decisiun ch’è vegnida decretada en la procedura summarica u cunter autras decisiuns e disposiziuns processualas d’emprima instanza, importa il termin da recurs 10 dis, nun che la lescha disponia insatge auter.[^art_321-1]
 
 <sup>3</sup> La decisiun contestada u la disposiziun processuala contestada sto vegnir agiuntada, uschenavant che la partida la ha en mauns.
 
 <sup>4</sup> Cunter la retardada dal dretg pon ins far recurs da tut temp.
+
+[^art_321-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 322 Resposta al recurs <a id="art-322"></a>
 
@@ -3036,7 +3297,9 @@ L’instanza da recurs po supplitgar l’instanza precedenta da prender posiziun
 
 <sup>1</sup> Il recurs na blochescha betg la vigur legala e l’executabilitad da la decisiun contestada.
 
-<sup>2</sup> L’instanza da recurs po suspender l’execuziun. En cas da basegn ordinescha ella che mesiras da segirezza vegnian prendidas u ch’ina garanzia vegnia prestada.
+<sup>2</sup> Sin dumonda po l’instanza da meds legals suspender l’executabilitad, sche la partida pertutgada sto temair da subir in dischavantatg quasi irreparabel. L’instanza da meds legals po decider gia avant l’inoltraziun dal recurs. En cas da basegn ordinescha ella che mesiras da segirezza vegnian prendidas u ch’ina garanzia vegnia prestada. Sia decisiun scroda senz’auter, sch’i na vegn betg pretendì ina motivaziun da la decisiun d’emprima instanza u sch’i na vegn betg fatg recurs entaifer il termin previs.[^art_325-1]
+
+[^art_325-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 326 Novas dumondas, novs fatgs e novs meds da cumprova <a id="art-326"></a>
 
@@ -3057,7 +3320,9 @@ L’instanza da recurs po supplitgar l’instanza precedenta da prender posiziun
 
 <sup>4</sup> Sch’il recurs pervia da retardada dal dretg vegn approvà, po l’instanza da recurs fixar a l’instanza precedenta in termin per tractar la chaussa.
 
-<sup>5</sup> L’instanza da recurs communitgescha sia decisiun cun ina motivaziun en scrit.
+<sup>5</sup> Per communitgar e per motivar la decisiun vala l’artitgel 239 tenor il senn.[^art_327-1]
+
+[^art_327-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 327*a*[^art_327a-1] Decleranza d’executabilitad tenor la Cunvegna da Lugano <a id="art-327a"></a>
 
@@ -3068,8 +3333,8 @@ L’instanza da recurs po supplitgar l’instanza precedenta da prender posiziun
 <sup>3</sup> Il termin dal recurs cunter la decleranza d’executabilitad sa drizza tenor l’artitgel 43 alinea 5 da la Cunvegna da Lugano.
 
 [^art_327a-1]: Integrà tras l’art. 3 cifra 1 dal COF dals 11 da dec. 2009 (approvaziun e realisaziun da la Cunvegna da Lugano), en vigur dapi il 1. da schan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
-[^art_327a-2]: [SR **0.275.12**](https://fedlex.data.admin.ch/eli/cc/2010/801)
-[^art_327a-3]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_327a-2]: [SR **0.275.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1256)
+[^art_327a-3]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 #### 3. chapitel Revisiun
 
@@ -3077,18 +3342,22 @@ L’instanza da recurs po supplitgar l’instanza precedenta da prender posiziun
 
 <sup>1</sup> Ina partida po pretender ina revisiun da la decisiun legalmain valaivla davant la dretgira che ha decidì sco ultima instanza en chaussa, sche:
 
-- a. ella scuvra posteriuramain fatgs relevants u chatta meds da cumprova decisivs ch’ella n’ha betg pudì preschentar en la procedura precedenta; exclus èn fatgs e meds da cumprova ch’èn resultads pir suenter la decisiun;
+- a.[^art_328-1] ella vegn a savair posteriuramain fatgs relevants u chatta meds da cumprova decisivs ch’ella n’ha, malgrà l’attenziun necessaria, betg pudì preschentar en la procedura precedenta; exclus èn fatgs e meds da cumprova ch’èn resultads pir suenter la decisiun;
 - b. ina procedura penala ha mussà che la decisiun era vegnida influenzada tras in crim u tras in delict a disfavur da la partida respectiva; ina condemnaziun tras la dretgira penala n’è betg necessaria; sche la procedura penala na po betg vegnir realisada, po la cumprova vegnir procurada en autra moda;
-- c. i vegn fatg valair che la renconuschientscha dal plant, la retratga dal plant u l’accord giudizial n’hajan betg effect.
+- c.[^art_328-2] i vegn fatg valair che la renconuschientscha dal plant, la retratga dal plant u l’accord giudizial n’hajan nagin effect pervia da mancanzas formalas u materialas;
+- d.[^art_328-3] ella scuvra in motiv da recusaziun pir suenter la finiziun da la procedura e nagins auters meds legals na stattan a disposiziun.
 
-<sup>2</sup> La revisiun pervia d’ina violaziun da la Convenziun europeica dals dretgs umans dals 4 da november 1950[^art_328-1] (CEDU) po vegnir pretendida, sche:
+<sup>2</sup> La revisiun pervia d’ina violaziun da la Convenziun europeica dals dretgs umans dals 4 da november 1950[^art_328-4] (CEDU) po vegnir pretendida, sche:
 
-- a.[^art_328-2] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
+- a.[^art_328-5] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
 - b. ina indemnisaziun n’è betg adattada per egualisar las consequenzas da la violaziun; e
 - c. la revisiun è necessaria per eliminar la violaziun.
 
-[^art_328-1]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
-[^art_328-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
+[^art_328-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_328-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_328-3]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_328-4]: [SR **0.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3)
+[^art_328-5]: Versiun tenor la cifra 2 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 329 Dumonda da revisiun e termins da revisiun <a id="art-329"></a>
 
@@ -3104,7 +3373,9 @@ La dretgira trametta la dumonda da revisiun a la cuntrapartida per prender posiz
 
 <sup>1</sup> La dumonda da revisiun na blochescha betg la vigur legala e l’executabilitad da la decisiun.
 
-<sup>2</sup> La dretgira po suspender l’execuziun. En cas da basegn ordinescha ella che mesiras da segirezza vegnian prendidas u ch’ina garanzia vegnia prestada.
+<sup>2</sup> La dretgira po suspender l’executabilitad.[^art_331-1] En cas da basegn ordinescha ella che mesiras da segirezza vegnian prendidas u ch’ina garanzia vegnia prestada.
+
+[^art_331-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 332 Decisiun davart la dumonda da revisiun <a id="art-332"></a>
 
@@ -3142,17 +3413,22 @@ Cunter la decisiun davart la dumonda da revisiun pon ins far recurs.
 
 <sup>3</sup> La renconuschientscha, la decleranza d’executabilitad e l’execuziun da decisiuns estras sa drizzan tenor quest chapitel, nun ch’in contract internaziunal u la LDIP[^art_335-2] fixeschia insatge auter.
 
-[^art_335-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_335-2]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_335-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
+[^art_335-2]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 
 ##### Art. 336 Executabilitad <a id="art-336"></a>
 
 <sup>1</sup> Ina decisiun è exequibla, sch’ella:
 
-- a. è legalmain valaivla e la dretgira n’ha betg suspendì l’execuziun (art. 325 al. 2 e 331 al. 2); u
-- b. n’è anc betg legalmain valaivla, l’execuziun anticipada è dentant vegnida permessa.
+- a. è legalmain valaivla e la dretgira n’ha betg suspendì l’executabilitad (art. 315 al. 4, 325 al. 2 e 331 al. 2); u
+- b. n’è anc betg legalmain valaivla, l’executabilitad anticipada è dentant vegnida permessa.[^art_336-1]
 
 <sup>2</sup> Sin giavisch attesta la dretgira che ha prendì la decisiun, la quala sto vegnir exequida, che tala saja exequibla.
+
+<sup>3</sup> Ina decisiun communitgada senza ina motivaziun en scrit (art. 239) è exequibla sut las premissas da l’alinea 1.[^art_336-2]
+
+[^art_336-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_336-2]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ##### Art. 337 Execuziun directa <a id="art-337"></a>
 
@@ -3210,8 +3486,8 @@ La decisiun davart ina prestaziun cundiziunada u davart ina prestaziun che depen
 
 <sup>3</sup> La persuna che sto far l’execuziun po pretender l’agid da las autoritads cumpetentas.
 
-[^art_343-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_343-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_343-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_343-2]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_343-3]: Integrà tras la cifra I 2 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da schan. 2022 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 344 Deposiziun d’ina decleranza da voluntad <a id="art-344"></a>
@@ -3257,15 +3533,15 @@ Betg directamain exequibels èn documents davart prestaziuns:
 - d. che resultan tras la relaziun da lavur e tenor la Lescha davart l’intermediaziun da lavur dals 6 d’october 1989[^art_348-3];
 - e. che resultan tras contracts cun consuments (art. 32).
 
-[^art_348-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
-[^art_348-2]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_348-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
+[^art_348-1]: [SR **151.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4920)
+[^art_348-2]: [SR **822.14**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9904)
+[^art_348-3]: [SR **823.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9938)
 
 ##### Art. 349 Document davart ina prestaziun en daners <a id="art-349"></a>
 
 Il document exequibel davart ina prestaziun en daners vala sco titel definitiv per iniziar la procedura da dretg tenor ils artitgels 80 ed 81 LSC[^art_349-1].
 
-[^art_349-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_349-1]: [SR **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ##### Art. 350 Document davart in’autra prestaziun <a id="art-350"></a>
 
@@ -3293,7 +3569,7 @@ Il giudicament giudizial da la prestaziun debitada resta resalvà en mintga cas.
 
 <sup>2</sup> Las partidas pon excluder la valaivladad da questa part tras ina decleranza en la cunvegna da cumpromiss u en ina cunvegna posteriura e fixar l’applicaziun da las disposiziuns dal 12. chapitel da la LDIP sco lianta. La decleranza sto avair la furma tenor l’artitgel 358.[^art_353-2]
 
-[^art_353-1]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_353-1]: [SR **291**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6186)
 [^art_353-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 354 Object d’ina procedura da cumpromiss <a id="art-354"></a>
@@ -3323,9 +3599,10 @@ L’object d’ina procedura da cumpromiss po esser mintga pretensiun, da la qua
 - b. prolungar la perioda d’uffizi da la dretgira da cumpromiss;
 - c. sustegnair la dretgira da cumpromiss en connex cun ils acts processuals.
 
-<sup>3</sup> Cun excepziun da l’alinea 1 litera a decida la dretgira statala cumpetenta en la procedura summarica.[^art_356-1]
+<sup>3</sup> Cun excepziun da l’alinea 1 litera a decida la dretgira statala cumpetenta en la procedura summarica.[^art_356-1] L’artitgel 251*a* alinea 2 è applitgabel.[^art_356-2]
 
 [^art_356-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_356-2]: Integrà la segunda frasa tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 2. titel Cunvegna da cumpromiss e clausula da cumpromiss[^2_titel_cunvegna_da_cumpromiss_e_clausul-1]
 
@@ -3447,13 +3724,14 @@ L’object d’ina procedura da cumpromiss po esser mintga pretensiun, da la qua
 
 #### Art. 370 Revocaziun <a id="art-370"></a>
 
-<sup>1</sup> Mintga commember da la dretgira da cumpromiss po vegnir revocà tras ina cunvegna en scrit da las partidas.
+<sup>1</sup> Mintga commember da la dretgira da cumpromiss po vegnir revocà tras ina cunvegna da las partidas. Per la cunvegna vala la furma che vegn pretendida per cunvegnas da cumpromiss.[^art_370-1]
 
-<sup>2</sup> Sch’in commember da la dretgira da cumpromiss n’è betg en cas d’ademplir sias incumbensas entaifer in termin adequat u cun il quità necessari e sche las partidas n’han fixà nagut auter, po el vegnir revocà sin proposta d’ina partida tras l’organ designà da las partidas u, sch’in tal organ n’è betg vegnì designà, tras la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2.[^art_370-1]
+<sup>2</sup> Sch’in commember da la dretgira da cumpromiss n’è betg en cas d’ademplir sias incumbensas entaifer in termin adequat u cun il quità necessari e sche las partidas n’han fixà nagut auter, po el vegnir revocà sin proposta d’ina partida tras l’organ designà da las partidas u, sch’in tal organ n’è betg vegnì designà, tras la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 2.[^art_370-2]
 
 <sup>3</sup> Per la contestaziun d’ina tala decisiun vala l’artitgel 369 alinea 5.
 
-[^art_370-1]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_370-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_370-2]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 371 Remplazzament d’in commember da la dretgira da cumpromiss <a id="art-371"></a>
 
@@ -3474,7 +3752,9 @@ L’object d’ina procedura da cumpromiss po esser mintga pretensiun, da la qua
 - a. uschespert ch’ina partida appellescha a la dretgira da cumpromiss ch’è designada en la cunvegna da cumpromiss; u
 - b. sche la cunvegna na designescha nagina dretgira da cumpromiss: uschespert ch’ina partida iniziescha la procedura per constituir la dretgira da cumpromiss u la procedura da mediaziun precedenta ch’è vegnida fixada da las partidas.
 
-<sup>2</sup> Sche plants che pertutgan il medem object da dispita e las medemas partidas vegnan inoltrads ad ina dretgira statala ed ad ina dretgira da cumpromiss, suspenda la dretgira ch’è vegnida appellada sco ultima la procedura, fin che la dretgira appellada sco emprima ha decidì davart la cumpetenza.
+<sup>2</sup> …[^art_372-1]
+
+[^art_372-1]: Abolì tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), cun effect dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 373 Reglas generalas da procedura <a id="art-373"></a>
 
@@ -3500,13 +3780,15 @@ L’object d’ina procedura da cumpromiss po esser mintga pretensiun, da la qua
 
 <sup>1</sup> La dretgira statala ubain, sche las partidas n’han fixà nagut auter, la dretgira da cumpromiss po ordinar sin dumonda d’ina partida mesiras preventivas inclusiv mesiras per segirar cumprovas.
 
-<sup>2</sup> Sche la persuna pertutgada na sa suttametta betg voluntarmain ad ina mesira ch’è vegnida ordinada da la dretgira da cumpromiss, dat la dretgira statala ils cumonds necessaris, e quai sin dumonda da la dretgira da cumpromiss u d’ina partida; sche la proposta vegn fatga d’ina partida, sto ella dumandar il consentiment da la dretgira da cumpromiss.
+<sup>2</sup> Sche la partida pertutgada na sa suttametta betg voluntarmain ad ina mesira ch’è vegnida ordinada da la dretgira da cumpromiss, dat la dretgira statala ils cumonds necessaris sin dumonda da la dretgira da cumpromiss u d’ina partida.[^art_374-1]
 
 <sup>3</sup> Sch’igl è da temair ch’i resultia in donn per l’autra partida, po la dretgira da cumpromiss u la dretgira statala obligar il petent da prestar ina segirezza per ch’ella possia ordinar mesiras preventivas.
 
 <sup>4</sup> La partida petenta stat buna per il donn che resulta d’ina mesira preventiva nungiustifitgada. Ma sch’ella cumprova ch’ella ha fatg sia dumonda en buna fai, po la dretgira reducir l’obligaziun d’indemnisaziun u la liberar dal tuttafatg da tala. La partida donnegiada po far valair il dretg en la procedura da cumpromiss pendenta.
 
 <sup>5</sup> Ina garanzia prestada sto vegnir dada libra, cur ch’igl è cler ch’i na vegn inoltrà nagin plant sin indemnisaziun dal donn; en cas d’intschertezza fixescha la dretgira da cumpromiss in termin per purtar plant.
+
+[^art_374-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 375 Examinaziun da las cumprovas e cooperaziun da la dretgira statala <a id="art-375"></a>
 
@@ -3626,7 +3908,7 @@ Tras la communicaziun ha la sentenzia da cumpromiss l’effect d’ina decisiun 
 
 <sup>2</sup> Per la procedura valan las disposiziuns da la Lescha federala dals 17 da zercladur 2005[^art_389-1] davart il Tribunal federal, sche quest chapitel na fixescha nagut auter.
 
-[^art_389-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_389-1]: [SR **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ##### Art. 390 Recurs tar la dretgira chantunala <a id="art-390"></a>
 
@@ -3678,20 +3960,21 @@ Suenter avair tadlà las partidas po l’instanza da recurs refusar la sentenzia
 
 <sup>1</sup> Ina partida po pretender la revisiun da la sentenzia da cumpromiss tar la dretgira statala ch’è cumpetenta tenor l’artitgel 356 alinea 1, sche:
 
-- a. ella vegn a savair posteriuramain fatgs relevants u chatta meds da cumprova decisivs ch’ella n’ha betg pudì preschentar en la procedura precedenta; exclus èn fatgs e meds da cumprova ch’èn resultads pir suenter la sentenzia da cumpromiss;
+- a.[^art_396-1] ella vegn a savair posteriuramain fatgs relevants u chatta meds da cumprova decisivs ch’ella n’ha, malgrà l’attenziun necessaria, betg pudì preschentar en la procedura precedenta; exclus èn fatgs e meds da cumprova ch’èn resultads pir suenter la sentenzia da cumpromiss;
 - b. ina procedura penala ha mussà che la sentenzia da cumpromiss era vegnida influenzada tras in crim u tras in delict a disfavur da la partida respectiva; ina condemnaziun tras la dretgira penala n’è betg necessaria; sch’ina procedura penala n’è betg pussaivla, po la cumprova vegnir procurada sin in’autra via;
 - c. i vegn fatg valair che la renconuschientscha dal plant, la retratga dal plant u l’accord tras la dretgira da cumpromiss n’hajan nagin effect;
-- d.[^art_396-1] in motiv da refusa tenor l’artitgel 367 alinea 1 litera c è vegnì scuvrì, malgrà l’attenziun necessaria, pir suenter la terminaziun da la procedura da cumpromiss e nagins auters meds legals na stattan a disposiziun.
+- d.[^art_396-2] in motiv da refusa tenor l’artitgel 367 alinea 1 litera c è vegnì scuvrì, malgrà l’attenziun necessaria, pir suenter la terminaziun da la procedura da cumpromiss e nagins auters meds legals na stattan a disposiziun.
 
-<sup>2</sup> La revisiun pervia d’ina violaziun da la CEDU[^art_396-2] po vegnir pretendida, sche:
+<sup>2</sup> La revisiun pervia d’ina violaziun da la CEDU[^art_396-3] po vegnir pretendida, sche:
 
-- a.[^art_396-3] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
+- a.[^art_396-4] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
 - b. ina indemnisaziun n’è betg adattada per cumpensar las consequenzas da la violaziun; e
 - c. la revisiun è necessaria per eliminar la violaziun.
 
-[^art_396-1]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_396-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
-[^art_396-3]: Versiun tenor la cifra 2 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
+[^art_396-1]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_396-2]: Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_396-3]: [SR **0.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3)
+[^art_396-4]: Versiun tenor la cifra 2 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 397 Termins <a id="art-397ter"></a>
 
@@ -3719,13 +4002,24 @@ Per la procedura valan ils artitgels 330 e 331.
 
 <sup>2</sup> El metta a disposiziun formulars per ils documents da dretgira e per las inoltraziuns da las partidas. Ils formulars ch’èn destinads a las inoltraziuns da las partidas ston vegnir concepids uschia ch’els pon vegnir emplenids er d’ina partida che n’ha betg enconuschientschas giuridicas.
 
-<sup>3</sup> El po incaricar l’Uffizi federal da giustia da decretar prescripziuns administrativas e tecnicas.
+<sup>2bis</sup> Il Cussegl federal metta a disposiziun a la publicitad infurmaziuns davart ils custs da process sco er davart las pussaivladads da la giurisdicziun gratuita e da la finanziaziun da process.[^art_400-1]
+
+<sup>3</sup> El po incaricar l’Uffizi federal da giustia da decretar prescripziuns administrativas e tecnicas sco er da metter a disposiziun formulars ed infurmaziuns.[^art_400-2]
+
+[^art_400-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_400-2]: Versiun tenor la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 #### Art. 401 Projects da pilot <a id="art-401"></a>
 
 <sup>1</sup> Cun l’approvaziun dal Cussegl federal pon ils chantuns realisar projects da pilot.
 
 <sup>2</sup> Il Cussegl federal po surdar a l’uffizi federal da giustia la cumpetenza d’approvar ils projects da pilot.
+
+#### Art. 401*a*[^art_401a-1] Statistica e cifras <a id="art-401a"></a>
+
+Ensemen cun las dretgiras procuran la Confederaziun ed ils chantuns, ch’i sajan avant maun avunda datas e cifras statisticas davart ils indicaturs da l’applicaziun da questa lescha, en spezial davart il dumber, il gener, la materia, la durada ed ils custs da las proceduras.
+
+[^art_401a-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
 
 ### 2. titel Adattaziun da leschas
 
@@ -3805,13 +4099,21 @@ En proceduras ch’èn pendentas il mument che la midada dals 28 da settember 20
 
 Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada dals 14 da december 2018 vala il dretg nov.
 
-#### 6. chapitel:[^6_chapitel_disposiziun_transitorica_da_l-1] Disposiziun transitorica da la midada dals 25 da settember 2020
+#### 6. chapitel[^6_chapitel_disposiziun_transitorica_da_l-1] Disposiziun transitorica da la midada dals 25 da settember 2020
 
 [^6_chapitel_disposiziun_transitorica_da_l-1]: Integrà tras la cifra II 24 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 ([AS **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ##### Art. 407*e* <a id="art-407e"></a>
 
 Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada dals 25 da settember 2020 vala il dretg nov.
+
+#### 7. chapitel[^7_chapitel_disposiziun_transitorica_da_l-1] Disposiziun transitorica da la midada dals 17 da mars 2023
+
+[^7_chapitel_disposiziun_transitorica_da_l-1]: Integrà tras la cifra I da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 ([AS **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [BBl **2020** 2697](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+
+##### Art. 407*f* <a id="art-407f"></a>
+
+Ils artitgels 8 alinea 2 segunda frasa, 63 alinea 1, 118 alinea 2 segunda frasa, 141*a*, 141*b*, 143 alinea 1<sup>bis</sup>, 149, 167*a*, 170*a*, 176 alinea 3, 176*a*, 177, 187 alinea 1 terza frasa e 2, 193, 198 literas b<sup>bis</sup>, f, h ed i, 199 alinea 3, 206 alinea 4, 210 alinea 1 frasa introductiva e litera c, 239 alinea 1, 298 alinea 1<sup>bis</sup>, 315 alineas 2−5, 317 alinea 1<sup>bis</sup>, 318 alinea 2, 325 alinea 2, 327 alinea 5 e 336 alineas 1 e 3 valan er per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada dals 17 da mars 2023.
 
 ### 4. titel Referendum ed entrada en vigur
 
@@ -3855,7 +4157,7 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
 *Independentamain dal fatg, sche la Lescha federala dals 13 da zercladur 2008*[^1_coordinaziun_dal_cudesch_da_procedura_-1] *davart la responsabladad civila per l’energia nucleara (nova LRCN) u sch’il Cudesch* *da procedura civila svizzer dals 19 da december 2008 (CPC) entra en vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:*
 
-[^1_coordinaziun_dal_cudesch_da_procedura_-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); en vigur dapi il 1. da schan. 2022, publitgà ils 27 da schan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
+[^1_coordinaziun_dal_cudesch_da_procedura_-1]: [SR **732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8560); en vigur dapi il 1. da schan. 2022, publitgà ils 27 da schan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
 
 …[^1_coordinaziun_dal_cudesch_da_procedura_-2]
 
@@ -3865,13 +4167,13 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
 *Independentamain dal fatg, sche la nova LRCN*[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1] *u sch’il CPC entra en vigur sco emprim, vegn midada la cifra 19 da l’agiunta 1 dal CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – e la nova LRCN vegn midada tenor la cifra 20 da l’agiunta 1 dal CPC.*
 
-[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); en vigur dapi il 1. da schan. 2022, publitgà ils 27 da schan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
+[^2_coordinaziun_da_la_cifra_19_da_l_agiun-1]: [SR **732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8560); en vigur dapi il 1. da schan. 2022, publitgà ils 27 da schan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
 
 #### 3. Coordinaziun cun la midada dals 19 da december 2008 dal CCS (protecziun da creschids, dretg da persunas e dretg dals uffants)
 
 *Independentamain dal fatg, sche la midada dals 19 da december 2008*[^3_coordinaziun_cun_la_midada_dals_19_da_-1] *dal CCS (protecziun da creschids, dretg da persunas e dretg dals uffants) u sch**’**il Cudesch da procedura civila svizzer (CPC) entra en vigur sco emprim, vegn midà il CPC – tras la lescha che entra en vigur pli tard u en cas che las duas leschas entran en vigur a medem temp – sco suonda:*
 
-[^3_coordinaziun_cun_la_midada_dals_19_da_-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^3_coordinaziun_cun_la_midada_dals_19_da_-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 …[^3_coordinaziun_cun_la_midada_dals_19_da_-2]
 
