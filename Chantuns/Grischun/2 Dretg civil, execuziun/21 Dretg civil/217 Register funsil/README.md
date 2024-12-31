@@ -8,8 +8,8 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [217.100](217.100%20Ordinaziun%20davart%20il%20register%20funsil%20en%20il%20chantun%20Grischun%20%28OCRF%29.md) | Ordinaziun davart il register funsil en il chantun Grischun | OCRF | 2000-03-29 | 2022-01-01 ([GR 2021-043](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36926/pdf_file)) |
-| [217.200](217.200%20Ordinaziun%20davart%20las%20taxas%20dals%20uffizis%20dal%20register%20funsil.md) | Ordinaziun davart las taxas dals uffizis dal register funsil |  | 2001-01-01 | 2018-01-01 ([GR 2017-035](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3361/pdf_file)) |
+| [217.100](217.100%20Ordinaziun%20davart%20il%20register%20funsil%20en%20il%20chantun%20Grischun%20%28OCRF%29.md) | Ordinaziun davart il register funsil en il chantun Grischun | OCRF | 2000-03-29 | 2025-01-01 ([GR 2023-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37136/pdf_file)) |
+| [217.200](217.200%20Ordinaziun%20davart%20las%20taxas%20dals%20uffizis%20dal%20register%20funsil.md) | Ordinaziun davart las taxas dals uffizis dal register funsil |  | 2001-01-01 | 2025-01-01 ([GR 2023-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37136/pdf_file)) |
 | [217.300](217.300%20Lescha%20chantunala%20da%20geoinfurmaziun%20%28LCGeo%29.md) | Lescha chantunala da geoinfurmaziun | LCGeo | 2012-01-01 | 2016-06-01 ([GR 2016-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3172/pdf_file)) |
 | [217.310](217.310%20Ordinaziun%20chantunala%20da%20geoinfurmaziun%20%28OCGeo%29.md) | Ordinaziun chantunala da geoinfurmaziun | OCGeo | 2012-02-15 | 2016-06-01 ([GR 2016-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3175/pdf_file)) |
 | [217.320](217.320%20Ordinaziun%20davart%20la%20mesiraziun%20uffiziala%20en%20il%20Grischun%20%28OCMU%29.md) | Ordinaziun davart la mesiraziun uffiziala en il Grischun | OCMU | 2012-02-15 | 2012-02-15 ([GR 2012-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2527/pdf_file)) |
