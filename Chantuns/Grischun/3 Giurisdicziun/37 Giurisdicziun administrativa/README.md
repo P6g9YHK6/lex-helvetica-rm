@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [370.100](370.100%20Lescha%20davart%20la%20giurisdicziun%20administrativa%20%28LGA%29.md) | Lescha davart la giurisdicziun administrativa | LGA | 2007-01-01 | 2024-04-01 ([GR 2024-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37259/pdf_file)) |
+| [370.100](370.100%20Lescha%20davart%20la%20giurisdicziun%20administrativa%20%28LGA%29.md) | Lescha davart la giurisdicziun administrativa | LGA | 2007-01-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
 | [370.110](370.110%20Ordinaziun%20davart%20las%20taxas%20e%20las%20expensas%20en%20daner%20blut%20da%20la%20dretgira%20administrativa%20%28OTDPS%29.md) | Ordinaziun davart las taxas e las expensas en daner blut da la dretgira administrativa | OTDPS | 2007-01-01 | 2007-01-01 ([GR 2006-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1321/pdf_file)) |
 | [370.120](370.120%20Ordinaziun%20davart%20ils%20custs%20en%20proceduras%20administrativas%20%28OCPRA%29.md) | Ordinaziun davart ils custs en proceduras administrativas | OCPRA | 2007-01-01 | 2010-01-01 |
 | [370.130](370.130%20Ordinaziun%20davart%20la%20correspundenza%20giuridica%20electronica%20%28OCGE%29.md) | Ordinaziun davart la correspundenza giuridica electronica | OCGE | 2024-04-01 | 2024-04-01 ([GR 2024-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37256/pdf_file)) |
