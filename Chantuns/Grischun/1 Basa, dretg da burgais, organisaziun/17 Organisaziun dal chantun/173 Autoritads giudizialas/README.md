@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
+![Decrets: 13](https://img.shields.io/badge/Decrets-13-A3261F)
 
 ## Decrets
 
@@ -19,4 +19,5 @@
 | [173.300](173.300%20Ordinaziun%20davart%20l%27organisaziun%20da%20la%20dretgira%20administrativa%20%28ODA%29.md) | Ordinaziun davart l'organisaziun da la dretgira administrativa | ODA | 2007-01-01 | 2021-01-01 |
 | [173.400](173.400%20Ordinaziun%20davart%20la%20votaziun%20e%20l%27elecziun%20electronica%20dals%20organs%20directivs%20da%20las%20dretgiras%20%28OVEE%29.md) | Ordinaziun davart la votaziun e l'elecziun electronica dals organs directivs da las dretgiras | OVEE | 2025-01-01 | 2025-01-01 ([GR 2024-036](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37346/pdf_file)) |
 | [173.500](173.500%20Ordinaziun%20davart%20l%27organisaziun%2C%20la%20salarisaziun%20e%20la%20contabilitad%20da%20las%20dretgiras%20regiunalas.md) | Ordinaziun davart l'organisaziun, la salarisaziun e la contabilitad da las dretgiras regiunalas | ordinaziun davart las dretgiras regiunalas, ODR | 2009-01-01 | 2017-01-01 |
+| [173.510](173.510%20Ordinaziun%20davart%20la%20salarisaziun%20da%20las%20commembras%E2%80%A6%20%28ordinaziun%20davart%20la%20salarisaziun%2C%20ODS%29.md) | Ordinaziun davart la salarisaziun da las commembras e dals commembers da las autoritads giudizialas en uffizi accessoric | ordinaziun davart la salarisaziun, ODS | 2025-01-01 | 2025-01-01 ([GR 2024-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37349/pdf_file)) |
 | [173.600](173.600%20Ordinaziun%20davart%20la%20posiziun%2C%20la%20salarisaziun%20e%20la%20contabilitad%20da%20las%20autoritads%20da%20mediaziun.md) | Ordinaziun davart la posiziun, la salarisaziun e la contabilitad da las autoritads da mediaziun | ordinaziun davart las autoritads da mediaziun, OAM | 2011-01-01 | 2021-01-01 |
