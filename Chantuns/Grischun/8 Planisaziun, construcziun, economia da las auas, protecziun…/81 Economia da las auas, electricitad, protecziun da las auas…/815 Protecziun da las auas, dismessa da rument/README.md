@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
 
 ## Decrets
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [815.100](815.100%20Lescha%20introductiva%20tar%20la%20lescha%20federala%20davart%20la%20protecziun%20da%20las%20auas.md) | Lescha introductiva tar la lescha federala davart la protecziun da las auas | lescha chantunala davart la protecziun da las auas, LCPA | 2002-09-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
 | [815.200](815.200%20Ordinaziun%20tar%20la%20lescha%20introductiva%20tar%20la%20lescha%20federala%20davart%20la%20protecziun%20da%20las%20auas.md) | Ordinaziun tar la lescha introductiva tar la lescha federala davart la protecziun da las auas | ordinaziun chantunala davart la protecziun da las auas, OCPA | 2005-11-01 | 2016-01-01 ([GR 2015-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3040/pdf_file)) |
+| [815.210](815.210%20Disposiziuns%20executivas%20tar%20l%27Ordinaziun%20chantunala%20davart%20la%20protecziun%20da%20las%20auas%20%28DEtOCPA%29.md) | Disposiziuns executivas tar l'Ordinaziun chantunala davart la protecziun da las auas | DEtOCPA | 2025-01-01 | 2025-01-01 ([GR 2024-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37436/pdf_file)) |
 | [815.350](815.350%20Ordinaziun%20da%20taxas%20per%20la%20protecziun%20da%20l%27ambient.md) | Ordinaziun da taxas per la protecziun da l'ambient | OR davart las taxas per la protecziun da l'ambient e da las auas | 2004-01-01 | 2015-01-01 ([GR 2014-042](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2971/pdf_file)) |
 | [815.500](815.500%20Ordinaziun%20davart%20il%20servetsch%20cunter%20donns.md) | Ordinaziun davart il servetsch cunter donns |  | 2005-01-01 | 2005-01-01 |
 | [815.700](815.700%20Cunvegna%20interchantunala%20davart%20la%20colliaziun%20da%20las%20vischnancas%20da%20Fl%C3%A4sch%2C%20da%20Jenins%20e%20da%20Maiavilla%E2%80%A6.md) | Cunvegna interchantunala davart la colliaziun da las vischnancas da Fläsch, da Jenins e da Maiavilla a la serenera da Ragaz Bogn |  | 1985-04-01 | 1985-04-01 |
