@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [314.11](314.11%20Ordinaziun%20davart%20las%20multas%20disciplinaras%20%28OMD%29.md) | Ordinaziun dals 16 da schaner 2019 davart las multas disciplinaras (OMD) | OMD | 2020-01-01 | 2025-01-01 ([AS 2024 606](https://fedlex.data.admin.ch/eli/oc/2024/606)) |
+| [314.11](314.11%20Ordinaziun%20davart%20las%20multas%20disciplinaras%20%28OMD%29.md) | Ordinaziun dals 16 da schaner 2019 davart las multas disciplinaras (OMD) | OMD | 2020-01-01 | 2025-02-10 ([AS 2025 92](https://fedlex.data.admin.ch/eli/oc/2025/92)) |
