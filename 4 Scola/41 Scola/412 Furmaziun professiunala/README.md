@@ -9,5 +9,5 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [412.10](412.10%20Lescha%20federala%20davart%20la%20furmaziun%20professiunala%20%28LFPr%29.md) | Lescha federala dals 13 da december 2002 davart la furmaziun professiunala (LFPr) | LFPr | 2004-01-01 | 2025-03-01 ([AS 2025 75](https://fedlex.data.admin.ch/eli/oc/2025/75)) |
-| [412.101](412.101%20Ordinaziun%20davart%20la%20furmaziun%20professiunala%20%28OFPr%29.md) | Ordinaziun dals 19 da november 2003 davart la furmaziun professiunala (OFPr) | OFPr | 2004-01-01 | 2024-07-01 ([AS 2024 217](https://fedlex.data.admin.ch/eli/oc/2024/217)) |
+| [412.101](412.101%20Ordinaziun%20davart%20la%20furmaziun%20professiunala%20%28OFPr%29.md) | Ordinaziun dals 19 da november 2003 davart la furmaziun professiunala (OFPr) | OFPr | 2004-01-01 | 2025-03-01 ([AS 2025 82](https://fedlex.data.admin.ch/eli/oc/2025/82)) |
 | [412.103.1](412.103.1%20Ordinaziun%20davart%20la%20maturitad%20professiunala%20federala%20%28Ordinaziun%20davart%20la%20maturitad%20professiunala%E2%80%A6.md) | Ordinaziun dals 24 da zercladur 2009 davart la maturitad professiunala federala (Ordinaziun davart la maturitad professiunala, OMPr) | OMPr | 2009-08-01 | 2016-08-23 ([AS 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
