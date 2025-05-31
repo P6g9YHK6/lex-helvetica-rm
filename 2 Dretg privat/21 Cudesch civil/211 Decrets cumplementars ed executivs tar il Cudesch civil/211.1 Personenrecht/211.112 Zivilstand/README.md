@@ -8,4 +8,4 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [211.112.2](211.112.2%20Ordinaziun%20davart%20il%20stadi%20civil%20%28OSC%29.md) | Ordinaziun dals 28 d'avrigl 2004 davart il stadi civil (OSC) | OSC | 2004-07-01 | 2025-01-01 ([AS 2024 719](https://fedlex.data.admin.ch/eli/oc/2024/719)) |
+| [211.112.2](211.112.2%20Ordinaziun%20davart%20il%20stadi%20civil%20%28OSC%29.md) | Ordinaziun dals 28 d'avrigl 2004 davart il stadi civil (OSC) | OSC | 2004-07-01 | 2025-06-01 ([AS 2025 318](https://fedlex.data.admin.ch/eli/oc/2025/318)) |
