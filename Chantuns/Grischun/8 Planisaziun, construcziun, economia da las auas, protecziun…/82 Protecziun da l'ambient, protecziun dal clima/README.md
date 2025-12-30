@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 6](https://img.shields.io/badge/Decrets-6-A3261F)
+![Decrets: 7](https://img.shields.io/badge/Decrets-7-A3261F)
 
 ## Decrets
 
@@ -14,3 +14,4 @@
 | [820.200](820.200%20Lescha%20d%27energia%20dal%20chantun%20Grischun%20%28LEG%29.md) | Lescha d'energia dal chantun Grischun | LEG | 2000-09-24 | 2025-12-31 ([GR 2025-056](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37568/pdf_file)) |
 | [820.210](820.210%20Ordinaziun%20d%27energia%20dal%20chantun%20Grischun%20%28OEG%29.md) | Ordinaziun d'energia dal chantun Grischun | OEG | 2001-03-30 | 2025-01-01 ([GR 2024-048](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37382/pdf_file)) |
 | [820.400](820.400%20Lescha%20davart%20la%20promoziun%20e%20la%20finanziaziun%20da%20mesiras%20per%20la%20protecziun%20dal%20clima%20e%20l%27innovaziun%E2%80%A6.md) | Lescha davart la promoziun e la finanziaziun da mesiras per la protecziun dal clima e l'innovaziun en il Grischun | Lescha grischuna davart il clima e l'innovaziun, LGCI | 2025-12-31 | 2025-12-31 ([GR 2025-056](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37568/pdf_file)) |
+| [820.410](820.410%20Ordinaziun%20davart%20la%20promoziun%20e%20la%20finanziaziun%20da%20mesiras%20per%20la%20protecziun%20dal%20clima%E2%80%A6.md) | Ordinaziun davart la promoziun e la finanziaziun da mesiras per la protecziun dal clima e l'innovaziun en il Grischun | Ordinaziun grischuna davart il clima e l'innovaziun, OGCI | 2025-12-31 | 2025-12-31 ([GR 2025-057](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37574/pdf_file)) |
