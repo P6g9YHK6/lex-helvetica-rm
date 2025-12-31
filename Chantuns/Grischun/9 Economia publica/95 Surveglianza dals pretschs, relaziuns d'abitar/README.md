@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 4](https://img.shields.io/badge/Decrets-4-A3261F)
+![Decrets: 3](https://img.shields.io/badge/Decrets-3-A3261F)
 
 ## Decrets
 
@@ -10,5 +10,4 @@
 |---|---|---|---|---|
 | [950.000](950.000%20Uffizi%20chantunal%20cumpetent%20per%20la%20surveglianza%20dals%20pretschs.md) | Uffizi chantunal cumpetent per la surveglianza dals pretschs |  | 1998-10-27 | 2020-01-01 ([GR 2019-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3628/pdf_file)) |
 | [950.250](950.250%20Lescha%20davart%20la%20promoziun%20d%27abitaziuns%20%28LPA%29.md) | Lescha davart la promoziun d'abitaziuns | LPA | 1986-01-01 | 2026-01-01 ([GR 2025-074](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37622/pdf_file)) |
-| [950.260](950.260%20Ordinaziun%20executiva%20tar%20la%20lescha%20davart%20la%20construcziun%20d%27abitaziuns%20socialas%20e%20la%20meglieraziun%E2%80%A6.md) | Ordinaziun executiva tar la lescha davart la construcziun d'abitaziuns socialas e la meglieraziun da las relaziuns d'abitar en il territori da muntogna |  | 1993-11-16 | 2016-01-01 |
 | [950.270](950.270%20Ordinaziun%20davart%20la%20promoziun%20d%27abitaziuns%20%28OPA%29.md) | Ordinaziun davart la promoziun d'abitaziuns | OPA | 1986-01-01 | 2026-01-01 ([GR 2025-076](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37628/pdf_file)) |
