@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 12](https://img.shields.io/badge/Decrets-12-A3261F)
+![Decrets: 11](https://img.shields.io/badge/Decrets-11-A3261F)
 
 ## Decrets
 
@@ -12,7 +12,6 @@
 | [350.110](350.110%20Ordinaziun%20tar%20la%20lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28ORtLItCPP%29.md) | Ordinaziun tar la lescha introductiva tar il cudesch da procedura penala svizzer | ORtLItCPP | 2011-01-01 | 2026-01-01 ([GR 2025-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37616/pdf_file)) |
 | [350.150](350.150%20Ordinaziun%20tar%20la%20legislaziun%20federala%20davart%20ils%20profils%20dal%20DNA.md) | Ordinaziun tar la legislaziun federala davart ils profils dal DNA |  | 2008-01-01 | 2024-01-01 ([GR 2023-040](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37238/pdf_file)) |
 | [350.210](350.210%20Ordinaziun%20davart%20las%20taxas%20da%20dretgira%20en%20proceduras%20penalas%20%28OTDPP%29.md) | Ordinaziun davart las taxas da dretgira en proceduras penalas | OTDPP | 2011-01-01 | 2025-01-01 ([GR 2025-002](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37397/pdf_file)) |
-| [350.320](350.320%20Ordinaziun%20executiva%20tar%20la%20lescha%E2%80%A6%20%28OECG%20tar%20la%20lescha%20federala%20davart%20las%20materias%20explosivas%29.md) | Ordinaziun executiva tar la lescha federala davart las materias explosivas dals 25 da mars 1977 | OECG tar la lescha federala davart las materias explosivas | 1995-02-28 | 2011-01-01 |
 | [350.325](350.325%20Ordinaziun%20executiva%20tar%20il%20dretg%E2%80%A6%20%28Ordinaziun%20chantunala%20davart%20las%20materias%20explosivas%2C%20OCExpl%29.md) | Ordinaziun executiva tar il dretg federal davart las materias explosivas | Ordinaziun chantunala davart las materias explosivas, OCExpl | 1998-10-27 | 2026-01-01 ([GR 2025-065](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37595/pdf_file)) |
 | [350.345](350.345%20Disposiziuns%20executivas%20tar%20la%20lescha%20federala%20davart%20las%20armas%2C%20ils%20accessoris%20d%27armas%E2%80%A6%20%28DERtLArm%29.md) | Disposiziuns executivas tar la lescha federala davart las armas, ils accessoris d'armas e la muniziun | DERtLArm | 1999-01-01 | 2020-06-01 ([GR 2020-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36656/pdf_file)) |
 | [350.395](350.395%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20dals%20chantuns%20da%20la%20Svizra%20orientala%E2%80%A6.md) | Participaziun dal chantun Grischun al concordat dals chantuns da la Svizra orientala davart l'execuziun da chastis e da mesiras dals 29 d'october 2004 |  | 2007-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
