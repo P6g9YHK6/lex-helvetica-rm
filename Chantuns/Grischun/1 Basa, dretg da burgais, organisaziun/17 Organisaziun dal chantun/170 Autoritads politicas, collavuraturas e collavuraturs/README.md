@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 19](https://img.shields.io/badge/Decrets-19-A3261F)
+![Decrets: 20](https://img.shields.io/badge/Decrets-20-A3261F)
 
 ## Decrets
 
@@ -18,10 +18,11 @@
 | [170.375](170.375%20Ordinaziun%20davart%20l%27indemnisaziun%20da%20las%20expensas%20e%20l%27acceptaziun%20da%20regals.md) | Ordinaziun davart l'indemnisaziun da las expensas e l'acceptaziun da regals |  | 2013-04-01 | 2013-04-01 ([GR 2013-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2734/pdf_file)) |
 | [170.380](170.380%20Lescha%20davart%20ils%20salaris%20e%20davart%20la%20prevenziun%20professiunala%20da%20las%20commembras%E2%80%A6%20%28LSPR%29.md) | Lescha davart ils salaris e davart la prevenziun professiunala da las commembras e dals commembers da la regenza | LSPR | 1994-09-29 | 2007-01-01 ([GR 2007-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1429/pdf_file)) |
 | [170.400](170.400%20Lescha%20davart%20la%20relaziun%20da%20lavur%20da%20las%20collavuraturas%20e%20dals%20collavuraturs%E2%80%A6%20%28lescha%20dal%20persunal%2C%20LP%29.md) | Lescha davart la relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun Grischun | lescha dal persunal, LP | 2006-01-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
-| [170.410](170.410%20Ordinaziun%20dal%20persunal%20%28OP%29.md) | Ordinaziun dal persunal | OP | 2006-01-01 | 2023-01-01 ([GR 2022-028](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37040/pdf_file)) |
+| [170.410](170.410%20Ordinaziun%20dal%20persunal%20%28OP%29.md) | Ordinaziun dal persunal | OP | 2006-01-01 | 2026-01-01 ([GR 2025-053](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37556/pdf_file)) |
 | [170.415](170.415%20Ordinaziun%20davart%20il%20temp%20da%20lavur%20%28OTL%29.md) | Ordinaziun davart il temp da lavur | OTL | 2004-12-01 | 2023-01-01 ([GR 2022-043](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37082/pdf_file)) |
 | [170.420](170.420%20Ordinaziun%20davart%20las%20collavuraturas%20ed%20ils%20collavuraturs%20en%20uffizi%20accessoric%20dal%20chantun%20Grischun.md) | Ordinaziun davart las collavuraturas ed ils collavuraturs en uffizi accessoric dal chantun Grischun |  | 1992-01-01 | 2014-01-01 ([GR 2013-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2824/pdf_file)) |
 | [170.430](170.430%20Reglament%20davart%20il%20pensiunament%20anticip%C3%A0%20%28Reglament%20PA%29.md) | Reglament davart il pensiunament anticipà | Reglament PA | 2013-04-01 | 2022-01-01 ([GR 2021-046](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36935/pdf_file)) |
+| [170.440](170.440%20Ordinaziun%20davart%20l%27assicuranza%20da%20diarias%20per%20persunas%20malsaunas%20%28Ordinaziun%20ADPM%2C%20O-ADPM%29.md) | Ordinaziun davart l'assicuranza da diarias per persunas malsaunas | Ordinaziun ADPM, O-ADPM | 2026-01-01 | 2026-01-01 ([GR 2025-053](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37556/pdf_file)) |
 | [170.450](170.450%20Lescha%20davart%20la%20cassa%20da%20pensiun%20dal%20Grischun%20%28LCPG%29.md) | Lescha davart la cassa da pensiun dal Grischun | LCPG | 2006-01-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
 | [170.480](170.480%20Reglament%20davart%20il%20fond%20per%20ristgas%20betg%20assicuradas%20dals%20manaschis%20d%27administraziun%20e%20da%20scola%E2%80%A6.md) | Reglament davart il fond per ristgas betg assicuradas dals manaschis d'administraziun e da scola dal chantun sco er dals servetschs psichiatrics dal Grischun |  | 1999-10-26 | 2009-01-01 ([GR 2011-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2365/pdf_file)) |
 | [170.500](170.500%20Ordinaziun%20davart%20l%27informatica%20en%20l%27administraziun%20chantunala%20%28OInf%29.md) | Ordinaziun davart l'informatica en l'administraziun chantunala | OInf | 2001-07-01 | 2024-12-01 ([GR 2024-047](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37376/pdf_file)) |
