@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [350.100](350.100%20Lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28LItCPP%29.md) | Lescha introductiva tar il cudesch da procedura penala svizzer | LItCPP | 2008-05-01 | 2025-01-01 ([GR 2023-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37148/pdf_file)) |
+| [350.100](350.100%20Lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28LItCPP%29.md) | Lescha introductiva tar il cudesch da procedura penala svizzer | LItCPP | 2008-05-01 | 2026-01-01 ([GR 2025-049](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37547/pdf_file)) |
 | [350.110](350.110%20Ordinaziun%20tar%20la%20lescha%20introductiva%20tar%20il%20cudesch%20da%20procedura%20penala%20svizzer%20%28ORtLItCPP%29.md) | Ordinaziun tar la lescha introductiva tar il cudesch da procedura penala svizzer | ORtLItCPP | 2011-01-01 | 2024-01-01 ([GR 2023-040](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37238/pdf_file)) |
 | [350.150](350.150%20Ordinaziun%20tar%20la%20legislaziun%20federala%20davart%20ils%20profils%20dal%20DNA.md) | Ordinaziun tar la legislaziun federala davart ils profils dal DNA |  | 2008-01-01 | 2024-01-01 ([GR 2023-040](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37238/pdf_file)) |
 | [350.210](350.210%20Ordinaziun%20davart%20las%20taxas%20da%20dretgira%20en%20proceduras%20penalas%20%28OTDPP%29.md) | Ordinaziun davart las taxas da dretgira en proceduras penalas | OTDPP | 2011-01-01 | 2025-01-01 ([GR 2025-002](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37397/pdf_file)) |
