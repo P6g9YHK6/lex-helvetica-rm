@@ -8,5 +8,5 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [442.1](442.1%20Lescha%20federala%20davart%20la%20promoziun%20da%20la%20cultura%20%28Lescha%20per%20promover%20la%20cultura%2C%20LPCu%29.md) | Lescha federala dals 11 da december 2009 davart la promoziun da la cultura (Lescha per promover la cultura, LPCu) | LPCu | 2012-01-01 | 2022-01-01 ([AS 2021 654](https://fedlex.data.admin.ch/eli/oc/2021/654)) |
+| [442.1](442.1%20Lescha%20federala%20davart%20la%20promoziun%20da%20la%20cultura%20%28Lescha%20per%20promover%20la%20cultura%2C%20LPCu%29.md) | Lescha federala dals 11 da december 2009 davart la promoziun da la cultura (Lescha per promover la cultura, LPCu) | LPCu | 2012-01-01 | 2026-01-01 ([AS 2025 663](https://fedlex.data.admin.ch/eli/oc/2025/663)) |
 | [442.11](442.11%20Ordinaziun%20davart%20la%20promoziun%20da%20la%20cultura%20%28OPCu%29.md) | Ordinaziun dals 23 da november 2011 davart la promoziun da la cultura (OPCu) | OPCu | 2012-01-01 | 2021-01-01 ([AS 2020 5429](https://fedlex.data.admin.ch/eli/oc/2020/943)) |
