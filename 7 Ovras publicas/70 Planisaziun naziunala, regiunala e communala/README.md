@@ -8,7 +8,7 @@
 
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
-| [700](700%20Lescha%20federala%20davart%20la%20planisaziun%20dal%20territori%20%28Lescha%20davart%20la%20planisaziun%20dal%20territori%E2%80%A6.md) | Lescha federala dals 22 da zercladur 1979 davart la planisaziun dal territori (Lescha davart la planisaziun dal territori, LPT) | LPT | 1980-01-01 | 2019-01-01 ([AS 2013 3463](https://fedlex.data.admin.ch/eli/oc/2013/646)) |
+| [700](700%20Lescha%20federala%20davart%20la%20planisaziun%20dal%20territori%20%28Lescha%20davart%20la%20planisaziun%20dal%20territori%E2%80%A6.md) | Lescha federala dals 22 da zercladur 1979 davart la planisaziun dal territori (Lescha davart la planisaziun dal territori, LPT) | LPT | 1980-01-01 | 2026-01-01 ([AS 2024 679](https://fedlex.data.admin.ch/eli/oc/2024/679)) |
 | [700.1](700.1%20Ordinaziun%20davart%20la%20planisaziun%20dal%20territori%20%28OPT%29.md) | Ordinaziun dals 28 da zercladur 2000 davart la planisaziun dal territori (OPT) | OPT | 2000-09-01 | 2022-07-01 ([AS 2022 357](https://fedlex.data.admin.ch/eli/oc/2022/357)) |
 | [702](702%20Lescha%20federala%20davart%20las%20abitaziuns%20secundaras%20%28Lescha%20davart%20las%20abitaziuns%20secundaras%2C%20LAS%29.md) | Lescha federala dals 20 da mars 2015 davart las abitaziuns secundaras (Lescha davart las abitaziuns secundaras, LAS) | LAS | 2016-01-01 | 2024-10-01 ([AS 2024 501](https://fedlex.data.admin.ch/eli/oc/2024/501)) |
 | [702.1](702.1%20Ordinaziun%20davart%20las%20abitaziuns%20secundaras%20%28OAS%29.md) | Ordinaziun dals 4 da december 2015 davart las abitaziuns secundaras (OAS) | OAS | 2016-01-01 | 2018-01-01 ([AS 2017 6331](https://fedlex.data.admin.ch/eli/oc/2017/699)) |
