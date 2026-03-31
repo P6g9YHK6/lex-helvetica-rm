@@ -9,4 +9,4 @@
 | SR | Titel | Abreviaziun | En vigur dapi | Ultima midada |
 |---|---|---|---|---|
 | [783.0](783.0%20Lescha%20da%20posta%20%28LPO%29.md) | Lescha da posta dals 17 da december 2010 (LPO) | LPO | 2012-10-01 | 2026-01-01 ([AS 2025 622](https://fedlex.data.admin.ch/eli/oc/2025/622)) |
-| [783.01](783.01%20Ordinaziun%20da%20posta%20%28OPO%29.md) | Ordinaziun da posta dals 29 d'avust 2012 (OPO) | OPO | 2012-10-01 | 2021-12-01 ([AS 2021 620](https://fedlex.data.admin.ch/eli/oc/2021/620)) |
+| [783.01](783.01%20Ordinaziun%20da%20posta%20%28OPO%29.md) | Ordinaziun da posta dals 29 d'avust 2012 (OPO) | OPO | 2012-10-01 | 2026-04-01 ([AS 2026 3](https://fedlex.data.admin.ch/eli/oc/2026/3)) |
