@@ -3,8 +3,8 @@ sr: "272"
 title: "Cudesch da procedura civila svizzer dals 19 da december 2008 (Cudesch da procedura civila, CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20250101/rm"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20260701/rm"
+version_date: "2026-07-01"
 type: "Lescha federala"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -17,7 +17,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 (Cudesch da procedura civila, CPC)
 
-dals 19 da december 2008 (versiun dal 1. da schaner 2025)
+dals 19 da december 2008 (versiun dal 1. da fanadur 2026)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -2397,9 +2397,11 @@ La procedura summarica è applitgabla:
 
 - a. en ils cas ch’èn fixads da la lescha;
 - b. per la protecziun giuridica en cas evidents;
-- c. per il scumond giudizial;
+- c.[^art_248-1] per il scumond giudizial e la disposiziun giudiziala;
 - d. per las mesiras preventivas;
 - e. per las fatschentas da la giurisdicziun voluntara.
+
+[^art_248-1]: Versiun tenor la cifra II da la LF dals 20 da zer. 2025 (protecziun dal possess da bains immobigliars en cas d’intervenziuns illegitimas), en vigur dapi il 1. da fan. 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
 
 ##### Art. 249 Cudesch civil svizzer <a id="art-249"></a>
 
@@ -2583,23 +2585,49 @@ La dretgira constatescha d’uffizi ils fatgs:
 
 <sup>3</sup> Sche questa protecziun giuridica na po betg vegnir concedida, n’entra la dretgira betg en la dumonda.
 
-#### 4. chapitel Scumond giudizial
+#### 4. chapitel Scumond giudizial e disposiziun giudiziala[^4_chapitel_scumond_giudizial_e_disposizi-1]
 
-##### Art. 258 Princip <a id="art-258"></a>
+[^4_chapitel_scumond_giudizial_e_disposizi-1]: Versiun tenor la cifra II da la LF dals 20 da zer. 2025 (protecziun dal possess da bains immobigliars en cas d’intervenziuns illegitimas), en vigur dapi il 1. da fan. 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+##### 1. secziun Scumond giudizial[^1_secziun_scumond_giudizial-1]
+
+[^1_secziun_scumond_giudizial-1]: Integrà tras la cifra II da la LF dals 20 da zer. 2025 (protecziun dal possess da bains immobigliars en cas d’intervenziuns illegitimas), en vigur dapi il 1. da fan. 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+###### Art. 258 Princip <a id="art-258"></a>
 
 <sup>1</sup> Tgi che ha in dretg real vi d’in bain immobigliar po pretender davant dretgira ch’ella scumondia mintga disturbi dal possess e ch’ina cuntravenziun vegnia chastiada, sin denunzia, cun ina multa da fin 2000 francs. Quest scumond po esser fixà per in temp limità u per in temp illimità.
 
 <sup>2</sup> Il petent sto cumprovar ses dretg real cun documents e sto far valair vardaivlamain ch’in disturbi exista u smanatscha.
 
-##### Art. 259 Publicaziun <a id="art-259"></a>
+###### Art. 259 Publicaziun <a id="art-259"></a>
 
 Il scumond sto vegnir communitgà publicamain e sto vegnir plazzà sin il bain immobigliar en in lieu bain visibel.
 
-##### Art. 260 Protesta <a id="art-260"></a>
+###### Art. 260 Protesta <a id="art-260"></a>
 
 <sup>1</sup> Tgi che na vul betg renconuscher il scumond sto far protesta tar la dretgira entaifer 30 dis dapi sia publicaziun e dapi ses plazzament sin il bain immobigliar. La protesta na sto betg vegnir motivada.
 
 <sup>2</sup> La protesta fa ch’il scumond na vala betg per la persuna che ha fatg la protesta. Per far valair il scumond stoi vegnir purtà plant davant dretgira.
+
+##### 2. secziun[^2_secziun_disposiziun_giudiziala-1] Disposiziun giudiziala
+
+[^2_secziun_disposiziun_giudiziala-1]: Integrà tras la cifra II da la LF dals 20 da zer. 2025 (protecziun dal possess da bains immobigliars en cas d’intervenziuns illegitimas), en vigur dapi il 1. da fan. 2026 ([AS **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [BBl **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+###### Art. 260*a* Princip <a id="art-260a"></a>
+
+<sup>1</sup> Sch’il possess d’in bain immobigliar vegn disturbà u usurpà en moda illegitima, po il possessur pretender che la dretgira disponia, envers in circul da persunas nundeterminà, l’eliminaziun dal disturbi u la restituziun ed ordineschia las mesiras necessarias per il plazzament da la disposiziun sin il bain immobigliar sco er per l’execuziun tras l’autoritad cumpetenta.
+
+<sup>2</sup> Il petent sto cumprovar ses possess e far valair vardaivlamain il disturbi u l’usurpaziun illegitima.
+
+<sup>3</sup> La dretgira decida immediatamain, il pli tard dentant entaifer 5 dis.
+
+<sup>4</sup> Sin dumonda po la dretgira ordinar l’execuziun anticipada da la disposiziun. En cas da basegn ordinescha ella che mesiras da segirezza vegnian prendidas u ch’ina garanzia vegnia prestada.
+
+###### Art. 260*b* Publicaziun e protesta <a id="art-260b"></a>
+
+<sup>1</sup> Per la publicaziun e la protesta valan ils artitgels 259 e 260 tenor il senn. La protesta sto dentant vegnir inoltrada entaifer 10 dis cun ina motivaziun.
+
+<sup>2</sup> Sche l’execuziun anticipada vegn ordinada, na sto la protesta betg vegnir motivada. La disposiziun resta per entant en vigur envers il protestader. La dretgira conceda al protestader in termin da 10 dis per purtar plant.
 
 #### 5. chapitel Mesiras preventivas e document da protecziun
 
