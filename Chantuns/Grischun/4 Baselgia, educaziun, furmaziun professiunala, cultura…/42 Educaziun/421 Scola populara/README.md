@@ -15,4 +15,4 @@
 | [421.150](421.150%20Participaziun%20dal%20chantun%20Grischun%20al%20concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Participaziun dal chantun Grischun al concordat davart la coordinaziun da la scola |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Concordat%20davart%20la%20coordinaziun%20da%20la%20scola.md) | Concordat davart la coordinaziun da la scola |  | 1971-06-09 | 1971-06-09 |
 | [421.800](421.800%20Ordinaziun%20davart%20il%20servetsch%20medicinal%20da%20scola.md) | Ordinaziun davart il servetsch medicinal da scola |  | 2005-08-01 | 2016-01-01 ([GR 2015-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3034/pdf_file)) |
-| [421.850](421.850%20Ordinaziun%20davart%20la%20tgira%20da%20dents%20en%20scola.md) | Ordinaziun davart la tgira da dents en scola |  | 2002-05-21 | 2007-08-01 |
+| [421.850](421.850%20Ordinaziun%20davart%20la%20tgira%20da%20dents%20en%20scola.md) | Ordinaziun davart la tgira da dents en scola |  | 2002-05-21 | 2026-08-01 ([GR 2026-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37652/pdf_file)) |
