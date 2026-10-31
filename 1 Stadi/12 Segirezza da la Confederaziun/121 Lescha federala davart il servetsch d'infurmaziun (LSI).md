@@ -3,8 +3,8 @@ sr: "121"
 title: "Lescha federala dals 25 da settember 2015 davart il servetsch d'infurmaziun (LSI)"
 short: "LSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20240101/rm"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20261101/rm"
+version_date: "2026-11-01"
 type: "Lescha federala"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -17,7 +17,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 (LSI)
 
-dals 25 da settember 2015 (versiun dal 1. da schaner 2024)
+dals 25 da settember 2015 (versiun dal 1. da november 2026)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -238,6 +238,17 @@ Funtaunas d’infurmaziun publicas èn en spezial:
 
 [^art_16-1]: [SR **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
 [^art_16-2]: [SR **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+
+#### Art. 16*a*[^art_16a-1] Datas dals passagiers d’aviun <a id="art-16a"></a>
+
+<sup>1</sup> Il SIC elavura las datas dals passagiers d’aviun tenor l’artitgel 11 da la Lescha dals 21 da mars 2025[^art_16a-2] davart las datas da passagiers d’aviun.
+
+<sup>2</sup> Il Cussegl federal fixescha ils trajects da sgol en ina glista betg publica; el s’orientescha en quest connex vi da la situaziun da smanatscha actuala.
+
+<sup>3</sup> Las datas dals passagiers d’aviun vegnan stizzadas automaticamain il pli tard 1 mais suenter la transmissiun al SIC, nun che la cumparegliaziun cun ils sistems d’infurmaziun IASA SIC (art. 49) e IASA‑GEX SIC (art. 50) haja mussà ina concordanza.
+
+[^art_16a-1]: Integrà tras la cifra 1 da l’agiunta 3 da la Lescha dals 21 da mars 2025 davart las datas da passagiers d’aviun, en vigur dapi il 1. da nov. 2026 ( [[AS **2025** 739](https://www.fedlex.admin.ch/eli/oc/2025/739/de)](https://fedlex.data.admin.ch/eli/oc/2025/739); [**2026** 510](https://fedlex.data.admin.ch/eli/oc/2026/510); [BBl **2024** 1485](https://fedlex.data.admin.ch/eli/fga/2024/1485)).
+[^art_16a-2]: [SR **129**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40121)
 
 ### 2. secziun Creaziuns da legendas ed identitads da finta
 
