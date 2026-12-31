@@ -2,7 +2,7 @@
 
 [⬆️ Ordinatur superiur](../README.md)
 
-![Decrets: 21](https://img.shields.io/badge/Decrets-21-A3261F)
+![Decrets: 22](https://img.shields.io/badge/Decrets-22-A3261F)
 
 ## Decrets
 
@@ -26,6 +26,7 @@
 | [173.190](173.190%20Ordinaziun%20davart%20l%27organisaziun%20e%20la%20gestiun%20da%20las%20autoritads%20da%20mediaziun.md) | Ordinaziun davart l'organisaziun e la gestiun da las autoritads da mediaziun | ordinaziun davart las autoritads da mediaziun, OAM | 2025-01-01 | 2025-01-01 ([GR 2024-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37337/pdf_file)) |
 | [173.200](173.200%20Ordinaziun%20davart%20la%20surveglianza%20giudiziala%20%28OSurvG%29.md) | Ordinaziun davart la surveglianza giudiziala | OSurvG | 2025-01-01 | 2025-01-01 ([GR 2024-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37340/pdf_file)) |
 | [173.210](173.210%20Ordinaziun%20davart%20las%20finanzas%20e%20la%20contabilitad%20en%20il%20sectur%20giudizial%20%28OFCG%29.md) | Ordinaziun davart las finanzas e la contabilitad en il sectur giudizial | OFCG | 2025-01-01 | 2025-01-01 ([GR 2024-035](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37343/pdf_file)) |
+| [173.220](173.220%20Ordinaziun%20davart%20l%27examinaziun%20da%20la%20qualificaziun%20da%20candidatas%20e%20candidats%20per%20las%20elecziuns%E2%80%A6.md) | Ordinaziun davart l'examinaziun da la qualificaziun da candidatas e candidats per las elecziuns da las dretgiras regiunalas | Ordinaziun davart l'examinaziun da la qualificaziun, OEQ | 2027-01-01 | 2027-01-01 ([GR 2026-041](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37763/pdf_file)) |
 | [173.400](173.400%20Ordinaziun%20davart%20la%20votaziun%20e%20l%27elecziun%20electronica%20dals%20organs%20directivs%20da%20las%20dretgiras%20%28OVEE%29.md) | Ordinaziun davart la votaziun e l'elecziun electronica dals organs directivs da las dretgiras | OVEE | 2025-01-01 | 2025-01-01 ([GR 2024-036](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37346/pdf_file)) |
 | [173.510](173.510%20Ordinaziun%20davart%20la%20salarisaziun%20da%20las%20commembras%E2%80%A6%20%28ordinaziun%20davart%20la%20salarisaziun%2C%20ODS%29.md) | Ordinaziun davart la salarisaziun da las commembras e dals commembers da las autoritads giudizialas en uffizi accessoric | ordinaziun davart la salarisaziun, ODS | 2025-01-01 | 2025-01-01 ([GR 2024-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37349/pdf_file)) |
-| [173.520](173.520%20Ordinaziun%20davart%20l%27infurmaziun%20da%20la%20publicitad%20tras%20las%20autoritads%20giudizialas%20%28OIP%29.md) | Ordinaziun davart l'infurmaziun da la publicitad tras las autoritads giudizialas | OIP | 2025-01-01 | 2025-01-01 ([GR 2024-038](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37352/pdf_file)) |
+| [173.520](173.520%20Ordinaziun%20davart%20l%27infurmaziun%20da%20la%20publicitad%20tras%20las%20autoritads%20giudizialas%20%28OIP%29.md) | Ordinaziun davart l'infurmaziun da la publicitad tras las autoritads giudizialas | OIP | 2025-01-01 | 2027-01-01 ([GR 2026-041](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37763/pdf_file)) |
